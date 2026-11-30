@@ -121,31 +121,23 @@ def fr_piper20_layer():
     return ('法文 Piper 例句試聽 20 句', '2026-11-20', intro, ''.join(rows))
 
 
-LADDER = HERE.parent.parent / 'lexicon' / 'raw-data' / 'word_ladder' / 'checked_batch_94_v10.json'
+LADDER = HERE.parent.parent / 'lexicon' / 'raw-data' / 'word_ladder' / 'checked_batch_94_v10_filtered.json'
 CEFR = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2']
 POS = {'noun': '名詞', 'verb': '動詞', 'adjective': '形容詞'}
 
 
 def ladder_layer():
     e = html.escape
-    chip = lambda m: (f'<span class="w{" q" if m.get("doubt") else ""}"><b lang="en">{e(m["w"])}</b> {e(m["zh"])}'
-                      + ('<span class="qm" title="待確認">？</span>' if m.get('doubt') else '') + '</span>')
-    # synonyms the Sonnet check (cards 3, 9, 10 only) would not keep: shown, but marked
-    checked = {(w['word'], w['pos'], k): {m['w'] for m in s['members']}
-               for w in json.load(open(LADDER.with_name('checked_batch_94_v10_filtered.json'), encoding='utf-8'))['words']
-               for k, s in enumerate(w['senses'])}
+    chip = lambda m: f'<span class="w"><b lang="en">{e(m["w"])}</b> {e(m["zh"])}</span>'
     words = {}
     for w in json.load(open(LADDER, encoding='utf-8'))['words']:
         words.setdefault(w['word'], []).append(w)
-    out, ns, nm, nr, none, nq = [], 0, 0, 0, 0, 0
+    out, ns, nm, nr, none = [], 0, 0, 0, 0
     for n, (word, entries) in enumerate(words.items(), 1):
         blocks, syn, rel, sn = [], 0, 0, 0
         for w in entries:
             blocks.append(f'<h3>{POS[w["pos"]]} <span class="lv">{w["level"]}</span></h3>')
-            for k, s in enumerate(w['senses']):
-                for m in s['members']:
-                    m['doubt'] = m['w'] not in checked[(word, w['pos'], k)]
-                    nq += m['doubt']
+            for s in w['senses']:
                 rows = ''.join(f'<div class="lr"><span class="lv">{lv}</span><span class="ws">'
                                + ''.join(chip(m) for m in s['members'] if m['level'] == lv) + '</span></div>'
                                for lv in CEFR if any(m['level'] == lv for m in s['members']))
@@ -166,9 +158,8 @@ def ladder_layer():
     intro = (f'用 V10（Opus 一次完成）重做的 {len(words)} 個字，共 {ns} 個意思：同義字 {nm} 個（平均每個意思 {nm / ns:.1f} 個），'
              f'相關字 {nr} 個（平均 {nr / ns:.1f} 個），{none} 個意思沒有同義字。'
              '同義字按難度排，之後用在難度條；「相關」是意思較窄或較廣的字，只列出來，不會拿來替換。'
-             f'標「？」的 {nq} 個是待確認的字：有 3 組（約三成的意思）找的字特別多、錯也比較多，'
-             '另外用 Sonnet 檢查後，它認為這些字不適合當同義字，但裡面也有一些其實可以用，所以先保留給你看。'
-             '其他 7 組沒有做這項檢查，沒標「？」不代表一定正確。'
+             '錯字較多的 3 組（第 3、9、10 組）另外用 Sonnet 檢查過：680 個移到相關字，5 個刪掉，裡面也有一些其實可以當同義字。'
+             '其他 7 組沒有做這項檢查。'
              '中文和分類都由 AI 產生，沒有逐字人工檢查；這份還沒匯入後台。點單字可以展開。')
     tools = ('<div class="ltools"><input id="ladder-q" type="search" placeholder="輸入英文單字" aria-label="輸入英文單字" '
              'autocomplete="off" autocapitalize="off"><button id="ladder-all" type="button" aria-pressed="false">全部展開</button></div>'
@@ -229,8 +220,6 @@ h1 { font-size:24px; margin:0 0 4px; text-wrap:balance }
 .ws { display:flex; flex-wrap:wrap; gap:2px 18px; min-width:0 }
 .w { font-size:14px; color:var(--mut); overflow-wrap:anywhere }
 .w b { font:500 17px/1.5 var(--en); color:var(--ink) }
-.q b { text-decoration:underline dotted; text-underline-offset:4px }
-.qm { color:var(--on); font-weight:700 }
 .rel { border-top:1px solid var(--line); padding-top:4px; margin-top:2px }
 .rel .w b { color:var(--mut) }
 @media (max-width:480px) { .keys { grid-template-columns:repeat(2,minmax(0,1fr)) } }
