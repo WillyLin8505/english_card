@@ -221,6 +221,44 @@ def parse(path):
     return rows
 
 
+def parse_shown(inp, out):
+    """parse() for answers about shown words. If the model renumbered the questions (judge round 2, Sonnet: 1-15),
+    map the rows back by order, but only when every row holds exactly its question's words; else use nothing."""
+    want = [(l.split('\t')[0], set(l.rstrip('\n').split('候選：')[-1].split()) if '候選：' in l else set())
+            for l in open(inp, encoding='utf-8') if l.strip()]
+    rows = parse(out)
+    if set(rows) == {i for i, _ in want}:
+        return rows
+    lines = [l for l in open(out, encoding='utf-8-sig').read().splitlines() if l.split('\t')[0].strip().isdigit()]
+    ids = [l.split('\t')[0].strip() for l in lines]
+    if len(lines) == len(want) == len(rows) and all({w.lower() for w, _, _ in rows[k]} == {x.lower() for x in ws}
+                                                    for k, (_, ws) in zip(ids, want)):
+        print(f'  renumbered answer mapped back by row order (all words match): {os.path.basename(out)}', flush=True)
+        return {i: rows[k] for k, (i, _) in zip(ids, want)}
+    print(f'  !! question numbers differ and cannot be mapped back: {os.path.basename(out)}', flush=True)
+    return {}
+
+
+def source_words(setname, vid, i):
+    """Words of a finished version ('V2') or of one of its raw answers before filtering ('raw:V7:1' = stage 1)."""
+    if not vid.startswith('raw:'):
+        return [x[0] for x in jload(setname, f'{vid}.json')['words'].get(i, [])]
+    _, v, st = vid.split(':')
+    rows = {}
+    for f in sorted(glob.glob(os.path.join(LAB, 'io', f'{setname}_{v}_s{st}p*.out.tsv'))):
+        rows.update(parse(f))
+    return [x[0] for x in clean(jload('sets.json')[setname][i], rows.get(i, []))]
+
+
+def extra_cards(setname, v):
+    """Cards of reused sources: 'V0' = all its cards, 'V7:1' = only its stage 1."""
+    out = []
+    for e in v.get('extra', []):
+        vid, _, st = e.partition(':')
+        out += [c for c in jload(setname, f'{vid}.json')['cards'] if not st or c['stage'] == int(st)]
+    return out
+
+
 def run_version(setname, v):
     """One version = stages run in order; each stage is one prompt on one model, split over `split` cards.
     cands: none | pool | qwen | prev (words of the stage before) | [version ids] (their union).
@@ -237,7 +275,7 @@ def run_version(setname, v):
             elif c == 'prev':
                 shown[i] = [w for w, _, _ in prev[i]]
             elif isinstance(c, list):
-                shown[i] = list(dict.fromkeys(x[0] for vid in c for x in jload(setname, f'{vid}.json')['words'].get(i, [])))
+                shown[i] = sorted({w for vid in c for w in source_words(setname, vid, i)})
             else:
                 shown[i] = []
         for p in range(split):
@@ -251,7 +289,7 @@ def run_version(setname, v):
             body = (f'只讀 {REL}/io/{base}.in.txt（{len(part)} 題），只寫 {REL}/io/{base}.out.tsv。'
                     '每題一行：編號、英文字（詞性）、這個意思的中文 [英文定義，和中文不一致時以中文為準]'
                     + ('、候選字' if any(shown.values()) else '') + '。\n' + st['prompt'] +
-                    f'\n輸出 {len(part)} 行，每個編號剛好一行，欄位用 Tab 分隔；沒有字就寫「編號<TAB>-」。寫完核對行數和編號。')
+                    f'\n輸出 {len(part)} 行，每個編號剛好一行，編號照抄、不要重新編號，欄位用 Tab 分隔；沒有字就寫「編號<TAB>-」。寫完核對行數和編號。')
             jobs.append({'tag': base, 'title': f"[上下游測試] {setname} {v['id']} 第 {k} 步（{p + 1}/{split}）",
                          'body': body, 'out': out, 'model': st['model']})
         done = run_jobs(jobs)
@@ -261,10 +299,11 @@ def run_version(setname, v):
                 raise RuntimeError(f"{j['tag']}: {done[j['tag']]}")
         rows = {}
         for j in jobs:
-            rows.update(parse(j['out']))
+            rows.update(parse_shown(j['out'].replace('.out.tsv', '.in.txt'), j['out'])
+                        if st.get('mode') == 'grade' else parse(j['out']))
         miss = [i for i in ids if i not in rows]
         if miss:
-            print(f"  !! {v['id']} stage {k}: no line for {miss}", flush=True)
+            raise RuntimeError(f'stage {k}: no line for {miss}')
         keep = set(st.get('keep', ''))
         cur = {}
         for i in ids:
@@ -290,7 +329,7 @@ RUBRIC = ('你是英文用字評分者。每題一行：編號、英文字（詞
           'B＝意思對，但只有部分句子能換，或要換介系詞，或強弱、正式程度不同；\n'
           'N＝有關，但範圍明顯較窄或較廣，換了意思會不一樣；\n'
           'X＝意思不對、詞性不對、句子不通，或不是現在會用的英文字。\n'
-          '輸出每行：編號<TAB>字:標記 字:標記 …，候選字每個都要標，不能增減。')
+          '輸出每行：編號<TAB>字:標記 字:標記 …，編號照抄、不要重新編號，候選字每個都要標，不能增減。')
 DECOYS = {'noun': 'table river elbow carrot invoice umbrella gravity pencil'.split(),
           'verb': 'whisper bake borrow sneeze paint divorce inherit swim'.split(),
           'adjective': 'wooden Tuesday-like spicy nuclear bald salty muddy'.split()}
@@ -342,7 +381,7 @@ def judge(setname):
         got = {}
         for j in jobs:
             if j['jn'] == jn and os.path.exists(j['out']):
-                got.update(parse(j['out']))
+                got.update(parse_shown(j['out'].replace('.out.tsv', '.in.txt'), j['out']))
         miss = 0
         dec = [0, 0]
         for i, ws in asked.get(jn, {}).items():
@@ -396,12 +435,14 @@ def table(setname):
     print(f'\n[{setname}] id | score | words | valid/sense | levels/sense | wrong | disputed | out tok | cache write | cache read | min | how')
     for v in versions(setname):
         s = score(setname, v)
-        cards = v['cards'] + [c for e in v.get('extra', []) for c in jload(setname, f'{e}.json')['cards']]
+        more = extra_cards(setname, v)
+        cards = v['cards'] + more
+        wall = round(v['wall'] + max([c.get('min', 0) for c in more] or [0]), 1)  # reused sources run side by side
         t = lambda k: sum(c.get(k, 0) for c in cards)
         flag = ' !!' + ';'.join(str(c[k]) for c in cards for k in ('error_model', 'error_usage') if k in c) \
             if any(k in c for c in cards for k in ('error_model', 'error_usage')) else ''
         print(f"{v['id']} | {s['score']:.1f} | {s['words']} | {s['valid_per_sense']:.1f} | {s['levels']:.2f} | {s['wrong_rate']:.1%} | "
-              f"{s['disputed'] / max(s['words'], 1):.1%} | {t('out')} | {t('cw')} | {t('cr')} | {v['wall']} | {v['desc']}"
+              f"{s['disputed'] / max(s['words'], 1):.1%} | {t('out')} | {t('cw')} | {t('cr')} | {wall} | {v['desc']}"
               + (f" (unjudged {s['unjudged']})" if s['unjudged'] else '') + flag)
     J = [jload(setname, f'judge_{jn}.json', default={}) for jn in JUDGES]
     both = [k for k in J[0] if k in J[1]]
