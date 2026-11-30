@@ -9174,3 +9174,14 @@ commit `efb5df1e`（Windows：flutter analyze 無 error、01:45 +1079 ~2: All te
 commit `c81badad`（Windows：flutter analyze 無 error、01:07 +1091 ~2: All tests passed!；另有 1 檔在 HEAD 上就失敗（已開問題回報，不是這批造成））。`git pull` 後在 iPhone 模擬器逐張驗證下面的卡（owner 10/28：用 owner 的 iPad 驗證，模擬器只做快速檢查；不用 owner 的 iPhone）：照卡上的結果實際操作一次、截圖，結果寫進 docs/mac_verify_results.md（每張卡一列：通過／不通過／注意＋原因；第一欄寫卡號 #N，表格加「裝置」欄寫 iPad 或 模擬器，階段依這些欄位自動前進）。不通過的開 `[Mac]` 問題回報，標題寫卡號。
 - 卡 #1469：問題回報 #1893：[卡片回報 #1467] 上下游 App 找不到指定詞義時回退第一組，會顯示其他意思
   結果：卡 #1469 完成：wordladder.dart 指定 senseId 時只認精確對應（缺失即無上下游），沒有 senseId 時只在唯一組時回傳；wordladder 測試全過（12/12 含本卡新增案例），flutter analyze 無問題。
+
+## M1158（2026-11-30 20:00）狀態：待做
+commit `8e149b8c`（Windows：flutter analyze 無 error、01:08 +1091 ~2: All tests passed!；另有 1 檔在 HEAD 上就失敗（已開問題回報，不是這批造成））。`git pull` 後在 iPhone 模擬器逐張驗證下面的卡（owner 10/28：用 owner 的 iPad 驗證，模擬器只做快速檢查；不用 owner 的 iPhone）：照卡上的結果實際操作一次、截圖，結果寫進 docs/mac_verify_results.md（每張卡一列：通過／不通過／注意＋原因；第一欄寫卡號 #N，表格加「裝置」欄寫 iPad 或 模擬器，階段依這些欄位自動前進）。不通過的開 `[Mac]` 問題回報，標題寫卡號。
+- 卡 #5：檢查標籤分級是否錯誤
+  結果：第 47 輪未完成：全庫 B 群掃描 20 分鐘內沒有產出（被背景逾時終止），沒有新數字。
+  需要 Mac：無。
+    - 剩下：下一輪重跑掃描（建議在非忙碌時段，或先查 heavy_lock 佇列）；304 個 base 誤判待 #162/#163。
+- 卡 #496：模擬使用者・法語（英語母語者學法語）
+  結果：第252輪完成：4/4模擬通過（A1 131秒（等其他卡的 flutter）、B1 28秒、抽卡 38秒、媒體 11秒）、詞庫17315詞；A1/B1 chineseinenglishui 為空（=0，通過）。
+  需要 Mac：無新項目。
+    下一輪：沿用 run_round.py --lang fr（card_draw,fr_media 用 heavy_lock 包）；留意例句缺翻譯 110 是否回落。
