@@ -160,7 +160,7 @@ def ladder_layer():
              '同義字按難度排，之後用在難度條；「相關」是意思較窄或較廣的字，只列出來，不會拿來替換。'
              '錯字較多的 3 組（第 3、9、10 組）另外用 Sonnet 檢查過：680 個移到相關字，5 個刪掉，裡面也有一些其實可以當同義字。'
              '其他 7 組沒有做這項檢查。'
-             '中文和分類都由 AI 產生，沒有逐字人工檢查；這份還沒匯入後台。點單字可以展開。')
+             '中文和分類都由 AI 產生，沒有逐字人工檢查；這份已匯入單字後台。點單字可以展開。')
     tools = ('<div class="ltools"><input id="ladder-q" type="search" placeholder="輸入英文單字" aria-label="輸入英文單字" '
              'autocomplete="off" autocapitalize="off"><button id="ladder-all" type="button" aria-pressed="false">全部展開</button></div>'
              '<p id="ladder-none" class="note" hidden>這 100 個字裡沒有這個字。</p>')
