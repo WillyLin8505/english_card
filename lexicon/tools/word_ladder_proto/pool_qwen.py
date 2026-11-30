@@ -1,6 +1,6 @@
 """AI-combination test (owner 11/28 「不同的 AI 組合都幫我測試」): local Qwen sorts the same Moby+WordNet pool
 (review_batch_93.txt / qwen_batch_93.json) into senses, as Sonnet / Opus / Codex / Cursor do on cards #1899,
-#1475-1477. Writes review_batch_93_pool_qwen.tsv in the same TSV format, then word_ladder.apply. Night only.
+#1475-1477. Writes review_batch_93_pool_qwen.tsv in the same TSV format, then word_ladder.apply.
 
     python lexicon/tools/word_ladder_proto/pool_qwen.py
 """
@@ -50,8 +50,6 @@ def ask(block):
 
 
 if __name__ == '__main__':
-    if not (wl.in_night() or '--force-day' in sys.argv):
-        sys.exit('Qwen runs only 01:00-07:00 Taipei (owner 11/27)')
     wl.ts()
     t = time.time()
     with ThreadPoolExecutor(4) as pool:

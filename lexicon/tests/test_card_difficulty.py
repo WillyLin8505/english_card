@@ -123,4 +123,4 @@ def test_night_only_cards_wait_for_the_night_window():
     assert pick_card.is_night(wrap, datetime(2026, 10, 17, 23, 30, tzinfo=pick_card.TAIPEI))
     assert not pick_card.is_night(wrap, datetime(2026, 10, 17, 12, 0, tzinfo=pick_card.TAIPEI))
     real = cd.load_capabilities()
-    assert {166, 167} <= set(real["night_only_tasks"])
+    assert real["night_only_tasks"] == []  # owner 11/30: no time limits

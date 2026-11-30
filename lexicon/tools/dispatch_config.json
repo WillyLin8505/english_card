@@ -219,7 +219,7 @@
   "hold_new_launches": false,
   "hold_allow_owner": true,
   "launch_schedule": {
-    "enabled": true,
+    "enabled": false,
     "windows": [
       {
         "days": "mon-fri",
@@ -233,7 +233,7 @@
       }
     ]
   },
-  "_launch_schedule_note": "owner 11/11 「開卡的時間是平日早上九點半到晚上七點半，再從凌晨一點開到早上七點」：只在這兩個時段（台北）派新的 CLI（卡片、問題回報、tag_fallback 的 Codex/Cursor）。時段外照常收卡、量目標、開問題回報，已在跑的 CLI 做完為止。days：all／mon-fri／sat-sun。夜間時段每天都開（週末也開）；夜間卡另外照 night_last_launch。",
+  "_launch_schedule_note": "owner 11/30「之前我說的時間限制都拿掉吧」：已關閉（enabled=false），全天都可以派新 CLI；資源 80% 保護照舊。以下是舊規則：owner 11/11 「開卡的時間是平日早上九點半到晚上七點半，再從凌晨一點開到早上七點」：只在這兩個時段（台北）派新的 CLI（卡片、問題回報、tag_fallback 的 Codex/Cursor）。時段外照常收卡、量目標、開問題回報，已在跑的 CLI 做完為止。days：all／mon-fri／sat-sun。夜間時段每天都開（週末也開）；夜間卡另外照 night_last_launch。",
   "_max_launches_note_1125": "owner 11/25 07:15「没有关系，现在可以开新卡」：每輪最多開 2 → 5 張（資源 80% 保護不變）。",
   "codex_only": {
     "prefixes": [

@@ -54,9 +54,8 @@ Qwen/Grokbot take no cards), shown in the board's AI 機器人 panel with each A
   and the skip lists in the capabilities file. Exit 3 = nothing fits, 4 = paused.
 - New cards: `python lexicon/tools/grade_cards.py` grades ungraded cards (heuristic + one-line reason);
   `--set t89=3:理由` overrides. A grade set on the board is kept.
-- **Night-only cards** (owner, 2026-10-17): Qwen-heavy cards listed in `night_only_tasks` (now #1065: owner 11/10
-  「晚上開 Qwen 去抓、補單字缺漏」, also in `night_simulation.tasks` so it reruns hourly at night) are dispatched only 01:00–07:00 Asia/Taipei (`night_window`). `pick_card.py` skips them outside the window;
-  before launching a card by id, run `pick_card.py --agent X --check-task <id>` (exit 6 = not now).
+- **No night-only cards** (owner 11/30 「之前我說的時間限制都拿掉吧」): `night_only_tasks` is empty, every card may be
+  dispatched at any hour. The check stays in code (`pick_card.py --agent X --check-task <id>`, exit 6) for a future list.
 - `launch_agent.py` picks the model by difficulty when `--model` is not given (Cursor grok-4.7-low/medium/high,
   Codex reasoning effort low/medium/high) — cheap models for easy cards.
 
@@ -68,17 +67,14 @@ Each tick: Grokbot paused → nothing; collects finished cards (result.md → do
 repeat cards' result renamed `card<id>.rN.result.md`); LIMIT → card queued, AI rested until its reset
 (`lexicon/state/dispatch_state.json`); unblocks `unblock_after` cards; grades ungraded cards; picks and
 launches a card for each idle AI (pick_card rules + `lexicon/tools/dispatch_config.json`: reserved/prefer,
-12 h cooldown for standing cards, no night card after 06:15) with the prompt built from
+12 h cooldown for standing cards) with the prompt built from
 `lexicon/tools/dispatch_prompt_template.md`; heartbeats; one line on #13. No per-run log cards.
 - Grokbot reads only `python lexicon/tools/dispatch_digest.py` (unread notable events, ≤ 15 lines) and acts
   on ❓/⚠/✖ lines; it does not re-run heartbeats, quota checks or pick_card by hand.
-- **Launch hours** (owner 11/11 「開卡的時間是平日早上九點半到晚上七點半，再從凌晨一點開到早上七點」): new CLIs (cards,
-  問題回報 swarm, tag_fallback) start only inside `launch_schedule` in dispatch_config.json — weekdays 09:30–19:30 and every
-  day 01:00–07:00 (Taipei). Outside them the tick still collects finished cards, measures goals and files issues; running
-  CLIs finish. Check: dry run logs `outside launch_schedule`. Tests: `test_launch_window_*`.
-  Owner 11/24 「監控記憶體，當掉到五十的時候就開卡」: `lexicon/tools/memory_launch_trigger.py` (run detached with pythonw)
-  waits for memory ≤ 50 %, then writes `lexicon/state/launch_override.json` (`until` = +8 h) and exits; until then the
-  tick launches outside launch_schedule too (resource_guard 80 % still applies). Log `lexicon/logs/memory_launch_trigger.log`.
+- **No launch hours** (owner 11/30 「之前我說的時間限制都拿掉吧 現在就跑」, replaces the 11/11 hours): `launch_schedule.enabled`
+  is false in dispatch_config.json, so new CLIs start at any hour; resource_guard (80 %) is the only gate. The old windows
+  (weekdays 09:30–19:30, every day 01:00–07:00) stay in the file; `enabled: true` brings them back. Tests: `test_launch_window_*`.
+  `memory_launch_trigger.py` / `launch_override.json` (owner 11/24) only matter while the schedule is on.
 - Pause: board Grokbot ⏸, or `schtasks /change /tn EnglishCard_DispatchTick /disable` (`/enable` to resume).
 - **Issue swarm** (owner, 2026-10-18): every new 問題回報 card (and every decision the owner has answered) gets its
   own new Claude CLI (`Claude CLI 1..N`, `issue_swarm.max_parallel` in dispatch_config.json, Claude Code's quota);

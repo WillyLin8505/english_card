@@ -12,8 +12,8 @@
 
 Steps per batch of 75 words: list senses (WordNet + Wiktionary) -> reuse groups already made for the same
 WordNet synset -> Qwen finds candidates (4 words at once = llama-server's 4 slots) -> program filter ->
-raw-data/word_ladder/qwen_batch_NN.json (compact, for the Claude check). Qwen only runs 01:00-07:00 Taipei
-unless --force-day. The Wiktionary export is never modified: the index lives on a copy (lex.sqlite).
+raw-data/word_ladder/qwen_batch_NN.json (compact, for the Claude check). Runs at any hour
+(owner 11/30: no time limits). The Wiktionary export is never modified: the index lives on a copy (lex.sqlite).
 """
 import argparse, json, os, random, re, shutil, sqlite3, sys, time, urllib.request
 from concurrent.futures import ThreadPoolExecutor
@@ -519,11 +519,6 @@ def compact(entry):
             'shared': entry['shared'], 'old': entry['old']}
 
 
-def in_night():
-    t = datetime.now(timezone(timedelta(hours=8)))
-    return 1 <= t.hour < 7
-
-
 def run_words(items, st, stats):
     """items: [(word, pos)] -> entries. 4 Qwen requests at once."""
     ts()
@@ -538,8 +533,6 @@ def run_words(items, st, stats):
 
 
 def cmd_run(args):
-    if not (in_night() or args.force_day):
-        sys.exit('Qwen runs only 01:00-07:00 Taipei (owner 11/27); use --force-day for a test')
     words = pick_words()
     items = [(w, p) for w, ps in words for p in ps]
     os.makedirs(OUT, exist_ok=True)
@@ -551,9 +544,6 @@ def cmd_run(args):
         if os.path.exists(path) or (args.batch and n != args.batch):
             continue
         if args.limit_batches and ran >= args.limit_batches:
-            break
-        if not (in_night() or args.force_day):
-            print('night window over, stop (rerun resumes)')
             break
         stats = {'qwen': 0, 'to_claude': 0, 'merged': 0, 'qwen_seconds': 0.0}
         t = time.time()
@@ -1067,7 +1057,7 @@ if __name__ == '__main__':
     r = sub.add_parser('run')
     r.add_argument('--batch', type=int)
     r.add_argument('--limit-batches', type=int)
-    r.add_argument('--force-day', action='store_true')
+    r.add_argument('--force-day', action='store_true', help='no effect since 11/30: runs at any hour')
     sub.add_parser('open-issues')
     sub.add_parser('build-app')
     for nm in ('rel-pack', 'rel-apply'):
