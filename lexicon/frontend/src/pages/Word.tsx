@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { Fragment, useState } from "react";
 import { api, newIdempotencyKey } from "../api";
 import WordMedia, { type WordAudio, type WordImage } from "./WordMedia";
 import { Chip, Empty, ErrorBox, Link, Loading, Modal, fmtTime, summarize, useApp, useLoad, useToast } from "../ui";
@@ -297,8 +297,8 @@ export default function Word({ target, native, lemma }: { target: string; native
   );
 }
 
-type LadderWord = { w: string; pos: string; cefr: string | null; zh: string; zh_ai: boolean; added_by: string };
-type LadderGroup = { id: number; pos: string; zh: string; gloss_en: string; batch: string; words: LadderWord[] };
+type LadderWord = { w: string; pos: string; cefr: string | null; zh: string; zh_ai: boolean; added_by: string; rel?: string };
+type LadderGroup = { id: number; pos: string; zh: string; gloss_en: string; batch: string; head_word?: string; words: LadderWord[] };
 const LEVELS = ["A1", "A2", "B1", "B2", "C1", "C2"];
 const POS_ROWS: [string, string][] = [["noun", "名詞"], ["verb", "動詞"], ["adj", "形容詞"], ["adv", "副詞"]];
 
@@ -308,16 +308,23 @@ function LadderSection({ target, native, lemma }: { target: string; native: stri
   if (l.error) return <section><h2>上下游</h2><ErrorBox error={l.error} /></section>;
   if (!l.data) return <section><h2>上下游</h2><Loading /></section>;
   const groups = l.data.groups;
+  const own = groups.filter((g) => g.head_word === lemma).length;
   return (
     <section className="ladder">
-      <h2>上下游（{groups.length} 個意思）</h2>
+      <h2>上下游（{own || groups.length} 個意思）</h2>
+      {groups.some((g) => g.words.some((x) => x.zh_ai)) && <p className="muted">中文由 AI 產生。</p>}
       {groups.length === 0 && <Empty>尚未產生上下游。</Empty>}
-      {groups.map((g) => {
-        const rows = POS_ROWS.filter(([p]) => g.words.some((x) => x.pos === p));
-        const extra = [...new Set(g.words.map((x) => x.pos))].filter((p) => !POS_ROWS.some(([q]) => q === p));
+      {groups.map((g, i) => {
+        const words = g.words.filter((x) => x.rel !== "related");
+        const related = g.words.filter((x) => x.rel === "related");
+        const rows = POS_ROWS.filter(([p]) => words.some((x) => x.pos === p));
+        const extra = [...new Set(words.map((x) => x.pos))].filter((p) => !POS_ROWS.some(([q]) => q === p));
+        const other = own > 0 && g.head_word !== lemma;
         return (
-          <div key={g.id} className="card" style={{ marginBottom: 12 }}>
-            <h3>{g.zh || g.gloss_en}{g.zh && g.gloss_en && <span className="muted">　{g.gloss_en}</span>}</h3>
+          <Fragment key={g.id}>
+          {other && i === own && <h3 className="ladder-others">其他單字的上下游裡也有 {lemma}（{groups.length - own} 組）</h3>}
+          <div className="card" style={{ marginBottom: 12 }}>
+            <h3>{g.zh || g.gloss_en}{g.zh && g.gloss_en && <span className="muted">　{g.gloss_en}</span>}{other && g.head_word && <span className="muted">　來自 {g.head_word}</span>}</h3>
             <table className="ladder-table">
               <colgroup><col className="ladder-pos" />{LEVELS.map((v) => <col key={v} />)}</colgroup>
               <thead><tr><th></th>{LEVELS.map((v) => <th key={v}>{v}</th>)}</tr></thead>
@@ -327,7 +334,7 @@ function LadderSection({ target, native, lemma }: { target: string; native: stri
                     <th>{label}</th>
                     {LEVELS.map((v) => (
                       <td key={v}>
-                        {g.words.filter((x) => x.pos === p && x.cefr === v).map((x) => (
+                        {words.filter((x) => x.pos === p && x.cefr === v).map((x) => (
                           <div key={x.w} className="ladder-word">
                             {x.w === lemma ? <strong>{x.w}</strong> : <Link to={`/words/${target}/${native}/${encodeURIComponent(x.w)}`}>{x.w}</Link>}
                             {x.zh && <div className="muted ladder-zh">{x.zh}</div>}
@@ -340,10 +347,22 @@ function LadderSection({ target, native, lemma }: { target: string; native: stri
                 ))}
               </tbody>
             </table>
-            {g.words.some((x) => !LEVELS.includes(x.cefr ?? "")) && (
-              <p className="muted">未分級：{g.words.filter((x) => !LEVELS.includes(x.cefr ?? "")).map((x) => x.w).join("、")}</p>
+            {words.some((x) => !LEVELS.includes(x.cefr ?? "")) && (
+              <p className="muted">未分級：{words.filter((x) => !LEVELS.includes(x.cefr ?? "")).map((x) => x.w).join("、")}</p>
+            )}
+            {related.length > 0 && (
+              <div className="ladder-related">
+                <span className="muted">相關字（不拿來替換）</span>
+                {related.map((x) => (
+                  <span key={x.w + x.pos}>
+                    <Link to={`/words/${target}/${native}/${encodeURIComponent(x.w)}`}>{x.w}</Link>{" "}
+                    <span className="muted ladder-zh">{x.zh}{x.cefr && ` · ${x.cefr}`}</span>
+                  </span>
+                ))}
+              </div>
             )}
           </div>
+          </Fragment>
         );
       })}
     </section>

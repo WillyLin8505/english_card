@@ -572,4 +572,6 @@ pre.raw { max-height: 280px; overflow: auto; background: var(--surface-2); paddi
 .ladder-table tbody th { white-space: nowrap; }
 .ladder-table .ladder-word { padding: 3px 0; word-break: break-word; }
 .ladder-table .ladder-word + .ladder-word { border-top: 1px dashed rgba(148, 163, 184, 0.25); }
-.ladder-table .ladder-zh { font-size: 12px; line-height: 1.3; }
+.ladder-table .ladder-zh, .ladder-related .ladder-zh { font-size: 12px; line-height: 1.3; }
+.ladder-related { display: flex; flex-wrap: wrap; gap: 4px 16px; margin-top: 8px; align-items: baseline; }
+.ladder-others { margin: 20px 0 8px; }

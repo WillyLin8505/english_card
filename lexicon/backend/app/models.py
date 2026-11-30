@@ -1033,4 +1033,5 @@ class LadderMember(Base):
     zh_ai: Mapped[bool] = mapped_column(Boolean, default=True)
     added_by: Mapped[str] = mapped_column(String(16), default="qwen")
     ordinal: Mapped[int] = mapped_column(Integer, default=0)
+    rel: Mapped[str] = mapped_column(String(16), default="synonym", server_default="synonym")  # synonym | related (shown apart, never swapped in; #1555)
     __table_args__ = (UniqueConstraint("group_id", "word", "pos", name="uq_ladder_member"),)

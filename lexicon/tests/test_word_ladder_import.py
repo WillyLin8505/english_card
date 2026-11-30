@@ -53,3 +53,37 @@ def test_same_members_different_ssid_stay_apart_and_rerun_is_idempotent():
     finally:
         s.rollback()
         s.close()
+
+
+# --- card #1555: replacing a batch removes its old words, keeps other words' groups and stores related words apart ---
+def _v10(word, senses):
+    return [{"word": word, "pos": "verb", "level": "A1", "senses": [
+        {"ssid": ssid, "group": "g", "zh": zh, "members": [{"w": x, "pos": "verb", "zh": "x", "level": "B1"} for x in syn],
+         "related": [{"w": x, "pos": "verb", "zh": "x", "level": "B2"} for x in rel]} for ssid, zh, syn, rel in senses]}]
+
+
+def test_replace_swaps_old_groups_and_keeps_other_words():
+    import replace_word_ladder as rw
+    from app import db, models as m
+    from app.main import word_ladder
+    from sqlalchemy import select
+    old = [_e("zzhead1555", "zz-1555-1", ["zzold1"])] + [_e("zzhead1555", "zz-1555-2", ["zzother1555", "zzold2"])]
+    old[0]["senses"][0]["group"], old[1]["senses"][0]["group"] = "g_zz1", "g_zz2"
+    others = [{"word": "zzother1555", "pos": "verb", "senses": [{"ssid": None, "group": "g_zz2", "shared": True}]}]
+    new = _v10("zzhead1555", [("same", "a", ["zzsyn"], ["zzrel"]), ("same", "b", [], []),])
+    s = db.SessionLocal()
+    try:
+        st = {"groups": 0, "merged": 0, "members_new": 0, "members_upd": 0}
+        for e in old:
+            iw.import_entry(s, e, "t", st)
+        got = rw.replace(s, new, old, others, "t2")
+        assert got["old groups deleted"] == 1 and got["old groups kept for other words"] == 1 and got["groups added"] == 2
+        own = word_ladder("en", "zh-TW", "zzhead1555", s)["groups"]
+        assert [g["zh"] for g in own] == ["a", "b"]  # two senses with one synset stay apart, also without any word
+        assert {(x["w"], x["rel"]) for x in own[0]["words"]} == {("zzhead1555", "synonym"), ("zzsyn", "synonym"), ("zzrel", "related")}
+        assert word_ladder("en", "zh-TW", "zzrel", s)["groups"] == []  # a related word's page does not show the group
+        kept = word_ladder("en", "zh-TW", "zzother1555", s)["groups"]
+        assert [x["w"] for x in kept[0]["words"]] == ["zzother1555", "zzold2"] and kept[0]["head_word"] == "zzother1555"
+    finally:
+        s.rollback()
+        s.close()
