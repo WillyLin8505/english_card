@@ -2,7 +2,7 @@
 
 後台網址：http://127.0.0.1:5173/ui/#/words/en/zh-TW/<單字>，往下捲到「上下游」。
 
-## 第 1–100 字（Claude Sonnet 舊格式檢查）
+## 第 1–100 字（V10：Opus 一次完成，3 組另用 Sonnet 篩選；2026-12-01 匯入，每個意思一組，另列相關字）
 like · time · get · new · people · good · only · know · see · make · think · back · want · go · well · way · right · work · off · still · take · life · say · world · great · best · love · man · home · long · look · use · same · come · better · find · help · high · little · old · own · game · thing · give · house · place · school · end · show · big · feel · sure · team · family · keep · put · money · free · left · number · city · name · night · play · real · different · set · group · top · business · care · start · case · person · today · change · full · live · point · read · bad · hard · mean · tell · music · stop · water · believe · call · head · small · white · job · side · try · line · order · party · run · open
 
 ## 第 101–200 字（Claude Sonnet 精簡版）

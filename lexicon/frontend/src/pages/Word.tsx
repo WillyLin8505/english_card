@@ -300,7 +300,7 @@ export default function Word({ target, native, lemma }: { target: string; native
 type LadderWord = { w: string; pos: string; cefr: string | null; zh: string; zh_ai: boolean; added_by: string; rel?: string };
 type LadderGroup = { id: number; pos: string; zh: string; gloss_en: string; batch: string; head_word?: string; words: LadderWord[] };
 const LEVELS = ["A1", "A2", "B1", "B2", "C1", "C2"];
-const POS_ROWS: [string, string][] = [["noun", "名詞"], ["verb", "動詞"], ["adj", "形容詞"], ["adv", "副詞"]];
+const POS_ROWS: [string, string][] = [["noun", "名詞"], ["verb", "動詞"], ["adj", "形容詞"], ["adjective", "形容詞"], ["adv", "副詞"], ["adverb", "副詞"]];
 
 // 單字上下游 (card #1451): one table per meaning, POS rows x A1-C2 columns; groups are shared by their member words.
 function LadderSection({ target, native, lemma }: { target: string; native: string; lemma: string }) {
