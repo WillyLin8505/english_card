@@ -8,7 +8,7 @@ import lab
 wl = lab.wl
 wl.ts()
 
-doc = json.load(open(os.path.join(wl.OUT, 'checked_batch_94_v10.json'), encoding='utf-8'))
+doc = json.load(open(os.path.join(wl.OUT, 'checked_batch_94_v10%s.json' % ('_filtered' if '--filtered' in sys.argv else '')), encoding='utf-8'))
 at = {(w['word'], w['pos'], s['zh']): s for w in doc['words'] for s in w['senses']}
 for part in ('members', 'related'):
     for setname in ('dev', 'test'):
