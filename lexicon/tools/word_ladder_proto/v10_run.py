@@ -4,7 +4,9 @@ The prompt is the lab's V10 prompt, unchanged. A/B = synonyms (difficulty bar), 
 swapped in), X = dropped. Nothing is imported.
 
     python v10_run.py run 94 --cards 10    # senses of checked_batch_94_opus.json; finished cards are not run again
-    python v10_run.py build 94             # -> checked_batch_94_v10.json + a check report
+    python v10_run.py filter 94 3,9,10     # Sonnet (V7's grading prompt) checks the synonyms of cards that kept far more
+                                           # words than the others; N -> related, X -> dropped
+    python v10_run.py build 94 [--filtered]           # -> checked_batch_94_v10.json + a check report
 """
 import json, os, sys
 from collections import Counter
@@ -94,7 +96,46 @@ def run(batch, n):
     print('model problems:', [c for c in done if any(k in c for k in ('error', 'error_model', 'error_usage'))])
 
 
-def build(batch):
+def card_rows(batch, p):
+    d = folder(batch)
+    rows, why = answer(os.path.join(d, f'p{p}.in.txt'), os.path.join(d, f'p{p}.out.tsv'))
+    return rows if rows is not None else sys.exit(f'p{p}: {why}')
+
+
+def filter_cards(batch, cards):
+    qs, d, rel = questions(batch), folder(batch), f'{lab.REL}/prod{batch}'
+    prompt = next(v for v in lab.jload('specs', 'final.json') if v['id'] == 'V7')['stages'][1]['prompt']
+    jobs = []
+    for p in cards:
+        shown = {i: [x[0] for x in lab.clean(qs[i], [w for w in ws if w[2] in 'AB'])] for i, ws in card_rows(batch, p).items()}
+        shown = {i: ws for i, ws in shown.items() if ws}
+        inp, out = os.path.join(d, f'f{p}.in.txt'), os.path.join(d, f'f{p}.out.tsv')
+        if os.path.exists(out):
+            sys.exit(out + ' exists')
+        lab.write_input(inp, list(shown), qs, shown)
+        jobs.append({'tag': f'f{p}', 'title': f'[上下游 V10] 第 {batch} 批篩選（卡 {p}）', 'out': out, 'model': 'sonnet',
+                     'body': f'只讀 {rel}/f{p}.in.txt（{len(shown)} 題、{sum(map(len, shown.values()))} 個字），只寫 {rel}/f{p}.out.tsv。'
+                     '每題一行：編號、英文字（詞性）、這個意思的中文 [英文定義，和中文不一致時以中文為準]、候選字。\n' + prompt +
+                     f'\n輸出 {len(shown)} 行，每個編號剛好一行，編號照抄、不要重新編號，欄位用 Tab 分隔。寫完核對行數，以及每個候選字都標了。'})
+    done = [{'tag': t, **r} for t, r in lab.run_jobs(jobs).items()]
+    lab.jsave(done, f'prod{batch}', 'filter_cards.json')
+    for p in cards:
+        print(f'f{p}: words', len(filter_labels(batch, p)), 'all labelled')
+
+
+def filter_labels(batch, p):
+    """(question id, word) -> label; every shown word must have one."""
+    inp, out = (os.path.join(folder(batch), f'f{p}{x}') for x in ('.in.txt', '.out.tsv'))
+    got = {(i, w.lower()): g for i, ws in lab.to_ids(lab.parse_shown(inp, out), out).items() for w, _, g in ws if g and g in 'ABNX'}
+    m = json.load(open(inp.replace('.in.txt', '.map.json')))
+    want = {(m[l.split('\t')[0]], w) for l in open(inp, encoding='utf-8') if l.strip()
+            for w in l.rstrip('\n').split('候選：')[-1].split()}
+    if want - set(got):
+        sys.exit(f'f{p}: {len(want - set(got))} of {len(want)} words without a label')
+    return {k: got[k] for k in want}
+
+
+def build(batch, filtered=False):
     qs, d, rows, p = questions(batch), folder(batch), {}, 1
     while os.path.exists(os.path.join(d, f'p{p}.in.txt')):
         got, why = answer(os.path.join(d, f'p{p}.in.txt'), os.path.join(d, f'p{p}.out.tsv'))
@@ -102,6 +143,14 @@ def build(batch):
             sys.exit(f'p{p}: {why}')
         rows.update(got)
         p += 1
+    if filtered:
+        f = {}
+        for n in range(1, p):
+            if os.path.exists(os.path.join(d, f'f{n}.out.tsv')):
+                f.update(filter_labels(batch, n))
+        moved = Counter(f.values())
+        rows = {i: [(w, zh, f.get((i, w.lower()), g) if g in 'AB' else g) for w, zh, g in ws] for i, ws in rows.items()}
+        print('filter labels', dict(moved))
     if set(rows) != set(qs):
         sys.exit(f'{len(set(qs) - set(rows))} senses have no answer')
     src = load(f'checked_batch_{batch:02d}_opus.json')
@@ -125,7 +174,7 @@ def build(batch):
     for w in src['words']:
         w['level'] = wl.level(w['word'], w['pos'])
     src['reviewer'] = 'Claude Opus V10'
-    out = os.path.join(wl.OUT, f'checked_batch_{batch:02d}_v10.json')
+    out = os.path.join(wl.OUT, f'checked_batch_{batch:02d}_v10{'_filtered' if filtered else ''}.json')
     json.dump(src, open(out, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     S = [s for w in src['words'] for s in w['senses']]
     print(out, len({w['word'] for w in src['words']}), 'words', len(src['words']), 'entries', len(S), 'senses')
@@ -139,4 +188,9 @@ def build(batch):
 if __name__ == '__main__':
     wl.ts()
     b = int(sys.argv[2])
-    run(b, int(sys.argv[4]) if '--cards' in sys.argv else 10) if sys.argv[1] == 'run' else build(b)
+    if sys.argv[1] == 'run':
+        run(b, int(sys.argv[4]) if '--cards' in sys.argv else 10)
+    elif sys.argv[1] == 'filter':
+        filter_cards(b, [int(x) for x in sys.argv[3].split(',')])
+    else:
+        build(b, '--filtered' in sys.argv)
