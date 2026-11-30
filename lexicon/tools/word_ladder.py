@@ -947,8 +947,8 @@ def cmd_build_app(_):
                 grp = groups.setdefault(gid, {})
                 names = gnames[gid]
                 for x in [{'w': w['word'], 'pos': w['pos']}] + s.get('members', []):  # the headword is judged like a member
-                    if x['w'] != w['word'] and inflection_of(x['w'], x['pos'], names):
-                        continue  # card #1485
+                    if inflection_of(x['w'], x['pos'], names - {x['w']}):
+                        continue  # card #1485: also the headword (saw in see's group) when its base is there
                     how = member_how(anchors.get(gid), x['w'], x['pos'], cache, x.get('rel'))
                     grp[(x['w'], x['pos'])] = {'lemma': x['w'], 'pos': x['pos'], 'cefr': level(x['w'], x['pos']),
                                                'lexemeId': lexeme_id(x['w'], x['pos']),
