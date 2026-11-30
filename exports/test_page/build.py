@@ -121,7 +121,51 @@ def fr_piper20_layer():
     return ('法文 Piper 例句試聽 20 句', '2026-11-20', intro, ''.join(rows))
 
 
-LAYERS = [fr_piper20_layer(), fr_sentence_layer(), trial50_layer(), sentence_audio_layer()]
+LADDER = HERE.parent.parent / 'lexicon' / 'raw-data' / 'word_ladder' / 'checked_batch_94_v10.json'
+CEFR = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2']
+POS = {'noun': '名詞', 'verb': '動詞', 'adjective': '形容詞'}
+
+
+def ladder_layer():
+    e = html.escape
+    chip = lambda m: f'<span class="w"><b lang="en">{e(m["w"])}</b> {e(m["zh"])}</span>'
+    words = {}
+    for w in json.load(open(LADDER, encoding='utf-8'))['words']:
+        words.setdefault(w['word'], []).append(w)
+    out, ns, nm, nr, none = [], 0, 0, 0, 0
+    for n, (word, entries) in enumerate(words.items(), 1):
+        blocks, syn, rel, sn = [], 0, 0, 0
+        for w in entries:
+            blocks.append(f'<h3>{POS[w["pos"]]} <span class="lv">{w["level"]}</span></h3>')
+            for s in w['senses']:
+                rows = ''.join(f'<div class="lr"><span class="lv">{lv}</span><span class="ws">'
+                               + ''.join(chip(m) for m in s['members'] if m['level'] == lv) + '</span></div>'
+                               for lv in CEFR if any(m['level'] == lv for m in s['members']))
+                rows = rows or '<p class="note">沒有同義字</p>'
+                if s['related']:
+                    rows += ('<div class="lr rel"><span class="lv">相關</span><span class="ws">'
+                             + ''.join(chip(m) for m in sorted(s['related'], key=lambda m: CEFR.index(m['level']))) + '</span></div>')
+                blocks.append(f'<div class="sense"><p class="mean">{e(s["zh"])}</p>{rows}</div>')
+                syn += len(s['members'])
+                rel += len(s['related'])
+                sn += 1
+                none += not s['members']
+        ns += sn
+        nm += syn
+        nr += rel
+        out.append(f'<details class="lad" data-w="{e(word)}"{" open" if n <= 2 else ""}><summary><span class="hw" lang="en">{e(word)}</span>'
+                   f'<span class="cnt">{sn} 個意思 · 同義 {syn} · 相關 {rel}</span></summary>{"".join(blocks)}</details>')
+    intro = (f'用 V10（Opus 一次完成）重做的 {len(words)} 個字，共 {ns} 個意思：同義字 {nm} 個（平均每個意思 {nm / ns:.1f} 個），'
+             f'相關字 {nr} 個（平均 {nr / ns:.1f} 個），{none} 個意思沒有同義字。'
+             '同義字按難度排，之後用在難度條；「相關」是意思較窄或較廣的字，只列出來，不會拿來替換。'
+             '中文和分類都由 AI 產生，沒有逐字人工檢查；這份還沒匯入後台。點單字可以展開。')
+    tools = ('<div class="ltools"><input id="ladder-q" type="search" placeholder="輸入英文單字" aria-label="輸入英文單字" '
+             'autocomplete="off" autocapitalize="off"><button id="ladder-all" type="button" aria-pressed="false">全部展開</button></div>'
+             '<p id="ladder-none" class="note" hidden>這 100 個字裡沒有這個字。</p>')
+    return ('單字階梯第 1–100 字', '2026-12-01', intro, tools + ''.join(out))
+
+
+LAYERS = [ladder_layer(), fr_piper20_layer(), fr_sentence_layer(), trial50_layer(), sentence_audio_layer()]
 
 STYLE = '''<title>單字卡測試頁</title>
 <meta name="claude:viewport-fit-sides" content="cover">
@@ -156,6 +200,26 @@ h1 { font-size:24px; margin:0 0 4px; text-wrap:balance }
 .cmp { width:100%; border-collapse:collapse; font-size:13px; margin:8px 0 4px; display:block; overflow-x:auto }
 .cmp th, .cmp td { border-bottom:1px solid var(--line); padding:6px 8px; text-align:left; vertical-align:top }
 .cmp th { color:var(--mut); font-weight:500; white-space:nowrap }
+.ltools { display:flex; flex-wrap:wrap; gap:8px; margin:12px 0 }
+.ltools input, .ltools button { font:inherit; color:var(--ink); background:var(--key); border:1px solid var(--line); border-radius:8px; padding:8px 12px }
+.ltools input { flex:1 1 180px; min-width:0 }
+.ltools button { cursor:pointer }
+.ltools input:focus-visible, .ltools button:focus-visible, .lad summary:focus-visible { outline:2px solid var(--on); outline-offset:2px }
+.lad { border-top:1px solid var(--line) }
+.lad summary { cursor:pointer; padding-block:10px }
+.hw { font:500 20px/1.35 var(--en); margin-right:12px }
+.cnt { color:var(--mut); font-size:13px; font-variant-numeric:tabular-nums }
+.lad h3 { font-size:15px; margin:12px 0 0; color:var(--on) }
+.sense { padding-block:10px 12px; display:grid; gap:4px }
+.sense + .sense { border-top:1px dashed var(--line) }
+.mean { font-weight:700; margin:0 }
+.lr { display:grid; grid-template-columns:40px minmax(0,1fr); gap:8px; align-items:baseline }
+.lv { font-size:13px; color:var(--mut); font-variant-numeric:tabular-nums }
+.ws { display:flex; flex-wrap:wrap; gap:2px 18px; min-width:0 }
+.w { font-size:14px; color:var(--mut); overflow-wrap:anywhere }
+.w b { font:500 17px/1.5 var(--en); color:var(--ink) }
+.rel { border-top:1px solid var(--line); padding-top:4px; margin-top:2px }
+.rel .w b { color:var(--mut) }
 @media (max-width:480px) { .keys { grid-template-columns:repeat(2,minmax(0,1fr)) } }
 </style>'''
 
@@ -171,12 +235,27 @@ keys.forEach((k) => {
     if (!was) { k.classList.add('playing'); a.play().catch(() => k.classList.remove('playing')); }
   });
 });
+const lads = [...document.querySelectorAll('.lad')];
+const q = document.getElementById('ladder-q'), all = document.getElementById('ladder-all');
+q.addEventListener('input', () => {
+  const t = q.value.trim().toLowerCase();
+  let n = 0;
+  lads.forEach((d) => { d.hidden = !d.dataset.w.startsWith(t); if (!d.hidden) n++; });
+  if (n === 1) lads.find((d) => !d.hidden).open = true;
+  document.getElementById('ladder-none').hidden = n > 0;
+});
+all.addEventListener('click', () => {
+  const open = all.getAttribute('aria-pressed') !== 'true';
+  lads.forEach((d) => { d.open = open; });
+  all.setAttribute('aria-pressed', String(open));
+  all.textContent = open ? '全部收合' : '全部展開';
+});
 </script>'''
 
 body = ''.join(
     f'<section class="layer"><div class="layer-head"><h2>{html.escape(t)}</h2><span class="date">{d}</span></div>'
     f'<p class="intro">{html.escape(i)}</p>{c}</section>' for t, d, i, c in LAYERS)
-page = (STYLE + '<main><h1>單字卡測試頁</h1><p class="lead">想試聽、想比較的東西都放這裡，一層一個測試，最新的在最上面。</p>'
+page = (STYLE + '<main><h1>單字卡測試頁</h1><p class="lead">想看、想試聽、想比較的東西都放這裡，一層一個測試，最新的在最上面。</p>'
         + body + '</main>' + SCRIPT)
 (HERE / 'index.html').write_text(page, encoding='utf-8')
 print((HERE / 'index.html').stat().st_size // 1024, 'KB')

@@ -122,6 +122,8 @@ def build(batch):
                 odd.append(f"{q['word']}→{w}: no zh")
             m = {'w': w, 'pos': q['pos'], 'zh': zh, 'zh_source': 'AI', 'level': wl.level(w, q['pos']), 'label': g}
             s['related' if g == 'N' else 'members'].append(m)
+    for w in src['words']:
+        w['level'] = wl.level(w['word'], w['pos'])
     src['reviewer'] = 'Claude Opus V10'
     out = os.path.join(wl.OUT, f'checked_batch_{batch:02d}_v10.json')
     json.dump(src, open(out, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
