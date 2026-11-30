@@ -141,7 +141,7 @@ def run_jobs(jobs, timeout=2400):
             ended = not psutil.pid_exists(pid.get('pid', -1))
             res = os.path.exists(os.path.join(AG, f"card{j['card']}.result.md"))
             if ended and res and os.path.exists(j['out']):
-                done[tag] = {'card': j['card'], **usage(os.path.basename(j['out']), MODELS[j['model']][0])}
+                done[tag] = {'card': j['card'], **usage(j['card'], MODELS[j['model']][0])}
             elif (ended and time.time() - j['t0'] > 60) or time.time() - j['t0'] > timeout:
                 done[tag] = {'card': j['card'], 'error': 'ended without output' if ended else 'timeout'}
                 wl.api('PUT', f"/api/tasks/{j['card']}", {'status': 'blocked', 'progress': '測試卡沒有輸出，不重跑',
@@ -153,11 +153,13 @@ def run_jobs(jobs, timeout=2400):
     return done
 
 
-def usage(outname, want_model):
-    """Tokens of the one Claude transcript whose first prompt names this output file; flags a wrong model."""
+def usage(card, want_model, hours=3):
+    """Tokens of the Claude transcript whose first prompt names this card's result file; flags a wrong model.
+    (By card, not by output file: a rerun writes the same file name, and test V8 got the invalid run's tokens.)"""
+    outname = f'card{card}.result.md'
     best = {'error_usage': 'transcript not found'}
     for f in glob.glob(os.path.expanduser('~/.claude/projects/*/*.jsonl')):
-        if time.time() - os.path.getmtime(f) > 3 * 3600:
+        if time.time() - os.path.getmtime(f) > hours * 3600:
             continue
         first, per, model, ts = '', {}, set(), []
         for line in open(f, encoding='utf-8', errors='replace'):
