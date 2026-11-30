@@ -206,6 +206,24 @@ def question(i, q, show):
     return line + (('\t候選：' + ' '.join(show)) if show else '')
 
 
+def write_input(inp, part, qs, shown):
+    """Questions numbered 1..n on every card (models renumber lists that start elsewhere: test V7, judge round 2)."""
+    open(inp, 'w', encoding='utf-8').write(
+        '\n'.join(question(k, qs[i], shown[i]) for k, i in enumerate(part, 1)) + '\n')
+    json.dump({str(k): i for k, i in enumerate(part, 1)}, open(inp.replace('.in.txt', '.map.json'), 'w'))
+
+
+def to_ids(rows, out):
+    """Local question numbers -> ids of the set; files written before the map existed already use the ids."""
+    f = out.replace('.out.tsv', '.map.json')
+    if not os.path.exists(f):
+        return rows
+    m = json.load(open(f))
+    if set(rows) - set(m):
+        raise RuntimeError(f'unknown question numbers {sorted(set(rows) - set(m))[:5]} in {os.path.basename(out)}')
+    return {m[k]: v for k, v in rows.items()}
+
+
 def parse(path):
     rows = {}
     for line in open(path, encoding='utf-8-sig').read().splitlines():
@@ -246,7 +264,9 @@ def source_words(setname, vid, i):
     _, v, st = vid.split(':')
     rows = {}
     for f in sorted(glob.glob(os.path.join(LAB, 'io', f'{setname}_{v}_s{st}p*.out.tsv'))):
-        rows.update(parse(f))
+        rows.update(to_ids(parse(f), f))
+    if i not in rows:  # test V8 silently lost its Sonnet words when V7 had failed
+        raise RuntimeError(f'{vid} has no answer for question {i}')
     return [x[0] for x in clean(jload('sets.json')[setname][i], rows.get(i, []))]
 
 
@@ -285,7 +305,7 @@ def run_version(setname, v):
             os.makedirs(os.path.dirname(inp), exist_ok=True)
             if os.path.exists(out):
                 raise RuntimeError(out + ' exists: use a new version id')
-            open(inp, 'w', encoding='utf-8').write('\n'.join(question(i, qs[i], shown[i]) for i in part) + '\n')
+            write_input(inp, part, qs, shown)
             body = (f'只讀 {REL}/io/{base}.in.txt（{len(part)} 題），只寫 {REL}/io/{base}.out.tsv。'
                     '每題一行：編號、英文字（詞性）、這個意思的中文 [英文定義，和中文不一致時以中文為準]'
                     + ('、候選字' if any(shown.values()) else '') + '。\n' + st['prompt'] +
@@ -299,8 +319,8 @@ def run_version(setname, v):
                 raise RuntimeError(f"{j['tag']}: {done[j['tag']]}")
         rows = {}
         for j in jobs:
-            rows.update(parse_shown(j['out'].replace('.out.tsv', '.in.txt'), j['out'])
-                        if st.get('mode') == 'grade' else parse(j['out']))
+            rows.update(to_ids(parse_shown(j['out'].replace('.out.tsv', '.in.txt'), j['out'])
+                               if st.get('mode') == 'grade' else parse(j['out']), j['out']))
         miss = [i for i in ids if i not in rows]
         if miss:
             raise RuntimeError(f'stage {k}: no line for {miss}')
@@ -368,7 +388,7 @@ def judge(setname):
         for p, part in enumerate(parts[:split], 1):
             base = f'{setname}_judge{n}_{jn}_p{p}'
             inp, out = os.path.join(LAB, 'io', base + '.in.txt'), os.path.join(LAB, 'io', base + '.out.tsv')
-            open(inp, 'w', encoding='utf-8').write('\n'.join(question(i, qs[i], new[i]) for i in part) + '\n')
+            write_input(inp, part, qs, new)
             jobs.append({'tag': base, 'jn': jn, 'title': f'[上下游測試] {setname} 遮名評分 {n}（{jn} {p}/{split}）', 'out': out,
                          'model': jn, 'body': f'只讀 {REL}/io/{base}.in.txt（{len(part)} 題、{sum(len(new[i]) for i in part)} 個字），'
                          f'只寫 {REL}/io/{base}.out.tsv。\n{RUBRIC}\n寫完核對：行數對，每題的候選字都標了。'})
@@ -381,7 +401,7 @@ def judge(setname):
         got = {}
         for j in jobs:
             if j['jn'] == jn and os.path.exists(j['out']):
-                got.update(parse_shown(j['out'].replace('.out.tsv', '.in.txt'), j['out']))
+                got.update(to_ids(parse_shown(j['out'].replace('.out.tsv', '.in.txt'), j['out']), j['out']))
         miss = 0
         dec = [0, 0]
         for i, ws in asked.get(jn, {}).items():
