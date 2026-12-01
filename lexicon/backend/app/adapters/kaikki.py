@@ -954,7 +954,7 @@ class Kaikki(SourceAdapter):
         if score < 0.34:
             return None
         if len(best) > 1:
-            named = [(s, hit) for s, hit in best if hit - _mentions(s, head)]
+            named = [(s, hit) for s, hit in best if hit - _mentions(s)]
             best = named or best
         if len(best) > 1 and dis1:
             w = sorted(((dis1.get(s["sense_key"], 0), i) for i, (s, _) in enumerate(best)), reverse=True)
@@ -1372,23 +1372,22 @@ def _dis1_weights(tr: dict, raw: list[dict], home: dict) -> dict:
     return {home[id(s)]: w for s, w in zip(raw, weights) if id(s) in home}
 
 
-# 「the fruit of this tree」, 「wood of a cherry tree」: the gloss only points
-# back at the word's other sense (card #1595).
-_REFERENCE = re.compile(r"\b(?:this|these)\s+([a-z'-]+)", re.I)
+# 「the fruit of this tree」, 「wood of a cherry tree」, 「the sound of that
+# particular bird」: the gloss only points back at the word's other sense
+# (card #1595).
+_REFERENCE = re.compile(r"\b(?:this|these|that particular)\s+([a-z'-]+)", re.I)
 
 
-def _mentions(s: dict, head: str | None) -> set[str]:
-    """Stemmed words a sense's gloss uses only as a reference to another
-    sense (「this tree」, 「<word> tree」), never on their own."""
+def _mentions(s: dict) -> set[str]:
+    """Stemmed words a sense's gloss uses only to point at another sense
+    (「this tree」, 「a cherry tree」), never on their own (「trees or shrubs」)."""
     text = " ".join(s["sense"].get("glosses") or [s["gloss"]]).lower()
-    ref = [m.group(1) for m in _REFERENCE.finditer(text)]
     word = (s.get("entry") or {}).get("word", "").lower()
-    if word:
-        ref += re.findall(r"\b" + re.escape(word) + r"\s+([a-z'-]+)", text)
-    seen = {_stem(t) for t in tokens(text)}
-    # a word also used freely (「trees or shrubs」) is not just a reference
-    free = {_stem(t) for t in tokens(_REFERENCE.sub(" ", re.sub(r"\b" + re.escape(word) + r"\s+[a-z'-]+", " ", text) if word else _REFERENCE.sub(" ", text)))}
-    return {_stem(r) for r in ref} & seen - free
+    pats = [_REFERENCE] + ([re.compile(r"\b" + re.escape(word) + r"\s+([a-z'-]+)")] if word else [])
+    ref = {_stem(m.group(1)) for p in pats for m in p.finditer(text)}
+    for p in pats:
+        text = p.sub(" ", text)
+    return ref - {_stem(t) for t in tokens(text)}
 
 
 def _dis1_index(tr: dict, raw: list[dict], floor: int, ratio: float) -> int | None:
