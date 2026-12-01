@@ -305,6 +305,26 @@ VERB_CHECK = os.environ.get('TAGGER_VERB_CHECK', '1').strip().lower() not in {'0
 CEFR_HARDER_MAX_ITEMS = int(os.environ.get('TAGGER_CEFR_HARDER_MAX_ITEMS', '12'))
 CEFR_HARDER_SCHEMA = json.loads(json.dumps(CEFR_CANDIDATE_SCHEMA))
 CEFR_HARDER_SCHEMA['properties']['candidates']['maxItems'] = CEFR_HARDER_MAX_ITEMS
+# Card #1434 / 問題回報 #1866: App requests also get "e", a few English words saying what
+# the label means in this photo (cross: walk across the street), so the App can pick the
+# dictionary sense (counter 流理台, not 計算者). Background library tagging skips it.
+CEFR_SENSE_MAX_CHARS = int(os.environ.get('TAGGER_CEFR_SENSE_CHARS', '48'))
+
+
+def _with_sense(schema: dict) -> dict:
+    out = json.loads(json.dumps(schema))
+    props = out['properties']['candidates']['items']['properties']
+    out['properties']['candidates']['items']['properties'] = {
+        'w': props['w'], 'p': props['p'],
+        'e': {'type': 'string', 'maxLength': CEFR_SENSE_MAX_CHARS}, 'x': props['x'], 'y': props['y']}
+    out['properties']['candidates']['items']['required'] = ['w', 'p', 'e', 'x', 'y']
+    return out
+
+
+CEFR_SENSE_SCHEMA = _with_sense(CEFR_CANDIDATE_SCHEMA)
+CEFR_SENSE_HARDER_SCHEMA = _with_sense(CEFR_HARDER_SCHEMA)
+# About a dozen output tokens per sense.
+CEFR_SENSE_EXTRA_TOKENS = 14
 SCORE_SCHEMA = {
     'type': 'object',
     'properties': {
@@ -821,6 +841,7 @@ COMPACT_JSON = os.environ.get('TAGGER_COMPACT_JSON', '1').strip().lower() in {
     '1', 'true', 'yes', 'on'}
 _GBNF_BASE = (
     'string ::= "\\"" ( [^"\\\\\\x7F\\x00-\\x1F] | "\\\\" (["\\\\/bfnrt] | "u" [0-9a-fA-F]{4}) )* "\\""\n'
+    'strchar ::= [^"\\\\\\x7F\\x00-\\x1F]\n'
     'integer ::= "-"? [0-9]{1,7}\n'
     'number ::= "-"? [0-9]{1,7} ("." [0-9]{1,7})?\n')
 
@@ -836,6 +857,8 @@ def compact_grammar(schema: dict) -> str | None:
         if 'enum' in node:
             return '(' + ' | '.join(json.dumps(json.dumps(v)) for v in node['enum']) + ')'
         kind = node.get('type')
+        if kind == 'string' and isinstance(node.get('maxLength'), int):
+            return '("\\"" strchar{0,%d} "\\"")' % node['maxLength']
         if kind in ('string', 'integer', 'number'):
             return kind
         if kind == 'boolean':
