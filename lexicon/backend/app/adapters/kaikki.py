@@ -990,21 +990,11 @@ class Kaikki(SourceAdapter):
         if domain and domain in _labels_of(raw) and domain not in _first_labels(first):
             hit = _dis1_index(tr, raw, 40, 2)
             return (home.get(id(raw[hit])) if hit is not None else None), 0.7
-        # A title that matched no sense went straight to the first sense:
-        # dirt's 「unclean matter」 汙垢 landed on 「Soil or earth」 (問題回報
-        # #1913, card #1593). First a looser match (able 「skillful」 → 「Gifted
-        # with skill…」, abdomen 「belly — see also belly」 → 「The belly, …」),
-        # then weaker _dis1 weights (glitch 「problem, bug」 83 on its first
-        # sense, arise 「originate」 65 on 「To spring up」). Only then the first
-        # sense, at 0.5: of the 400 such rows in the DB 9 in 10 were right
-        # (anus 肛門, hip 髖, adverb 副詞), so dropping them all loses more than
-        # it fixes; _native_definitions shows them after title-matched words.
-        k = _loose_match(senses, tr.get("sense"), pos)
-        if k:
-            return k, 0.6
-        hit = _dis1_index(tr, raw, 50, 1.5) if WEAK_DIS1 else None
-        if hit is not None and home.get(id(raw[hit])):
-            return home[id(raw[hit])], 0.6
+        # A guess (問題回報 #1913, card #1593): dirt's 「unclean matter」 汙垢
+        # lands on 「Soil or earth」. Kept, because of the 400 such rows in the
+        # DB 9 in 10 were right (anus 肛門, hip 髖, adverb 副詞) and looser title
+        # matches or weaker _dis1 weights moved about as many good tables away
+        # as bad ones; _native_definitions shows these words last, at 0.5.
         return first["sense_key"], 0.5
 
     def _native_definitions(self, entries, ctx: Context, add):
@@ -1020,25 +1010,27 @@ class Kaikki(SourceAdapter):
                             slot=s["sense_key"], lang="en")
             return
         by_sense: dict[str, list[str]] = {}
-        conf: dict[str, float] = {}
         word_conf: dict[tuple[str, str], float] = {}
-        for text, k, c in self.native_translations(entries, senses, native):
+        word_at: dict[tuple[str, str], int] = {}  # place in its best table
+        for i, (text, k, c) in enumerate(self.native_translations(entries, senses, native)):
             if wanted is not None and k not in wanted:
                 continue
             lst = by_sense.setdefault(k, [])
             if text not in lst:
                 lst.append(text)
-            word_conf[(k, text)] = max(word_conf.get((k, text), 0), c)
+            if c > word_conf.get((k, text), 0):
+                word_conf[(k, text)], word_at[(k, text)] = c, i
         for k, words in by_sense.items():
             # Title-matched words first: a guessed table must not push them out
             # of the three shown (dirt 「Soil or earth」 泥土, not 汙垢、穢物).
             # The confidence is the shown words' lowest, so a guess shows as
-            # 0.5 in field_candidates (it used to take the best word's 0.9).
-            words = sorted(words, key=lambda w: -word_conf[(k, w)])
-            words = _without_erhua(words)
-            conf[k] = min(word_conf[(k, w)] for w in words[:3])
-            add({"sense_key": k, "text": "、".join(words[:3])}, k, slot=k, conf=conf[k],
-                lang=native, raw={"words": words})
+            # 0.5 in field_candidates (it used to take the best word's 0.9),
+            # and raw.guessed lists the guessed words for review.
+            words = _without_erhua(sorted(words, key=lambda w: (-word_conf[(k, w)], word_at[(k, w)])))
+            guessed = [w for w in words if word_conf[(k, w)] <= 0.5]
+            add({"sense_key": k, "text": "、".join(words[:3])}, k, slot=k,
+                conf=min(word_conf[(k, w)] for w in words[:3]), lang=native,
+                raw={"words": words, **({"guessed": guessed} if guessed else {})})
 
     def _word_meaning(self, entries, ctx: Context, pos=None, loose=False) -> str | None:
         """A short native meaning for another word: the translations of its
@@ -1325,65 +1317,6 @@ def _title_domain(title: str) -> str | None:
         return None
     words = m.group(1).replace(",", " ").split()
     return words[-1] if words else None
-
-
-WEAK_DIS1 = False
-_SEE_ALSO = re.compile(r"\s*(?:[—–-]+\s*)?\bsee(?: also)?\b.*$", re.I)
-_LOOSE_STOP = STOP | {"etc", "also", "see", "some", "its", "their", "other", "person", "thing"}
-
-
-def _loose_tokens(text: str) -> list[str]:
-    return [_stem(t) for t in tokens(text) if len(t) > 2 and t not in _LOOSE_STOP]
-
-
-_SUFFIXES = ("ful", "ness", "ly", "ity", "ion", "ation", "al", "ic", "ical", "ive", "er", "or",
-             "ing", "ed", "y", "ous", "ment", "able", "less", "ist", "ism")
-
-
-def _same_word(a: str, b: str) -> bool:
-    """skillful ~ skill, offensive ~ offense: equal, or one is the other plus
-    a common suffix (a final e dropped); marshland is not marsh."""
-    if a == b:
-        return True
-    short, long_ = sorted((a, b), key=len)
-    if len(short) < 3:
-        return False
-    for base in {short, short[:-1] if short.endswith("e") else short}:
-        if long_.startswith(base) and long_[len(base):] in _SUFFIXES:
-            return True
-    return False
-
-
-def _loose_match(senses, title, pos) -> str | None:
-    """The sense of [pos] whose gloss shares the most words with a table
-    title that _match_sense could not place (title stripped of 「— see also
-    …」, words matched by their start). Ties go to the gloss naming a title
-    word earliest (abdomen 「belly」: 「The belly, or …」 over 「The fat
-    surrounding the belly」); still tied, or nothing shared → None."""
-    want = set(_loose_tokens(_SEE_ALSO.sub("", title or "")))
-    if not want:
-        return None
-    scored = []
-    for s in senses:
-        if s["pos"] != pos:
-            continue
-        have = _loose_tokens(" ".join(s["sense"].get("glosses") or [s["gloss"]]))
-        hits = [i for i, h in enumerate(have) if any(_same_word(w, h) for w in want)]
-        if not hits:
-            continue
-        n = sum(1 for w in want if any(_same_word(w, h) for h in have))
-        scored.append((-n, hits[0], s["sense_key"]))
-    if not scored:
-        return None
-    # Any word shared with the first sense keeps the table there (morning
-    # 「part of the day after midnight」, not 「from dawn until the main meal」).
-    first = next(s["sense_key"] for s in senses if s["pos"] == pos)
-    if any(x[2] == first for x in scored):
-        return first
-    scored.sort()
-    if len(scored) > 1 and scored[0][:2] == scored[1][:2]:
-        return None
-    return scored[0][2]
 
 
 def _first_labels(first: dict) -> set[str]:
