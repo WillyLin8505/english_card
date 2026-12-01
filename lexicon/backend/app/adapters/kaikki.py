@@ -990,7 +990,17 @@ class Kaikki(SourceAdapter):
         if domain and domain in _labels_of(raw) and domain not in _first_labels(first):
             hit = _dis1_index(tr, raw, 40, 2)
             return (home.get(id(raw[hit])) if hit is not None else None), 0.7
-        return first["sense_key"], 0.5
+        # A title that matched no sense once went to the first sense: dirt's
+        # 「unclean matter」 汙垢 landed on 「Soil or earth」 (問題回報 #1913).
+        # Now a looser match (able 「skillful」 → 「Gifted with skill…」,
+        # abdomen 「belly — see also belly」 → 「The belly, …」), else the first
+        # sense only when it is the part of speech's only one, else nowhere.
+        k = _loose_match(senses, tr.get("sense"), pos)
+        if k:
+            return k, 0.6
+        if sum(1 for s in senses if s["pos"] == pos) == 1:
+            return first["sense_key"], 0.5
+        return None, 0.5
 
     def _native_definitions(self, entries, ctx: Context, add):
         native = ctx.native
@@ -1006,14 +1016,19 @@ class Kaikki(SourceAdapter):
             return
         by_sense: dict[str, list[str]] = {}
         conf: dict[str, float] = {}
+        word_conf: dict[tuple[str, str], float] = {}
         for text, k, c in self.native_translations(entries, senses, native):
             if wanted is not None and k not in wanted:
                 continue
             lst = by_sense.setdefault(k, [])
             if text not in lst:
                 lst.append(text)
+            word_conf[(k, text)] = max(word_conf.get((k, text), 0), c)
             conf[k] = max(conf.get(k, 0), c)
         for k, words in by_sense.items():
+            # Title-matched words first: a loosely placed table must not push
+            # them out of the three shown (dirt 「Soil or earth」 泥土 …).
+            words = sorted(words, key=lambda w: -word_conf[(k, w)])
             words = _without_erhua(words)
             add({"sense_key": k, "text": "、".join(words[:3])}, k, slot=k, conf=conf[k],
                 lang=native, raw={"words": words})
@@ -1303,6 +1318,52 @@ def _title_domain(title: str) -> str | None:
         return None
     words = m.group(1).replace(",", " ").split()
     return words[-1] if words else None
+
+
+_SEE_ALSO = re.compile(r"\s*(?:[—–-]+\s*)?\bsee(?: also)?\b.*$", re.I)
+_LOOSE_STOP = STOP | {"etc", "also", "see", "some", "its", "their", "other", "person", "thing"}
+
+
+def _loose_tokens(text: str) -> list[str]:
+    return [_stem(t) for t in tokens(text) if len(t) > 2 and t not in _LOOSE_STOP]
+
+
+def _same_word(a: str, b: str) -> bool:
+    """skillful ~ skill, offensive ~ offence: equal, or one starts the other
+    (≥ 5 letters), or a 6-letter common start."""
+    if a == b:
+        return True
+    short, long_ = sorted((a, b), key=len)
+    if len(short) >= 5 and long_.startswith(short):
+        return True
+    return len(short) >= 6 and a[:6] == b[:6]
+
+
+def _loose_match(senses, title, pos) -> str | None:
+    """The sense of [pos] whose gloss shares the most words with a table
+    title that _match_sense could not place (title stripped of 「— see also
+    …」, words matched by their start). Ties go to the gloss naming a title
+    word earliest (abdomen 「belly」: 「The belly, or …」 over 「The fat
+    surrounding the belly」); still tied, or nothing shared → None."""
+    want = set(_loose_tokens(_SEE_ALSO.sub("", title or "")))
+    if not want:
+        return None
+    scored = []
+    for s in senses:
+        if s["pos"] != pos:
+            continue
+        have = _loose_tokens(" ".join(s["sense"].get("glosses") or [s["gloss"]]))
+        hits = [i for i, h in enumerate(have) if any(_same_word(w, h) for w in want)]
+        if not hits:
+            continue
+        n = sum(1 for w in want if any(_same_word(w, h) for h in have))
+        scored.append((-n, hits[0], s["sense_key"]))
+    if not scored:
+        return None
+    scored.sort()
+    if len(scored) > 1 and scored[0][:2] == scored[1][:2]:
+        return None
+    return scored[0][2]
 
 
 def _first_labels(first: dict) -> set[str]:
