@@ -9212,3 +9212,13 @@ commit `121afe4f`（Windows：flutter analyze 無 error、01:08 +1091 ~2: All te
   結果：第 49 輪完成掃描：全庫 B 群數字與 r46 完全相同（估算 17,101；照片上估算 C1/C2 4,199；名詞 2,840；衍生詞比本形高 ≥2 級 304），規則性錯誤仍待 #162/#163，沒有改資料。
   需要 Mac：無。
     - 剩下：304 個衍生詞 base 誤判待 #162/#163；照片名詞估算偏高 C1/C2 待 #163。
+
+## M1161（2026-12-01 09:40）狀態：待做
+commit `d42046c7`（Windows：flutter analyze 無 error、01:09 +1091 ~2: All tests passed!）。`git pull` 後在 iPhone 模擬器逐張驗證下面的卡（owner 10/28：用 owner 的 iPad 驗證，模擬器只做快速檢查；不用 owner 的 iPhone）：照卡上的結果實際操作一次、截圖，結果寫進 docs/mac_verify_results.md（每張卡一列：通過／不通過／注意＋原因；第一欄寫卡號 #N，表格加「裝置」欄寫 iPad 或 模擬器，階段依這些欄位自動前進）。不通過的開 `[Mac]` 問題回報，標題寫卡號。
+- 卡 #1484：問題回報 #1901：[上下游] 多數同義字 WordNet 查不到關係，檢查者需標 kind／broad
+  結果：全部完成：checked 批次 00/91/92 的 1,781 個 WordNet 查不到關係的成員已由檢查者標好 s／k／b，build-app 的 unknown 由 1,804 降到 81（需照片確認的 kind+unknown 由 2,173 → 650）。
+- 卡 #1485：問題回報 #1902：[上下游] 變化形被當成成員（saw、customers、records）
+  結果：全部完成：app/assets/wordladderen.json 的變化形成員 35 → 0（本輪再清掉 saw、best、better、grounds 等 8 個）。
+  需要 Mac：iPad 看 see 的上下游不再出現 saw。
+- 卡 #1586：問題回報 #1903：[卡片回報 #1452] #1898 單字合併修改後，sync_main_thread_test
+  結果：全部完成：syncmainthreadtest 是測試本身的問題（跨兩個詞庫物件比對隨機 id），改測試後 3/3 通過；程式與 #1898 保護不動。
