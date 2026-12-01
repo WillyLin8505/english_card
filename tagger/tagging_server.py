@@ -312,6 +312,25 @@ CEFR_HARDER_SCHEMA['properties']['candidates']['maxItems'] = CEFR_HARDER_MAX_ITE
 SENSE_PROMPT_VERSION = 'label-sense-v1'
 SENSE_MAX_CHARS = int(os.environ.get('TAGGER_SENSE_CHARS', '40'))
 SENSE_MAX_LABELS = 24
+# Words whose usable dictionary senses all carry one Chinese meaning: no sense needed
+# (built by lexicon/tools/card1434_senses.py from the App's pack; absent = ask for all).
+_SENSE_SINGLE: tuple = (None, frozenset())
+
+
+def sense_single_words() -> frozenset:
+    global _SENSE_SINGLE
+    path = os.path.join(_PACK_DIR, 'en_senses.json')
+    try:
+        mtime = os.path.getmtime(path)
+    except OSError:
+        return frozenset()
+    if _SENSE_SINGLE[0] != mtime:
+        try:
+            with open(path, encoding='utf-8') as f:
+                _SENSE_SINGLE = (mtime, frozenset(json.load(f).get('single') or []))
+        except (OSError, ValueError):
+            return frozenset()
+    return _SENSE_SINGLE[1]
 
 
 def build_sense_prompt(words: list[str], lang: str = 'en') -> str:
@@ -330,7 +349,8 @@ def sense_schema(words: list[str]) -> dict:
     """One required key per word, in order: the grammar cannot skip a word or stop early."""
     return {
         'type': 'object',
-        'properties': {w: {'type': 'string', 'maxLength': SENSE_MAX_CHARS} for w in words},
+        'properties': {w: {'type': 'string', 'minLength': 3, 'maxLength': SENSE_MAX_CHARS}
+                       for w in words},
         'required': list(words),
     }
 
@@ -868,7 +888,7 @@ def compact_grammar(schema: dict) -> str | None:
             return '(' + ' | '.join(json.dumps(json.dumps(v)) for v in node['enum']) + ')'
         kind = node.get('type')
         if kind == 'string' and isinstance(node.get('maxLength'), int):
-            return '("\\"" strchar{0,%d} "\\"")' % node['maxLength']
+            return '("\\"" strchar{%d,%d} "\\"")' % (node.get('minLength', 0), node['maxLength'])
         if kind in ('string', 'integer', 'number'):
             return kind
         if kind == 'boolean':
@@ -1607,8 +1627,10 @@ class Tagger:
         """Card #1434: one more short call on the same photo writes, for each label,
         what the word means here into ``evidence`` (cached per photo and word list).
         A failed call leaves the labels as they were."""
+        single = sense_single_words() if lang == 'en' else frozenset()
         words = list(dict.fromkeys(str(i.get('word', '')).lower() for i in items
-                                   if i.get('word')))[:SENSE_MAX_LABELS]
+                                   if i.get('word')
+                                   and str(i['word']).lower() not in single))[:SENSE_MAX_LABELS]
         if not words:
             return items
         key = json.dumps({'image': hashlib.sha256(image).hexdigest(), 'model': self.model,
