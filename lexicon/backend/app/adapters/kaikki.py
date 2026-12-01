@@ -1002,7 +1002,7 @@ class Kaikki(SourceAdapter):
         k = _loose_match(senses, tr.get("sense"), pos)
         if k:
             return k, 0.6
-        hit = _dis1_index(tr, raw, 50, 1.5)
+        hit = _dis1_index(tr, raw, 50, 1.5) if WEAK_DIS1 else None
         if hit is not None and home.get(id(raw[hit])):
             return home[id(raw[hit])], 0.6
         return first["sense_key"], 0.5
@@ -1327,6 +1327,7 @@ def _title_domain(title: str) -> str | None:
     return words[-1] if words else None
 
 
+WEAK_DIS1 = False
 _SEE_ALSO = re.compile(r"\s*(?:[—–-]+\s*)?\bsee(?: also)?\b.*$", re.I)
 _LOOSE_STOP = STOP | {"etc", "also", "see", "some", "its", "their", "other", "person", "thing"}
 
@@ -1335,15 +1336,22 @@ def _loose_tokens(text: str) -> list[str]:
     return [_stem(t) for t in tokens(text) if len(t) > 2 and t not in _LOOSE_STOP]
 
 
+_SUFFIXES = ("ful", "ness", "ly", "ity", "ion", "ation", "al", "ic", "ical", "ive", "er", "or",
+             "ing", "ed", "y", "ous", "ment", "able", "less", "ist", "ism")
+
+
 def _same_word(a: str, b: str) -> bool:
-    """skillful ~ skill, offensive ~ offence: equal, or one starts the other
-    (≥ 5 letters), or a 6-letter common start."""
+    """skillful ~ skill, offensive ~ offense: equal, or one is the other plus
+    a common suffix (a final e dropped); marshland is not marsh."""
     if a == b:
         return True
     short, long_ = sorted((a, b), key=len)
-    if len(short) >= 5 and long_.startswith(short):
-        return True
-    return len(short) >= 6 and a[:6] == b[:6]
+    if len(short) < 3:
+        return False
+    for base in {short, short[:-1] if short.endswith("e") else short}:
+        if long_.startswith(base) and long_[len(base):] in _SUFFIXES:
+            return True
+    return False
 
 
 def _loose_match(senses, title, pos) -> str | None:
@@ -1367,6 +1375,11 @@ def _loose_match(senses, title, pos) -> str | None:
         scored.append((-n, hits[0], s["sense_key"]))
     if not scored:
         return None
+    # Any word shared with the first sense keeps the table there (morning
+    # 「part of the day after midnight」, not 「from dawn until the main meal」).
+    first = next(s["sense_key"] for s in senses if s["pos"] == pos)
+    if any(x[2] == first for x in scored):
+        return first
     scored.sort()
     if len(scored) > 1 and scored[0][:2] == scored[1][:2]:
         return None
