@@ -1,6 +1,7 @@
 """Replace the admin ladder of a batch of words with a V10 file (card #1555).
 
-  python lexicon/tools/replace_word_ladder.py NEW --old OLD [--others FILE ...] [--dry-run]
+  python lexicon/tools/replace_word_ladder.py NEW [NEW ...] --old OLD [OLD ...] [--others FILE ...] [--dry-run]
+  python lexicon/tools/replace_word_ladder.py NEW [NEW ...] --sync [--dry-run]   # already imported: only the differences
   python lexicon/tools/replace_word_ladder.py --restore lexicon/logs/agents/card1555_backup_<time>.json
 
 import_word_ladder.py only adds and updates, so old words would stay. Here, in one transaction, after a backup of both
@@ -11,6 +12,7 @@ tables:
 - OTHERS are the checked files of other words. Where one of their senses only points at an OLD group and NEW does not list
   that word as a synonym anywhere in the same head word's senses, the old group is kept for that word without its old
   head word. Inflected forms (saw -> see) are not kept.
+- groups an earlier run kept for these words (their old group has another head word's key) are deleted too: NEW covers them.
 """
 import argparse
 import json
@@ -84,6 +86,14 @@ def backup(s):
     print(f"backup {p}: {len(data['groups'])} groups, {len(data['members'])} members")
 
 
+def fix_sequences(s):
+    """Move the id sequences past every row, never back: setval is not undone by a rollback. On 12/01 a restore tried in a
+    rolled-back transaction left them at the backup's ids, and the next import failed with duplicate ids (card #1557)."""
+    for t in ("ladder_groups", "ladder_members"):
+        seq = s.scalar(text(f"select pg_get_serial_sequence('{t}','id')"))
+        s.execute(text(f"select setval('{seq}', greatest((select last_value from {seq}), (select coalesce(max(id), 1) from {t})))"))
+
+
 def restore(s, path):
     data = json.loads(Path(path).read_text(encoding="utf-8"))
     backup(s)
@@ -93,9 +103,50 @@ def restore(s, path):
         g["created_at"] = datetime.fromisoformat(g["created_at"])
     s.execute(m.LadderGroup.__table__.insert(), data["groups"])
     s.execute(m.LadderMember.__table__.insert(), data["members"])
-    for t in ("ladder_groups", "ladder_members"):
-        s.execute(text(f"select setval(pg_get_serial_sequence('{t}','id'), (select max(id) from {t}))"))
+    fix_sequences(s)
     print("restored", len(data["groups"]), "groups", len(data["members"]), "members")
+
+
+def sync(s, new):
+    """Make the members of already imported V10 groups equal to the file; groups are neither added nor removed."""
+    st = Counter()
+    for e in new:
+        word, pos = e["word"], iw.norm_pos(e["pos"])
+        for n, sn in enumerate(e["senses"], 1):
+            key = f"v10-{word}-{pos}-{n}"
+            g = s.execute(select(m.LadderGroup).where(m.LadderGroup.language == "en", m.LadderGroup.pos == pos,
+                                                      m.LadderGroup.ssid == key)).scalar_one_or_none()
+            if g is None or g.zh != sn["zh"]:
+                sys.exit(f"{key} is not in the database with the meaning {sn['zh']}: nothing changed")
+            want = {(x["w"], iw.norm_pos(x["pos"])): (x, rel, i) for rel, part in members_of(e, sn)
+                    for i, x in enumerate(part)}
+            have = {(x.word, x.pos): x for x in s.execute(
+                select(m.LadderMember).where(m.LadderMember.group_id == g.id)).scalars()}
+            for k in have.keys() - want.keys():
+                print(f"  removed {word}【{g.zh}】{k[0]}")
+                s.delete(have[k])
+                st["removed"] += 1
+            for k, (x, rel, i) in want.items():
+                new_values = {"cefr": x["level"], "zh": x["zh"], "rel": rel, "ordinal": i}
+                if k not in have:
+                    s.add(m.LadderMember(group_id=g.id, word=k[0], pos=k[1], zh_ai=True, added_by="opus", **new_values))
+                    print(f"  added {word}【{g.zh}】{k[0]} ({rel})")
+                    st["added"] += 1
+                elif any(getattr(have[k], a) != v for a, v in new_values.items()):
+                    st["changed" if any(getattr(have[k], a) != v for a, v in new_values.items() if a != "ordinal")
+                       else "order changed"] += 1
+                    for a, v in new_values.items():
+                        setattr(have[k], a, v)
+            st["groups"] += 1
+    s.flush()
+    return st
+
+
+def members_of(e, sn):
+    """[(rel, words in level order)] of one sense; the headword is one of the synonyms."""
+    head = {"w": e["word"], "pos": e["pos"], "level": e["level"], "zh": ""}
+    order = lambda part: sorted(part, key=lambda x: LEVELS.index(x["level"]))
+    return [("synonym", order([head] + sn["members"])), ("related", order(sn["related"]))]
 
 
 def replace(s, new, old, others, batch):
@@ -125,6 +176,12 @@ def replace(s, new, old, others, batch):
             s.execute(delete(m.LadderMember).where(m.LadderMember.group_id == g.id))
             s.delete(g)
             st["old groups deleted"] += 1
+    for g in rows.values():
+        if (g.pos, g.ssid) not in expected and g.head_word in heads and not g.ssid.startswith("v10-"):
+            print(f"  deleted the group kept earlier: {g.head_word}【{g.zh}】")
+            s.execute(delete(m.LadderMember).where(m.LadderMember.group_id == g.id))
+            s.delete(g)
+            st["groups kept earlier, now deleted"] += 1
     s.flush()
     print("  inflected forms not kept:", forms)
     for e in new:
@@ -135,9 +192,8 @@ def replace(s, new, old, others, batch):
             s.add(g)
             s.flush()
             st["groups added"] += 1
-            ws = [{"w": word, "pos": pos, "level": e["level"], "zh": ""}] + sn["members"]
-            for rel, part in (("synonym", ws), ("related", sn["related"])):
-                for i, x in enumerate(sorted(part, key=lambda x: LEVELS.index(x["level"]))):
+            for rel, part in members_of(e, sn):
+                for i, x in enumerate(part):
                     s.add(m.LadderMember(group_id=g.id, word=x["w"], pos=iw.norm_pos(x["pos"]), cefr=x["level"], zh=x["zh"],
                                          zh_ai=True, added_by="opus", ordinal=i, rel=rel))
                     st["head words" if x["w"] == word and not x["zh"] else rel] += 1
@@ -147,8 +203,9 @@ def replace(s, new, old, others, batch):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("new", nargs="?")
-    ap.add_argument("--old")
+    ap.add_argument("new", nargs="*")
+    ap.add_argument("--old", nargs="+", default=[])
+    ap.add_argument("--sync", action="store_true")
     ap.add_argument("--others", nargs="*", default=[])
     ap.add_argument("--batch", default="owner 12/01 第1-100字 V10")
     ap.add_argument("--dry-run", action="store_true")
@@ -160,17 +217,18 @@ def main():
             restore(s, a.restore)
             s.commit()
             return
-        new, old, others = load(a.new), load(a.old), [e for f in a.others for e in load(f)]
-        if {e["word"] for e in new} != {e["word"] for e in old}:
+        new, old, others = ([e for f in part for e in load(f)] for part in (a.new, a.old, a.others))
+        names = {e["word"] for e in new}
+        if not names or (not a.sync and names != {e["word"] for e in old}):
             sys.exit("NEW and OLD do not cover the same words")
-        names = {e["word"] for e in old}
-        outside = select(m.LadderGroup.id, m.LadderMember.word, m.LadderMember.pos, m.LadderMember.zh, m.LadderMember.cefr).join(
-            m.LadderMember, m.LadderMember.group_id == m.LadderGroup.id).where(m.LadderGroup.head_word.in_(
-                {e["word"] for e in others} - names)).order_by(m.LadderGroup.id, m.LadderMember.id)
+        outside = select(m.LadderGroup.id, m.LadderMember.word, m.LadderMember.pos, m.LadderMember.zh, m.LadderMember.cefr,
+                         m.LadderMember.rel).join(m.LadderMember, m.LadderMember.group_id == m.LadderGroup.id).where(
+            m.LadderGroup.head_word.not_in(names)).order_by(m.LadderGroup.id, m.LadderMember.id)
         before = s.execute(outside).all()
+        fix_sequences(s)
         if not a.dry_run:
             backup(s)
-        st = replace(s, new, old, others, a.batch)
+        st = sync(s, new) if a.sync else replace(s, new, old, others, a.batch)
         after = s.execute(outside).all()
         if [x for x in after if x[0] in {b[0] for b in before}] != before:
             s.rollback()

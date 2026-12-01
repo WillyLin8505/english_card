@@ -62,6 +62,24 @@ def _v10(word, senses):
          "related": [{"w": x, "pos": "verb", "zh": "x", "level": "B2"} for x in rel]} for ssid, zh, syn, rel in senses]}]
 
 
+def test_sequences_only_move_forward():
+    """12/01: setval survives a rollback, so it must never go below the highest id or the current value."""
+    import replace_word_ladder as rw
+    from app import db
+    from sqlalchemy import text
+    s = db.SessionLocal()
+    try:
+        seq = s.scalar(text("select pg_get_serial_sequence('ladder_members','id')"))
+        value = lambda: s.scalar(text(f"select last_value from {seq}"))
+        s.scalar(text(f"select nextval('{seq}')"))
+        before = value()
+        rw.fix_sequences(s)
+        assert value() >= before and value() >= s.scalar(text("select coalesce(max(id), 1) from ladder_members"))
+    finally:
+        s.rollback()
+        s.close()
+
+
 def test_replace_swaps_old_groups_and_keeps_other_words():
     import replace_word_ladder as rw
     from app import db, models as m
@@ -84,6 +102,18 @@ def test_replace_swaps_old_groups_and_keeps_other_words():
         assert word_ladder("en", "zh-TW", "zzrel", s)["groups"] == []  # a related word's page does not show the group
         kept = word_ladder("en", "zh-TW", "zzother1555", s)["groups"]
         assert [x["w"] for x in kept[0]["words"]] == ["zzother1555", "zzold2"] and kept[0]["head_word"] == "zzother1555"
+        # card #1557: sync only writes differences (here zzsyn2 comes in, zzrel goes) and never touches other groups
+        new[0]["senses"][0]["members"].append({"w": "zzsyn2", "pos": "verb", "zh": "x", "level": "C1"})
+        new[0]["senses"][0]["related"] = []
+        assert (lambda c: (c["added"], c["removed"], c["changed"]))(rw.sync(s, new)) == (1, 1, 0)
+        assert (lambda c: (c["added"], c["removed"], c["changed"]))(rw.sync(s, new)) == (0, 0, 0)
+        # when that other word is replaced too, the group kept for it goes as well
+        own_old = [_e("zzother1555", "zz-1555-3", ["zzq"])]
+        for e in own_old:
+            iw.import_entry(s, e, "t", st)
+        got = rw.replace(s, _v10("zzother1555", [("x", "c", ["zzr"], [])]), own_old, [], "t3")
+        assert got["groups kept earlier, now deleted"] == 1
+        assert [g["zh"] for g in word_ladder("en", "zh-TW", "zzother1555", s)["groups"]] == ["c"]
     finally:
         s.rollback()
         s.close()

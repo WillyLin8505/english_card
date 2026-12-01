@@ -8,7 +8,8 @@ already bundled, so pubspec.yaml stays as it is):
   heads    "<word>|<pos>" -> its group ids, most common meaning first
   meanings group id -> {"zh", "en"} (en = WordNet definition, "" for meanings WordNet does not have)
   groups   group id -> the headword and its synonyms with level and the Chinese of THIS meaning; related words are left
-           out, so they can never be swapped in. A meaning without a synonym has no group.
+           out, so they can never be swapped in. A meaning without a synonym has only the headword: the App must still
+           be able to choose it (school 「學校」), or it would take another meaning (「校舍」) and swap wrongly.
 Group ids are the admin's keys (v10-<word>-<pos>-<n>).
 """
 import argparse
@@ -66,8 +67,7 @@ def build(words, pack_lexemes, pack_senses):
             if sid is not None:
                 taken.add(sid)
             if not s['members']:
-                # still in heads, so a label with this meaning is not sent to another meaning's words
-                st['meanings without synonyms (no group)'] += 1
+                st['meanings without synonyms (headword only)'] += 1
             gid = f"v10-{e['word']}-{iw.norm_pos(e['pos'])}-{n}"
             doc['heads'].setdefault(f"{e['word']}|{e['pos']}", []).append(gid)
             doc['meanings'][gid] = {'zh': s['zh'], 'en': ss.definition() if ss is not None else ''}
@@ -76,11 +76,10 @@ def build(words, pack_lexemes, pack_senses):
                     st['sense ids not in the bundled pack'] += 1
                 else:
                     doc['senses'][f'{lid}:{sid}'] = gid
-            if s['members']:
-                head = {'w': e['word'], 'pos': e['pos'], 'level': e['level'], 'zh': s['zh']}
-                doc['groups'][gid] = [{'lemma': m['w'], 'pos': m['pos'], 'cefr': m['level'], 'lexemeId': lexeme(m['w'], m['pos']),
-                                       'zh': m['zh'], 'how': 'synonym', 'needs_photo_check': False}
-                                      for m in [head] + s['members']]
+            head = {'w': e['word'], 'pos': e['pos'], 'level': e['level'], 'zh': s['zh']}
+            doc['groups'][gid] = [{'lemma': m['w'], 'pos': m['pos'], 'cefr': m['level'], 'lexemeId': lexeme(m['w'], m['pos']),
+                                   'zh': m['zh'], 'how': 'synonym', 'needs_photo_check': False}
+                                  for m in [head] + s['members']]
     st.update({'meanings': len(doc['meanings']), 'groups': len(doc['groups']), 'sense links': len(doc['senses']),
                'words': sum(map(len, doc['groups'].values()))})
     return doc, st
