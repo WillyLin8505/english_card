@@ -305,25 +305,40 @@ VERB_CHECK = os.environ.get('TAGGER_VERB_CHECK', '1').strip().lower() not in {'0
 CEFR_HARDER_MAX_ITEMS = int(os.environ.get('TAGGER_CEFR_HARDER_MAX_ITEMS', '12'))
 CEFR_HARDER_SCHEMA = json.loads(json.dumps(CEFR_CANDIDATE_SCHEMA))
 CEFR_HARDER_SCHEMA['properties']['candidates']['maxItems'] = CEFR_HARDER_MAX_ITEMS
-# Card #1434 / 問題回報 #1866: App requests also get "e", a few English words saying what
-# the label means in this photo (cross: walk across the street), so the App can pick the
-# dictionary sense (counter 流理台, not 計算者). Background library tagging skips it.
-CEFR_SENSE_MAX_CHARS = int(os.environ.get('TAGGER_CEFR_SENSE_CHARS', '48'))
+# Card #1434 / 問題回報 #1866: after recognition the App's labels get a second, short call
+# on the same photo: what each word means here (cross: walk across the street), so the App
+# picks the dictionary sense (counter 流理台, not 計算者). Asking for it inside the
+# recognition reply changed the labels (plurals, other words) and was slower.
+SENSE_PROMPT_VERSION = 'label-sense-v1'
+SENSE_MAX_CHARS = int(os.environ.get('TAGGER_SENSE_CHARS', '40'))
+SENSE_MAX_LABELS = 24
 
 
-def _with_sense(schema: dict) -> dict:
-    out = json.loads(json.dumps(schema))
-    props = out['properties']['candidates']['items']['properties']
-    out['properties']['candidates']['items']['properties'] = {
-        **props, 'e': {'type': 'string', 'maxLength': CEFR_SENSE_MAX_CHARS}}
-    out['properties']['candidates']['items']['required'] = ['w', 'p', 'x', 'y', 'e']
-    return out
+def build_sense_prompt(words: list[str], lang: str = 'en') -> str:
+    return '\n'.join([
+        f'Each {LANGS[lang]} word below is a label for something in this photo.',
+        'For each word write e: what the word means in this photo, in at most 6 English '
+        'words, like a short dictionary definition of that sense (bank: land along the '
+        'side of a river; run: move fast on foot; bright: giving out a lot of light). '
+        'Define the word; do not say where it is, its colour or what the photo shows.',
+        'Words: ' + ', '.join(words),
+        'Reply with JSON only, one item per word, in this order.',
+    ])
 
 
-CEFR_SENSE_SCHEMA = _with_sense(CEFR_CANDIDATE_SCHEMA)
-CEFR_SENSE_HARDER_SCHEMA = _with_sense(CEFR_HARDER_SCHEMA)
-# About a dozen output tokens per sense.
-CEFR_SENSE_EXTRA_TOKENS = 14
+def sense_schema(words: list[str]) -> dict:
+    return {
+        'type': 'object',
+        'properties': {'senses': {
+            'type': 'array', 'maxItems': len(words),
+            'items': {'type': 'object', 'properties': {
+                'w': {'type': 'string', 'enum': words},
+                'e': {'type': 'string', 'maxLength': SENSE_MAX_CHARS}},
+                'required': ['w', 'e']}}},
+        'required': ['senses'],
+    }
+
+
 SCORE_SCHEMA = {
     'type': 'object',
     'properties': {
@@ -343,7 +358,7 @@ SCORE_SCHEMA = {
 
 def build_cefr_prompt(lang: str = 'en', exclude: list[str] | None = None,
                       per_level: int = CEFR_TAGS_PER_LEVEL,
-                      beginner_max: int | None = None, senses: bool = False) -> str:
+                      beginner_max: int | None = None) -> str:
     """Ask for visible dictionary-form labels. Levels come from the lexicon
     later (decision 2 / P2); the model must not invent CEFR bands.
     ``per_level`` still sizes the list (~6 * per_level visible labels)."""
@@ -377,11 +392,6 @@ def build_cefr_prompt(lang: str = 'en', exclude: list[str] | None = None,
         f'- w: dictionary form (singular noun, base verb, adjective/adverb lemma), '
         f'lowercase, in {lang_name}',
         '- p: n noun, v verb, a adjective, d adverb, or p phrase',
-        *([f'- e: at most 6 English words saying what w means in this photo, like a short '
-           'dictionary definition of that sense (bank: land along the side of a river; '
-           'run: move fast on foot; bright: giving out a lot of light). '
-           'Not where it is, not its colour, not the whole photo. w itself stays one '
-           'singular dictionary-form word.'] if senses else []),
         '- x and y: evidence point coordinates from 0 to 1000',
         '- b: optional [x1,y1,x2,y2] box from 0 to 1000 when the region is clear',
     ]
@@ -422,9 +432,9 @@ def short_cefr_bands(items: list[dict], per_level: int,
 
 def build_cefr_topup_prompt(lang: str, short_levels: list[str], exclude: list[str],
                             per_level: int, counts: dict[str, int],
-                            beginner_max: int | None = None, senses: bool = False) -> str:
+                            beginner_max: int | None = None) -> str:
     """Request new visible labels; only the caller's dictionary knows their bands."""
-    return build_cefr_prompt(lang, exclude, per_level, senses=senses) + (
+    return build_cefr_prompt(lang, exclude, per_level) + (
         '\nThis is an additional pass: return only new visible ideas not already listed. '
         'Return candidates=[] if no additional useful labels are visible. '
         'The dictionary will decide which difficulty bands these words belong to.')
@@ -1310,8 +1320,7 @@ class Tagger:
                                        'json_schema': {'name': 'reply', 'schema': schema}}
         if logprobs:
             body['logprobs'], body['top_logprobs'] = True, 5
-        stream_cefr = CEFR_REPEAT_GUARD and (
-            schema is CEFR_CANDIDATE_SCHEMA or schema is CEFR_SENSE_SCHEMA) and not logprobs
+        stream_cefr = CEFR_REPEAT_GUARD and schema is CEFR_CANDIDATE_SCHEMA and not logprobs
         if stream_cefr:
             body['stream'] = True
         req = urllib.request.Request(
@@ -1459,8 +1468,12 @@ class Tagger:
         """Return visible labels; the trusted backend assigns CEFR and requests retries.
         ``focus='harder'`` (owner 11/25, method E of the comparison): the App's
         background pass for B2-C2 — the same prompt plus FOCUS['harder'], at most
-        CEFR_HARDER_MAX_ITEMS labels. ``senses`` (card #1434): every label also gets
-        ``evidence``, its meaning in this photo, for the App's sense choice."""
+        CEFR_HARDER_MAX_ITEMS labels. ``senses`` (card #1434): each label's
+        ``evidence`` is filled with its meaning in this photo (_add_senses)."""
+        if senses:
+            items = self.candidates_cefr(image, lang, exclude, per_level, target_levels,
+                                         existing_counts, internal_topup, focus)
+            return self._add_senses(image, items, lang)
         focus = focus if focus == 'harder' else None
         target_levels = list(dict.fromkeys(
             level.upper() for level in (target_levels or []) if level.upper() in LEVELS))
@@ -1477,7 +1490,6 @@ class Tagger:
             'existing_counts': existing_counts,
             'internal_topup': internal_topup,
             'focus': focus,
-            **({'senses': CEFR_SENSE_MAX_CHARS} if senses else {}),
             'exclude': sorted(w.strip().lower() for w in (exclude or []) if w.strip()),
             'prep': IMAGE_PREP_VERSION},
             sort_keys=True).encode()
@@ -1501,19 +1513,15 @@ class Tagger:
             prepared, _ = prepare_image(image)
             prompt = (build_cefr_topup_prompt(
                 lang, target_levels, exclude or [], per_level,
-                existing_counts, senses=senses) if target_levels
-                else build_cefr_prompt(lang, exclude, per_level, senses=senses))
-            base_schema = CEFR_SENSE_SCHEMA if senses else CEFR_CANDIDATE_SCHEMA
-            schema = base_schema
+                existing_counts) if target_levels
+                else build_cefr_prompt(lang, exclude, per_level))
+            schema = CEFR_CANDIDATE_SCHEMA
             if focus == 'harder':
                 prompt += '\n' + FOCUS['harder'] + harder_skip_line(exclude)
-                schema = CEFR_SENSE_HARDER_SCHEMA if senses else CEFR_HARDER_SCHEMA
-            max_tokens = CEFR_MAX_TOKENS + (
-                CEFR_SENSE_EXTRA_TOKENS * schema['properties']['candidates']['maxItems']
-                if senses else 0)
+                schema = CEFR_HARDER_SCHEMA
             content = self._chat(prompt,
                                  schema, prepared,
-                                 max_tokens=max_tokens, compact=COMPACT_JSON)
+                                 max_tokens=CEFR_MAX_TOKENS, compact=COMPACT_JSON)
             if content.get('safe') is not True:
                 raise UnsafeImage('explicit adult content')
             raw = content.get('candidates', [])
@@ -1522,10 +1530,9 @@ class Tagger:
                 # 問題回報 #1843: at temperature 0 the model can loop on one label
                 # (an office photo came back as "wooden" x18 -> one word). Ask once
                 # more, a little warmer, without the looped words, and merge.
-                again = self._chat(build_cefr_prompt(lang, (exclude or []) + stuck, per_level,
-                                                     senses=senses),
-                                   base_schema, prepared, temperature=0.8,
-                                   max_tokens=max_tokens, compact=COMPACT_JSON)
+                again = self._chat(build_cefr_prompt(lang, (exclude or []) + stuck, per_level),
+                                   CEFR_CANDIDATE_SCHEMA, prepared, temperature=0.8,
+                                   max_tokens=CEFR_MAX_TOKENS, compact=COMPACT_JSON)
                 raw = list(raw) + list(again.get('candidates', []))
             def checked(found: list[dict]) -> list[dict]:
                 found = self._drop_unseen_verbs(prepared, found, lang, exclude)
@@ -1545,9 +1552,9 @@ class Tagger:
                     break
                 taken = list(exclude or []) + [i['word'] for i in items]
                 again = self._chat(
-                    build_cefr_prompt(lang, taken, per_level, senses=senses) + '\n'
-                    + FOCUS['harder'] + harder_skip_line(taken), schema, prepared,
-                    temperature=temperature, max_tokens=max_tokens, compact=COMPACT_JSON)
+                    build_cefr_prompt(lang, taken, per_level) + '\n' + FOCUS['harder']
+                    + harder_skip_line(taken), schema, prepared, temperature=temperature,
+                    max_tokens=CEFR_MAX_TOKENS, compact=COMPACT_JSON)
                 have = {i['word'] for i in items}
                 items += [i for i in checked(to_candidates(again.get('candidates', []),
                                                            self.lexicon, taken, lang))
@@ -1599,6 +1606,52 @@ class Tagger:
                 for c in content.get('checks', [])}
         drop = {v['word'] for v in verbs if not seen.get(str(v['word']).lower(), False)}
         return [i for i in items if i['word'] not in drop]
+
+    def _add_senses(self, image: bytes, items: list[dict], lang: str) -> list[dict]:
+        """Card #1434: one more short call on the same photo writes, for each label,
+        what the word means here into ``evidence`` (cached per photo and word list).
+        A failed call leaves the labels as they were."""
+        words = list(dict.fromkeys(str(i.get('word', '')).lower() for i in items
+                                   if i.get('word')))[:SENSE_MAX_LABELS]
+        if not words:
+            return items
+        key = json.dumps({'image': hashlib.sha256(image).hexdigest(), 'model': self.model,
+                          'prompt': SENSE_PROMPT_VERSION, 'chars': SENSE_MAX_CHARS,
+                          'lang': lang, 'prep': IMAGE_PREP_VERSION, 'words': words},
+                         sort_keys=True).encode()
+        cache_file = os.path.join(CACHE_DIR, 'sense-' + hashlib.sha256(key).hexdigest() + '.json')
+        found = None
+        try:
+            with open(cache_file, encoding='utf-8') as f:
+                found = json.load(f)
+        except (FileNotFoundError, OSError, ValueError):
+            pass
+        if not isinstance(found, dict):
+            with self._inference(cache_file):
+                prepared, _ = prepare_image(image)
+                try:
+                    content = self._chat(build_sense_prompt(words, lang), sense_schema(words),
+                                         prepared, max_tokens=20 + 18 * len(words),
+                                         compact=COMPACT_JSON)
+                except Exception:  # noqa: BLE001
+                    return items
+                found = {}
+                for s in content.get('senses') or []:
+                    w = str(s.get('w', '')).lower()
+                    e = _SPACE.sub(' ', str(s.get('e', ''))).strip(' .,;')
+                    if w in words and e and w not in found:
+                        found[w] = e
+                if found:
+                    temporary = cache_file + f'.{os.getpid()}.tmp'
+                    try:
+                        with open(temporary, 'w', encoding='utf-8') as f:
+                            json.dump(found, f, ensure_ascii=False)
+                        os.replace(temporary, cache_file)
+                    finally:
+                        if os.path.exists(temporary):
+                            os.remove(temporary)
+        return [{**i, 'evidence': found[w]} if (w := str(i.get('word', '')).lower()) in found
+                else i for i in items]
 
     def _drop_unshown_labels(self, prepared: bytes, items: list[dict], lang: str) -> list[dict]:
         """Card #1418: a mouse photo came back as collaborate / secure / elastic / craft /
