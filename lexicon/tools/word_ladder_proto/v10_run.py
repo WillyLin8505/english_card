@@ -3,6 +3,8 @@
 The prompt is the lab's V10 prompt, unchanged. A/B = synonyms (difficulty bar), N = related words (shown apart, never
 swapped in), X = dropped. Nothing is imported.
 
+    python v10_run.py senses 91 --cards 2  # Opus lists the common meanings -> checked_batch_91_opus.json (card #1557:
+                                           # the Sonnet lists missed hand = pass, cool = fashionable, course = dish)
     python v10_run.py run 94 --cards 10    # senses of checked_batch_94_opus.json; finished cards are not run again
     python v10_run.py filter 94 3,9,10     # Sonnet (V7's grading prompt) checks the synonyms of cards that kept far more
                                            # words than the others; N -> related, X -> dropped
@@ -30,6 +32,83 @@ def questions(batch):
             qs[str(n)] = {'word': w['word'], 'pos': w['pos'], 'k': k, 'zh': s['zh'],
                           'gloss': gloss.get((w['word'], w['pos'], s['ssid']), '')}
     return qs
+
+
+SENSES = (
+    '你要列出每個英文字（限這個詞性）現在常用的所有意思，給台灣的學習者看。'
+    '輸入每個字先寫「字/詞性」，下面是編號的候選意思（英文定義 :: 例句），候選可能重複、冷門，也可能漏掉最常用的意思。\n'
+    '- 每個常用意思一行，最常用的排最前面；包含常見的口語意思（例：hand 動詞「遞給」、cool「很酷的」、course「一道菜」）。\n'
+    '- 候選有這個意思就寫它的編號；候選沒有就寫 +。意思幾乎一樣的候選只留一個，同一個編號不要用兩次。\n'
+    '- 不要：過時、罕用、專業術語、人名地名、歧視或粗俗的意思，也不要片語（give up）的意思或字的時態變化形的意思。\n'
+    '- 中文用台灣用語，短而清楚；容易混淆時加括號說明，例：（一段）時間、走（路）。\n'
+    '輸出 TSV，每行：字/詞性<TAB>編號或 +<TAB>中文。每個字/詞性都要至少一行；真的沒有常用意思才寫一行：字/詞性<TAB>-<TAB>-。')
+
+
+def sense_candidates(e):
+    """Numbered candidates of one entry: its own senses, then the ones taken out because another word already had them."""
+    out = [{k: x[k] for k in ('ssid', 'senseId', 'group', 'gloss', 'example')} for x in e['senses']]
+    for x in e.get('shared') or []:
+        ssid = (x.get('group') or '').removeprefix('g_')
+        try:
+            ss = wl.wordnet().synset(ssid)
+        except Exception:  # hand-made group: no WordNet text to show
+            continue
+        if ss is not None and ssid not in {o['ssid'] for o in out}:
+            out.append({'ssid': ssid, 'senseId': x.get('senseId'), 'group': x['group'], 'gloss': ss.definition() or '',
+                        'example': (ss.examples() or [''])[0]})
+    return out
+
+
+def senses(batch, n):
+    entries, d, rel = load(f'qwen_batch_{batch:02d}.json')['entries'], folder(batch), f'{lab.REL}/prod{batch}'
+    final = os.path.join(wl.OUT, f'checked_batch_{batch:02d}_opus.json')
+    if os.path.exists(final):
+        sys.exit(final + ' exists')
+    os.makedirs(d, exist_ok=True)
+    cands, jobs = {f"{e['word']}/{e['pos']}": sense_candidates(e) for e in entries}, []
+    names = list(cands)
+    for p in range(1, n + 1):
+        part = names[len(names) * (p - 1) // n:len(names) * p // n]
+        inp, out = os.path.join(d, f'm{p}.in.txt'), os.path.join(d, f'm{p}.out.tsv')
+        open(inp, 'w', encoding='utf-8').write('\n'.join(
+            k + ''.join(f"\n {i} {c['gloss'].split(' / ')[0][:160]}" + (f" :: {c['example'][:90]}" if c['example'] else '')
+                        for i, c in enumerate(cands[k], 1)) for k in part) + '\n')
+        if not os.path.exists(out):
+            jobs.append({'tag': f'm{p}', 'title': f'[上下游 V10] 第 {batch} 批意思清單（{p}/{n}）', 'out': out, 'model': 'opus',
+                         'body': f'只讀 {rel}/m{p}.in.txt（{len(part)} 個字/詞性），只寫 {rel}/m{p}.out.tsv。\n{SENSES}\n'
+                         f'寫完核對：{len(part)} 個字/詞性都有，編號沒有超出候選範圍。'})
+    done = lab.jload(f'prod{batch}', 'sense_cards.json', default=[])
+    done += [{'tag': t, **r} for t, r in lab.run_jobs(jobs).items()]
+    lab.jsave(done, f'prod{batch}', 'sense_cards.json')
+    got, bad = {k: [] for k in names}, []
+    for p in range(1, n + 1):
+        for line in open(os.path.join(d, f'm{p}.out.tsv'), encoding='utf-8-sig').read().splitlines():
+            f = [x.strip() for x in line.split('\t')]
+            if not line.strip():
+                continue
+            if len(f) != 3 or f[0] not in got:
+                bad.append(line)
+            elif f[1] != '-':
+                c = cands[f[0]][int(f[1]) - 1] if f[1].isdigit() and 0 < int(f[1]) <= len(cands[f[0]]) else None
+                if (f[1] != '+' and c is None) or not f[2] or (c and c['ssid'] and c['ssid'] in {x['ssid'] for x in got[f[0]]}):
+                    bad.append(line)
+                else:
+                    got[f[0]].append({'ssid': c['ssid'] if c else None, 'senseId': c['senseId'] if c else None,
+                                      'group': None, 'zh': f[2], 'zh_source': 'AI', 'gloss': c['gloss'] if c else ''})
+            else:
+                got[f[0]].append(None)
+    empty = [k for k, v in got.items() if not v]
+    if bad or empty:
+        sys.exit(f'{len(bad)} bad lines {bad[:8]}; entries without a line {empty[:20]}')
+    words = [{'word': e['word'], 'pos': e['pos'], 'senses': [x for x in got[f"{e['word']}/{e['pos']}"] if x]} for e in entries]
+    for w in words:
+        for k, x in enumerate(w['senses'], 1):
+            x['group'] = 'g_' + x['ssid'] if x['ssid'] else f"g_b{batch}_{w['word']}_{w['pos']}_{k}"
+    json.dump({'batch': batch, 'reviewer': 'Claude Opus (senses only)', 'words': words},
+              open(final, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    S = [x for w in words for x in w['senses']]
+    print(final, len(words), 'entries', len(S), 'senses, %.1f per entry;' % (len(S) / len(words)), 'added', sum(not x['ssid'] for x in S))
+    print('entries without any sense:', [f"{w['word']}/{w['pos']}" for w in words if not w['senses']])
 
 
 def folder(batch):
@@ -96,6 +175,24 @@ def run(batch, n):
     print('model problems:', [c for c in done if any(k in c for k in ('error', 'error_model', 'error_usage'))])
 
 
+def rescue(q, kept, words):
+    """lab.clean() plus the forms that fit because the headword has the same form (card #1557):
+    people -> individuals, best -> finest, better -> wiser. Order and labels stay as the model gave them."""
+    ok = {'people': lambda w, b: w == b + 's', 'thanks': lambda w, b: w == b + 's',
+          'best': lambda w, b: w.endswith('est'), 'better': lambda w, b: w.endswith('er')}.get(q['word'])
+    have = {x[0] for x in kept}
+    if not ok or (q['word'] in ('best', 'better') and q['pos'] != 'adjective'):
+        return kept
+    out = list(kept)
+    for w, zh, g in words:
+        w = w.lower()
+        base = wl.inflection_of(w, q['pos'], [])
+        if w not in have and w.isalpha() and base and base.islower() and base not in have and base != q['word'] and ok(w, base):
+            out.append((w, zh, g))
+            have.add(w)
+    return out
+
+
 def card_rows(batch, p):
     d = folder(batch)
     rows, why = answer(os.path.join(d, f'p{p}.in.txt'), os.path.join(d, f'p{p}.out.tsv'))
@@ -160,7 +257,8 @@ def build(batch, filtered=False):
         s = at[(q['word'], q['pos'])]['senses'][q['k']]
         assert s['zh'] == q['zh']
         labels.update(g for _, _, g in rows[i])
-        kept = lab.clean(q, [x for x in rows[i] if x[2] in 'ABN'])
+        use = [x for x in rows[i] if x[2] in 'ABN']
+        kept = rescue(q, lab.clean(q, use), use)
         dropped += [f"{q['word']}→{w}" for w, _, g in rows[i] if g in 'ABN' and w.lower() not in {x[0] for x in kept}]
         s['members'], s['related'] = [], []
         for w, zh, g in kept:
@@ -190,6 +288,8 @@ if __name__ == '__main__':
     b = int(sys.argv[2])
     if sys.argv[1] == 'run':
         run(b, int(sys.argv[4]) if '--cards' in sys.argv else 10)
+    elif sys.argv[1] == 'senses':
+        senses(b, int(sys.argv[4]) if '--cards' in sys.argv else 2)
     elif sys.argv[1] == 'filter':
         filter_cards(b, [int(x) for x in sys.argv[3].split(',')])
     else:
