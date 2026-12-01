@@ -32,14 +32,22 @@ Future<Duration> longestStall(Future<void> Function() work) async {
   return longest;
 }
 
+/// By word and part of speech: since 問題回報 #1898 one spelling can keep
+/// two cards (shot noun, shoot verb), so the word alone would hide one.
 Map<String, Object?> comparable(WordDatabaseRepository repo) => {
       for (final e in repo.entries)
-        e.word: {
+        '${e.word}/${e.pos}': {
           ...e.toJson()
             ..remove('id')
             ..remove('createdAt')
             ..remove('updatedAt'),
         },
+    };
+
+/// The words a dictionary update filled in, with the fields it filled.
+Map<String, Set<String>> filledWords(WordDatabaseRepository repo) => {
+      for (final x in repo.filledByUpdate.entries)
+        '${repo.entry(x.key)!.word}/${repo.entry(x.key)!.pos}': x.value,
     };
 
 void main() {
@@ -185,8 +193,12 @@ void main() {
         expect(b.examples.map((x) => x.text), a.examples.map((x) => x.text));
       }
       expect(comparable(repo), comparable(before));
-      expect(
-          repo.filledByUpdate.keys.toSet(), before.filledByUpdate.keys.toSet());
+      // Ids carry the repository's instance number, so two repositories
+      // never share one; compare the words (and their fields) instead.
+      expect(filledWords(repo), filledWords(before));
+      // ignore: avoid_print
+      print('filled: ${filledWords(repo).length} words, '
+          '${repo.entries.length} entries');
       expect(stall * 3, lessThan(old.elapsed),
           reason: 'the longest stall is a small part of the old block');
       oldPack.clear();
@@ -225,7 +237,7 @@ void main() {
     repo.linkLexicon(pack);
     await batches;
     expect(repo.entry(added.id)!.meaning, '自訂');
-    final got = comparable(repo)..remove('zzz-m-perf2');
+    final got = comparable(repo)..remove('zzz-m-perf2/noun');
     expect(got, comparable(expected));
   });
 }
