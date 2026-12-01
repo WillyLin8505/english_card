@@ -990,17 +990,22 @@ class Kaikki(SourceAdapter):
         if domain and domain in _labels_of(raw) and domain not in _first_labels(first):
             hit = _dis1_index(tr, raw, 40, 2)
             return (home.get(id(raw[hit])) if hit is not None else None), 0.7
-        # A title that matched no sense once went to the first sense: dirt's
-        # 「unclean matter」 汙垢 landed on 「Soil or earth」 (問題回報 #1913).
-        # Now a looser match (able 「skillful」 → 「Gifted with skill…」,
-        # abdomen 「belly — see also belly」 → 「The belly, …」), else the first
-        # sense only when it is the part of speech's only one, else nowhere.
+        # A title that matched no sense went straight to the first sense:
+        # dirt's 「unclean matter」 汙垢 landed on 「Soil or earth」 (問題回報
+        # #1913, card #1593). First a looser match (able 「skillful」 → 「Gifted
+        # with skill…」, abdomen 「belly — see also belly」 → 「The belly, …」),
+        # then weaker _dis1 weights (glitch 「problem, bug」 83 on its first
+        # sense, arise 「originate」 65 on 「To spring up」). Only then the first
+        # sense, at 0.5: of the 400 such rows in the DB 9 in 10 were right
+        # (anus 肛門, hip 髖, adverb 副詞), so dropping them all loses more than
+        # it fixes; _native_definitions shows them after title-matched words.
         k = _loose_match(senses, tr.get("sense"), pos)
         if k:
             return k, 0.6
-        if sum(1 for s in senses if s["pos"] == pos) == 1:
-            return first["sense_key"], 0.5
-        return None, 0.5
+        hit = _dis1_index(tr, raw, 50, 1.5)
+        if hit is not None and home.get(id(raw[hit])):
+            return home[id(raw[hit])], 0.6
+        return first["sense_key"], 0.5
 
     def _native_definitions(self, entries, ctx: Context, add):
         native = ctx.native
@@ -1024,12 +1029,14 @@ class Kaikki(SourceAdapter):
             if text not in lst:
                 lst.append(text)
             word_conf[(k, text)] = max(word_conf.get((k, text), 0), c)
-            conf[k] = max(conf.get(k, 0), c)
         for k, words in by_sense.items():
-            # Title-matched words first: a loosely placed table must not push
-            # them out of the three shown (dirt 「Soil or earth」 泥土 …).
+            # Title-matched words first: a guessed table must not push them out
+            # of the three shown (dirt 「Soil or earth」 泥土, not 汙垢、穢物).
+            # The confidence is the shown words' lowest, so a guess shows as
+            # 0.5 in field_candidates (it used to take the best word's 0.9).
             words = sorted(words, key=lambda w: -word_conf[(k, w)])
             words = _without_erhua(words)
+            conf[k] = min(word_conf[(k, w)] for w in words[:3])
             add({"sense_key": k, "text": "、".join(words[:3])}, k, slot=k, conf=conf[k],
                 lang=native, raw={"words": words})
 
