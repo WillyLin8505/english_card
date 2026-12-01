@@ -344,7 +344,7 @@ SCORE_SCHEMA = {
 
 def build_cefr_prompt(lang: str = 'en', exclude: list[str] | None = None,
                       per_level: int = CEFR_TAGS_PER_LEVEL,
-                      beginner_max: int | None = None) -> str:
+                      beginner_max: int | None = None, senses: bool = False) -> str:
     """Ask for visible dictionary-form labels. Levels come from the lexicon
     later (decision 2 / P2); the model must not invent CEFR bands.
     ``per_level`` still sizes the list (~6 * per_level visible labels)."""
@@ -378,6 +378,10 @@ def build_cefr_prompt(lang: str = 'en', exclude: list[str] | None = None,
         f'- w: dictionary form (singular noun, base verb, adjective/adverb lemma), '
         f'lowercase, in {lang_name}',
         '- p: n noun, v verb, a adjective, d adverb, or p phrase',
+        *([f'- e: at most 6 English words saying what w means in this photo, like a short '
+           'dictionary definition of that sense (bank: land along the side of a river; '
+           'run: move fast on foot; bright: giving out a lot of light). '
+           'Not where it is, not its colour, not the whole photo.'] if senses else []),
         '- x and y: evidence point coordinates from 0 to 1000',
         '- b: optional [x1,y1,x2,y2] box from 0 to 1000 when the region is clear',
     ]
@@ -418,9 +422,9 @@ def short_cefr_bands(items: list[dict], per_level: int,
 
 def build_cefr_topup_prompt(lang: str, short_levels: list[str], exclude: list[str],
                             per_level: int, counts: dict[str, int],
-                            beginner_max: int | None = None) -> str:
+                            beginner_max: int | None = None, senses: bool = False) -> str:
     """Request new visible labels; only the caller's dictionary knows their bands."""
-    return build_cefr_prompt(lang, exclude, per_level) + (
+    return build_cefr_prompt(lang, exclude, per_level, senses=senses) + (
         '\nThis is an additional pass: return only new visible ideas not already listed. '
         'Return candidates=[] if no additional useful labels are visible. '
         'The dictionary will decide which difficulty bands these words belong to.')
@@ -1306,7 +1310,8 @@ class Tagger:
                                        'json_schema': {'name': 'reply', 'schema': schema}}
         if logprobs:
             body['logprobs'], body['top_logprobs'] = True, 5
-        stream_cefr = CEFR_REPEAT_GUARD and schema is CEFR_CANDIDATE_SCHEMA and not logprobs
+        stream_cefr = CEFR_REPEAT_GUARD and (
+            schema is CEFR_CANDIDATE_SCHEMA or schema is CEFR_SENSE_SCHEMA) and not logprobs
         if stream_cefr:
             body['stream'] = True
         req = urllib.request.Request(
@@ -1450,11 +1455,12 @@ class Tagger:
                         target_levels: list[str] | None = None,
                         existing_counts: dict[str, int] | None = None,
                         internal_topup: bool = False,
-                        focus: str | None = None) -> list[dict]:
+                        focus: str | None = None, senses: bool = False) -> list[dict]:
         """Return visible labels; the trusted backend assigns CEFR and requests retries.
         ``focus='harder'`` (owner 11/25, method E of the comparison): the App's
         background pass for B2-C2 — the same prompt plus FOCUS['harder'], at most
-        CEFR_HARDER_MAX_ITEMS labels."""
+        CEFR_HARDER_MAX_ITEMS labels. ``senses`` (card #1434): every label also gets
+        ``evidence``, its meaning in this photo, for the App's sense choice."""
         focus = focus if focus == 'harder' else None
         target_levels = list(dict.fromkeys(
             level.upper() for level in (target_levels or []) if level.upper() in LEVELS))
@@ -1471,6 +1477,7 @@ class Tagger:
             'existing_counts': existing_counts,
             'internal_topup': internal_topup,
             'focus': focus,
+            **({'senses': CEFR_SENSE_MAX_CHARS} if senses else {}),
             'exclude': sorted(w.strip().lower() for w in (exclude or []) if w.strip()),
             'prep': IMAGE_PREP_VERSION},
             sort_keys=True).encode()
@@ -1494,15 +1501,19 @@ class Tagger:
             prepared, _ = prepare_image(image)
             prompt = (build_cefr_topup_prompt(
                 lang, target_levels, exclude or [], per_level,
-                existing_counts) if target_levels
-                else build_cefr_prompt(lang, exclude, per_level))
-            schema = CEFR_CANDIDATE_SCHEMA
+                existing_counts, senses=senses) if target_levels
+                else build_cefr_prompt(lang, exclude, per_level, senses=senses))
+            base_schema = CEFR_SENSE_SCHEMA if senses else CEFR_CANDIDATE_SCHEMA
+            schema = base_schema
             if focus == 'harder':
                 prompt += '\n' + FOCUS['harder'] + harder_skip_line(exclude)
-                schema = CEFR_HARDER_SCHEMA
+                schema = CEFR_SENSE_HARDER_SCHEMA if senses else CEFR_HARDER_SCHEMA
+            max_tokens = CEFR_MAX_TOKENS + (
+                CEFR_SENSE_EXTRA_TOKENS * schema['properties']['candidates']['maxItems']
+                if senses else 0)
             content = self._chat(prompt,
                                  schema, prepared,
-                                 max_tokens=CEFR_MAX_TOKENS, compact=COMPACT_JSON)
+                                 max_tokens=max_tokens, compact=COMPACT_JSON)
             if content.get('safe') is not True:
                 raise UnsafeImage('explicit adult content')
             raw = content.get('candidates', [])
@@ -1511,9 +1522,10 @@ class Tagger:
                 # 問題回報 #1843: at temperature 0 the model can loop on one label
                 # (an office photo came back as "wooden" x18 -> one word). Ask once
                 # more, a little warmer, without the looped words, and merge.
-                again = self._chat(build_cefr_prompt(lang, (exclude or []) + stuck, per_level),
-                                   CEFR_CANDIDATE_SCHEMA, prepared, temperature=0.8,
-                                   max_tokens=CEFR_MAX_TOKENS, compact=COMPACT_JSON)
+                again = self._chat(build_cefr_prompt(lang, (exclude or []) + stuck, per_level,
+                                                     senses=senses),
+                                   base_schema, prepared, temperature=0.8,
+                                   max_tokens=max_tokens, compact=COMPACT_JSON)
                 raw = list(raw) + list(again.get('candidates', []))
             def checked(found: list[dict]) -> list[dict]:
                 found = self._drop_unseen_verbs(prepared, found, lang, exclude)
@@ -1533,9 +1545,9 @@ class Tagger:
                     break
                 taken = list(exclude or []) + [i['word'] for i in items]
                 again = self._chat(
-                    build_cefr_prompt(lang, taken, per_level) + '\n' + FOCUS['harder']
-                    + harder_skip_line(taken), schema, prepared, temperature=temperature,
-                    max_tokens=CEFR_MAX_TOKENS, compact=COMPACT_JSON)
+                    build_cefr_prompt(lang, taken, per_level, senses=senses) + '\n'
+                    + FOCUS['harder'] + harder_skip_line(taken), schema, prepared,
+                    temperature=temperature, max_tokens=max_tokens, compact=COMPACT_JSON)
                 have = {i['word'] for i in items}
                 items += [i for i in checked(to_candidates(again.get('candidates', []),
                                                            self.lexicon, taken, lang))
@@ -2028,12 +2040,17 @@ def make_handler(tagger: Tagger, api_key: str):
                             pass
                 internal_topup = (query.get('topup') or ['0'])[0].strip().lower() not in {
                     '0', 'false', 'no', 'off'}
+                # Card #1434: the App (interactive) gets each label's meaning in the photo;
+                # background library tagging does not need it. sense=0/1 overrides.
+                sense_q = (query.get('sense') or [''])[0].strip().lower()
+                senses = (sense_q not in {'0', 'false', 'no', 'off'} if sense_q
+                          else not is_background(url.path, self.headers))
                 self._model_call(lambda: {
                     # Owner 11/26: without a band the App read every unlisted word
                     # (sill, headboard) as B1, so the hard end of the bar stayed empty.
                     'candidates': with_cefr([dict(i) for i in tagger.candidates_cefr(
                         image, lang, exclude, per_level, target_levels,
-                        existing_counts, internal_topup, focus)], lang),
+                        existing_counts, internal_topup, focus, senses)], lang),
                     'level': level, 'lang': lang, 'native': native,
                     'mode': 'cefr', 'perLevel': per_level,
                     'targetLevels': target_levels,
