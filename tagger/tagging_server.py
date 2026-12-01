@@ -20,7 +20,10 @@ POST /tag?level=B1&lang=en&native=zh-TW[&focus=harder][&exclude=cup,mug]\n      
     focus   harder | easier | actions | descriptions - a top-up call when
             the app's candidate pool runs short (候選不足才重新呼叫模型).
     exclude words already in the pool.
-    Reply   {"candidates": [{"word": "mug", "lemma": "mug", "pos": "noun",
+    sense   mode=cefr: 1 = fill each label's evidence with its meaning in the photo
+            (one more short call, card #1434); default 1 for the App, 0 for background
+            (X-Inference-Priority: background / X-Activity-Ref: image:...) requests.
+    Reply  {"candidates": [{"word": "mug", "lemma": "mug", "pos": "noun",
                              "evidence": "white mug on the table",
                              "point": [0.64, 0.41], "visualConfidence": 0.95,
                              "inferred": false}, ...],
