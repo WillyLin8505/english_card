@@ -979,9 +979,7 @@ class Kaikki(SourceAdapter):
     def place_translation(self, tr, senses, raw, home, first, pos) -> tuple[str | None, float]:
         """(sense key or None, confidence) for one translation (see
         native_translations)."""
-        # 「be of the opinion that — see also believe, opine」: the cross
-        # reference is not part of the sense (think, card #1593).
-        k = self._match_sense(senses, _SEE_ALSO.sub("", tr.get("sense") or ""), pos)
+        k = self._match_sense(senses, _table_title(tr, first), pos)
         if k or not first:
             return k, 0.9
         hit = _dis1_index(tr, raw, 90, 3)
@@ -1322,6 +1320,20 @@ def _title_domain(title: str) -> str | None:
 
 
 _SEE_ALSO = re.compile(r"\s*(?:[—–]\s*see\b|\bsee also\b).*$", re.I)
+
+
+def _table_title(tr: dict, first: dict | None) -> str:
+    """A translation table's title as matched against the glosses, without
+    a cross reference (think 「be of the opinion that — see also believe,
+    opine」) or the headword itself (first 「numeral first」 is not 「Of or
+    belonging to a first family」; card #1593)."""
+    title = _SEE_ALSO.sub("", tr.get("sense") or "")
+    head = (first or {}).get("entry", {}).get("word") or ""
+    if head:
+        rest = re.sub(rf"\b{re.escape(head)}\b", " ", title, flags=re.I)
+        if rest.strip(" ,;:-"):
+            title = rest
+    return title
 
 
 def _first_labels(first: dict) -> set[str]:
