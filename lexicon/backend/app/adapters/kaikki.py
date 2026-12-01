@@ -920,17 +920,23 @@ class Kaikki(SourceAdapter):
         add({"word": w, "pos": pos, "sense_key": skey, "note": r.get("sense") or ""},
             w.lower(), conf=0.9 if skey else 0.8)
 
-    def _match_sense(self, senses, text, pos=None, head=None):
+    def _match_sense(self, senses, text, pos=None, head=None, dis1=None):
         """The sense whose gloss best matches a translation / relation
         table's sense label. The [head] word counts half: 「numeral first」
         is not 「Of or belonging to a first family」, 「electrical
-        resistance」 still is 「Electrical resistance」 (card #1593)."""
+        resistance」 still is 「Electrical resistance」 (card #1593).
+        A tie goes, in turn, to the senses that name the matched words
+        themselves (birch 「tree」 is 「Any of various trees」, not 「wood
+        taken from the birch tree」), to a clear _dis1 winner among them
+        ([dis1]: sense key → weight; affection 「any emotion」 is 「An
+        emotion」 59, not 「The state of being affected…」 25), else to the
+        first (card #1595)."""
         if not text:
             return None
         want = {_stem(t) for t in tokens(text)} - STOP
         head = _stem(head.lower()) if head else None
         weight = {t: 0.5 if t == head else 1.0 for t in want}
-        best, score = None, 0.0
+        best, score = [], 0.0
         for s in senses:
             if pos and s["pos"] != pos:
                 continue
@@ -942,8 +948,19 @@ class Kaikki(SourceAdapter):
                 continue
             sc = sum(weight[t] for t in want & have) / sum(weight.values())
             if sc > score:
-                best, score = s["sense_key"], sc
-        return best if score >= 0.34 else None
+                best, score = [(s, want & have)], sc
+            elif sc == score and best:
+                best.append((s, want & have))
+        if score < 0.34:
+            return None
+        if len(best) > 1:
+            named = [(s, hit) for s, hit in best if hit - _mentions(s, head)]
+            best = named or best
+        if len(best) > 1 and dis1:
+            w = sorted(((dis1.get(s["sense_key"], 0), i) for i, (s, _) in enumerate(best)), reverse=True)
+            if w[0][0] >= 50 and w[0][0] >= 2 * w[1][0]:
+                return best[w[0][1]][0]["sense_key"]
+        return best[0][0]["sense_key"]
 
     def native_translations(self, entries, senses, native) -> list[tuple[str, str, float]]:
         """(native word, sense key, confidence) of every translation of the
@@ -984,7 +1001,8 @@ class Kaikki(SourceAdapter):
         """(sense key or None, confidence) for one translation (see
         native_translations)."""
         k = self._match_sense(senses, _SEE_ALSO.sub("", tr.get("sense") or ""), pos,
-                              head=(first or {}).get("entry", {}).get("word"))
+                              head=(first or {}).get("entry", {}).get("word"),
+                              dis1=_dis1_weights(tr, raw, home))
         if k or not first:
             return k, 0.9
         hit = _dis1_index(tr, raw, 90, 3)
@@ -1340,6 +1358,37 @@ def _labels_of(raw: list[dict]) -> set[str]:
     """Every tag and topic of an entry's senses (the domains it knows)."""
     return {str(x).lower() for s in raw for x in [*s.get("tags", []), *s.get("topics", []),
                                                   *s.get("raw_tags", [])]}
+
+
+def _dis1_weights(tr: dict, raw: list[dict], home: dict) -> dict:
+    """{sense key: Kaikki's _dis1 weight} of a translation (empty when the
+    weights are missing or do not line up with the raw senses)."""
+    try:
+        weights = [int(x) for x in str(tr.get("_dis1") or "").split()]
+    except ValueError:
+        return {}
+    if len(weights) != len(raw):
+        return {}
+    return {home[id(s)]: w for s, w in zip(raw, weights) if id(s) in home}
+
+
+# 「the fruit of this tree」, 「wood of a cherry tree」: the gloss only points
+# back at the word's other sense (card #1595).
+_REFERENCE = re.compile(r"\b(?:this|these)\s+([a-z'-]+)", re.I)
+
+
+def _mentions(s: dict, head: str | None) -> set[str]:
+    """Stemmed words a sense's gloss uses only as a reference to another
+    sense (「this tree」, 「<word> tree」), never on their own."""
+    text = " ".join(s["sense"].get("glosses") or [s["gloss"]]).lower()
+    ref = [m.group(1) for m in _REFERENCE.finditer(text)]
+    word = (s.get("entry") or {}).get("word", "").lower()
+    if word:
+        ref += re.findall(r"\b" + re.escape(word) + r"\s+([a-z'-]+)", text)
+    seen = {_stem(t) for t in tokens(text)}
+    # a word also used freely (「trees or shrubs」) is not just a reference
+    free = {_stem(t) for t in tokens(_REFERENCE.sub(" ", re.sub(r"\b" + re.escape(word) + r"\s+[a-z'-]+", " ", text) if word else _REFERENCE.sub(" ", text)))}
+    return {_stem(r) for r in ref} & seen - free
 
 
 def _dis1_index(tr: dict, raw: list[dict], floor: int, ratio: float) -> int | None:
