@@ -315,9 +315,8 @@ def _with_sense(schema: dict) -> dict:
     out = json.loads(json.dumps(schema))
     props = out['properties']['candidates']['items']['properties']
     out['properties']['candidates']['items']['properties'] = {
-        'w': props['w'], 'p': props['p'],
-        'e': {'type': 'string', 'maxLength': CEFR_SENSE_MAX_CHARS}, 'x': props['x'], 'y': props['y']}
-    out['properties']['candidates']['items']['required'] = ['w', 'p', 'e', 'x', 'y']
+        **props, 'e': {'type': 'string', 'maxLength': CEFR_SENSE_MAX_CHARS}}
+    out['properties']['candidates']['items']['required'] = ['w', 'p', 'x', 'y', 'e']
     return out
 
 
@@ -381,7 +380,8 @@ def build_cefr_prompt(lang: str = 'en', exclude: list[str] | None = None,
         *([f'- e: at most 6 English words saying what w means in this photo, like a short '
            'dictionary definition of that sense (bank: land along the side of a river; '
            'run: move fast on foot; bright: giving out a lot of light). '
-           'Not where it is, not its colour, not the whole photo.'] if senses else []),
+           'Not where it is, not its colour, not the whole photo. w itself stays one '
+           'singular dictionary-form word.'] if senses else []),
         '- x and y: evidence point coordinates from 0 to 1000',
         '- b: optional [x1,y1,x2,y2] box from 0 to 1000 when the region is clear',
     ]
