@@ -337,9 +337,9 @@ def build_sense_prompt(words: list[str], lang: str = 'en') -> str:
     return '\n'.join([
         f'Each {LANGS[lang]} word below is a label for something in this photo.',
         'For each word write what the word means in this photo, in at most 6 English '
-        'words, like a short dictionary definition of that sense (bank: land along the '
-        'side of a river; run: move fast on foot; bright: giving out a lot of light). '
-        'Define the word; do not say where it is, its colour or what the photo shows.',
+        'words, like a short dictionary definition of that sense (for example bank: land '
+        'along the side of a river; run: move fast on foot). Define this word, not another '
+        'one; do not say where it is, its colour or what the photo shows.',
         'Words: ' + ', '.join(words),
         'Reply with JSON only: an object with each word as a key, in this order.',
     ])
