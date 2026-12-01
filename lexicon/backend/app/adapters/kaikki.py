@@ -979,7 +979,9 @@ class Kaikki(SourceAdapter):
     def place_translation(self, tr, senses, raw, home, first, pos) -> tuple[str | None, float]:
         """(sense key or None, confidence) for one translation (see
         native_translations)."""
-        k = self._match_sense(senses, tr.get("sense"), pos)
+        # 「be of the opinion that — see also believe, opine」: the cross
+        # reference is not part of the sense (think, card #1593).
+        k = self._match_sense(senses, _SEE_ALSO.sub("", tr.get("sense") or ""), pos)
         if k or not first:
             return k, 0.9
         hit = _dis1_index(tr, raw, 90, 3)
@@ -1317,6 +1319,9 @@ def _title_domain(title: str) -> str | None:
         return None
     words = m.group(1).replace(",", " ").split()
     return words[-1] if words else None
+
+
+_SEE_ALSO = re.compile(r"\s*(?:[—–]\s*see\b|\bsee also\b).*$", re.I)
 
 
 def _first_labels(first: dict) -> set[str]:
