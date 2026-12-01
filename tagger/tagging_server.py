@@ -317,25 +317,21 @@ SENSE_MAX_LABELS = 24
 def build_sense_prompt(words: list[str], lang: str = 'en') -> str:
     return '\n'.join([
         f'Each {LANGS[lang]} word below is a label for something in this photo.',
-        'For each word write e: what the word means in this photo, in at most 6 English '
+        'For each word write what the word means in this photo, in at most 6 English '
         'words, like a short dictionary definition of that sense (bank: land along the '
         'side of a river; run: move fast on foot; bright: giving out a lot of light). '
         'Define the word; do not say where it is, its colour or what the photo shows.',
         'Words: ' + ', '.join(words),
-        'Reply with JSON only, one item per word, in this order.',
+        'Reply with JSON only: an object with each word as a key, in this order.',
     ])
 
 
 def sense_schema(words: list[str]) -> dict:
+    """One required key per word, in order: the grammar cannot skip a word or stop early."""
     return {
         'type': 'object',
-        'properties': {'senses': {
-            'type': 'array', 'maxItems': len(words),
-            'items': {'type': 'object', 'properties': {
-                'w': {'type': 'string', 'enum': words},
-                'e': {'type': 'string', 'maxLength': SENSE_MAX_CHARS}},
-                'required': ['w', 'e']}}},
-        'required': ['senses'],
+        'properties': {w: {'type': 'string', 'maxLength': SENSE_MAX_CHARS} for w in words},
+        'required': list(words),
     }
 
 
@@ -1636,10 +1632,9 @@ class Tagger:
                 except Exception:  # noqa: BLE001
                     return items
                 found = {}
-                for s in content.get('senses') or []:
-                    w = str(s.get('w', '')).lower()
-                    e = _SPACE.sub(' ', str(s.get('e', ''))).strip(' .,;')
-                    if w in words and e and w not in found:
+                for w in words:
+                    e = _SPACE.sub(' ', str(content.get(w) or '')).strip(' .,;')
+                    if e:
                         found[w] = e
                 if found:
                     temporary = cache_file + f'.{os.getpid()}.tmp'
