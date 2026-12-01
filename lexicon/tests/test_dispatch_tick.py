@@ -439,6 +439,25 @@ def test_serve_app_stale_revision_matches_serve_app():
     assert serve_app.snapshot_directory().name == sas.revision()
 
 
+def test_adopted_run_uses_the_recorded_launch_not_the_cards_first_start(tmp_path):
+    """12/01 #1452: started by hand with a started_at four days old, a tick took round 6's old file as the new result."""
+    rec = tmp_path / "card1452.pid.json"
+    me = {"pid": os.getpid(), "agent": "Claude CLI 17", "at": 5000.0,
+          "started": dt.proc_identity.process_started(os.getpid())}
+    rec.write_text(json.dumps(me), encoding="utf-8")
+    old = tmp_path / "card1452.r6.result.md"
+    old.write_text("round 6", encoding="utf-8")
+    os.utime(old, (2000, 2000))
+    run = dt.adopted_run(1452, "Claude CLI 17", 1000.0, tmp_path)
+    assert run["pid"] == os.getpid() and run["launched_at"] == (me["started"] or 5000.0)
+    assert dt.adopt_round_result(1452, run["launched_at"], tmp_path) is None and old.exists()
+    # another agent's record, or a CLI that has ended: as before, the card's own start time
+    assert dt.adopted_run(1452, "Claude CLI 5", 1000.0, tmp_path)["launched_at"] == 1000.0
+    rec.write_text(json.dumps({**me, "started": 1.0}), encoding="utf-8")
+    assert dt.adopted_run(1452, "Claude CLI 17", 1000.0, tmp_path) == {
+        "agent": "Claude CLI 17", "pid": None, "launched_at": 1000.0, "adopted": True}
+
+
 def test_adopt_round_result_written_by_the_cli(tmp_path):
     """11/08 #38: the CLI wrote card38.r31.result.md itself; a round file newer than the launch is the result."""
     old = tmp_path / "card38.r30.result.md"

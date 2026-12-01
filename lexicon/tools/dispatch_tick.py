@@ -506,6 +506,17 @@ def adopt_round_result(card_id: int, launched_at: float, logs: Path = AG_LOGS) -
     return res
 
 
+def adopted_run(card_id: int, agent: str, started_at: float, logs: Path = AG_LOGS) -> dict:
+    """The run record for a card this tick did not launch. 12/01 #1452: a repeat card started by hand kept its first
+    started_at (11/27), so an old round's result was newer than "the launch" and closed the card while its CLI had
+    just begun. When the same agent's recorded CLI still runs, its own start time and pid count."""
+    info = proc_identity.read_run(logs / f"card{card_id}.pid.json")
+    if info and info.get("agent") == agent and proc_identity.run_alive(info):
+        return {"agent": agent, "pid": info["pid"], "launched_at": float(info.get("started") or info.get("at") or started_at),
+                "adopted": True}
+    return {"agent": agent, "pid": None, "launched_at": started_at, "adopted": True}
+
+
 def render_prompt(task: dict, cfg: dict, night_tasks, template: str, prev: Path | None) -> str:
     kind = "常態卡（定期檢查）" if task.get("kind") == "recurring" else "一次性卡"
     prev_line = (f"上一輪結果：`{prev.relative_to(ROOT).as_posix()}`（只讀這一份，沿用上一輪的腳本）。"
@@ -655,9 +666,10 @@ class Tick:
             run = self.state["runs"].get(cid)
             if not run:
                 st = parse_iso(t.get("started_at")) or self.now
-                run = {"agent": agent, "pid": None, "launched_at": st.timestamp(), "adopted": True}
+                run = adopted_run(int(cid), agent, st.timestamp())
                 self.state["runs"][cid] = run
-                log(f"#{cid}: adopted running card of {agent} (started {hm(st)})")
+                log(f"#{cid}: adopted running card of {agent} (started "
+                    f"{datetime.fromtimestamp(run['launched_at']):%m/%d %H:%M})")
             card_id = int(cid)
             res = AG_LOGS / f"card{card_id}.result.md"
             adopt_round_result(card_id, run["launched_at"])
