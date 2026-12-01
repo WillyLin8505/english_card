@@ -920,12 +920,16 @@ class Kaikki(SourceAdapter):
         add({"word": w, "pos": pos, "sense_key": skey, "note": r.get("sense") or ""},
             w.lower(), conf=0.9 if skey else 0.8)
 
-    def _match_sense(self, senses, text, pos=None):
+    def _match_sense(self, senses, text, pos=None, head=None):
         """The sense whose gloss best matches a translation / relation
-        table's sense label."""
+        table's sense label. The [head] word counts half: 「numeral first」
+        is not 「Of or belonging to a first family」, 「electrical
+        resistance」 still is 「Electrical resistance」 (card #1593)."""
         if not text:
             return None
         want = {_stem(t) for t in tokens(text)} - STOP
+        head = _stem(head.lower()) if head else None
+        weight = {t: 0.5 if t == head else 1.0 for t in want}
         best, score = None, 0.0
         for s in senses:
             if pos and s["pos"] != pos:
@@ -936,7 +940,7 @@ class Kaikki(SourceAdapter):
             have = {_stem(t) for t in tokens(" ".join(s["sense"].get("glosses") or [s["gloss"]]))} - STOP
             if not want or not have:
                 continue
-            sc = len(want & have) / len(want)
+            sc = sum(weight[t] for t in want & have) / sum(weight.values())
             if sc > score:
                 best, score = s["sense_key"], sc
         return best if score >= 0.34 else None
@@ -979,7 +983,8 @@ class Kaikki(SourceAdapter):
     def place_translation(self, tr, senses, raw, home, first, pos) -> tuple[str | None, float]:
         """(sense key or None, confidence) for one translation (see
         native_translations)."""
-        k = self._match_sense(senses, _table_title(tr, first), pos)
+        k = self._match_sense(senses, _SEE_ALSO.sub("", tr.get("sense") or ""), pos,
+                              head=(first or {}).get("entry", {}).get("word"))
         if k or not first:
             return k, 0.9
         hit = _dis1_index(tr, raw, 90, 3)
@@ -1319,21 +1324,9 @@ def _title_domain(title: str) -> str | None:
     return words[-1] if words else None
 
 
+# 「be of the opinion that — see also believe, opine」: a cross reference
+# in a table title is not part of the sense (think, card #1593).
 _SEE_ALSO = re.compile(r"\s*(?:[—–]\s*see\b|\bsee also\b).*$", re.I)
-
-
-def _table_title(tr: dict, first: dict | None) -> str:
-    """A translation table's title as matched against the glosses, without
-    a cross reference (think 「be of the opinion that — see also believe,
-    opine」) or the headword itself (first 「numeral first」 is not 「Of or
-    belonging to a first family」; card #1593)."""
-    title = _SEE_ALSO.sub("", tr.get("sense") or "")
-    head = (first or {}).get("entry", {}).get("word") or ""
-    if head:
-        rest = re.sub(rf"\b{re.escape(head)}\b", " ", title, flags=re.I)
-        if rest.strip(" ,;:-"):
-            title = rest
-    return title
 
 
 def _first_labels(first: dict) -> set[str]:
