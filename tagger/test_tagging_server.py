@@ -545,3 +545,80 @@ def test_harder_pass_asks_again_until_three_words_survive(tmp_path, monkeypatch)
     out = T().candidates_cefr(buf.getvalue(), 'en', ['puppy'], 3, None, None, False, 'harder')
     assert temps == [None, 0.7, 0.9]
     assert [i['word'] for i in out] == ['canine', 'fawn', 'foliage', 'canopy']
+
+
+def test_sense_schema_forces_every_word_with_a_capped_text_card1434():
+    """Card #1434: one required key per label, 3..SENSE_MAX_CHARS characters."""
+    import tagging_server as ts
+    grammar = ts.compact_grammar(ts.sense_schema(['counter', 'cross']))
+    assert '"{\\"counter\\":"' in grammar and '",\\"cross\\":"' in grammar
+    assert 'strchar{3,%d}' % ts.SENSE_MAX_CHARS in grammar
+    assert 'strchar ::=' in grammar
+
+
+def test_app_labels_get_their_meaning_in_the_photo_card1434(tmp_path, monkeypatch):
+    """問題回報 #1866: senses=True keeps the same labels (same cached recognition) and fills
+    evidence from one more call; words with one dictionary meaning are not asked."""
+    import contextlib, io, json
+    import tagging_server as ts
+    from PIL import Image
+    monkeypatch.setattr(ts, 'CACHE_DIR', str(tmp_path))
+    monkeypatch.setattr(ts, 'sense_single_words', lambda: frozenset({'spoon'}))
+    buf = io.BytesIO()
+    Image.new('RGB', (32, 32), 'white').save(buf, 'JPEG')
+    prompts = []
+
+    class T(ts.Tagger):
+        def __init__(self):
+            self.model = 'm'
+            self.lexicon = None
+
+        @contextlib.contextmanager
+        def _inference(self, key=None):
+            yield
+
+        def _chat(self, prompt, schema, image=None, **kw):
+            prompts.append(prompt)
+            if 'candidates' in schema['properties']:
+                return {'safe': True, 'candidates': [
+                    {'w': w, 'p': 'n', 'x': 1, 'y': 1} for w in ('counter', 'spoon', 'grain')]}
+            assert list(schema['properties']) == ['counter', 'grain']
+            return {'counter': 'flat kitchen work surface.', 'grain': ''}
+
+        def _drop_unseen_verbs(self, prepared, items, lang, seen=None):
+            return items
+
+        def _drop_unshown_labels(self, prepared, items, lang):
+            return items
+
+    t = T()
+    plain = t.candidates_cefr(buf.getvalue(), 'en')
+    with_sense = t.candidates_cefr(buf.getvalue(), 'en', senses=True)
+    assert [i['word'] for i in plain] == [i['word'] for i in with_sense]
+    assert len(prompts) == 2  # recognition came from the cache
+    assert {i['word']: i['evidence'] for i in with_sense} == {
+        'counter': 'flat kitchen work surface', 'spoon': '', 'grain': ''}
+    assert all(i['evidence'] == '' for i in plain)
+    t.candidates_cefr(buf.getvalue(), 'en', senses=True)
+    assert len(prompts) == 2  # senses cached too
+
+
+def test_a_failed_sense_call_keeps_the_labels_card1434(tmp_path, monkeypatch):
+    import contextlib
+    import tagging_server as ts
+    monkeypatch.setattr(ts, 'CACHE_DIR', str(tmp_path))
+    monkeypatch.setattr(ts, 'prepare_image', lambda image: (image, None))
+
+    class T(ts.Tagger):
+        def __init__(self):
+            self.model = 'm'
+
+        @contextlib.contextmanager
+        def _inference(self, key=None):
+            yield
+
+        def _chat(self, *a, **kw):
+            raise OSError('llama-server down')
+
+    items = [{'word': 'counter', 'evidence': ''}]
+    assert T()._add_senses(b'x', items, 'en') == items
