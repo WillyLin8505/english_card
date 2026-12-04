@@ -9275,3 +9275,8 @@ commit `e407682d`（Windows：flutter analyze 無 error、01:42 +1124 ~2: All te
   結果：本輪（第 54 輪）沒有完成：B 群全庫掃描三次都沒跑出結果（兩次結束碼 2 且無輸出，一次等 heavylock 超過 10 分鐘被終止），沒有新數字；沒改資料。
   需要 Mac：無。
     - 剩下：下一輪在記憶體降下來後重跑 `python lexicon/tools/heavy_lock.py run -- python lexicon/tools/scan_library.py --only B --out lexicon/logs/agents/card5_r55_scan`（輸出導到檔案以保留錯誤）。規則性錯誤（304 個衍生詞 base、照片名詞估算偏高）仍待 #162/#163。
+
+## M1167（2026-12-04 10:22）狀態：待做
+commit `6b7814c2`（Windows：flutter analyze 無 error、01:28 +1124 ~2: All tests passed!）。`git pull` 後在 iPhone 模擬器逐張驗證下面的卡（owner 10/28：用 owner 的 iPad 驗證，模擬器只做快速檢查；不用 owner 的 iPhone）：照卡上的結果實際操作一次、截圖，結果寫進 docs/mac_verify_results.md（每張卡一列：通過／不通過／注意＋原因；第一欄寫卡號 #N，表格加「裝置」欄寫 iPad 或 模擬器，階段依這些欄位自動前進）。不通過的開 `[Mac]` 問題回報，標題寫卡號。
+- 卡 #1614：問題回報 #1935：[owner] Windows PC 資源超過 80% 超過 10 分鐘：memory
+  結果：第 1 輪：記憶體告警 95% 曾回落 74%，仍有波動；保護測試 8/8 通過，新增根因修復回報 #1936，尚未完成穩定驗證。
