@@ -67,9 +67,11 @@ def test_job_limit_struct_and_heavy_lock(tmp_path, monkeypatch):
     e = job_limits.build_limits(6)
     assert e.JobMemoryLimit == 6 * 1024 ** 3 and e.Basic.PriorityClass == 0x4000
     monkeypatch.setattr(heavy_lock, "LOCK", tmp_path / "h.lock")
+    monkeypatch.setattr(heavy_lock, "HOLDER", tmp_path / "h.holder.json")   # card #1615: not the real holder record
     monkeypatch.setattr(heavy_lock, "_FH", None)
     monkeypatch.delenv(heavy_lock.ENV, raising=False)
     assert heavy_lock.slot(1)
+    heavy_lock.release()
 
 
 def test_full_vram_alone_is_not_gpu_over():
