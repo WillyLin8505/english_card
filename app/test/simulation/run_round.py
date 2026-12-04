@@ -247,12 +247,14 @@ def main():
     flutter = "flutter.bat" if os.name == "nt" else "flutter"
     # card #1401 / issue #1838: each flutter_tester takes 8 GB; two simulation cards ran at once
     # and pushed the PC to 99 % memory. Wait for the shared heavy-job slot (kept until this process exits).
+    # card #1615 / issue #1936: no slot → no round (it used to run anyway after the wait or on an import error).
     sys.path.insert(0, str(APP.parent / "lexicon" / "tools"))
+    import heavy_lock
     try:
-        import heavy_lock
-        heavy_lock.slot()
-    except Exception as e:  # never block a round on the lock itself
-        print("heavy_lock unavailable:", e)
+        heavy_lock.require()
+    except heavy_lock.Busy as e:
+        print(e)
+        sys.exit(heavy_lock.BUSY_EXIT)
     for name, (file, extra) in {**sims, **(AI_SIMS if a.with_ai and a.lang == "en" else {})}.items():
         if a.only and name not in a.only.split(","):
             continue
@@ -271,7 +273,7 @@ def main():
                     log.write(f"\n--- pins slice {i + 1}/{len(slices)} ---\n")
                     log.flush()
                 try:
-                    c = subprocess.call([flutter, "test", f"test/simulation/{file}"], cwd=APP,
+                    c = heavy_lock.run([flutter, "test", f"test/simulation/{file}"], cwd=APP,
                                         env={**env, **sl, **({"SIM_OUT": str(out / f"{name}.{i}.json")} if sl else {})},
                                         stdout=log, stderr=subprocess.STDOUT, timeout=540)
                 except subprocess.TimeoutExpired:
