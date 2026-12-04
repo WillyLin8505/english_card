@@ -171,11 +171,15 @@ def check_pack(source: str | None, out: str, before: str | None, live: bool,
     return 1 if bad else 0
 
 
-def _live_slot(timeout_s: float = 3000.0) -> None:
-    """Card #730/#731: one heavy job (check --live builds a 1.7-2.4 GB pack) at a time on this PC."""
+def _live_slot(timeout_s: float = 3000.0) -> bool:
+    """Card #730/#731: one heavy job (check --live builds a 1.7-2.4 GB pack) at a time on this PC.
+    False = the slot stayed busy; card #1615: then the pack is not built at all."""
     sys.path.insert(0, str(Path(__file__).resolve().parent))
     import heavy_lock
-    heavy_lock.slot(timeout_s)
+    if heavy_lock.slot(timeout_s):
+        return True
+    print(f"heavy_lock busy after {timeout_s:.0f} s: check --live not started, rerun later", file=sys.stderr)
+    return False
 
 
 def main(argv=None) -> int:
@@ -204,8 +208,8 @@ def main(argv=None) -> int:
         if not a.live and not a.pack:
             ap.error('check requires --pack or --live')
         native = a.native or ('zh-TW' if a.target == 'en' else 'en')
-        if a.live:
-            _live_slot()
+        if a.live and not _live_slot():
+            return 75
         return check_pack(a.pack, a.out, a.before, a.live, a.target, native, a.golden)
     if a.cmd == "run":
         return run(a.trigger, a.dry_run, not a.no_issues)
