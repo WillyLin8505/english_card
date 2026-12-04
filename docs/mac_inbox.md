@@ -9232,7 +9232,8 @@ commit `68c320bf`（Windows：flutter analyze 無 error、01:59 +1124 ~2: All te
     
     （Manager 12/4 補記：本卡同時改了 app/test/database_add_test.dart，測試資料改成同詞性合併；這個檔案要和 word_database_repository.dart 一起交給 Mac。）
 - 卡 #1452：問題回報 #1876：[owner] App：照片辨識後用「單字上下游」填各難度，拉難度條在同一位置換成更簡單／更難的字
-  結果：全部完成：#1876 難度條同位置換同義字（senseId、階梯組規則 a–e、即時換字、載入）已寫好並通過測試；但 pubspec 還沒包含 assets/wordladderen.json，App 裡要等 Mac 加上這一行才會生效。
+  結果：拉難度條時，名詞會在同一位置換成同一個意思的同義字，拉回來恢復原字；不呼叫 AI。資料檔在 app/assets/compact/word_ladder_en.json（這個資料夾本來就會打包），**不用改 pubspec**。（Manager 12/4 更正：原本這行寫要 Mac 加 pubspec，已不需要）
+  需要 Mac（iPad，英文→繁中）：打開一張有車、人、街道的照片，難度條從簡單拉到難再拉回來：名詞要在同一位置換字（例 car → auto → automobile、person → human → individual），拉回來恢復原字；草地的 green、過馬路的 cross 不能換成「想吐」「相交」這類別的意思。另外走一次新使用者引導：Windows 12/1 在網頁版快速連點時出現過一次灰畫面（Null check operator used on a null value），原因還沒找到，iPad 有沒有發生請回報。
 - 卡 #1434：問題回報 #1866：[owner] 照片標籤的中文取錯意思：counter 計算者、grain 穀物、lime 石灰、
   結果：第 2 輪：照片標籤現在會拿到「照片裡的意思」。真照片上 194 個多義標籤有 187 個填了說明（之前 223 個全空），108 個多義標籤我逐個看，約 95% 中文選對；第一批辨識時間平均 +18%（13.6→16.5 秒，未超過 30%）。
   需要 Mac：App 改了 lexicon_pack.dart，要重新 build 網頁版／iPad，用 album_kitchen、album_fruit、album_park、recent_6 看標籤中文（counter、lime、grain、cross、green）。
