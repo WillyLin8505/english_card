@@ -571,7 +571,8 @@ class LexiconPack extends ChangeNotifier {
       return c.lexemeId == null ? c : c.copyWith(lexemeId: () => null);
     }
     final e = hit.entry;
-    final meaning = e.meaningForEvidence(c.evidence);
+    final sense = e.senseForEvidence(c.evidence);
+    final meaning = sense?.native?.trim() ?? e.learnerMeaning;
     if (meaning == null) {
       _request('missing_localization', e.lemma, e.pos, lexemeId: e.id);
     }
@@ -583,6 +584,7 @@ class LexiconPack extends ChangeNotifier {
           : null,
       meaning: meaning ?? (c.meaning.isEmpty ? null : c.meaning),
       lexemeId: () => e.id,
+      senseId: () => sense?.id,
     );
   }
 
@@ -1272,36 +1274,95 @@ class LexEntry {
   /// each sense's English definition; the sense sharing the most words gives
   /// the label (counter 「流理台」, not the first 「計算者」). No shared word →
   /// the usual [learnerMeaning]. The dictionary's own senses win a tie.
-  String? meaningForEvidence(String evidence) {
-    final want = _contentWords(evidence);
-    if (want.isEmpty) return learnerMeaning;
-    final pool = _usableSenses();
-    final dictionary = pool.where((s) => !s.nativeAi).toList();
+  String? meaningForEvidence(String evidence) =>
+      senseForEvidence(evidence)?.native?.trim() ?? learnerMeaning;
+
+  /// The sense [meaningForEvidence] picks, or null when no sense shares a
+  /// word with [evidence] (the usual meaning is then a guess, 問題回報 #1876).
+  LexSense? senseForEvidence(String evidence) {
+    // The label itself (orange in "orange peel") says nothing about the sense.
+    final want = _contentWords(evidence).difference(_contentWords(lemma));
+    if (want.isEmpty) return null;
+    final shown = {for (final s in _usableSenses()) s.id};
+    final senses = this.senses;
+    // Card #1434 round 2: a sense the learner list hides can still be the
+    // photo's (cross 橫越 and grain 紋理 are low_priority, lime 萊姆 another
+    // etymology); it needs two shared words (one gave hand 「香蕉一串」).
     LexSense? best;
-    var bestShared = 0;
-    for (final s in dictionary.isNotEmpty ? dictionary : pool) {
+    List<int>? bestKey;
+    for (var i = 0; i < senses.length; i++) {
+      final s = senses[i];
+      if ((s.native ?? '').trim().isEmpty ||
+          s.labels.any((l) => _neverForPhoto.contains(l.toLowerCase()))) {
+        continue;
+      }
       final shared = _contentWords(s.definition).where(want.contains).length;
-      if (shared > bestShared) {
+      final isShown = shown.contains(s.id);
+      if (shared < (isShown ? 1 : 2)) continue;
+      // Most shared words; a tie goes to a shown sense, then a dictionary
+      // (not AI) translation, then the dictionary's order.
+      final key = [shared, isShown ? 1 : 0, s.nativeAi ? 0 : 1, -i];
+      if (bestKey == null || _greater(key, bestKey)) {
         best = s;
-        bestShared = shared;
+        bestKey = key;
       }
     }
-    return best?.native?.trim() ?? learnerMeaning;
+    return best;
   }
+
+  static bool _greater(List<int> a, List<int> b) {
+    for (var i = 0; i < a.length; i++) {
+      if (a[i] != b[i]) return a[i] > b[i];
+    }
+    return false;
+  }
+
+  /// [_rareLabels] without low_priority: never a photo label's meaning.
+  static final _neverForPhoto = _rareLabels.difference({'low_priority'});
 
   static const _stopWords = {
     'a', 'an', 'the', 'of', 'or', 'and', 'to', 'in', 'on', 'at', 'for', 'by',
     'with', 'is', 'are', 'be', 'it', 'its', 'one', 'who', 'that', 'which',
     'someone', 'something', 'from', 'as',
+    // Words nearly every definition has: one of them shared says nothing
+    // (card #1434 round 2: green 「未成熟的」 through "fresh", red 「棕色的」).
+    'used', 'use', 'made', 'make', 'part', 'piece', 'kind', 'type', 'thing',
+    'having', 'has', 'such', 'especially', 'usually', 'often', 'very',
+    'some', 'any', 'can', 'into', 'out', 'not', 'this', 'small', 'large',
+    'person', 'people', 'object', 'item',
+  };
+  static final _stopStems = {for (final w in _stopWords) _stem(w)};
+  static const _sameWord = {
+    'hue': 'color',
+    'tint': 'color',
+    'another': 'other'
   };
 
-  /// The English content words of [text]: lower case, no stop words, a
-  /// plural s dropped so countertops and countertop match.
+  /// One spelling for both sides: colour/color, fibre/fiber, and endings
+  /// (countertops/countertop, glazed/glaze, berries/berry).
+  static String _stem(String word) {
+    var w = _sameWord[word] ?? word;
+    if (w.endsWith('our') && w.length > 5) {
+      w = '${w.substring(0, w.length - 3)}or';
+    } else if (w.endsWith('bre') || w.endsWith('tre')) {
+      w = '${w.substring(0, w.length - 2)}er';
+    }
+    for (final (end, keep) in const [
+      ('ies', 'y'), ('ing', ''), ('ed', ''), ('es', ''), ('s', '')
+    ]) {
+      if (w.endsWith(end) && w.length - end.length >= 3) {
+        return w.substring(0, w.length - end.length) + keep;
+      }
+    }
+    return w;
+  }
+
+  /// The English content words of [text]: lower case, no stop words, one
+  /// spelling and ending ([_stem]).
   static Set<String> _contentWords(String text) => {
         for (final w in text.toLowerCase().split(RegExp(r'[^a-z]+')))
-          if (w.length > 2 && !_stopWords.contains(w))
-            w.endsWith('s') && w.length > 3 ? w.substring(0, w.length - 1) : w
-      };
+          if (w.length > 2 && !_stopWords.contains(w)) _stem(w)
+      }.difference(_stopStems);
 
   String? _learnerMeaning() {
     final usable = _usableSenses();

@@ -64,6 +64,11 @@ class WordCandidate {
   /// pack has no such word yet — a missing-word request is recorded.
   final int? lexemeId;
 
+  /// The pack sense the photo shows (問題回報 #1876): set only when the
+  /// evidence really matched a sense, null when the usual meaning was a
+  /// guess. Picks the word ladder of that meaning.
+  final int? senseId;
+
   bool get inDatabase => lexemeId != null;
 
   const WordCandidate({
@@ -85,6 +90,7 @@ class WordCandidate {
     this.inferred = false,
     this.focus,
     this.lexemeId,
+    this.senseId,
   }) : lemma = lemma ?? word;
 
   bool get isNoun => pos == 'noun';
@@ -114,6 +120,7 @@ class WordCandidate {
     String? level,
     String? levelSource,
     int? Function()? lexemeId,
+    int? Function()? senseId,
   }) =>
       WordCandidate(
         word: word ?? this.word,
@@ -134,6 +141,7 @@ class WordCandidate {
         inferred: inferred,
         focus: focus,
         lexemeId: lexemeId != null ? lexemeId() : this.lexemeId,
+        senseId: senseId != null ? senseId() : this.senseId,
       );
 
   factory WordCandidate.fromJson(Map<String, dynamic> j) => WordCandidate(
@@ -160,6 +168,7 @@ class WordCandidate {
         inferred: j['inferred'] as bool? ?? false,
         focus: j['focus'] as String?,
         lexemeId: (j['lexemeId'] as num?)?.toInt(),
+        senseId: (j['senseId'] as num?)?.toInt(),
       );
 
   Map<String, dynamic> toJson() => {
@@ -181,5 +190,6 @@ class WordCandidate {
         'inferred': inferred,
         'focus': focus,
         if (lexemeId != null) 'lexemeId': lexemeId,
+        if (senseId != null) 'senseId': senseId,
       };
 }

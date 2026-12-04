@@ -9,6 +9,7 @@ import 'lexicon_pack.dart';
 import 'photo_intake.dart';
 import 'tagging_queue.dart';
 import 'word_database_repository.dart';
+import 'word_ladder.dart';
 import 'word_selector.dart';
 
 /// A word on the photo's list while 照片詳情 is open.
@@ -79,13 +80,19 @@ class PhotoWordSession extends ChangeNotifier {
   /// lexeme id); words it lacks become missing-word requests (/api/missing).
   final LexiconPack pack;
 
+  /// Same-meaning words of other levels (問題回報 #1876): the bar swaps a
+  /// label for the one nearest its level. Null: labels stay as recognized.
+  final WordLadder? ladder;
+
   PhotoWordSession({
     required this.repo,
     required this.photoId,
     this.queue,
     this.selector = const WordSelector(),
     LexiconPack? pack,
-  }) : pack = pack ?? LexiconPack.instance {
+    WordLadder? ladder,
+  })  : pack = pack ?? LexiconPack.instance,
+        ladder = ladder ?? WordLadder.active(repo.language) {
     final photo = repo.photo(photoId);
     _rejected.addAll(photo?.rejectedWords ?? const []);
     _target = _openingTarget(photo);
@@ -312,7 +319,7 @@ class PhotoWordSession extends ChangeNotifier {
       locked = cached == null ? own : {...own, ...shown};
     }
     final sel = selector.select(
-      pool: _pool,
+      pool: _ladderPool(_target, own: own, gone: {...removed, ...studying, ...learned}),
       target: _target,
       profile: repo.profile,
       studying: studying,
@@ -332,15 +339,83 @@ class PhotoWordSession extends ChangeNotifier {
     final byWord = {..._seen};
     words = [
       for (final c in sel.words)
-        byWord[c.word] ??
+        _keepPlace(byWord[c.word] ??
             // 問題回報 #703 / Windows 卡 #631: a word the recognizer could
             // not place is listed with no pin (saved unplaced).
-            SessionWord(c, c.point, placed: c.grounded)
+            SessionWord(c, c.point, placed: c.grounded))
     ];
     _selection = sel;
     _shownAt[_target] = [for (final w in words) w.word];
     if (repick || fresh.isNotEmpty) _home = _shownAt[_target]!;
     if (allowTopUp) _maybeTopUp(sel);
+  }
+
+  /// Shown word → the recognizer's label it stands for, for every ladder
+  /// word shown so far (問題回報 #1876).
+  final Map<String, String> _sourceOf = {};
+
+  /// Where the learner dragged a laddered label: all its words sit there.
+  final Map<String, LabelPoint> _movedTo = {};
+
+  String _labelOf(String word) => _sourceOf[word] ?? word;
+
+  SessionWord _keepPlace(SessionWord w) {
+    final to = _movedTo[_labelOf(w.word)];
+    if (to != null) w.anchor = to;
+    return w;
+  }
+
+  /// [_pool] with each label as its ladder word nearest to [target]
+  /// (問題回報 #1876). Worked out on the spot, never saved in the photo's
+  /// candidates; the AI is not asked (#1154 / #1774).
+  List<WordCandidate> _ladderPool(int target,
+      {required Set<String> own, required Set<String> gone}) {
+    final pool = _pool;
+    final l = ladder;
+    if (l == null || l.isEmpty) return pool;
+    final result = ladderPool(
+      pool: pool,
+      candidates: {for (final c in photo?.candidates ?? const []) c.word},
+      target: target,
+      ladder: l,
+      own: own,
+      gone: gone,
+      rejected: _rejected,
+      build: _ladderCandidate,
+    );
+    _sourceOf.addAll(result.sourceOf);
+    return result.pool;
+  }
+
+  final Map<String, WordCandidate> _built = {};
+
+  /// A ladder word at [label]'s place: the label's picture evidence, the
+  /// file's level and Chinese, the pack's lexeme when the file lacks it.
+  WordCandidate _ladderCandidate(
+      WordCandidate label, LadderWord w, LadderGroup group) {
+    final key = '${label.word}>${w.lemma}';
+    final cached = _built[key];
+    if (cached != null && cached.point == label.point) return cached;
+    final hit = pack.isEmpty ? null : pack.lookupCommon(w.lemma, pos: w.pos);
+    final c = WordCandidate(
+      word: w.lemma,
+      pos: _appPos(w.pos, label.pos),
+      meaning: w.zh ?? group.zh ?? '',
+      level: w.cefr,
+      levelSource: 'cefr-j',
+      zipf: hit?.entry.zipf,
+      ipa: hit?.entry.ipa,
+      evidence: label.evidence,
+      point: label.point,
+      grounded: label.grounded,
+      box: label.box,
+      visualConfidence: label.visualConfidence,
+      usefulness: label.usefulness,
+      inferred: label.inferred,
+      focus: 'ladder',
+      lexemeId: w.lexemeId ?? hit?.entry.id,
+    );
+    return _built[key] = c;
   }
 
   /// 問題回報 #691: whether the recognizer has had its chance to add
@@ -396,6 +471,8 @@ class PhotoWordSession extends ChangeNotifier {
     final p = photo;
     if (q == null || p == null || p.levelsAsked || p.candidates.isEmpty) return;
     if (!q.canAskMore(p)) return;
+    // #1876: the ladder words may fill every level already.
+    if (_ladderFillsLevels()) return;
     Future<void>.microtask(() async {
       try {
         final added = await q.fillLevels(photoId);
@@ -408,6 +485,30 @@ class PhotoWordSession extends ChangeNotifier {
         debugPrint('Level fill for $photoId failed: $e');
       }
     });
+  }
+
+  /// Whether, with the ladder words, every level shows at least three
+  /// labels — then the photo need not be read for more levels.
+  bool _ladderFillsLevels() {
+    final l = ladder;
+    if (l == null || l.isEmpty) return false;
+    final removed = {..._removed, ..._rejected};
+    final studying = _studyingElsewhere;
+    final learned = repo.profile.learned;
+    for (var t = 0; t < cefrLevels.length; t++) {
+      final sel = selector.select(
+        pool: _ladderPool(t,
+            own: const {}, gone: {...removed, ...studying, ...learned}),
+        target: t,
+        profile: repo.profile,
+        studying: studying,
+        removed: removed,
+        relaxNounCap: true,
+        now: repo.clock(),
+      );
+      if (sel.words.length < 3) return false;
+    }
+    return true;
   }
 
   void _onRepo() {
@@ -673,6 +774,8 @@ class PhotoWordSession extends ChangeNotifier {
     words.remove(w);
     if (!w.added) _rejected.add(w.aiLabel);
     _rejected.add(w.word);
+    // #1876: a wrong ladder word means a wrong label — none of its words.
+    if (_sourceOf[w.word] case final label?) _rejected.add(label);
     _dirty = true;
     _reselect(allowTopUp: true);
     notifyListeners();
@@ -738,6 +841,7 @@ class PhotoWordSession extends ChangeNotifier {
 
   void move(SessionWord w, LabelPoint anchor) {
     w.anchor = anchor;
+    _movedTo[_labelOf(w.word)] = anchor;
     w.placed = true;
     _dirty = true;
     notifyListeners();

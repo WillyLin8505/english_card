@@ -31,6 +31,7 @@ import 'services/word_detail_service.dart';
 import 'services/local_vision.dart';
 import 'services/text_scan.dart';
 import 'services/word_enricher.dart';
+import 'services/word_ladder.dart';
 import 'theme/mobile_theme.dart';
 import 'widgets/background_error_banner.dart';
 import 'widgets/tagging_progress.dart';
@@ -91,6 +92,9 @@ Future<void> _start() async {
       await LexiconPack.instance
           .load(target: language, native: settings.nativeLanguage);
     }
+    // 問題回報 #1876: same-meaning words for the level bar, read in the
+    // background (English for Traditional Chinese speakers only).
+    unawaited(WordLadder.load(target: language, native: settings.nativeLanguage));
     final store = await HiveWordDatabaseStore.open(language: language);
     // Downloaded 卡片集 for this language: 複習 lists the word decks as
     // tiles (問題回報 #648), so they must be known from the start.

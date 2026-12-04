@@ -1294,7 +1294,11 @@ class WordDatabaseRepository extends ChangeNotifier {
       if (fold &&
           !pack.bundled &&
           !pack.hasOwnEntry(e.word) &&
-          (hit.via == 'form' || hit.via == 'family')) {
+          (hit.via == 'form' || hit.via == 'family') &&
+          // Only the same part of speech folds: shot (noun) is not shoot
+          // (verb), furthermore (adv.) is not further (adj.) — the fold
+          // deleted owner's words (問題回報 #1898).
+          LexiconPack.packPos(e.pos) == hit.entry.pos) {
         _foldInto(e, hit.entry);
         yield 1;
       } else {

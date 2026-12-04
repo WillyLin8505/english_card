@@ -58,6 +58,44 @@ void main() {
         _lex(4, 'phone', 'noun', [
           {'id': 41, 'definition': 'a telephone device', 'native': '電話'},
         ]),
+        // Round 2 (real tagger senses, 15 fixture photos).
+        _lex(5, 'green', 'adj', [
+          {'id': 51, 'definition': 'Of a green hue.', 'native': '呈綠色'},
+          {
+            'id': 52,
+            'definition': 'Unripe, said of fruits that change colour.',
+            'native': '未成熟的'
+          },
+          {'id': 53, 'definition': 'Fresh and vigorous.', 'native': '新鮮的'},
+        ]),
+        _lex(6, 'lime', 'noun', [
+          {'id': 61, 'definition': 'Calcium oxide.', 'native': '石灰'},
+          {
+            'id': 62,
+            'definition': 'A small green citrus fruit.',
+            'native': '萊姆',
+            'labels': ['etymology-3', 'low_priority']
+          },
+          {
+            'id': 63,
+            'definition': 'A green citrus fruit, slang.',
+            'native': '俚語',
+            'labels': ['slang', 'etymology-3']
+          },
+        ]),
+        _lex(7, 'hand', 'noun', [
+          {'id': 71, 'definition': 'The end of the arm.', 'native': '手'},
+          {
+            'id': 72,
+            'definition': 'A bunch of bananas (fingers).',
+            'native': '香蕉一串',
+            'labels': ['low_priority']
+          },
+        ]),
+        _lex(8, 'orange', 'noun', [
+          {'id': 81, 'definition': 'A citrus tree.', 'native': '橙樹'},
+          {'id': 82, 'definition': 'The colour orange.', 'native': '橙色'},
+        ]),
       ],
     });
   });
@@ -89,5 +127,60 @@ void main() {
     final c =
         LexiconPack.instance.link(_c('phone', 'noun', 'black smartphone'));
     expect(c.meaning, '電話');
+  });
+
+  group('round 2 matcher', () {
+    String? m(String w, String pos, String e) =>
+        LexiconPack.instance.link(_c(w, pos, e)).meaning;
+
+    test('hue and colour count as color; a tie keeps the earlier sense', () {
+      expect(m('green', 'adj.', 'color of grass; fresh and vibrant'), '呈綠色');
+    });
+
+    test('a hidden sense wins with two shared words, never a slang one', () {
+      expect(m('lime', 'noun', 'small green citrus fruit'), '萊姆');
+    });
+
+    test('a hidden sense with one shared word is not taken', () {
+      expect(m('hand', 'noun', 'body part with fingers'), '手');
+      expect(
+          LexiconPack.instance
+              .link(_c('hand', 'noun', 'body part with fingers'))
+              .senseId,
+          isNull);
+    });
+
+    test('the label word itself is not evidence', () {
+      expect(m('orange', 'noun', 'orange citrus fruit'), '橙樹');
+    });
+  });
+
+  group('#1876 senseId', () {
+    test('a matched sense is recorded', () {
+      final c = LexiconPack.instance
+          .link(_c('counter', 'noun', 'kitchen countertop'));
+      expect(c.senseId, 12);
+    });
+
+    test('a guessed meaning records no sense', () {
+      expect(LexiconPack.instance.link(_c('counter', 'noun', '')).senseId,
+          isNull);
+      expect(
+          LexiconPack.instance
+              .link(_c('phone', 'noun', 'black smartphone'))
+              .senseId,
+          isNull);
+    });
+
+    test('kept through toJson / fromJson; old saves read without it', () {
+      final c = LexiconPack.instance
+          .link(_c('counter', 'noun', 'kitchen countertop'));
+      expect(WordCandidate.fromJson(c.toJson()).senseId, 12);
+      final old = c.toJson()..remove('senseId');
+      expect(WordCandidate.fromJson(old).senseId, isNull);
+      expect(_c('a', 'noun', '').toJson().containsKey('senseId'), isFalse);
+      expect(c.copyWith(meaning: 'x').senseId, 12);
+      expect(c.copyWith(senseId: () => null).senseId, isNull);
+    });
   });
 }

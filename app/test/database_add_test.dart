@@ -3,6 +3,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:photo_english_app/app/app_scope.dart';
 import 'package:photo_english_app/screens/database_library_screen.dart';
 import 'package:photo_english_app/services/lexicon_pack.dart';
+import 'package:photo_english_app/services/word_database_repository.dart';
 
 import 'helpers.dart';
 
@@ -18,7 +19,7 @@ void main() {
           {'id': 9, 'lemma': 'pot', 'normalized': 'pot', 'pos': 'verb', 'status': 'full',
            'forms': [{'field': 'verb_past', 'form': 'potted', 'normalized': 'potted'}],
            'senses': [{'id': 90, 'definition': 'To plant in a pot.', 'native': '種植'}]},
-          {'id': 10, 'lemma': 'potted', 'normalized': 'potted', 'pos': 'adj', 'status': 'full',
+          {'id': 10, 'lemma': 'potted', 'normalized': 'potted', 'pos': 'verb', 'status': 'full',
            'card': 'pot',
            'senses': [{'id': 100, 'definition': 'Grown in a pot.', 'native': '盆栽的'}]},
         ],
@@ -61,7 +62,9 @@ void main() {
   testWidgets(
       'adding a form that folds into an already-added word still says it was added',
       (tester) async {
-    final app = await pumpApp(tester);
+    // Sample data already contains potted (adj.). Use an empty book and
+    // a verb form so this exercises a legitimate same-pos fold (#1478).
+    final app = await pumpApp(tester, repository: WordDatabaseRepository());
     await open(tester, 9);
     await tester.ensureVisible(find.text('加入我的單字本與複習'));
     await tester.tap(find.text('加入我的單字本與複習'));
@@ -75,6 +78,8 @@ void main() {
     await tester.pump();
     expect(find.text('已加入我的單字本與複習'), findsOneWidget);
     expect(app.repository.entryByWord('pot')?.meaning, isNotEmpty);
+    expect(app.repository.entryByWord('potted'), isNull);
+    expect(app.repository.entries, hasLength(1));
   });
 
   testWidgets('a message from the database page does not cover the grade buttons (問題回報 #97)',
