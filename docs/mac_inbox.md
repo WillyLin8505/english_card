@@ -9222,3 +9222,32 @@ commit `d42046c7`（Windows：flutter analyze 無 error、01:09 +1091 ~2: All te
   需要 Mac：iPad 看 see 的上下游不再出現 saw。
 - 卡 #1586：問題回報 #1903：[卡片回報 #1452] #1898 單字合併修改後，sync_main_thread_test
   結果：全部完成：syncmainthreadtest 是測試本身的問題（跨兩個詞庫物件比對隨機 id），改測試後 3/3 通過；程式與 #1898 保護不動。
+
+## M1162（2026-12-04 08:42）狀態：待做
+commit `68c320bf`（Windows：flutter analyze 無 error、01:59 +1124 ~2: All tests passed!）。`git pull` 後在 iPhone 模擬器逐張驗證下面的卡（owner 10/28：用 owner 的 iPad 驗證，模擬器只做快速檢查；不用 owner 的 iPhone）：照卡上的結果實際操作一次、截圖，結果寫進 docs/mac_verify_results.md（每張卡一列：通過／不通過／注意＋原因；第一欄寫卡號 #N，表格加「裝置」欄寫 iPad 或 模擬器，階段依這些欄位自動前進）。不通過的開 `[Mac]` 問題回報，標題寫卡號。
+- 卡 #1478：問題回報 #1898：[Mac] Mac 發現：單字合併刪掉 owner 的字（2026-11-27 iPad）：單字合
+  結果：已修：單字合併（relink 一字一卡）現在只在詞性相同時才併入原形，shot（名詞）不會再併進 shoot（動詞）、furthermore（副詞）不會再併進 further（形容詞）。；改動：app/lib/services/worddatabaserepository.dart 約 1294–1301 行，fold
+  需要 Mac：在 iPad 上用含 shot（名詞）、furthermore 的單字本重跑 relink，確認不再被刪。
+    
+    
+    （Manager 12/4 補記：本卡同時改了 app/test/database_add_test.dart，測試資料改成同詞性合併；這個檔案要和 word_database_repository.dart 一起交給 Mac。）
+- 卡 #1452：問題回報 #1876：[owner] App：照片辨識後用「單字上下游」填各難度，拉難度條在同一位置換成更簡單／更難的字
+  結果：全部完成：#1876 難度條同位置換同義字（senseId、階梯組規則 a–e、即時換字、載入）已寫好並通過測試；但 pubspec 還沒包含 assets/wordladderen.json，App 裡要等 Mac 加上這一行才會生效。
+- 卡 #1434：問題回報 #1866：[owner] 照片標籤的中文取錯意思：counter 計算者、grain 穀物、lime 石灰、
+  結果：第 2 輪：照片標籤現在會拿到「照片裡的意思」。真照片上 194 個多義標籤有 187 個填了說明（之前 223 個全空），108 個多義標籤我逐個看，約 95% 中文選對；第一批辨識時間平均 +18%（13.6→16.5 秒，未超過 30%）。
+  需要 Mac：App 改了 lexicon_pack.dart，要重新 build 網頁版／iPad，用 album_kitchen、album_fruit、album_park、recent_6 看標籤中文（counter、lime、grain、cross、green）。
+    - 注意：tagger 啟動時會把 X-API-Key 印進 lexicon/logs/tagger.log（原本就有），建議改成不印。
+- 卡 #226：模擬使用者・複習
+  結果：第 110 輪（round 4560）：2/2 通過（learner、restart），無新問題。
+- 卡 #496：模擬使用者・法語（英語母語者學法語）
+  結果：第280輪完成：4/4模擬通過（A1 20秒、B1 20秒、抽卡 31秒、媒體 11秒）、詞庫17315詞；chineseinenglishui 為空（=0，通過）。
+  需要 Mac：無新項目。
+- 卡 #224：模擬使用者・拍照
+  結果：第 102 輪：photoui 1/1 通過、pins 52/52 片（每片 1000 張快取檔）全數通過（round 4562）；新問題 0；UX 建議 0（本輪沒看截圖，未做易用性評估）。
+  需要 Mac：無。
+- 卡 #1596：問題回報 #1918：[owner] Windows PC 資源超過 80% 超過 10 分鐘：memory
+  結果：結論：記憶體已自行降到約 70%（可用 19.3 / 65 GB），不需改程式；當時的 88% 是 fluttertester 7 GB（flutter test 跑一次就結束）加 33 個 claude CLI 疊在一起，現在 fluttertester 已不存在。
+- 卡 #5：檢查標籤分級是否錯誤
+  結果：第 53 輪完成 B 群全庫掃描：數字與 r52 完全相同（估算 17,101；照片上估算 C1/C2 4,199；名詞 2,840；衍生詞比本形高 ≥2 級 304），規則性錯誤仍待 #162/#163，沒有改資料。
+  需要 Mac：無。
+    - 剩下：304 個衍生詞 base 誤判待 #162/#163；照片名詞估算偏高 C1/C2 待 #163。
