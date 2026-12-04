@@ -9280,3 +9280,11 @@ commit `e407682d`（Windows：flutter analyze 無 error、01:42 +1124 ~2: All te
 commit `6b7814c2`（Windows：flutter analyze 無 error、01:28 +1124 ~2: All tests passed!）。`git pull` 後在 iPhone 模擬器逐張驗證下面的卡（owner 10/28：用 owner 的 iPad 驗證，模擬器只做快速檢查；不用 owner 的 iPhone）：照卡上的結果實際操作一次、截圖，結果寫進 docs/mac_verify_results.md（每張卡一列：通過／不通過／注意＋原因；第一欄寫卡號 #N，表格加「裝置」欄寫 iPad 或 模擬器，階段依這些欄位自動前進）。不通過的開 `[Mac]` 問題回報，標題寫卡號。
 - 卡 #1614：問題回報 #1935：[owner] Windows PC 資源超過 80% 超過 10 分鐘：memory
   結果：第 1 輪：記憶體告警 95% 曾回落 74%，仍有波動；保護測試 8/8 通過，新增根因修復回報 #1936，尚未完成穩定驗證。
+
+## M1168（2026-12-04 10:36）狀態：待做
+commit `fb984978`（Windows：flutter analyze 無 error、01:28 +1124 ~2: All tests passed!）。`git pull` 後在 iPhone 模擬器逐張驗證下面的卡（owner 10/28：用 owner 的 iPad 驗證，模擬器只做快速檢查；不用 owner 的 iPhone）：照卡上的結果實際操作一次、截圖，結果寫進 docs/mac_verify_results.md（每張卡一列：通過／不通過／注意＋原因；第一欄寫卡號 #N，表格加「裝置」欄寫 iPad 或 模擬器，階段依這些欄位自動前進）。不通過的開 `[Mac]` 問題回報，標題寫卡號。
+- 卡 #1615：問題回報 #1936：重工作保護缺口：相片模擬未取得 heavy_lock，鎖逾時後仍啟動工作
+  結果：heavylock 取不到鎖就不啟動（exit 75），子樹在逾時／持有者死亡時一併結束；5 個沒鎖的 flutter test 入口全改走鎖，新測試 5 項＋相關 92 項通過。
+- 卡 #224：模擬使用者・拍照
+  結果：第 103 輪：photoui 1/1 通過、pins 52/52 片（每片 1000 張快取檔）全數通過（round 4565）；新問題 0；UX 建議 0（本輪沒看截圖，未做易用性評估）。
+  需要 Mac：無。
