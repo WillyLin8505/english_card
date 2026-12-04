@@ -5,6 +5,8 @@ Windows 端 manager（Claude · Manager）寫，Mac 端每幾分鐘 `git fetch` 
 問題回報頁 API（`https://api.willylinai.com/api/issues`，`X-API-Key: $ENGLISH_CARD_KEY`）照舊可用：
 要 Windows 修的 bug 直接開 `[Mac]` 問題回報最快（會自動派給一個 Claude CLI）。
 
+**⏸ owner 12/4：Mac 先不用測了。** 所有「待做」的 M 項（含之後新加的）都先不要驗證、不要跑 iPad／模擬器測試，也不要開 `[Mac]` 問題回報；等這段文字被 Windows 拿掉再繼續。`git pull` 照常即可。
+
 ---
 
 ## M1（2026-10-18 22:50）狀態：完成
@@ -9198,7 +9200,7 @@ commit `063501fe`（Windows：flutter analyze 無 error、01:08 +1091 ~2: All te
   需要 Mac：無新項目。
     下一輪：沿用 heavy_lock.py run -- run_round.py --lang fr；留意例句缺翻譯 177 是否回落。
 
-## M1160（2026-12-01 08:48）狀態：待做
+## M1160（2026-12-01 08:48）狀態：暫停（owner 12/4：先不用測）
 commit `121afe4f`（Windows：flutter analyze 無 error、01:08 +1091 ~2: All tests passed!；另有 1 檔在 HEAD 上就失敗（已開問題回報，不是這批造成））。`git pull` 後在 iPhone 模擬器逐張驗證下面的卡（owner 10/28：用 owner 的 iPad 驗證，模擬器只做快速檢查；不用 owner 的 iPhone）：照卡上的結果實際操作一次、截圖，結果寫進 docs/mac_verify_results.md（每張卡一列：通過／不通過／注意＋原因；第一欄寫卡號 #N，表格加「裝置」欄寫 iPad 或 模擬器，階段依這些欄位自動前進）。不通過的開 `[Mac]` 問題回報，標題寫卡號。
 - 卡 #224：模擬使用者・拍照
   結果：第 95 輪：photoui 1/1 通過、pins 52/52 片（每片 1000 張快取檔）全數通過（round 4536）；新問題 0；UX 建議 0（本輪沒看截圖，未做易用性評估）。
@@ -9213,7 +9215,7 @@ commit `121afe4f`（Windows：flutter analyze 無 error、01:08 +1091 ~2: All te
   需要 Mac：無。
     - 剩下：304 個衍生詞 base 誤判待 #162/#163；照片名詞估算偏高 C1/C2 待 #163。
 
-## M1161（2026-12-01 09:40）狀態：待做
+## M1161（2026-12-01 09:40）狀態：暫停（owner 12/4：先不用測）
 commit `d42046c7`（Windows：flutter analyze 無 error、01:09 +1091 ~2: All tests passed!）。`git pull` 後在 iPhone 模擬器逐張驗證下面的卡（owner 10/28：用 owner 的 iPad 驗證，模擬器只做快速檢查；不用 owner 的 iPhone）：照卡上的結果實際操作一次、截圖，結果寫進 docs/mac_verify_results.md（每張卡一列：通過／不通過／注意＋原因；第一欄寫卡號 #N，表格加「裝置」欄寫 iPad 或 模擬器，階段依這些欄位自動前進）。不通過的開 `[Mac]` 問題回報，標題寫卡號。
 - 卡 #1484：問題回報 #1901：[上下游] 多數同義字 WordNet 查不到關係，檢查者需標 kind／broad
   結果：全部完成：checked 批次 00/91/92 的 1,781 個 WordNet 查不到關係的成員已由檢查者標好 s／k／b，build-app 的 unknown 由 1,804 降到 81（需照片確認的 kind+unknown 由 2,173 → 650）。
@@ -9223,7 +9225,7 @@ commit `d42046c7`（Windows：flutter analyze 無 error、01:09 +1091 ~2: All te
 - 卡 #1586：問題回報 #1903：[卡片回報 #1452] #1898 單字合併修改後，sync_main_thread_test
   結果：全部完成：syncmainthreadtest 是測試本身的問題（跨兩個詞庫物件比對隨機 id），改測試後 3/3 通過；程式與 #1898 保護不動。
 
-## M1162（2026-12-04 08:42）狀態：待做
+## M1162（2026-12-04 08:42）狀態：暫停（owner 12/4：先不用測）
 commit `68c320bf`（Windows：flutter analyze 無 error、01:59 +1124 ~2: All tests passed!）。`git pull` 後在 iPhone 模擬器逐張驗證下面的卡（owner 10/28：用 owner 的 iPad 驗證，模擬器只做快速檢查；不用 owner 的 iPhone）：照卡上的結果實際操作一次、截圖，結果寫進 docs/mac_verify_results.md（每張卡一列：通過／不通過／注意＋原因；第一欄寫卡號 #N，表格加「裝置」欄寫 iPad 或 模擬器，階段依這些欄位自動前進）。不通過的開 `[Mac]` 問題回報，標題寫卡號。
 - 卡 #1478：問題回報 #1898：[Mac] Mac 發現：單字合併刪掉 owner 的字（2026-11-27 iPad）：單字合
   結果：已修：單字合併（relink 一字一卡）現在只在詞性相同時才併入原形，shot（名詞）不會再併進 shoot（動詞）、furthermore（副詞）不會再併進 further（形容詞）。；改動：app/lib/services/worddatabaserepository.dart 約 1294–1301 行，fold
@@ -9253,35 +9255,35 @@ commit `68c320bf`（Windows：flutter analyze 無 error、01:59 +1124 ~2: All te
   需要 Mac：無。
     - 剩下：304 個衍生詞 base 誤判待 #162/#163；照片名詞估算偏高 C1/C2 待 #163。
 
-## M1163（2026-12-04 09:05）狀態：待做
+## M1163（2026-12-04 09:05）狀態：暫停（owner 12/4：先不用測）
 commit `1321cf66`（Windows：flutter analyze 無 error、01:42 +1124 ~2: All tests passed!）。`git pull` 後在 iPhone 模擬器逐張驗證下面的卡（owner 10/28：用 owner 的 iPad 驗證，模擬器只做快速檢查；不用 owner 的 iPhone）：照卡上的結果實際操作一次、截圖，結果寫進 docs/mac_verify_results.md（每張卡一列：通過／不通過／注意＋原因；第一欄寫卡號 #N，表格加「裝置」欄寫 iPad 或 模擬器，階段依這些欄位自動前進）。不通過的開 `[Mac]` 問題回報，標題寫卡號。
 - 卡 #1605：問題回報 #1926：[owner] Windows PC 資源超過 80% 超過 10 分鐘：memory
   結果：此卡為資源警報：記憶體已從 81% 降到 75%（低於 80% 門檻），無程式或資料變更。
 
-## M1164（2026-12-04 09:22）狀態：待做
+## M1164（2026-12-04 09:22）狀態：暫停（owner 12/4：先不用測）
 commit `bb341efa`（Windows：flutter analyze 無 error、01:42 +1124 ~2: All tests passed!）。`git pull` 後在 iPhone 模擬器逐張驗證下面的卡（owner 10/28：用 owner 的 iPad 驗證，模擬器只做快速檢查；不用 owner 的 iPhone）：照卡上的結果實際操作一次、截圖，結果寫進 docs/mac_verify_results.md（每張卡一列：通過／不通過／注意＋原因；第一欄寫卡號 #N，表格加「裝置」欄寫 iPad 或 模擬器，階段依這些欄位自動前進）。不通過的開 `[Mac]` 問題回報，標題寫卡號。
 - 卡 #496：模擬使用者・法語（英語母語者學法語）
   結果：第281輪完成：4/4模擬通過（A1、B1 28秒、抽卡 40秒、媒體 14秒）、詞庫17315詞；chineseinenglishui 為空（=0，通過）。
   需要 Mac：無新項目。
 
-## M1165（2026-12-04 09:26）狀態：待做
+## M1165（2026-12-04 09:26）狀態：暫停（owner 12/4：先不用測）
 commit `82d90408`（Windows：flutter analyze 無 error、01:42 +1124 ~2: All tests passed!）。`git pull` 後在 iPhone 模擬器逐張驗證下面的卡（owner 10/28：用 owner 的 iPad 驗證，模擬器只做快速檢查；不用 owner 的 iPhone）：照卡上的結果實際操作一次、截圖，結果寫進 docs/mac_verify_results.md（每張卡一列：通過／不通過／注意＋原因；第一欄寫卡號 #N，表格加「裝置」欄寫 iPad 或 模擬器，階段依這些欄位自動前進）。不通過的開 `[Mac]` 問題回報，標題寫卡號。
 - 卡 #226：模擬使用者・複習
   結果：第 111 輪（round 4563）：2/2 通過（learner、restart），無新問題。
 
-## M1166（2026-12-04 10:04）狀態：待做
+## M1166（2026-12-04 10:04）狀態：暫停（owner 12/4：先不用測）
 commit `e407682d`（Windows：flutter analyze 無 error、01:42 +1124 ~2: All tests passed!）。`git pull` 後在 iPhone 模擬器逐張驗證下面的卡（owner 10/28：用 owner 的 iPad 驗證，模擬器只做快速檢查；不用 owner 的 iPhone）：照卡上的結果實際操作一次、截圖，結果寫進 docs/mac_verify_results.md（每張卡一列：通過／不通過／注意＋原因；第一欄寫卡號 #N，表格加「裝置」欄寫 iPad 或 模擬器，階段依這些欄位自動前進）。不通過的開 `[Mac]` 問題回報，標題寫卡號。
 - 卡 #5：檢查標籤分級是否錯誤
   結果：本輪（第 54 輪）沒有完成：B 群全庫掃描三次都沒跑出結果（兩次結束碼 2 且無輸出，一次等 heavylock 超過 10 分鐘被終止），沒有新數字；沒改資料。
   需要 Mac：無。
     - 剩下：下一輪在記憶體降下來後重跑 `python lexicon/tools/heavy_lock.py run -- python lexicon/tools/scan_library.py --only B --out lexicon/logs/agents/card5_r55_scan`（輸出導到檔案以保留錯誤）。規則性錯誤（304 個衍生詞 base、照片名詞估算偏高）仍待 #162/#163。
 
-## M1167（2026-12-04 10:22）狀態：待做
+## M1167（2026-12-04 10:22）狀態：暫停（owner 12/4：先不用測）
 commit `6b7814c2`（Windows：flutter analyze 無 error、01:28 +1124 ~2: All tests passed!）。`git pull` 後在 iPhone 模擬器逐張驗證下面的卡（owner 10/28：用 owner 的 iPad 驗證，模擬器只做快速檢查；不用 owner 的 iPhone）：照卡上的結果實際操作一次、截圖，結果寫進 docs/mac_verify_results.md（每張卡一列：通過／不通過／注意＋原因；第一欄寫卡號 #N，表格加「裝置」欄寫 iPad 或 模擬器，階段依這些欄位自動前進）。不通過的開 `[Mac]` 問題回報，標題寫卡號。
 - 卡 #1614：問題回報 #1935：[owner] Windows PC 資源超過 80% 超過 10 分鐘：memory
   結果：第 1 輪：記憶體告警 95% 曾回落 74%，仍有波動；保護測試 8/8 通過，新增根因修復回報 #1936，尚未完成穩定驗證。
 
-## M1168（2026-12-04 10:36）狀態：待做
+## M1168（2026-12-04 10:36）狀態：暫停（owner 12/4：先不用測）
 commit `fb984978`（Windows：flutter analyze 無 error、01:28 +1124 ~2: All tests passed!）。`git pull` 後在 iPhone 模擬器逐張驗證下面的卡（owner 10/28：用 owner 的 iPad 驗證，模擬器只做快速檢查；不用 owner 的 iPhone）：照卡上的結果實際操作一次、截圖，結果寫進 docs/mac_verify_results.md（每張卡一列：通過／不通過／注意＋原因；第一欄寫卡號 #N，表格加「裝置」欄寫 iPad 或 模擬器，階段依這些欄位自動前進）。不通過的開 `[Mac]` 問題回報，標題寫卡號。
 - 卡 #1615：問題回報 #1936：重工作保護缺口：相片模擬未取得 heavy_lock，鎖逾時後仍啟動工作
   結果：heavylock 取不到鎖就不啟動（exit 75），子樹在逾時／持有者死亡時一併結束；5 個沒鎖的 flutter test 入口全改走鎖，新測試 5 項＋相關 92 項通過。
