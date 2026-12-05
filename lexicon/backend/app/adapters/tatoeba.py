@@ -20,6 +20,7 @@ from .. import catalog
 from ..quality import example_flags
 from ..text import CJK, example_key, fold, looks_simplified, opencc
 from . import http
+from .fr_example_match import exclusion as fr_example_exclusion
 from .base import Candidate, Context, SourceAdapter
 from .kaikki import fr_agreement_form_pos
 from .local import (fr_noun_verb_use, LEVELS, _usage_pos, _usage_pos_fr, _verb_only_forms, fr_agreement_use,
@@ -212,6 +213,8 @@ class Tatoeba(SourceAdapter):
                         use = _usage_pos(s["text"], forms, _verb_only_forms(ctx), ctx.lemma)
                         if use and use not in poses and use != "other":
                             continue
+                elif ctx.target == "fr" and fr_example_exclusion(s["text"], forms, own_pos):
+                    continue  # compound fragment or suspected proper name (#1621)
                 elif ctx.target == "fr" and fr_noun_verb_use(s["text"], forms, own_pos):
                     continue  # hold ambiguous noun/conjugation homographs for review (#1620)
                 elif ctx.target == "fr" and _usage_pos_fr(s["text"], forms, verb_only) == "other":

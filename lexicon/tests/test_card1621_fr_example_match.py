@@ -6,7 +6,7 @@ from app.adapters.tatoeba import Tatoeba
 @pytest.fixture(autouse=True)
 def dictionary(monkeypatch):
     monkeypatch.setattr(guard, '_name', lambda w: w == 'rose')
-    monkeypatch.setattr(local, '_fr_form_verbs', lambda w: (('vouloir', True),) if w == 'veut' else ())
+    monkeypatch.setattr(local, '_fr_form_verbs', lambda w: (('vouloir', True),) if w in {'veut', 'plus', 'donne'} else ())
 
 @pytest.mark.parametrize('word,pos,sentence,reason', [
     ('cire','noun','Tom est un cire-pompes.','compound'),
@@ -28,6 +28,8 @@ def dictionary(monkeypatch):
     ('porte','noun','Porte ouverte.',None),
     ('porte','noun','Cette porte-l\u00e0 est ouverte.',None),
     ('est','verb','Est-ce vrai ?',None),
+    ('ressens','verb','Ressens-tu plus souvent cette envie ?',None),
+    ('moi','pron','Donne-le-moi !',None),
 ])
 def test_occurrences(word,pos,sentence,reason):
     assert guard.exclusion(sentence,{word},{pos}) == reason

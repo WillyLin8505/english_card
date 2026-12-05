@@ -1248,6 +1248,9 @@ class LocalCalc(SourceAdapter):
                 agreement = set(fr_agreement_form_pos(ctx.lemma)) - set(by_pos)
             for item in ctx.items("example_sentences"):
                 k = item.get("key") or example_key(item.get("text", ""))
+                from .fr_example_match import exclusion as fr_example_exclusion
+                if ctx.target == "fr" and fr_example_exclusion(item.get("text", ""), forms, set(by_pos)):
+                    continue  # do not bind a compound fragment or suspected name (#1621)
                 if ctx.target == "fr" and fr_noun_verb_use(item.get("text", ""), forms, set(by_pos)):
                     continue  # another verb or unresolved homograph: never force the noun
                 if item.get("sense_key") and any(s.get("sense_key") == item["sense_key"]

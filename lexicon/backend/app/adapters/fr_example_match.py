@@ -42,6 +42,7 @@ def exclusion(text, forms, own_pos):
             if not grammatical:
                 reasons.append("compound")
                 continue
+            return None  # grammatical hyphenation is positive usage evidence
         if raw[:1].isupper() and "name" not in own_pos:
             start = index == 0 or bool(re.search(r"[.!?]\s*$", text[:match.start()]))
             nxt = tokens[index + 1].group().lower() if index + 1 < len(tokens) else ""
