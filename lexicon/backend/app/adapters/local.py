@@ -1657,11 +1657,12 @@ def fr_noun_verb_use(text: str, forms, own_pos) -> str | None:
         # Subject/object clitics: je la porte, il cire, elle clique.
         # A hyphenated inverted pronoun (avez-vous...) is not a subject here.
         inverted = i and re.search(r"-\s*" + re.escape(prev) + r"\s+" + re.escape(t), text, re.I)
-        if prev in _FR_SUBJ_CLITICS and not inverted:
+        if (prev in _FR_SUBJ_CLITICS or (prev in _FR_ARTICLE | {"lui", "leur", "y", "en"}
+                and i > 1 and toks[i - 2] in _FR_CLITIC_HOSTS)) and not inverted:
             uses.append("verb")
         elif _fr_det_led(toks, cased, i):
             return None
-        elif i == 0 and nxt in (_FR_NOUN_DET | _FR_ARTICLE | {"ici", "l?", "y", "en"}) \
+        elif i == 0 and nxt in (_FR_NOUN_DET | _FR_ARTICLE | {"ici", "là", "y", "en"}) \
                 and re.match(r"^\W*" + re.escape(cased[i]) + r"\s+", text):
             uses.append("verb")
         else:
