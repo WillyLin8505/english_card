@@ -22,7 +22,7 @@ from ..text import CJK, example_key, fold, looks_simplified, opencc
 from . import http
 from .base import Candidate, Context, SourceAdapter
 from .kaikki import fr_agreement_form_pos
-from .local import (LEVELS, _usage_pos, _usage_pos_fr, _verb_only_forms, fr_agreement_use,
+from .local import (fr_noun_verb_use, LEVELS, _usage_pos, _usage_pos_fr, _verb_only_forms, fr_agreement_use,
                     sentence_level, word_forms)
 
 CODE3 = {"en": "eng", "fr": "fra", "zh-TW": "cmn"}
@@ -212,6 +212,8 @@ class Tatoeba(SourceAdapter):
                         use = _usage_pos(s["text"], forms, _verb_only_forms(ctx), ctx.lemma)
                         if use and use not in poses and use != "other":
                             continue
+                elif ctx.target == "fr" and fr_noun_verb_use(s["text"], forms, own_pos):
+                    continue  # hold ambiguous noun/conjugation homographs for review (#1620)
                 elif ctx.target == "fr" and _usage_pos_fr(s["text"], forms, verb_only) == "other":
                     # 「la place」 on placer, 「un masque」 on masquer: a verb form
                     # after a determiner is a noun, another word (問題回報 #575).

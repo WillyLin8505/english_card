@@ -1248,6 +1248,8 @@ class LocalCalc(SourceAdapter):
                 agreement = set(fr_agreement_form_pos(ctx.lemma)) - set(by_pos)
             for item in ctx.items("example_sentences"):
                 k = item.get("key") or example_key(item.get("text", ""))
+                if ctx.target == "fr" and fr_noun_verb_use(item.get("text", ""), forms, set(by_pos)):
+                    continue  # another verb or unresolved homograph: never force the noun
                 if item.get("sense_key") and any(s.get("sense_key") == item["sense_key"]
                                                  for s in senses):
                     C.append(Candidate(f, ctx.target, {"example_key": k,
@@ -1629,6 +1631,42 @@ def fr_agreement_use(text: str, forms, verb_only, own_pos, form_pos, lemma: str 
     idx = [i for i, t in enumerate(toks) if t in forms]
     return bool(idx) and all(_fr_foreign_occurrence(toks, cased, i, own_surface, form_pos, strict, text)
                              for i in idx)
+
+
+def fr_noun_verb_use(text: str, forms, own_pos) -> str | None:
+    """Guard noun entries against another lemma's conjugation (card 1620).
+
+    Dictionary evidence is required, never a spelling suffix guess. A noun
+    occurrence anywhere keeps mixed sentences eligible. Without noun evidence
+    leave ambiguous homographs for review rather than assigning a noun sense.
+    Returns verb / uncertain, or None when this guard does not exclude a use.
+    """
+    if "noun" not in own_pos or "verb" in own_pos or set(own_pos) - {"noun", "name"}:
+        return None
+    toks, cased = _fr_tokens(text)
+    occurrences = [i for i, t in enumerate(toks) if t in forms]
+    if not occurrences:
+        return None
+    uses = []
+    for i in occurrences:
+        t = toks[i]
+        if not _fr_form_verbs(t):
+            return None
+        prev = toks[i - 1] if i else ""
+        nxt = toks[i + 1] if i + 1 < len(toks) else ""
+        # Subject/object clitics: je la porte, il cire, elle clique.
+        # A hyphenated inverted pronoun (avez-vous...) is not a subject here.
+        inverted = i and re.search(r"-\s*" + re.escape(prev) + r"\s+" + re.escape(t), text, re.I)
+        if prev in _FR_SUBJ_CLITICS and not inverted:
+            uses.append("verb")
+        elif _fr_det_led(toks, cased, i):
+            return None
+        elif i == 0 and nxt in (_FR_NOUN_DET | _FR_ARTICLE | {"ici", "l?", "y", "en"}) \
+                and re.match(r"^\W*" + re.escape(cased[i]) + r"\s+", text):
+            uses.append("verb")
+        else:
+            uses.append("uncertain")
+    return "verb" if all(u == "verb" for u in uses) else "uncertain"
 
 
 def fr_adverbial_phrase(text: str, forms, own_pos) -> bool:
