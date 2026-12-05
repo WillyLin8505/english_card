@@ -4,7 +4,7 @@ from functools import lru_cache
 from .. import kaikki_index
 
 WORD = r"[^\W\d_]+"
-TOKEN = re.compile(WORD + r"(?:[-??]" + WORD + r")*", re.UNICODE)
+TOKEN = re.compile(WORD + r"(?:[-\u2010\u2011]" + WORD + r")*", re.UNICODE)
 CLITICS = {"je", "tu", "il", "elle", "on", "nous", "vous", "ils", "elles", "le", "la", "les", "lui", "leur", "moi", "toi", "en", "y", "ce"}
 
 @lru_cache(maxsize=8192)
@@ -25,7 +25,7 @@ def exclusion(text, forms, own_pos):
     for index, match in enumerate(tokens):
         raw = match.group()
         lower = raw.lower()
-        parts = re.split("[-??]", lower)
+        parts = re.split("[-\u2010\u2011]", lower)
         if lower not in forms:
             if not forms.intersection(parts):
                 continue
@@ -33,7 +33,7 @@ def exclusion(text, forms, own_pos):
             grammatical = (parts[0] in forms and "verb" in own_pos and suffix
                 and all(p in CLITICS or (p == "t" and i == 0 and len(suffix) > 1)
                         for i, p in enumerate(suffix)))
-            if parts[0] in forms and suffix in (["ci"], ["l?"]):
+            if parts[0] in forms and suffix in (["ci"], ["l\u00e0"]):
                 grammatical = True
             if not grammatical:
                 reasons.append("compound")

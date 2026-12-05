@@ -11,22 +11,22 @@ def dictionary(monkeypatch):
 @pytest.mark.parametrize('word,pos,sentence,reason', [
     ('cire','noun','Tom est un cire-pompes.','compound'),
     ('pompes','noun','Tom est un cire-pompes.','compound'),
-    ('cire','noun','Tom est un cire?pompes.','compound'),
+    ('cire','noun','Tom est un cire\u2011pompes.','compound'),
     ('cire-pompes','noun','Tom est un cire-pompes.',None),
     ('cire','noun','La cire est chaude.',None),
-    ('cire','noun','Un cire-pompes ach?te de la cire.',None),
-    ('clive','verb','Clive veut ?tre ing?nieur.','proper_or_uncertain'),
+    ('cire','noun','Un cire-pompes ach\u00e8te de la cire.',None),
+    ('clive','verb','Clive veut \u00eatre ing\u00e9nieur.','proper_or_uncertain'),
     ('clive','verb','Je clive ce cristal.',None),
     ('clive','verb','Clive ce cristal !',None),
     ('rose','noun','Rose est ici.','proper_or_uncertain'),
     ('rose','noun','Voici Rose.','proper_or_uncertain'),
     ('rose','noun','Rose porte une rose.',None),
     ('rose','name','Rose est ici.',None),
-    ('?cole','noun',"Voici l??cole.",None),
+    ('\u00e9cole','noun',"Voici l\u2019\u00e9cole.",None),
     ('mange','verb','Mange-t-il ici ?',None),
     ('donne','verb','Donne-le-moi !',None),
     ('porte','noun','Porte ouverte.',None),
-    ('porte','noun','Cette porte-l? est ouverte.',None),
+    ('porte','noun','Cette porte-l\u00e0 est ouverte.',None),
     ('est','verb','Est-ce vrai ?',None),
 ])
 def test_occurrences(word,pos,sentence,reason):
@@ -34,7 +34,7 @@ def test_occurrences(word,pos,sentence,reason):
 
 @pytest.mark.parametrize('word,pos,sentence', [
     ('cire','noun','Tom est un cire-pompes.'),
-    ('clive','verb','Clive veut ?tre ing?nieur.'),
+    ('clive','verb','Clive veut \u00eatre ing\u00e9nieur.'),
 ])
 def test_adapters_hold_even_explicit_sense(word,pos,sentence):
     ctx = Context('fr','en',word,resolved={
