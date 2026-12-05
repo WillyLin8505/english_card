@@ -33,6 +33,10 @@ def exclusion(text, forms, own_pos):
             grammatical = (parts[0] in forms and "verb" in own_pos and suffix
                 and all(p in CLITICS or (p == "t" and i == 0 and len(suffix) > 1)
                         for i, p in enumerate(suffix)))
+            if (set(own_pos) & {"pron", "pronoun", "det"} and forms.intersection(suffix)
+                    and suffix and all(p in CLITICS or p == "t" for p in suffix)
+                    and _fr_form_verbs(parts[0])):
+                grammatical = True
             if parts[0] in forms and suffix in (["ci"], ["l\u00e0"]):
                 grammatical = True
             if not grammatical:
