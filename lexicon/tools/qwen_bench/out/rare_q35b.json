@@ -614,5 +614,61 @@
  "E:point": {
   "answer": "From Middle French poinct – a learned spelling reshaped by the influence of the Latin etymon – from Old French point, from Latin pŭnctum (“prick, point”), supine of the verb pŭngĕre (“to prick”).",
   "sec": 5.44
+ },
+ "E:ton": {
+  "answer": "(Possessive adjective) From Latin tuum, tuus, tua. (Noun 1) From Latin tonus, itself from Ancient Greek τόνος, tonos (« string, tension of the lyre string, musical mode, measure of a verse, tonic accent »). (Noun 2) Possible alteration of tenon.",
+  "sec": 7.89
+ },
+ "E:cinq": {
+  "answer": "From popular Latin cinque (attested in inscriptions), a dissimilation of classical Latin quinque (“five”). From Proto-Indo-European *pénkʷe, which is found in German fünf, English five, Ancient Greek πέντε, pente, Russian пять, piat, Czech pět, Persian پنج, pandj. According to John Barrow (Pi in the Sky, Oxford University Press, USA, 1992), this root is related to the concept of fist, insofar as counting was done by progressively closing the fingers of the hand used for counting; compare English five and fist, German fünf and Faust, Czech pět and pěst…",
+  "sec": 14.62
+ },
+ "E:devenir": {
+  "answer": "From Latin devenire (\"to go, to make one's way, to arrive, to reach, to fall into (on), to resort to, to come to\"), formed from the prefix de- and venire, which gave rise to \"venir.\"",
+  "sec": 5.04
+ },
+ "E:plus": {
+  "answer": "From Latin plus. This form denotes a suppletion, as its etymology is distinct from that of beaucoup.",
+  "sec": 2.29
+ },
+ "E:cinéma": {
+  "answer": "(1899) Apocope of cinématographe.",
+  "sec": 3.71
+ },
+ "E:tour": {
+  "answer": "(Noun 1) From Latin turris (“tower”). (Noun 2) Deverbal from tourner. (Noun 3) From Latin tornus (“potter’s wheel”).",
+  "sec": 4.19
+ },
+ "E:vous": {
+  "answer": "From Latin vos.",
+  "sec": 0.9
+ },
+ "E:monde": {
+  "answer": "(12th century) From Latin mundus (“that which is arranged, clean, pure”); compare cosmos, from Ancient Greek κόσμος, kósmos (“that which is arranged, order”), related to cosmetic.",
+  "sec": 3.3
+ },
+ "E:hors": {
+  "answer": "From Old French fors, derived from Latin foras, foris, which in the vast majority of Romance languages replaced Classical Latin extra: fuera in Spanish, fuori in Italian, fora in Catalan and Portuguese, and fòra in Occitan. Fors underwent a change from the labial aspirate to a pure aspirate, rare in French but common in Spanish and Gascon Occitan: filius - hijo/hilh, for example. The late acquisition and loss of this aspiration make it one of the very few words of Latin origin with an aspirated h. See haut and ahaner.",
+  "sec": 12.16
+ },
+ "E:régime": {
+  "answer": "(Common noun 1) (1408) Borrowed from Latin regimen (“government”), derived from regere “to direct” → see régir. (1190) regisme, “kingdom”. (Common noun 2) Borrowed from Spanish racimo (“bunch of grapes”).",
+  "sec": 4.13
+ },
+ "E:agenda": {
+  "answer": "From Latin agenda, verbal adjective in the neuter plural of the verb agere (\"to do,\" \"to act\"), literally agenda means \"things to do,\" \"what must be done.\"",
+  "sec": 3.33
+ },
+ "E:problème": {
+  "answer": "Borrowed from Latin problema (“problem, question to be solved”), itself borrowed from Ancient Greek πρόϐλημα, próblêma (“that which is thrown forward or projected,” “obstacle,” “promontory”).",
+  "sec": 3.49
+ },
+ "E:septembre": {
+  "answer": "From Latin September (\"seventh month\") because the Roman calendar began in March.",
+  "sec": 1.24
+ },
+ "E:autant": {
+  "answer": "From popular Latin aliud tantum, itself derived from classical Latin alterum tantum, meaning \"as much again,\" altered into ali tantu, al tantu.",
+  "sec": 2.45
  }
 }
