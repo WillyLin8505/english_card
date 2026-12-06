@@ -1,0 +1,578 @@
+{
+ "W:désavancer": {
+  "answer": "to move backward; to regress",
+  "sec": 15.95
+ },
+ "W:kilogramme-poids": {
+  "answer": "kilogram-force",
+  "sec": 1.39
+ },
+ "W:scénarimage": {
+  "answer": "Storyboard",
+  "sec": 0.89
+ },
+ "W:GPAO": {
+  "answer": "Production planning and control",
+  "sec": 1.37
+ },
+ "W:poirette": {
+  "answer": "small pear",
+  "sec": 1.0
+ },
+ "W:dégommage": {
+  "answer": "removal of adhesive residue",
+  "sec": 1.04
+ },
+ "W:VQ": {
+  "answer": "UNKNOWN",
+  "sec": 0.77
+ },
+ "W:cf.": {
+  "answer": "see",
+  "sec": 0.68
+ },
+ "W:bateau-porte": {
+  "answer": "floating gate or dock gate",
+  "sec": 1.15
+ },
+ "W:l’ouvrir": {
+  "answer": "to open it",
+  "sec": 0.85
+ },
+ "W:port-musée": {
+  "answer": "museum located in a port",
+  "sec": 0.83
+ },
+ "W:décroire": {
+  "answer": "to disbelieve",
+  "sec": 0.84
+ },
+ "W:mange-rave": {
+  "answer": "turnip eater",
+  "sec": 0.72
+ },
+ "W:sous-période": {
+  "answer": "sub-period",
+  "sec": 1.16
+ },
+ "W:avant-soirée": {
+  "answer": "pre-party",
+  "sec": 0.77
+ },
+ "W:tout-voiture": {
+  "answer": "UNKNOWN",
+  "sec": 0.57
+ },
+ "W:dégrossissement": {
+  "answer": "Roughing out; initial shaping",
+  "sec": 0.78
+ },
+ "W:CLE": {
+  "answer": "Key",
+  "sec": 0.59
+ },
+ "W:créable": {
+  "answer": "capable of being created",
+  "sec": 0.76
+ },
+ "W:moutonnité": {
+  "answer": "Sheep-like quality or characteristic",
+  "sec": 1.03
+ },
+ "W:eurobanane": {
+  "answer": "European banana",
+  "sec": 0.73
+ },
+ "W:co-signer": {
+  "answer": "Sign jointly with another person",
+  "sec": 0.86
+ },
+ "W:micro-opération": {
+  "answer": "micro-operation",
+  "sec": 0.61
+ },
+ "W:chasse-corps": {
+  "answer": "military corps or body",
+  "sec": 0.64
+ },
+ "W:antipied": {
+  "answer": "UNKNOWN",
+  "sec": 0.51
+ },
+ "W:brise-raison": {
+  "answer": "reason breaker",
+  "sec": 0.54
+ },
+ "W:paléohistoire": {
+  "answer": "prehistoric and early historic periods",
+  "sec": 1.41
+ },
+ "W:bleu-manteau": {
+  "answer": "blue-winged teal",
+  "sec": 0.83
+ },
+ "W:bonnet-de-prêtre": {
+  "answer": "bishop's mitre",
+  "sec": 0.89
+ },
+ "W:ACP": {
+  "answer": "UNKNOWN",
+  "sec": 1.12
+ },
+ "W:APS": {
+  "answer": "UNKNOWN",
+  "sec": 0.69
+ },
+ "W:coupe-bourgeon": {
+  "answer": "bud cutter",
+  "sec": 2.12
+ },
+ "W:criste-marine": {
+  "answer": "sea rocket",
+  "sec": 1.02
+ },
+ "W:cherche-fiche": {
+  "answer": "Fishing rod holder",
+  "sec": 0.9
+ },
+ "W:cherche-midi": {
+  "answer": "person who overthinks or hesitates",
+  "sec": 0.83
+ },
+ "W:faux-frère": {
+  "answer": "false brother",
+  "sec": 0.57
+ },
+ "W:gnouf": {
+  "answer": "prison",
+  "sec": 0.55
+ },
+ "W:contre-poser": {
+  "answer": "to counterpose",
+  "sec": 0.71
+ },
+ "W:sotto-voce": {
+  "answer": "in a low voice",
+  "sec": 0.87
+ },
+ "W:copie-lettres": {
+  "answer": "carbon copy of a letter",
+  "sec": 0.92
+ },
+ "W:co-roi": {
+  "answer": "co-king",
+  "sec": 0.67
+ },
+ "W:contre-modèle": {
+  "answer": "counter-model",
+  "sec": 0.63
+ },
+ "W:maxi-manteau": {
+  "answer": "maxi coat",
+  "sec": 0.7
+ },
+ "W:fourchettée": {
+  "answer": "forked",
+  "sec": 0.54
+ },
+ "W:ECL": {
+  "answer": "Limited Liability Company",
+  "sec": 0.72
+ },
+ "W:langueyer": {
+  "answer": "To flatter with excessive praise",
+  "sec": 0.91
+ },
+ "W:méga-projet": {
+  "answer": "mega-project",
+  "sec": 0.59
+ },
+ "W:cabourd": {
+  "answer": "crazy, mad",
+  "sec": 0.59
+ },
+ "W:emmerder": {
+  "answer": "to annoy, to bother",
+  "sec": 0.59
+ },
+ "W:anglifier": {
+  "answer": "To anglicize",
+  "sec": 0.51
+ },
+ "W:icien": {
+  "answer": "inhabitant of this place",
+  "sec": 0.6
+ },
+ "W:franchouiller": {
+  "answer": "To speak French poorly",
+  "sec": 0.77
+ },
+ "W:écolâtre": {
+  "answer": "headmaster of a medieval school",
+  "sec": 0.69
+ },
+ "W:veauter": {
+  "answer": "UNKNOWN",
+  "sec": 0.48
+ },
+ "W:AG": {
+  "answer": "General Assembly",
+  "sec": 0.45
+ },
+ "W:vouleur": {
+  "answer": "willing person",
+  "sec": 0.58
+ },
+ "W:indemandable": {
+  "answer": "not requestable",
+  "sec": 0.57
+ },
+ "W:animalisable": {
+  "answer": "capable of being turned into an animal",
+  "sec": 0.73
+ },
+ "W:garde-vente": {
+  "answer": "consignment warehouse",
+  "sec": 0.61
+ },
+ "W:journaleux": {
+  "answer": "derogatory term for a journalist",
+  "sec": 0.82
+ },
+ "W:game": {
+  "answer": "UNKNOWN",
+  "sec": 0.49
+ },
+ "W:prochaineté": {
+  "answer": "proximity, nearness",
+  "sec": 0.64
+ },
+ "W:gougouttes": {
+  "answer": "nipples",
+  "sec": 0.47
+ },
+ "W:cogestionnaire": {
+  "answer": "co-manager",
+  "sec": 0.58
+ },
+ "W:profilage-client": {
+  "answer": "client profiling",
+  "sec": 0.53
+ },
+ "W:porte-photos": {
+  "answer": "photo holder",
+  "sec": 0.5
+ },
+ "W:cinéma-théâtre": {
+  "answer": "cinema and theater venue",
+  "sec": 0.63
+ },
+ "W:advertance": {
+  "answer": "UNKNOWN",
+  "sec": 0.45
+ },
+ "W:désencadrer": {
+  "answer": "to unframe",
+  "sec": 0.62
+ },
+ "W:EPM": {
+  "answer": "UNKNOWN",
+  "sec": 0.45
+ },
+ "W:justicialiste": {
+  "answer": "supporter of Peronism",
+  "sec": 0.62
+ },
+ "W:montre-chronomètre": {
+  "answer": "stopwatch",
+  "sec": 0.44
+ },
+ "W:Côtes-de-Fer": {
+  "answer": "Iron Hills",
+  "sec": 0.46
+ },
+ "W:stadière": {
+  "answer": "UNKNOWN",
+  "sec": 0.44
+ },
+ "W:mòda": {
+  "answer": "UNKNOWN",
+  "sec": 0.45
+ },
+ "W:livre-catalogue": {
+  "answer": "catalogue book",
+  "sec": 0.54
+ },
+ "W:mal-jugé": {
+  "answer": "misjudged",
+  "sec": 0.53
+ },
+ "W:télo": {
+  "answer": "UNKNOWN",
+  "sec": 0.46
+ },
+ "W:Banania": {
+  "answer": "UNKNOWN",
+  "sec": 0.42
+ },
+ "W:passe-port": {
+  "answer": "Travel document for international identification",
+  "sec": 0.62
+ },
+ "W:SCP": {
+  "answer": "Short Communication Paper",
+  "sec": 0.54
+ },
+ "W:co-direction": {
+  "answer": "co-direction",
+  "sec": 0.48
+ },
+ "W:contre-lettre": {
+  "answer": "counterletter",
+  "sec": 0.51
+ },
+ "W:bien-aise": {
+  "answer": "comfortable, at ease",
+  "sec": 0.62
+ },
+ "W:décrisser": {
+  "answer": "to leave, to go away",
+  "sec": 0.68
+ },
+ "W:place-jardin": {
+  "answer": "garden square",
+  "sec": 0.57
+ },
+ "W:intercontrat": {
+  "answer": "intercontractual agreement",
+  "sec": 0.56
+ },
+ "W:revoter": {
+  "answer": "vote again",
+  "sec": 0.46
+ },
+ "W:jouette": {
+  "answer": "rope, cord, or hawser",
+  "sec": 0.71
+ },
+ "W:rééviter": {
+  "answer": "to avoid again",
+  "sec": 0.54
+ },
+ "W:démaigrir": {
+  "answer": "To lose weight; to become thinner",
+  "sec": 0.69
+ },
+ "W:placette": {
+  "answer": "small square or plaza",
+  "sec": 0.55
+ },
+ "W:banquable": {
+  "answer": "eligible for banking services",
+  "sec": 0.63
+ },
+ "W:vidéofliquer": {
+  "answer": "To video record or film secretly.",
+  "sec": 0.8
+ },
+ "W:livre-programme": {
+  "answer": "curriculum",
+  "sec": 0.6
+ },
+ "W:fissa": {
+  "answer": "quickly, rapidly",
+  "sec": 0.63
+ },
+ "W:MP": {
+  "answer": "Member of Parliament",
+  "sec": 0.49
+ },
+ "W:objectiviste": {
+  "answer": "adherent of objectivism",
+  "sec": 0.58
+ },
+ "W:aucunement": {
+  "answer": "not at all",
+  "sec": 0.52
+ },
+ "W:coupe-ananas": {
+  "answer": "pineapple slicer",
+  "sec": 0.56
+ },
+ "W:inframonde": {
+  "answer": "underworld",
+  "sec": 0.52
+ },
+ "W:revoyager": {
+  "answer": "travel again",
+  "sec": 0.53
+ },
+ "W:étêtage": {
+  "answer": "Topping (removing the top of a tree)",
+  "sec": 0.84
+ },
+ "W:lardosse": {
+  "answer": "Overcoat",
+  "sec": 0.48
+ },
+ "W:cale-pied": {
+  "answer": "footrest",
+  "sec": 0.47
+ },
+ "W:infolettre": {
+  "answer": "newsletter",
+  "sec": 0.44
+ },
+ "W:entr’hiver": {
+  "answer": "Between winter and spring",
+  "sec": 0.57
+ },
+ "W:sous-utiliser": {
+  "answer": "to underutilize",
+  "sec": 0.57
+ },
+ "W:auto-adresser": {
+  "answer": "to self-address",
+  "sec": 0.55
+ },
+ "W:gigacool": {
+  "answer": "UNKNOWN",
+  "sec": 0.44
+ },
+ "W:grand-peine": {
+  "answer": "with great difficulty",
+  "sec": 0.51
+ },
+ "W:gantelée": {
+  "answer": "gloveful",
+  "sec": 0.54
+ },
+ "W:claboter": {
+  "answer": "to die (slang)",
+  "sec": 0.65
+ },
+ "W:aquabus": {
+  "answer": "water bus",
+  "sec": 0.55
+ },
+ "W:calotype": {
+  "answer": "Early photographic process using paper negatives",
+  "sec": 0.83
+ },
+ "W:garde-port": {
+  "answer": "gatekeeper",
+  "sec": 0.49
+ },
+ "W:pré-production": {
+  "answer": "pre-production phase",
+  "sec": 0.54
+ },
+ "W:chauffe-double": {
+  "answer": "double heating",
+  "sec": 0.49
+ },
+ "W:TEP": {
+  "answer": "UNKNOWN",
+  "sec": 0.49
+ },
+ "W:archifou": {
+  "answer": "very crazy",
+  "sec": 0.52
+ },
+ "W:âge-pivot": {
+  "answer": "pivot age",
+  "sec": 0.55
+ },
+ "W:septembriser": {
+  "answer": "To purge or remove in September",
+  "sec": 0.63
+ },
+ "W:mot-dièse": {
+  "answer": "hashtag",
+  "sec": 0.54
+ },
+ "W:JAM": {
+  "answer": "judge",
+  "sec": 0.51
+ },
+ "W:discobus": {
+  "answer": "bus for transporting discus throwers",
+  "sec": 0.66
+ },
+ "W:voiturage": {
+  "answer": "carpooling; ride-sharing",
+  "sec": 0.58
+ },
+ "E:dimanche": {
+  "answer": "(1131) From Old French dïenenche, from Latin dies Dominicus (“day of the Lord”).",
+  "sec": 2.41
+ },
+ "E:pareil": {
+  "answer": "From Latin parilis (\"similar, equal\").",
+  "sec": 0.95
+ },
+ "E:ni": {
+  "answer": "From Latin nec \"and... not...\"",
+  "sec": 0.86
+ },
+ "E:chance": {
+  "answer": "From Old French cheance (“manner of falling”), a deverbal from cheoir. We went from the general “manner of falling” to the specific “manner in which dice fall” and then to the sense, linked to dice games, of chance, of randomness (each of these words being linked to dice games) and finally, even more specifically, of positive chance. From Latin cadentia, neuter plural present participle of cadere, “to fall” or “to end, to finish” when speaking of a word. → see cadence",
+  "sec": 6.03
+ },
+ "E:gouvernement": {
+  "answer": "(12th century) government. Derived from gouverner with the nominal suffix -ment.",
+  "sec": 1.1
+ },
+ "E:voici": {
+  "answer": "Derived from Middle French voicy, grammaticalization of the imperative vois ci.",
+  "sec": 1.2
+ },
+ "E:partir": {
+  "answer": "(980) From Middle French partir, from Old French partir, from Latin partire (“to divide”), from Classical Latin partiri, “to divide,” from pars, “part.” (Sense of “to leave a place”) (12th century) From se partir, partir, “to separate” (from someone, from a place).",
+  "sec": 3.83
+ },
+ "E:maladie": {
+  "answer": "(1225) Derived from malade, with the suffix -ie, to indicate a state.",
+  "sec": 2.52
+ },
+ "E:physique": {
+  "answer": "(Adjective) From Latin physicus (\"physical, natural, of the natural sciences\") derived from Ancient Greek φυσικός, phusikós (\"physical, natural\"). (Noun 1) From Latin physica (\"physics, science of nature\"), from Ancient Greek φυσική, phusikế (\"science of nature\") derived from φύσις, phúsis (\"nature\"). (Noun 2) From the adjective physique (\"relating to the human body\").",
+  "sec": 5.29
+ },
+ "E:ouest": {
+  "answer": "(1140) From Old English west, related to German West, Westen and to English west.",
+  "sec": 2.19
+ },
+ "E:autour": {
+  "answer": "(Adverb) Composed of au and tour. (Noun) From the Latin acceptor (« around, sparrowhawk »), a late variant of accipiter or astur (« falcon »), but astur would have yielded not austour, but astre; around comes, not from astur, but from asturius, which must have existed as vulturius did, which, and not vultur, gave rise to vautour.",
+  "sec": 5.15
+ },
+ "E:pas": {
+  "answer": "(Noun) From Latin passus (“step, stride, walk” or “footprint”). (Adverb) From the Old French usage of adding a noun meaning “the least” after ne: Je ne bois goutte. — Je ne mange mie. — Je ne vois point. — Je ne marche pas. The use of pas became generalized, and the negation ne, in turn, became optional in everyday speech through a Jespersen cycle: Je marche pas dans cette combine. — J’vois pas où tu veux en venir.",
+  "sec": 6.31
+ },
+ "E:affaire": {
+  "answer": "Composed of à and faire, an affaire is above all a thing to do, then an activity (the act of doing it), and finally describes the result.",
+  "sec": 2.81
+ },
+ "E:village": {
+  "answer": "From Latin villaticus.",
+  "sec": 0.92
+ },
+ "E:taille": {
+  "answer": "(About 1140) Deverbal from tailler. The meaning of “medieval tax” derives from the sense of “split stick, in which notches are made.” (17th century) In the sense of “stature,” taille comes from (bien) taillé (referring to a person), and then has the sense of “trunk, part of the human body from the shoulders to the hips.” (1718) It also takes the restricted sense of “the more or less constricted part of the trunk between the ribs and the hips.” (1842) By metonymy, it takes the sense of “bodice of a woman’s dress that takes the waist, corset.”",
+  "sec": 8.8
+ },
+ "E:mais": {
+  "answer": "(10th century) From Middle French mais, from Old French mais, mes (\"but, more\"), from Latin magis (\"more, rather\"). (Noun) Substantivation of mais.",
+  "sec": 2.56
+ },
+ "E:drôle": {
+  "answer": "(15th century) In Middle French drolle, from Dutch drol (“imp”, “cheerful and good-living person”), related to troll, to German drollig (“cute, amusing, strange”).",
+  "sec": 3.31
+ },
+ "E:nord": {
+  "answer": "(12th century) From Old English norþ, itself derived from Proto-Germanic *nurtha from *ner (left [at sunrise]). Note: Used first in Normandy, from where it gradually spread to the usage of other regions.",
+  "sec": 4.44
+ }
+}
