@@ -2,12 +2,12 @@
 
 35B needs the GPU the 4B tagger uses and ~20 GB RAM, so for ~1 hour it:
   pauses Grokbot (no new CLIs) and Qwen, turns the GPU guard off, stops our 4B llama-server,
-  starts 35B on :8791, translates, then ALWAYS puts everything back (4B via start_llm.py, guard, resume).
+  starts 35B on :8793 (:8791 is photo_tidy_up's laptop_ai), translates, then ALWAYS puts everything back (4B via start_llm.py, guard, resume).
 
     python night_ety35.py            # full run (Task Scheduler EnglishCard_Ety35, 00:30)
     python night_ety35.py --limit 3  # quick check
 Output: out/ety_35b.json (lemma -> English), log lexicon/logs/night_ety35.log."""
-import json, os, subprocess, sys, time, urllib.request
+import json, os, re, subprocess, sys, time, urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[3]
@@ -17,6 +17,7 @@ PREP = Path(__file__).resolve().parent / 'out' / 'ety_fr.json'  # the deck build
 CFG = ROOT / 'lexicon' / 'tools' / 'dispatch_config.json'
 LIB = Path(os.environ['LOCALAPPDATA']) / 'Programs' / 'Ollama' / 'lib' / 'ollama'
 MODEL = Path(r'D:\models\qwen3.6-35b-a3b\Qwen3.6-35B-A3B-UD-Q4_K_M.gguf')
+PORT = 8793  # 8791 belongs to photo_tidy_up's laptop_ai (12/7: 35B could not bind it)
 SE = "Translate the French dictionary etymology into English. Faithfully, nothing added, nothing dropped. Reply with the translation only."
 GUARD = ',\n  "qwen_gpu_guard": false,\n  "_qwen_gpu_guard_note": "night_ety35.py: off only while 35B runs; removed again when it ends"\n}\n'
 sys.path.insert(0, str(ROOT / 'lexicon' / 'tools' / 'word_ladder_proto'))
@@ -56,8 +57,8 @@ def guard(off):
     s = CFG.read_text(encoding='utf-8')
     if off and 'qwen_gpu_guard' not in s:
         CFG.write_text(s.rstrip().rstrip('}').rstrip() + GUARD, encoding='utf-8')
-    elif not off and s.endswith(GUARD):
-        CFG.write_text(s[:-len(GUARD)] + '\n}\n', encoding='utf-8')
+    elif not off and 'qwen_gpu_guard' in s:  # match loosely: mac_sync may change line endings
+        CFG.write_text(re.sub(r',\s*"qwen_gpu_guard": false,\s*"_qwen_gpu_guard_note": "[^"]*"\s*\}\s*$', '\n}\n', s), encoding='utf-8')
     json.loads(CFG.read_text(encoding='utf-8'))
 
 
@@ -91,12 +92,12 @@ def main(limit=None):
         time.sleep(5)
         cuda = LIB / 'cuda_v12'
         env = dict(os.environ, PATH=f'{cuda};{LIB};' + os.environ['PATH'], GGML_BACKEND_PATH=str(cuda / 'ggml-cuda.dll'))
-        srv = subprocess.Popen([str(LIB / 'llama-server.exe'), '--model', str(MODEL), '--host', '127.0.0.1', '--port', '8791',
+        srv = subprocess.Popen([str(LIB / 'llama-server.exe'), '--model', str(MODEL), '--host', '127.0.0.1', '--port', str(PORT),
                                 '-c', '8192', '-np', '1', '--fit', 'on', '--fit-target', '2048', '--jinja', '--no-webui',
                                 '--reasoning', 'off', '--cache-ram', '1024'], env=env,
                                stdout=open(ROOT / 'lexicon' / 'logs' / 'llm35b.log.out', 'w'),
                                stderr=open(ROOT / 'lexicon' / 'logs' / 'llm35b.log', 'w'), creationflags=0x08000000)
-        if not wait(8791, 600):
+        if not wait(PORT, 600):
             log('35B did not start')
             return
         log('35B ready', ps("nvidia-smi --query-gpu=memory.used --format=csv,noheader"))
@@ -105,7 +106,7 @@ def main(limit=None):
             b = {'messages': [{'role': 'system', 'content': SE}, {'role': 'user', 'content': ety[l]}], 'temperature': 0,
                  'max_tokens': 400, 'chat_template_kwargs': {'enable_thinking': False}}
             try:
-                with urllib.request.urlopen(urllib.request.Request('http://127.0.0.1:8791/v1/chat/completions', json.dumps(b).encode(),
+                with urllib.request.urlopen(urllib.request.Request('http://127.0.0.1:%d/v1' % PORT + '/chat/completions', json.dumps(b).encode(),
                                                                    {'Content-Type': 'application/json'}), timeout=300) as r:
                     a = json.load(r)['choices'][0]['message']['content'].strip()
             except Exception as e:
