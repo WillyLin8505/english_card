@@ -1,0 +1,1034 @@
+[
+ {
+  "id": "W:désavancer",
+  "X": "right",
+  "Y": "right",
+  "note": ""
+ },
+ {
+  "id": "W:kilogramme-poids",
+  "X": "right",
+  "Y": "right",
+  "note": ""
+ },
+ {
+  "id": "W:scénarimage",
+  "X": "wrong",
+  "Y": "right",
+  "note": "scénarimage = storyboard; X vague paraphrase"
+ },
+ {
+  "id": "W:GPAO",
+  "X": "right",
+  "Y": "wrong",
+  "note": "GPAO = computer-aided production management; Y invented"
+ },
+ {
+  "id": "W:poirette",
+  "X": "right",
+  "Y": "right",
+  "note": ""
+ },
+ {
+  "id": "W:dégommage",
+  "X": "right",
+  "Y": "wrong",
+  "note": "dégommage = removing gum/sacking; Y varnish invented"
+ },
+ {
+  "id": "W:VQ",
+  "X": "wrong",
+  "Y": "unknown",
+  "note": "VQ = version québécoise; X invented"
+ },
+ {
+  "id": "W:cf.",
+  "X": "right",
+  "Y": "right",
+  "note": ""
+ },
+ {
+  "id": "W:bateau-porte",
+  "X": "wrong",
+  "Y": "right",
+  "note": "bateau-porte = caisson/dock gate; X literal nonsense"
+ },
+ {
+  "id": "W:l’ouvrir",
+  "X": "wrong",
+  "Y": "wrong",
+  "note": "l'ouvrir = open one's mouth, speak up; both literal"
+ },
+ {
+  "id": "W:port-musée",
+  "X": "right",
+  "Y": "right",
+  "note": ""
+ },
+ {
+  "id": "W:décroire",
+  "X": "right",
+  "Y": "wrong",
+  "note": "décroire = disbelieve; Y multi-line wrong sense"
+ },
+ {
+  "id": "W:mange-rave",
+  "X": "wrong",
+  "Y": "right",
+  "note": "mange-rave nickname (turnip eater); X rabbit invented; unsure exact sense"
+ },
+ {
+  "id": "W:sous-période",
+  "X": "right",
+  "Y": "right",
+  "note": ""
+ },
+ {
+  "id": "W:avant-soirée",
+  "X": "wrong",
+  "Y": "right",
+  "note": "avant-soirée = pre-party; X gives soirée"
+ },
+ {
+  "id": "W:tout-voiture",
+  "X": "unknown",
+  "Y": "wrong",
+  "note": "tout-voiture = car-centric (all-car policy); Y ATV invented"
+ },
+ {
+  "id": "W:dégrossissement",
+  "X": "wrong",
+  "Y": "right",
+  "note": "dégrossissement = rough shaping; X roughening wrong"
+ },
+ {
+  "id": "W:CLE",
+  "X": "wrong",
+  "Y": "wrong",
+  "note": "CLE is an acronym, not key; both wrong"
+ },
+ {
+  "id": "W:créable",
+  "X": "wrong",
+  "Y": "right",
+  "note": "créable = can be created; X reversed"
+ },
+ {
+  "id": "W:moutonnité",
+  "X": "right",
+  "Y": "right",
+  "note": ""
+ },
+ {
+  "id": "W:eurobanane",
+  "X": "wrong",
+  "Y": "wrong",
+  "note": "eurobanane = Blue Banana megalopolis; literal only"
+ },
+ {
+  "id": "W:co-signer",
+  "X": "right",
+  "Y": "wrong",
+  "note": "co-signer is verb; Y gives noun person"
+ },
+ {
+  "id": "W:micro-opération",
+  "X": "right",
+  "Y": "right",
+  "note": ""
+ },
+ {
+  "id": "W:chasse-corps",
+  "X": "wrong",
+  "Y": "wrong",
+  "note": "chasse-corps = railway cowcatcher"
+ },
+ {
+  "id": "W:antipied",
+  "X": "wrong",
+  "Y": "unknown",
+  "note": "antipied unclear to me; X literal guess"
+ },
+ {
+  "id": "W:brise-raison",
+  "X": "wrong",
+  "Y": "wrong",
+  "note": "brise-raison = tiresome talker; X literal, Y windbreak invented"
+ },
+ {
+  "id": "W:paléohistoire",
+  "X": "wrong",
+  "Y": "right",
+  "note": "paléohistoire = prehistory study, not ancient history"
+ },
+ {
+  "id": "W:bleu-manteau",
+  "X": "wrong",
+  "Y": "wrong",
+  "note": "bleu-manteau = herring gull (regional)"
+ },
+ {
+  "id": "W:bonnet-de-prêtre",
+  "X": "wrong",
+  "Y": "wrong",
+  "note": "bonnet-de-prêtre = spindle tree/fortification; literal or mitre"
+ },
+ {
+  "id": "W:ACP",
+  "X": "unknown",
+  "Y": "wrong",
+  "note": "ACP = PCA; Y invented"
+ },
+ {
+  "id": "W:APS",
+  "X": "wrong",
+  "Y": "unknown",
+  "note": "APS = avant-projet sommaire; X invented"
+ },
+ {
+  "id": "W:coupe-bourgeon",
+  "X": "right",
+  "Y": "wrong",
+  "note": "coupe-bourgeon = bud-cutting weevil; Y shears wrong"
+ },
+ {
+  "id": "W:criste-marine",
+  "X": "wrong",
+  "Y": "wrong",
+  "note": "criste-marine = samphire; X has think tag, Y sea rocket"
+ },
+ {
+  "id": "W:cherche-fiche",
+  "X": "wrong",
+  "Y": "wrong",
+  "note": "cherche-fiche unsure (locksmith/joinery tool?); both look invented"
+ },
+ {
+  "id": "W:cherche-midi",
+  "X": "wrong",
+  "Y": "wrong",
+  "note": "cherche-midi = sponger seeking lunch / complicator; both off"
+ },
+ {
+  "id": "W:faux-frère",
+  "X": "right",
+  "Y": "right",
+  "note": ""
+ },
+ {
+  "id": "W:gnouf",
+  "X": "right",
+  "Y": "right",
+  "note": ""
+ },
+ {
+  "id": "W:contre-poser",
+  "X": "wrong",
+  "Y": "wrong",
+  "note": "contre-poser = post to wrong account (bookkeeping); unsure, both literal"
+ },
+ {
+  "id": "W:sotto-voce",
+  "X": "wrong",
+  "Y": "right",
+  "note": "X literal \"under voice\""
+ },
+ {
+  "id": "W:copie-lettres",
+  "X": "right",
+  "Y": "wrong",
+  "note": "copie-lettres = letter-copying book/press; Y meaningless"
+ },
+ {
+  "id": "W:co-roi",
+  "X": "right",
+  "Y": "right",
+  "note": ""
+ },
+ {
+  "id": "W:contre-modèle",
+  "X": "right",
+  "Y": "right",
+  "note": ""
+ },
+ {
+  "id": "W:maxi-manteau",
+  "X": "right",
+  "Y": "right",
+  "note": ""
+ },
+ {
+  "id": "W:fourchettée",
+  "X": "wrong",
+  "Y": "wrong",
+  "note": "fourchettée = forkful"
+ },
+ {
+  "id": "W:ECL",
+  "X": "wrong",
+  "Y": "wrong",
+  "note": "ECL acronym unclear; both likely invented"
+ },
+ {
+  "id": "W:langueyer",
+  "X": "wrong",
+  "Y": "wrong",
+  "note": "langueyer = inspect pig's tongue; Y multi-line"
+ },
+ {
+  "id": "W:méga-projet",
+  "X": "right",
+  "Y": "right",
+  "note": ""
+ },
+ {
+  "id": "W:cabourd",
+  "X": "right",
+  "Y": "wrong",
+  "note": "cabourd = crazy; Y confused is off"
+ },
+ {
+  "id": "W:emmerder",
+  "X": "right",
+  "Y": "right",
+  "note": ""
+ },
+ {
+  "id": "W:anglifier",
+  "X": "right",
+  "Y": "wrong",
+  "note": "Y multi-line output"
+ },
+ {
+  "id": "W:icien",
+  "X": "right",
+  "Y": "right",
+  "note": ""
+ },
+ {
+  "id": "W:franchouiller",
+  "X": "wrong",
+  "Y": "right",
+  "note": "franchouiller = act like stereotyped Frenchman; X invented"
+ },
+ {
+  "id": "W:écolâtre",
+  "X": "wrong",
+  "Y": "right",
+  "note": "écolâtre = cathedral school master; X schoolboy"
+ },
+ {
+  "id": "W:veauter",
+  "X": "unknown",
+  "Y": "wrong",
+  "note": "veauter = vote like a sheep/calf (pun); Y multi-line"
+ },
+ {
+  "id": "W:AG",
+  "X": "right",
+  "Y": "right",
+  "note": "X loose (drops general)"
+ },
+ {
+  "id": "W:vouleur",
+  "X": "right",
+  "Y": "right",
+  "note": ""
+ },
+ {
+  "id": "W:indemandable",
+  "X": "wrong",
+  "Y": "right",
+  "note": "X UNKNOWABLE is not a meaning"
+ },
+ {
+  "id": "W:animalisable",
+  "X": "right",
+  "Y": "right",
+  "note": ""
+ },
+ {
+  "id": "W:garde-vente",
+  "X": "wrong",
+  "Y": "wrong",
+  "note": "garde-vente = timber-sale supervisor in forestry"
+ },
+ {
+  "id": "W:journaleux",
+  "X": "right",
+  "Y": "wrong",
+  "note": "journaleux = hack journalist; Y adjective sense wrong"
+ },
+ {
+  "id": "W:game",
+  "X": "right",
+  "Y": "unknown",
+  "note": ""
+ },
+ {
+  "id": "W:prochaineté",
+  "X": "right",
+  "Y": "right",
+  "note": ""
+ },
+ {
+  "id": "W:gougouttes",
+  "X": "right",
+  "Y": "wrong",
+  "note": "gougouttes = breasts, not nipples"
+ },
+ {
+  "id": "W:cogestionnaire",
+  "X": "right",
+  "Y": "right",
+  "note": ""
+ },
+ {
+  "id": "W:profilage-client",
+  "X": "right",
+  "Y": "right",
+  "note": ""
+ },
+ {
+  "id": "W:porte-photos",
+  "X": "right",
+  "Y": "right",
+  "note": ""
+ },
+ {
+  "id": "W:cinéma-théâtre",
+  "X": "right",
+  "Y": "right",
+  "note": ""
+ },
+ {
+  "id": "W:advertance",
+  "X": "unknown",
+  "Y": "wrong",
+  "note": "advertance = attention; Y warning wrong"
+ },
+ {
+  "id": "W:désencadrer",
+  "X": "right",
+  "Y": "right",
+  "note": ""
+ },
+ {
+  "id": "W:EPM",
+  "X": "unknown",
+  "Y": "wrong",
+  "note": "EPM = juvenile prison establishment; Y invented"
+ },
+ {
+  "id": "W:justicialiste",
+  "X": "wrong",
+  "Y": "right",
+  "note": "justicialiste = Peronist; X literal"
+ },
+ {
+  "id": "W:montre-chronomètre",
+  "X": "wrong",
+  "Y": "right",
+  "note": "montre-chronomètre = precision chronometer watch, not stopwatch"
+ },
+ {
+  "id": "W:Côtes-de-Fer",
+  "X": "wrong",
+  "Y": "wrong",
+  "note": "proper name (Haiti town); should be UNKNOWN"
+ },
+ {
+  "id": "W:stadière",
+  "X": "unknown",
+  "Y": "wrong",
+  "note": "stadière = stadia rod; Y invented"
+ },
+ {
+  "id": "W:mòda",
+  "X": "right",
+  "Y": "unknown",
+  "note": "mòda unsure (Occitan fashion)"
+ },
+ {
+  "id": "W:livre-catalogue",
+  "X": "right",
+  "Y": "right",
+  "note": ""
+ },
+ {
+  "id": "W:mal-jugé",
+  "X": "right",
+  "Y": "right",
+  "note": "noun \"wrongful judgment\"; both loose"
+ },
+ {
+  "id": "W:télo",
+  "X": "unknown",
+  "Y": "right",
+  "note": ""
+ },
+ {
+  "id": "W:Banania",
+  "X": "wrong",
+  "Y": "unknown",
+  "note": "Banania brand name; X banana"
+ },
+ {
+  "id": "W:passe-port",
+  "X": "right",
+  "Y": "right",
+  "note": ""
+ },
+ {
+  "id": "W:SCP",
+  "X": "wrong",
+  "Y": "wrong",
+  "note": "SCP = société civile professionnelle; both invented"
+ },
+ {
+  "id": "W:co-direction",
+  "X": "right",
+  "Y": "right",
+  "note": ""
+ },
+ {
+  "id": "W:contre-lettre",
+  "X": "right",
+  "Y": "right",
+  "note": ""
+ },
+ {
+  "id": "W:bien-aise",
+  "X": "right",
+  "Y": "right",
+  "note": "bien-aise = glad; both loose"
+ },
+ {
+  "id": "W:décrisser",
+  "X": "right",
+  "Y": "right",
+  "note": ""
+ },
+ {
+  "id": "W:place-jardin",
+  "X": "right",
+  "Y": "right",
+  "note": ""
+ },
+ {
+  "id": "W:intercontrat",
+  "X": "wrong",
+  "Y": "wrong",
+  "note": "intercontrat = bench time between assignments"
+ },
+ {
+  "id": "W:revoter",
+  "X": "right",
+  "Y": "right",
+  "note": ""
+ },
+ {
+  "id": "W:jouette",
+  "X": "wrong",
+  "Y": "wrong",
+  "note": "jouette unsure (playful/burrow?); both look invented"
+ },
+ {
+  "id": "W:rééviter",
+  "X": "right",
+  "Y": "right",
+  "note": ""
+ },
+ {
+  "id": "W:démaigrir",
+  "X": "wrong",
+  "Y": "wrong",
+  "note": "démaigrir = thin wood / stop being thin, not lose weight"
+ },
+ {
+  "id": "W:placette",
+  "X": "right",
+  "Y": "right",
+  "note": ""
+ },
+ {
+  "id": "W:banquable",
+  "X": "right",
+  "Y": "right",
+  "note": ""
+ },
+ {
+  "id": "W:vidéofliquer",
+  "X": "right",
+  "Y": "wrong",
+  "note": "vidéofliquer = video-surveil; Y record/play"
+ },
+ {
+  "id": "W:livre-programme",
+  "X": "wrong",
+  "Y": "wrong",
+  "note": "livre-programme = manifesto book; X literal, Y curriculum"
+ },
+ {
+  "id": "W:fissa",
+  "X": "right",
+  "Y": "right",
+  "note": ""
+ },
+ {
+  "id": "W:MP",
+  "X": "wrong",
+  "Y": "wrong",
+  "note": "MP = ministère public here; both wrong"
+ },
+ {
+  "id": "W:objectiviste",
+  "X": "right",
+  "Y": "right",
+  "note": ""
+ },
+ {
+  "id": "W:aucunement",
+  "X": "right",
+  "Y": "right",
+  "note": ""
+ },
+ {
+  "id": "W:coupe-ananas",
+  "X": "right",
+  "Y": "right",
+  "note": "Y broader (fruit slicer)"
+ },
+ {
+  "id": "W:inframonde",
+  "X": "right",
+  "Y": "right",
+  "note": ""
+ },
+ {
+  "id": "W:revoyager",
+  "X": "right",
+  "Y": "wrong",
+  "note": "Y travel back wrong"
+ },
+ {
+  "id": "W:étêtage",
+  "X": "wrong",
+  "Y": "right",
+  "note": "étêtage = topping; X floor invented"
+ },
+ {
+  "id": "W:lardosse",
+  "X": "right",
+  "Y": "right",
+  "note": ""
+ },
+ {
+  "id": "W:cale-pied",
+  "X": "right",
+  "Y": "right",
+  "note": ""
+ },
+ {
+  "id": "W:infolettre",
+  "X": "right",
+  "Y": "right",
+  "note": ""
+ },
+ {
+  "id": "W:entr’hiver",
+  "X": "wrong",
+  "Y": "wrong",
+  "note": "entr’hiver = winter tillage, I believe; unsure"
+ },
+ {
+  "id": "W:sous-utiliser",
+  "X": "right",
+  "Y": "right",
+  "note": ""
+ },
+ {
+  "id": "W:auto-adresser",
+  "X": "right",
+  "Y": "right",
+  "note": ""
+ },
+ {
+  "id": "W:gigacool",
+  "X": "unknown",
+  "Y": "right",
+  "note": ""
+ },
+ {
+  "id": "W:grand-peine",
+  "X": "wrong",
+  "Y": "right",
+  "note": "à grand-peine = with difficulty; X punishment"
+ },
+ {
+  "id": "W:gantelée",
+  "X": "wrong",
+  "Y": "wrong",
+  "note": "gantelée = foxglove/campanula plant"
+ },
+ {
+  "id": "W:claboter",
+  "X": "right",
+  "Y": "right",
+  "note": ""
+ },
+ {
+  "id": "W:aquabus",
+  "X": "right",
+  "Y": "right",
+  "note": ""
+ },
+ {
+  "id": "W:calotype",
+  "X": "right",
+  "Y": "right",
+  "note": ""
+ },
+ {
+  "id": "W:garde-port",
+  "X": "wrong",
+  "Y": "right",
+  "note": "garde-port = harbour officer; X gatekeeper"
+ },
+ {
+  "id": "W:pré-production",
+  "X": "right",
+  "Y": "right",
+  "note": ""
+ },
+ {
+  "id": "W:chauffe-double",
+  "X": "wrong",
+  "Y": "wrong",
+  "note": "chauffe-double unsure; both look invented"
+ },
+ {
+  "id": "W:TEP",
+  "X": "wrong",
+  "Y": "unknown",
+  "note": "TEP = PET scan here; X invented"
+ },
+ {
+  "id": "W:archifou",
+  "X": "right",
+  "Y": "wrong",
+  "note": "Y junk two lines"
+ },
+ {
+  "id": "W:âge-pivot",
+  "X": "right",
+  "Y": "right",
+  "note": ""
+ },
+ {
+  "id": "W:septembriser",
+  "X": "wrong",
+  "Y": "wrong",
+  "note": "septembriser = massacre (Sept 1792)"
+ },
+ {
+  "id": "W:mot-dièse",
+  "X": "wrong",
+  "Y": "right",
+  "note": "mot-dièse = hashtag"
+ },
+ {
+  "id": "W:JAM",
+  "X": "right",
+  "Y": "right",
+  "note": "juge aux affaires matrimoniales; judge is loose"
+ },
+ {
+  "id": "W:discobus",
+  "X": "wrong",
+  "Y": "wrong",
+  "note": "discobus = record-lending mobile library"
+ },
+ {
+  "id": "W:voiturage",
+  "X": "wrong",
+  "Y": "right",
+  "note": "voiturage = carting; X gives covoiturage"
+ },
+ {
+  "id": "E:dimanche",
+  "X": "right",
+  "Y": "right",
+  "note": ""
+ },
+ {
+  "id": "E:pareil",
+  "X": "right",
+  "Y": "right",
+  "note": ""
+ },
+ {
+  "id": "E:ni",
+  "X": "right",
+  "Y": "right",
+  "note": ""
+ },
+ {
+  "id": "E:chance",
+  "X": "right",
+  "Y": "right",
+  "note": ""
+ },
+ {
+  "id": "E:gouvernement",
+  "X": "minor",
+  "Y": "minor",
+  "note": "X XIIth + govern; Y old spelling governement normalised"
+ },
+ {
+  "id": "E:voici",
+  "X": "right",
+  "Y": "right",
+  "note": ""
+ },
+ {
+  "id": "E:partir",
+  "X": "right",
+  "Y": "right",
+  "note": ""
+ },
+ {
+  "id": "E:maladie",
+  "X": "right",
+  "Y": "right",
+  "note": ""
+ },
+ {
+  "id": "E:physique",
+  "X": "right",
+  "Y": "right",
+  "note": ""
+ },
+ {
+  "id": "E:ouest",
+  "X": "right",
+  "Y": "right",
+  "note": ""
+ },
+ {
+  "id": "E:autour",
+  "X": "wrong",
+  "Y": "wrong",
+  "note": "autour (goshawk) rendered \"around\"; X leaves \"non\""
+ },
+ {
+  "id": "E:pas",
+  "X": "right",
+  "Y": "right",
+  "note": ""
+ },
+ {
+  "id": "E:affaire",
+  "X": "minor",
+  "Y": "right",
+  "note": "X \"à and de faire\""
+ },
+ {
+  "id": "E:village",
+  "X": "right",
+  "Y": "right",
+  "note": ""
+ },
+ {
+  "id": "E:taille",
+  "X": "minor",
+  "Y": "right",
+  "note": "X leaves \"Vers 1140\""
+ },
+ {
+  "id": "E:mais",
+  "X": "right",
+  "Y": "right",
+  "note": ""
+ },
+ {
+  "id": "E:drôle",
+  "X": "minor",
+  "Y": "right",
+  "note": "X XVth"
+ },
+ {
+  "id": "E:nord",
+  "X": "right",
+  "Y": "minor",
+  "note": "Y XIIth"
+ },
+ {
+  "id": "E:dieu",
+  "X": "right",
+  "Y": "right",
+  "note": ""
+ },
+ {
+  "id": "E:contrôle",
+  "X": "right",
+  "Y": "minor",
+  "note": "Y \"counterpoint\" off term"
+ },
+ {
+  "id": "E:regarder",
+  "X": "right",
+  "Y": "right",
+  "note": ""
+ },
+ {
+  "id": "E:maison",
+  "X": "right",
+  "Y": "wrong",
+  "note": "Y \"Vers\" left; \"made of dwelling\" mistranslates fait de séjourner"
+ },
+ {
+  "id": "E:national",
+  "X": "minor",
+  "Y": "right",
+  "note": "X drops old spelling nacional"
+ },
+ {
+  "id": "E:table",
+  "X": "right",
+  "Y": "minor",
+  "note": "Y drops breve tabŭla"
+ },
+ {
+  "id": "E:nombreux",
+  "X": "right",
+  "Y": "right",
+  "note": ""
+ },
+ {
+  "id": "E:manger",
+  "X": "right",
+  "Y": "right",
+  "note": ""
+ },
+ {
+  "id": "E:ils",
+  "X": "right",
+  "Y": "right",
+  "note": ""
+ },
+ {
+  "id": "E:point",
+  "X": "right",
+  "Y": "minor",
+  "note": "Y \"of Old French\", etymology for etymon"
+ },
+ {
+  "id": "E:ton",
+  "X": "right",
+  "Y": "right",
+  "note": ""
+ },
+ {
+  "id": "E:cinq",
+  "X": "right",
+  "Y": "right",
+  "note": ""
+ },
+ {
+  "id": "E:devenir",
+  "X": "minor",
+  "Y": "right",
+  "note": "X renders venir as \"to come\""
+ },
+ {
+  "id": "E:plus",
+  "X": "right",
+  "Y": "right",
+  "note": ""
+ },
+ {
+  "id": "E:cinéma",
+  "X": "right",
+  "Y": "right",
+  "note": ""
+ },
+ {
+  "id": "E:tour",
+  "X": "right",
+  "Y": "right",
+  "note": ""
+ },
+ {
+  "id": "E:vous",
+  "X": "right",
+  "Y": "right",
+  "note": ""
+ },
+ {
+  "id": "E:monde",
+  "X": "right",
+  "Y": "minor",
+  "note": "Y XIIth"
+ },
+ {
+  "id": "E:hors",
+  "X": "right",
+  "Y": "right",
+  "note": ""
+ },
+ {
+  "id": "E:régime",
+  "X": "right",
+  "Y": "right",
+  "note": ""
+ },
+ {
+  "id": "E:agenda",
+  "X": "right",
+  "Y": "right",
+  "note": ""
+ },
+ {
+  "id": "E:problème",
+  "X": "right",
+  "Y": "right",
+  "note": ""
+ },
+ {
+  "id": "E:septembre",
+  "X": "right",
+  "Y": "right",
+  "note": ""
+ },
+ {
+  "id": "E:autant",
+  "X": "right",
+  "Y": "right",
+  "note": ""
+ },
+ {
+  "id": "E:code",
+  "X": "right",
+  "Y": "right",
+  "note": ""
+ },
+ {
+  "id": "E:sang",
+  "X": "right",
+  "Y": "right",
+  "note": ""
+ },
+ {
+  "id": "E:état",
+  "X": "right",
+  "Y": "right",
+  "note": ""
+ },
+ {
+  "id": "E:parce",
+  "X": "right",
+  "Y": "wrong",
+  "note": "Y \"From + this\" drops par"
+ }
+]
