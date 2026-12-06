@@ -1,0 +1,652 @@
+[
+ {
+  "id": "A0",
+  "kind": "sense",
+  "ref": "鋼琴家、司琴",
+  "prompt": "English word: \"pianist\" (noun). Meaning: A person who plays the piano, particularly with skill or as part of an orchestra.\nGive the Traditional Chinese translation of this one meaning as a learner's dictionary would: a few words, Taiwan usage (not Mainland). Reply with the translation only."
+ },
+ {
+  "id": "A1",
+  "kind": "sense",
+  "ref": "車床、鏇床",
+  "prompt": "English word: \"lathe\" (noun). Meaning: A machine tool used to shape a piece of material, or workpiece, by rotating the workpiece against a cutting tool.\nGive the Traditional Chinese translation of this one meaning as a learner's dictionary would: a few words, Taiwan usage (not Mainland). Reply with the translation only."
+ },
+ {
+  "id": "A2",
+  "kind": "sense",
+  "ref": "化身",
+  "prompt": "English word: \"avatar\" (noun). Meaning: The embodiment of an idea or concept; an instantiation, especially an incarnation or personification.\nGive the Traditional Chinese translation of this one meaning as a learner's dictionary would: a few words, Taiwan usage (not Mainland). Reply with the translation only."
+ },
+ {
+  "id": "A3",
+  "kind": "sense",
+  "ref": "實際的",
+  "prompt": "English word: \"practical\" (adj). Meaning: Relating to, or based on, practice or action rather than theory or hypothesis.\nGive the Traditional Chinese translation of this one meaning as a learner's dictionary would: a few words, Taiwan usage (not Mainland). Reply with the translation only."
+ },
+ {
+  "id": "A4",
+  "kind": "sense",
+  "ref": "明晰、清晰",
+  "prompt": "English word: \"clarity\" (noun). Meaning: The state or measure of being clear, either in appearance, thought or style; lucidity.\nGive the Traditional Chinese translation of this one meaning as a learner's dictionary would: a few words, Taiwan usage (not Mainland). Reply with the translation only."
+ },
+ {
+  "id": "A5",
+  "kind": "sense",
+  "ref": "劍、刀",
+  "prompt": "English word: \"sword\" (noun). Meaning: A long bladed weapon with a grip and typically a pommel and crossguard (together forming a hilt), which is designed to cut, stab, slash and/or hack.\nGive the Traditional Chinese translation of this one meaning as a learner's dictionary would: a few words, Taiwan usage (not Mainland). Reply with the translation only."
+ },
+ {
+  "id": "A6",
+  "kind": "sense",
+  "ref": "決策人、決策者",
+  "prompt": "English word: \"policymaker\" (noun). Meaning: One involved in the formulation of policies, especially politicians, lobbyists, and activists.\nGive the Traditional Chinese translation of this one meaning as a learner's dictionary would: a few words, Taiwan usage (not Mainland). Reply with the translation only."
+ },
+ {
+  "id": "A7",
+  "kind": "sense",
+  "ref": "烤焦",
+  "prompt": "English word: \"scorch\" (verb). Meaning: To burn the surface of something so as to discolour it\nGive the Traditional Chinese translation of this one meaning as a learner's dictionary would: a few words, Taiwan usage (not Mainland). Reply with the translation only."
+ },
+ {
+  "id": "A8",
+  "kind": "sense",
+  "ref": "機、機器、機械",
+  "prompt": "English word: \"machine\" (noun). Meaning: A device that directs and controls energy, often in the form of movement or electricity, to produce a certain effect.\nGive the Traditional Chinese translation of this one meaning as a learner's dictionary would: a few words, Taiwan usage (not Mainland). Reply with the translation only."
+ },
+ {
+  "id": "A9",
+  "kind": "sense",
+  "ref": "水槽",
+  "prompt": "English word: \"cistern\" (noun). Meaning: A reservoir or tank for holding water, especially for catching and holding rainwater for later use.\nGive the Traditional Chinese translation of this one meaning as a learner's dictionary would: a few words, Taiwan usage (not Mainland). Reply with the translation only."
+ },
+ {
+  "id": "A10",
+  "kind": "sense",
+  "ref": "州、行政區",
+  "prompt": "English word: \"canton\" (noun). Meaning: A division of a political unit.\nGive the Traditional Chinese translation of this one meaning as a learner's dictionary would: a few words, Taiwan usage (not Mainland). Reply with the translation only."
+ },
+ {
+  "id": "A11",
+  "kind": "sense",
+  "ref": "大亨、巨頭、財閥",
+  "prompt": "English word: \"tycoon\" (noun). Meaning: A wealthy and powerful business person.\nGive the Traditional Chinese translation of this one meaning as a learner's dictionary would: a few words, Taiwan usage (not Mainland). Reply with the translation only."
+ },
+ {
+  "id": "A12",
+  "kind": "sense",
+  "ref": "輸出",
+  "prompt": "English word: \"output\" (verb). Meaning: To produce, create, or complete.\nGive the Traditional Chinese translation of this one meaning as a learner's dictionary would: a few words, Taiwan usage (not Mainland). Reply with the translation only."
+ },
+ {
+  "id": "A13",
+  "kind": "sense",
+  "ref": "表現派作家",
+  "prompt": "English word: \"expressionist\" (noun). Meaning: A painter who paints in this style.\nGive the Traditional Chinese translation of this one meaning as a learner's dictionary would: a few words, Taiwan usage (not Mainland). Reply with the translation only."
+ },
+ {
+  "id": "A14",
+  "kind": "sense",
+  "ref": "個性",
+  "prompt": "English word: \"individuality\" (noun). Meaning: The characteristics that contribute to the differentiation or distinction of someone or something from a group of otherwise comparable identity.\nGive the Traditional Chinese translation of this one meaning as a learner's dictionary would: a few words, Taiwan usage (not Mainland). Reply with the translation only."
+ },
+ {
+  "id": "A15",
+  "kind": "sense",
+  "ref": "學校教育",
+  "prompt": "English word: \"schooling\" (noun). Meaning: Training or instruction.\nGive the Traditional Chinese translation of this one meaning as a learner's dictionary would: a few words, Taiwan usage (not Mainland). Reply with the translation only."
+ },
+ {
+  "id": "A16",
+  "kind": "sense",
+  "ref": "多種多樣的、多種的",
+  "prompt": "English word: \"diverse\" (adj). Meaning: Consisting of different elements; various.\nGive the Traditional Chinese translation of this one meaning as a learner's dictionary would: a few words, Taiwan usage (not Mainland). Reply with the translation only."
+ },
+ {
+  "id": "A17",
+  "kind": "sense",
+  "ref": "變化",
+  "prompt": "English word: \"shift\" (noun). Meaning: A movement to do something, a beginning.\nGive the Traditional Chinese translation of this one meaning as a learner's dictionary would: a few words, Taiwan usage (not Mainland). Reply with the translation only."
+ },
+ {
+  "id": "A18",
+  "kind": "sense",
+  "ref": "謎、謎團、奧秘",
+  "prompt": "English word: \"mystery\" (noun). Meaning: Something secret or unexplainable; an unknown.\nGive the Traditional Chinese translation of this one meaning as a learner's dictionary would: a few words, Taiwan usage (not Mainland). Reply with the translation only."
+ },
+ {
+  "id": "A19",
+  "kind": "sense",
+  "ref": "自然增長",
+  "prompt": "English word: \"accrual\" (noun). Meaning: The act or process of accruing; accumulation.\nGive the Traditional Chinese translation of this one meaning as a learner's dictionary would: a few words, Taiwan usage (not Mainland). Reply with the translation only."
+ },
+ {
+  "id": "A20",
+  "kind": "sense",
+  "ref": "畢業",
+  "prompt": "English word: \"graduate\" (verb). Meaning: To be recognized by a school or university as having completed the requirements of a degree studied at the institution.\nGive the Traditional Chinese translation of this one meaning as a learner's dictionary would: a few words, Taiwan usage (not Mainland). Reply with the translation only."
+ },
+ {
+  "id": "A21",
+  "kind": "sense",
+  "ref": "棋盤式的、方格相間的、黑白相間的",
+  "prompt": "English word: \"checkered\" (adj). Meaning: Divided into a grid of squares of alternating colours or shades, or into light and dark patches.\nGive the Traditional Chinese translation of this one meaning as a learner's dictionary would: a few words, Taiwan usage (not Mainland). Reply with the translation only."
+ },
+ {
+  "id": "A22",
+  "kind": "sense",
+  "ref": "柏油的",
+  "prompt": "English word: \"asphaltic\" (adj). Meaning: Resembling, containing, or relating to asphalt or bitumen.\nGive the Traditional Chinese translation of this one meaning as a learner's dictionary would: a few words, Taiwan usage (not Mainland). Reply with the translation only."
+ },
+ {
+  "id": "A23",
+  "kind": "sense",
+  "ref": "穩重、穩定、安定",
+  "prompt": "English word: \"stable\" (adj). Meaning: Relatively unchanging, steady, permanent; firmly fixed or established; consistent; not easily moved, altered, or destroyed.\nGive the Traditional Chinese translation of this one meaning as a learner's dictionary would: a few words, Taiwan usage (not Mainland). Reply with the translation only."
+ },
+ {
+  "id": "A24",
+  "kind": "sense",
+  "ref": "樂觀的",
+  "prompt": "English word: \"optimistic\" (adj). Meaning: Expecting the best in all possible ways.\nGive the Traditional Chinese translation of this one meaning as a learner's dictionary would: a few words, Taiwan usage (not Mainland). Reply with the translation only."
+ },
+ {
+  "id": "A25",
+  "kind": "sense",
+  "ref": "扒尋",
+  "prompt": "English word: \"scrabble\" (verb). Meaning: To scrape or scratch powerfully with hands or claws.\nGive the Traditional Chinese translation of this one meaning as a learner's dictionary would: a few words, Taiwan usage (not Mainland). Reply with the translation only."
+ },
+ {
+  "id": "A26",
+  "kind": "sense",
+  "ref": "彆扭",
+  "prompt": "English word: \"awkward\" (adj). Meaning: Lacking dexterity in the use of the hands, or of instruments.\nGive the Traditional Chinese translation of this one meaning as a learner's dictionary would: a few words, Taiwan usage (not Mainland). Reply with the translation only."
+ },
+ {
+  "id": "A27",
+  "kind": "sense",
+  "ref": "絕育、閹割",
+  "prompt": "English word: \"sterilize\" (verb). Meaning: To deprive of the ability to procreate.\nGive the Traditional Chinese translation of this one meaning as a learner's dictionary would: a few words, Taiwan usage (not Mainland). Reply with the translation only."
+ },
+ {
+  "id": "A28",
+  "kind": "sense",
+  "ref": "嫂子、姒、弟媳",
+  "prompt": "English word: \"sister-in-law\" (noun). Meaning: The wife of one's sibling.\nGive the Traditional Chinese translation of this one meaning as a learner's dictionary would: a few words, Taiwan usage (not Mainland). Reply with the translation only."
+ },
+ {
+  "id": "A29",
+  "kind": "sense",
+  "ref": "信心、信念、信賴",
+  "prompt": "English word: \"faith\" (noun). Meaning: A trust or confidence in the intentions or abilities of a person, object, or ideal from prior empirical evidence.\nGive the Traditional Chinese translation of this one meaning as a learner's dictionary would: a few words, Taiwan usage (not Mainland). Reply with the translation only."
+ },
+ {
+  "id": "A30",
+  "kind": "sense",
+  "ref": "自旋",
+  "prompt": "English word: \"spin\" (noun). Meaning: A quantum angular momentum associated with subatomic particles, which also creates a magnetic moment.\nGive the Traditional Chinese translation of this one meaning as a learner's dictionary would: a few words, Taiwan usage (not Mainland). Reply with the translation only."
+ },
+ {
+  "id": "A31",
+  "kind": "sense",
+  "ref": "客觀的",
+  "prompt": "English word: \"impersonal\" (adj). Meaning: Not personal; not representing a person; not having personality.\nGive the Traditional Chinese translation of this one meaning as a learner's dictionary would: a few words, Taiwan usage (not Mainland). Reply with the translation only."
+ },
+ {
+  "id": "A32",
+  "kind": "sense",
+  "ref": "埃及人",
+  "prompt": "English word: \"egyptian\" (noun). Meaning: A person from Egypt or of Egyptian descent.\nGive the Traditional Chinese translation of this one meaning as a learner's dictionary would: a few words, Taiwan usage (not Mainland). Reply with the translation only."
+ },
+ {
+  "id": "A33",
+  "kind": "sense",
+  "ref": "鏽病",
+  "prompt": "English word: \"rust\" (noun). Meaning: A disease of plants caused by a reddish-brown fungus (Pucciniales).\nGive the Traditional Chinese translation of this one meaning as a learner's dictionary would: a few words, Taiwan usage (not Mainland). Reply with the translation only."
+ },
+ {
+  "id": "A34",
+  "kind": "sense",
+  "ref": "罐、罐子",
+  "prompt": "English word: \"jar\" (noun). Meaning: A small, approximately cylindrical container, normally made of clay or glass, for holding fruit, preserves, etc., or for ornamental purposes.\nGive the Traditional Chinese translation of this one meaning as a learner's dictionary would: a few words, Taiwan usage (not Mainland). Reply with the translation only."
+ },
+ {
+  "id": "A35",
+  "kind": "sense",
+  "ref": "午宴、工作午餐",
+  "prompt": "English word: \"luncheon\" (noun). Meaning: A formal meal served in the middle of the day.\nGive the Traditional Chinese translation of this one meaning as a learner's dictionary would: a few words, Taiwan usage (not Mainland). Reply with the translation only."
+ },
+ {
+  "id": "A36",
+  "kind": "sense",
+  "ref": "有點的",
+  "prompt": "English word: \"dotted\" (adj). Meaning: Made up of a series of dots.\nGive the Traditional Chinese translation of this one meaning as a learner's dictionary would: a few words, Taiwan usage (not Mainland). Reply with the translation only."
+ },
+ {
+  "id": "A37",
+  "kind": "sense",
+  "ref": "纏",
+  "prompt": "English word: \"coil\" (verb). Meaning: To wind or reel e.g. a wire or rope into regular rings, often around a centerpiece.\nGive the Traditional Chinese translation of this one meaning as a learner's dictionary would: a few words, Taiwan usage (not Mainland). Reply with the translation only."
+ },
+ {
+  "id": "A38",
+  "kind": "sense",
+  "ref": "集中的",
+  "prompt": "English word: \"centralized\" (adj). Meaning: Having things physically towards the center; consolidated or concentrated\nGive the Traditional Chinese translation of this one meaning as a learner's dictionary would: a few words, Taiwan usage (not Mainland). Reply with the translation only."
+ },
+ {
+  "id": "A39",
+  "kind": "sense",
+  "ref": "浪費",
+  "prompt": "English word: \"kill\" (verb). Meaning: To use up or to waste.\nGive the Traditional Chinese translation of this one meaning as a learner's dictionary would: a few words, Taiwan usage (not Mainland). Reply with the translation only."
+ },
+ {
+  "id": "A40",
+  "kind": "sense",
+  "ref": "葫蘆、瓜",
+  "prompt": "English word: \"gourd\" (noun). Meaning: Any of the trailing or climbing vines producing fruit with a hard rind or shell, from the genera Lagenaria and Cucurbita (in Cucurbitaceae).\nGive the Traditional Chinese translation of this one meaning as a learner's dictionary would: a few words, Taiwan usage (not Mainland). Reply with the translation only."
+ },
+ {
+  "id": "A41",
+  "kind": "sense",
+  "ref": "橡皮、橡皮擦子、橡皮擦",
+  "prompt": "English word: \"eraser\" (noun). Meaning: An object used to erase or remove something written or drawn by a pen or a pencil.\nGive the Traditional Chinese translation of this one meaning as a learner's dictionary would: a few words, Taiwan usage (not Mainland). Reply with the translation only."
+ },
+ {
+  "id": "A42",
+  "kind": "sense",
+  "ref": "課外、課餘",
+  "prompt": "English word: \"extracurricular\" (adj). Meaning: Outside of the normal curriculum of an educational establishment.\nGive the Traditional Chinese translation of this one meaning as a learner's dictionary would: a few words, Taiwan usage (not Mainland). Reply with the translation only."
+ },
+ {
+  "id": "A43",
+  "kind": "sense",
+  "ref": "帶、帶子",
+  "prompt": "English word: \"band\" (noun). Meaning: A strip of material wrapped around things to hold them together.\nGive the Traditional Chinese translation of this one meaning as a learner's dictionary would: a few words, Taiwan usage (not Mainland). Reply with the translation only."
+ },
+ {
+  "id": "A44",
+  "kind": "sense",
+  "ref": "放棄",
+  "prompt": "English word: \"quit\" (verb). Meaning: To stop, give up (an activity).\nGive the Traditional Chinese translation of this one meaning as a learner's dictionary would: a few words, Taiwan usage (not Mainland). Reply with the translation only."
+ },
+ {
+  "id": "A45",
+  "kind": "sense",
+  "ref": "不知何故",
+  "prompt": "English word: \"somehow\" (adv). Meaning: In one way or another; in a way not yet known or explained; by some means\nGive the Traditional Chinese translation of this one meaning as a learner's dictionary would: a few words, Taiwan usage (not Mainland). Reply with the translation only."
+ },
+ {
+  "id": "A46",
+  "kind": "sense",
+  "ref": "出門、外出",
+  "prompt": "English word: \"go away\" (verb). Meaning: To travel somewhere, especially on holiday or vacation.\nGive the Traditional Chinese translation of this one meaning as a learner's dictionary would: a few words, Taiwan usage (not Mainland). Reply with the translation only."
+ },
+ {
+  "id": "A47",
+  "kind": "sense",
+  "ref": "革新者",
+  "prompt": "English word: \"renovator\" (noun). Meaning: A person who renovates.\nGive the Traditional Chinese translation of this one meaning as a learner's dictionary would: a few words, Taiwan usage (not Mainland). Reply with the translation only."
+ },
+ {
+  "id": "A48",
+  "kind": "sense",
+  "ref": "抵押、抵押貸款、按揭",
+  "prompt": "English word: \"mortgage\" (noun). Meaning: A legal agreement in which a borrower pledges real property as collateral for a loan used to purchase or refinance that property.\nGive the Traditional Chinese translation of this one meaning as a learner's dictionary would: a few words, Taiwan usage (not Mainland). Reply with the translation only."
+ },
+ {
+  "id": "A49",
+  "kind": "sense",
+  "ref": "熱可可",
+  "prompt": "English word: \"cocoa\" (noun). Meaning: A hot drink made with milk, cocoa powder, and sugar.\nGive the Traditional Chinese translation of this one meaning as a learner's dictionary would: a few words, Taiwan usage (not Mainland). Reply with the translation only."
+ },
+ {
+  "id": "B50",
+  "kind": "en-zh",
+  "ref": "我吃飽了，所以我的胃都滿了。",
+  "src": "I've had enough, so my stomach is full.",
+  "prompt": "Translate into natural Traditional Chinese as used in Taiwan (not Mainland wording). Reply with the translation only.\n\nI've had enough, so my stomach is full."
+ },
+ {
+  "id": "B51",
+  "kind": "en-zh",
+  "ref": "瓜地馬拉曾經被稱作香蕉共和國。",
+  "src": "Guatemala was once called the Banana Republic.",
+  "prompt": "Translate into natural Traditional Chinese as used in Taiwan (not Mainland wording). Reply with the translation only.\n\nGuatemala was once called the Banana Republic."
+ },
+ {
+  "id": "B52",
+  "kind": "en-zh",
+  "ref": "台灣菜比印度菜口味淡。",
+  "src": "Taiwanese food is milder than Indian food.",
+  "prompt": "Translate into natural Traditional Chinese as used in Taiwan (not Mainland wording). Reply with the translation only.\n\nTaiwanese food is milder than Indian food."
+ },
+ {
+  "id": "B53",
+  "kind": "en-zh",
+  "ref": "你不應該吃這麼多冰淇淋。",
+  "src": "You shouldn't have eaten so much ice cream.",
+  "prompt": "Translate into natural Traditional Chinese as used in Taiwan (not Mainland wording). Reply with the translation only.\n\nYou shouldn't have eaten so much ice cream."
+ },
+ {
+  "id": "B54",
+  "kind": "en-zh",
+  "ref": "一條新的馬路正在修建中。",
+  "src": "A new road is under construction.",
+  "prompt": "Translate into natural Traditional Chinese as used in Taiwan (not Mainland wording). Reply with the translation only.\n\nA new road is under construction."
+ },
+ {
+  "id": "B55",
+  "kind": "en-zh",
+  "ref": "湯姆不知道瑪麗到底讓他做什麼。",
+  "src": "Tom didn't know exactly what it was that Mary wanted him to do.",
+  "prompt": "Translate into natural Traditional Chinese as used in Taiwan (not Mainland wording). Reply with the translation only.\n\nTom didn't know exactly what it was that Mary wanted him to do."
+ },
+ {
+  "id": "B56",
+  "kind": "en-zh",
+  "ref": "走到車站要花多少時間？",
+  "src": "How long does it take to walk to the station?",
+  "prompt": "Translate into natural Traditional Chinese as used in Taiwan (not Mainland wording). Reply with the translation only.\n\nHow long does it take to walk to the station?"
+ },
+ {
+  "id": "B57",
+  "kind": "en-zh",
+  "ref": "瑪麗把圍裙系在她的腰上，然後把火雞從烤箱裡拿出來了。",
+  "src": "Mary tied an apron around her waist and then took the turkey out of the oven.",
+  "prompt": "Translate into natural Traditional Chinese as used in Taiwan (not Mainland wording). Reply with the translation only.\n\nMary tied an apron around her waist and then took the turkey out of the oven."
+ },
+ {
+  "id": "B58",
+  "kind": "en-zh",
+  "ref": "這裡不允許抽菸。",
+  "src": "Smoking is not permitted here.",
+  "prompt": "Translate into natural Traditional Chinese as used in Taiwan (not Mainland wording). Reply with the translation only.\n\nSmoking is not permitted here."
+ },
+ {
+  "id": "B59",
+  "kind": "en-zh",
+  "ref": "那個藥的話沒有處方是買不到的。",
+  "src": "You cannot purchase this medicine without a prescription.",
+  "prompt": "Translate into natural Traditional Chinese as used in Taiwan (not Mainland wording). Reply with the translation only.\n\nYou cannot purchase this medicine without a prescription."
+ },
+ {
+  "id": "B60",
+  "kind": "en-zh",
+  "ref": "我太餓了，我的電腦看起來都像食物了。",
+  "src": "I am so hungry my PC started to look like food.",
+  "prompt": "Translate into natural Traditional Chinese as used in Taiwan (not Mainland wording). Reply with the translation only.\n\nI am so hungry my PC started to look like food."
+ },
+ {
+  "id": "B61",
+  "kind": "en-zh",
+  "ref": "他不會分辨左右。",
+  "src": "He can't distinguish between left and right.",
+  "prompt": "Translate into natural Traditional Chinese as used in Taiwan (not Mainland wording). Reply with the translation only.\n\nHe can't distinguish between left and right."
+ },
+ {
+  "id": "B62",
+  "kind": "en-zh",
+  "ref": "哪些文具不值得買？",
+  "src": "What stationery isn't worth buying?",
+  "prompt": "Translate into natural Traditional Chinese as used in Taiwan (not Mainland wording). Reply with the translation only.\n\nWhat stationery isn't worth buying?"
+ },
+ {
+  "id": "B63",
+  "kind": "en-zh",
+  "ref": "華盛頓的櫻花現在開放。",
+  "src": "Cherry trees are now in bloom in Washington.",
+  "prompt": "Translate into natural Traditional Chinese as used in Taiwan (not Mainland wording). Reply with the translation only.\n\nCherry trees are now in bloom in Washington."
+ },
+ {
+  "id": "B64",
+  "kind": "en-zh",
+  "ref": "我的喉嚨又乾又紅、又痛又癢。",
+  "src": "My throat feels dry and raw and scratchy.",
+  "prompt": "Translate into natural Traditional Chinese as used in Taiwan (not Mainland wording). Reply with the translation only.\n\nMy throat feels dry and raw and scratchy."
+ },
+ {
+  "id": "B65",
+  "kind": "en-zh",
+  "ref": "今天晚上吃糖醋排骨。",
+  "src": "I will eat sweet and sour spareribs tonight.",
+  "prompt": "Translate into natural Traditional Chinese as used in Taiwan (not Mainland wording). Reply with the translation only.\n\nI will eat sweet and sour spareribs tonight."
+ },
+ {
+  "id": "B66",
+  "kind": "en-zh",
+  "ref": "一些分析家認為索馬里是非常失敗的國家。",
+  "src": "Some analysts consider Somalia as the failed state par excellence.",
+  "prompt": "Translate into natural Traditional Chinese as used in Taiwan (not Mainland wording). Reply with the translation only.\n\nSome analysts consider Somalia as the failed state par excellence."
+ },
+ {
+  "id": "B67",
+  "kind": "en-zh",
+  "ref": "活火山會定期爆發。",
+  "src": "The active volcano erupts at regular intervals.",
+  "prompt": "Translate into natural Traditional Chinese as used in Taiwan (not Mainland wording). Reply with the translation only.\n\nThe active volcano erupts at regular intervals."
+ },
+ {
+  "id": "B68",
+  "kind": "en-zh",
+  "ref": "演出的成功，在于大家的團結努力。",
+  "src": "Everybody's hard work contributed to the show's success.",
+  "prompt": "Translate into natural Traditional Chinese as used in Taiwan (not Mainland wording). Reply with the translation only.\n\nEverybody's hard work contributed to the show's success."
+ },
+ {
+  "id": "B69",
+  "kind": "en-zh",
+  "ref": "這座雕像是由櫻木雕刻而成。",
+  "src": "The statue was carved from a block of cherry wood.",
+  "prompt": "Translate into natural Traditional Chinese as used in Taiwan (not Mainland wording). Reply with the translation only.\n\nThe statue was carved from a block of cherry wood."
+ },
+ {
+  "id": "B70",
+  "kind": "en-zh",
+  "ref": "她開啟了一包餅乾。",
+  "src": "She opened a packet of biscuits.",
+  "prompt": "Translate into natural Traditional Chinese as used in Taiwan (not Mainland wording). Reply with the translation only.\n\nShe opened a packet of biscuits."
+ },
+ {
+  "id": "B71",
+  "kind": "en-zh",
+  "ref": "你需要裝修你的房間。",
+  "src": "You need to redecorate your room.",
+  "prompt": "Translate into natural Traditional Chinese as used in Taiwan (not Mainland wording). Reply with the translation only.\n\nYou need to redecorate your room."
+ },
+ {
+  "id": "B72",
+  "kind": "en-zh",
+  "ref": "湯姆想把房子漆成綠色，是真的嗎？",
+  "src": "Is it true Tom wants to paint his house green?",
+  "prompt": "Translate into natural Traditional Chinese as used in Taiwan (not Mainland wording). Reply with the translation only.\n\nIs it true Tom wants to paint his house green?"
+ },
+ {
+  "id": "B73",
+  "kind": "en-zh",
+  "ref": "你怎麼可能會說這種語言？",
+  "src": "How come you're able to speak this language?",
+  "prompt": "Translate into natural Traditional Chinese as used in Taiwan (not Mainland wording). Reply with the translation only.\n\nHow come you're able to speak this language?"
+ },
+ {
+  "id": "B74",
+  "kind": "en-zh",
+  "ref": "一個人得遇到多大的挫折才會自殺？",
+  "src": "How frustrated must a person be to commit suicide?",
+  "prompt": "Translate into natural Traditional Chinese as used in Taiwan (not Mainland wording). Reply with the translation only.\n\nHow frustrated must a person be to commit suicide?"
+ },
+ {
+  "id": "B75",
+  "kind": "en-zh",
+  "ref": "他刷新了百米短跑的世界紀錄。",
+  "src": "His record is a new world record in the 100-meter dash.",
+  "prompt": "Translate into natural Traditional Chinese as used in Taiwan (not Mainland wording). Reply with the translation only.\n\nHis record is a new world record in the 100-meter dash."
+ },
+ {
+  "id": "B76",
+  "kind": "en-zh",
+  "ref": "當列車停止時，所有的乘客都想知道發生了什麼。",
+  "src": "As the train came to a halt, all of the passengers wondered what was happening.",
+  "prompt": "Translate into natural Traditional Chinese as used in Taiwan (not Mainland wording). Reply with the translation only.\n\nAs the train came to a halt, all of the passengers wondered what was happening."
+ },
+ {
+  "id": "B77",
+  "kind": "en-zh",
+  "ref": "聽說你兒子參與了學生運動。",
+  "src": "Your son took part in the student movement, I hear.",
+  "prompt": "Translate into natural Traditional Chinese as used in Taiwan (not Mainland wording). Reply with the translation only.\n\nYour son took part in the student movement, I hear."
+ },
+ {
+  "id": "B78",
+  "kind": "en-zh",
+  "ref": "這個專案我大致瞭解。",
+  "src": "I know about this project for the most part.",
+  "prompt": "Translate into natural Traditional Chinese as used in Taiwan (not Mainland wording). Reply with the translation only.\n\nI know about this project for the most part."
+ },
+ {
+  "id": "B79",
+  "kind": "en-zh",
+  "ref": "赤道把地球分為兩個半球。",
+  "src": "The equator divides the globe into two hemispheres.",
+  "prompt": "Translate into natural Traditional Chinese as used in Taiwan (not Mainland wording). Reply with the translation only.\n\nThe equator divides the globe into two hemispheres."
+ },
+ {
+  "id": "C80",
+  "kind": "fr-en",
+  "ref": "My pastor and I don't see eye to eye on the question of the literal interpretation of the bible.",
+  "src": "Mon pasteur et moi ne sommes pas en phase sur la question de l'interprétation littérale de la Bible.",
+  "prompt": "Translate this French sentence into natural English. Reply with the translation only.\n\nMon pasteur et moi ne sommes pas en phase sur la question de l'interprétation littérale de la Bible."
+ },
+ {
+  "id": "C81",
+  "kind": "fr-en",
+  "ref": "I'm very pleased to make your acquaintance.",
+  "src": "Je suis enchanté de faire votre connaissance.",
+  "prompt": "Translate this French sentence into natural English. Reply with the translation only.\n\nJe suis enchanté de faire votre connaissance."
+ },
+ {
+  "id": "C82",
+  "kind": "fr-en",
+  "ref": "His comments about the book were favorable.",
+  "src": "Ses commentaires sur le livre étaient favorables.",
+  "prompt": "Translate this French sentence into natural English. Reply with the translation only.\n\nSes commentaires sur le livre étaient favorables."
+ },
+ {
+  "id": "C83",
+  "kind": "fr-en",
+  "ref": "Have a look in the larder to see if we've got any jam.",
+  "src": "Regarde dans le cellier pour voir si on a de la confiture.",
+  "prompt": "Translate this French sentence into natural English. Reply with the translation only.\n\nRegarde dans le cellier pour voir si on a de la confiture."
+ },
+ {
+  "id": "C84",
+  "kind": "fr-en",
+  "ref": "In Massachusetts, a man is not allowed to marry his wife's grandmother.",
+  "src": "Au Massachusetts, les hommes n'ont pas le droit de se marier avec la grand-mère de leur épouse.",
+  "prompt": "Translate this French sentence into natural English. Reply with the translation only.\n\nAu Massachusetts, les hommes n'ont pas le droit de se marier avec la grand-mère de leur épouse."
+ },
+ {
+  "id": "C85",
+  "kind": "fr-en",
+  "ref": "Cranes are big beautiful birds.",
+  "src": "Les grues sont de grands et magnifiques oiseaux.",
+  "prompt": "Translate this French sentence into natural English. Reply with the translation only.\n\nLes grues sont de grands et magnifiques oiseaux."
+ },
+ {
+  "id": "C86",
+  "kind": "fr-en",
+  "ref": "All the houses on my street lost power this morning due to the storm.",
+  "src": "Toutes les maisons de ma rue ont perdu l'électricité ce matin à cause de la tempête.",
+  "prompt": "Translate this French sentence into natural English. Reply with the translation only.\n\nToutes les maisons de ma rue ont perdu l'électricité ce matin à cause de la tempête."
+ },
+ {
+  "id": "C87",
+  "kind": "fr-en",
+  "ref": "The chemical symbol H indicates hydrogen.",
+  "src": "Le symbole chimique H désigne l'hydrogène.",
+  "prompt": "Translate this French sentence into natural English. Reply with the translation only.\n\nLe symbole chimique H désigne l'hydrogène."
+ },
+ {
+  "id": "C88",
+  "kind": "fr-en",
+  "ref": "It is effective against bacterial infections.",
+  "src": "C'est efficace contre des infections bactériennes.",
+  "prompt": "Translate this French sentence into natural English. Reply with the translation only.\n\nC'est efficace contre des infections bactériennes."
+ },
+ {
+  "id": "C89",
+  "kind": "fr-en",
+  "ref": "The mailman comes around every three days.",
+  "src": "Le facteur passe par ici tous les trois jours.",
+  "prompt": "Translate this French sentence into natural English. Reply with the translation only.\n\nLe facteur passe par ici tous les trois jours."
+ },
+ {
+  "id": "C90",
+  "kind": "fr-en",
+  "ref": "The apple and the rose are from the same family.",
+  "src": "La pomme et la rose sont de la même famille.",
+  "prompt": "Translate this French sentence into natural English. Reply with the translation only.\n\nLa pomme et la rose sont de la même famille."
+ },
+ {
+  "id": "C91",
+  "kind": "fr-en",
+  "ref": "A vast plain extends beyond the river.",
+  "src": "Une vaste plaine s'étend au-delà de la rivière.",
+  "prompt": "Translate this French sentence into natural English. Reply with the translation only.\n\nUne vaste plaine s'étend au-delà de la rivière."
+ },
+ {
+  "id": "C92",
+  "kind": "fr-en",
+  "ref": "This coffee is so hot that I can't drink it.",
+  "src": "Le café est si chaud que je ne peux pas le boire.",
+  "prompt": "Translate this French sentence into natural English. Reply with the translation only.\n\nLe café est si chaud que je ne peux pas le boire."
+ },
+ {
+  "id": "C93",
+  "kind": "fr-en",
+  "ref": "She knew it by a sixth sense.",
+  "src": "Elle le savait grâce à son sixième sens.",
+  "prompt": "Translate this French sentence into natural English. Reply with the translation only.\n\nElle le savait grâce à son sixième sens."
+ },
+ {
+  "id": "C94",
+  "kind": "fr-en",
+  "ref": "He practices playing the guitar far into the night.",
+  "src": "Il s'entraîne à jouer de la guitare jusque tard dans la nuit.",
+  "prompt": "Translate this French sentence into natural English. Reply with the translation only.\n\nIl s'entraîne à jouer de la guitare jusque tard dans la nuit."
+ },
+ {
+  "id": "C95",
+  "kind": "fr-en",
+  "ref": "It started a chain reaction.",
+  "src": "Ça a déclenché une réaction en chaîne.",
+  "prompt": "Translate this French sentence into natural English. Reply with the translation only.\n\nÇa a déclenché une réaction en chaîne."
+ },
+ {
+  "id": "C96",
+  "kind": "fr-en",
+  "ref": "A dish can be spicy without being hot.",
+  "src": "Un plat peut être épicé sans être brûlant.",
+  "prompt": "Translate this French sentence into natural English. Reply with the translation only.\n\nUn plat peut être épicé sans être brûlant."
+ },
+ {
+  "id": "C97",
+  "kind": "fr-en",
+  "ref": "We never forgot our roots.",
+  "src": "Nous n'avons jamais oublié nos racines.",
+  "prompt": "Translate this French sentence into natural English. Reply with the translation only.\n\nNous n'avons jamais oublié nos racines."
+ },
+ {
+  "id": "C98",
+  "kind": "fr-en",
+  "ref": "He came into the room with his hat off.",
+  "src": "Il est entré dans la pièce le chapeau enlevé.",
+  "prompt": "Translate this French sentence into natural English. Reply with the translation only.\n\nIl est entré dans la pièce le chapeau enlevé."
+ },
+ {
+  "id": "C99",
+  "kind": "fr-en",
+  "ref": "The press can't ignore us forever. Sooner or later, they'll do a story about us.",
+  "src": "La presse ne peut pas nous ignorer éternellement. Tôt ou tard, ils feront un article à notre sujet.",
+  "prompt": "Translate this French sentence into natural English. Reply with the translation only.\n\nLa presse ne peut pas nous ignorer éternellement. Tôt ou tard, ils feront un article à notre sujet."
+ }
+]

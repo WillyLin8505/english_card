@@ -1,0 +1,702 @@
+{
+ "A0": {
+  "answer": "鋼琴家",
+  "sec": 1.11,
+  "out_tokens": 3,
+  "gen_tps": 47.20432391607071,
+  "prompt_tps": 257.76255320592173
+ },
+ "A1": {
+  "answer": "車床",
+  "sec": 0.47,
+  "out_tokens": 3,
+  "gen_tps": 10.205018828259739,
+  "prompt_tps": 1069.5324983248286
+ },
+ "A2": {
+  "answer": "化身",
+  "sec": 0.4,
+  "out_tokens": 2,
+  "gen_tps": 47.049967065023054,
+  "prompt_tps": 647.0680820552282
+ },
+ "A3": {
+  "answer": "實用",
+  "sec": 0.33,
+  "out_tokens": 2,
+  "gen_tps": 46.13397305775974,
+  "prompt_tps": 917.7455275201293
+ },
+ "A4": {
+  "answer": "清晰；明朗",
+  "sec": 0.34,
+  "out_tokens": 4,
+  "gen_tps": 58.79009974720256,
+  "prompt_tps": 964.2476989543547
+ },
+ "A5": {
+  "answer": "劍",
+  "sec": 0.35,
+  "out_tokens": 2,
+  "gen_tps": 43.25446602361694,
+  "prompt_tps": 1033.955539911784
+ },
+ "A6": {
+  "answer": "政策制定者",
+  "sec": 0.38,
+  "out_tokens": 4,
+  "gen_tps": 58.35554085860453,
+  "prompt_tps": 627.3893076131601
+ },
+ "A7": {
+  "answer": "燒焦表面致變色",
+  "sec": 0.42,
+  "out_tokens": 7,
+  "gen_tps": 59.71813042439685,
+  "prompt_tps": 890.8459218346335
+ },
+ "A8": {
+  "answer": "機器",
+  "sec": 0.29,
+  "out_tokens": 2,
+  "gen_tps": 48.44257133168628,
+  "prompt_tps": 1087.6510815330444
+ },
+ "A9": {
+  "answer": "蓄水池",
+  "sec": 0.32,
+  "out_tokens": 3,
+  "gen_tps": 54.673191000792755,
+  "prompt_tps": 1021.6912920465263
+ },
+ "A10": {
+  "answer": "行政區劃",
+  "sec": 0.32,
+  "out_tokens": 4,
+  "gen_tps": 59.05046846704984,
+  "prompt_tps": 886.1018335491787
+ },
+ "A11": {
+  "answer": "巨頭",
+  "sec": 0.33,
+  "out_tokens": 3,
+  "gen_tps": 52.12405525149857,
+  "prompt_tps": 830.4480586679614
+ },
+ "A12": {
+  "answer": "完成、製成、做成",
+  "sec": 0.37,
+  "out_tokens": 7,
+  "gen_tps": 60.62933247104949,
+  "prompt_tps": 880.3055337360167
+ },
+ "A13": {
+  "answer": "表現主義畫家",
+  "sec": 0.36,
+  "out_tokens": 5,
+  "gen_tps": 58.350716984434946,
+  "prompt_tps": 764.942455465282
+ },
+ "A14": {
+  "answer": "個性",
+  "sec": 0.34,
+  "out_tokens": 2,
+  "gen_tps": 46.52461151949381,
+  "prompt_tps": 715.2944628872219
+ },
+ "A15": {
+  "answer": "受訓、教育",
+  "sec": 0.37,
+  "out_tokens": 5,
+  "gen_tps": 61.670341191162635,
+  "prompt_tps": 838.5857656829064
+ },
+ "A16": {
+  "answer": "多樣",
+  "sec": 0.29,
+  "out_tokens": 2,
+  "gen_tps": 47.18984474541079,
+  "prompt_tps": 875.0414318859795
+ },
+ "A17": {
+  "answer": "開始、起點",
+  "sec": 0.33,
+  "out_tokens": 5,
+  "gen_tps": 61.00909035446282,
+  "prompt_tps": 923.4514698269227
+ },
+ "A18": {
+  "answer": "秘密、謎、未知事物",
+  "sec": 0.57,
+  "out_tokens": 7,
+  "gen_tps": 61.95850845217319,
+  "prompt_tps": 903.9427857389733
+ },
+ "A19": {
+  "answer": "積累",
+  "sec": 0.51,
+  "out_tokens": 3,
+  "gen_tps": 53.759105448485336,
+  "prompt_tps": 906.2610819969266
+ },
+ "A20": {
+  "answer": "畢業",
+  "sec": 0.31,
+  "out_tokens": 2,
+  "gen_tps": 46.90211528539937,
+  "prompt_tps": 998.7195902688861
+ },
+ "A21": {
+  "answer": "方格狀的；有斑點的",
+  "sec": 0.42,
+  "out_tokens": 9,
+  "gen_tps": 57.94875881002224,
+  "prompt_tps": 973.1267310427427
+ },
+ "A22": {
+  "answer": "含瀝青的、瀝青質的",
+  "sec": 0.5,
+  "out_tokens": 12,
+  "gen_tps": 61.622233301775275,
+  "prompt_tps": 630.5832895428271
+ },
+ "A23": {
+  "answer": "穩定",
+  "sec": 0.31,
+  "out_tokens": 2,
+  "gen_tps": 46.722422090361164,
+  "prompt_tps": 1053.4294266517645
+ },
+ "A24": {
+  "answer": "樂觀的",
+  "sec": 0.3,
+  "out_tokens": 3,
+  "gen_tps": 52.30809467765137,
+  "prompt_tps": 918.3491645763944
+ },
+ "A25": {
+  "answer": "抓、刮",
+  "sec": 0.34,
+  "out_tokens": 4,
+  "gen_tps": 57.7311652073511,
+  "prompt_tps": 872.6996774805541
+ },
+ "A26": {
+  "answer": "笨拙",
+  "sec": 0.31,
+  "out_tokens": 3,
+  "gen_tps": 54.10377103284099,
+  "prompt_tps": 962.6288999657145
+ },
+ "A27": {
+  "answer": "絕育",
+  "sec": 0.33,
+  "out_tokens": 3,
+  "gen_tps": 53.478795657521786,
+  "prompt_tps": 895.4642787619232
+ },
+ "A28": {
+  "answer": "姐夫、妹夫",
+  "sec": 0.34,
+  "out_tokens": 5,
+  "gen_tps": 60.118734500638766,
+  "prompt_tps": 906.0420836263321
+ },
+ "A29": {
+  "answer": "信任",
+  "sec": 0.3,
+  "out_tokens": 2,
+  "gen_tps": 46.554934823091244,
+  "prompt_tps": 1043.1659426126687
+ },
+ "A30": {
+  "answer": "自旋",
+  "sec": 0.33,
+  "out_tokens": 3,
+  "gen_tps": 57.35753821445984,
+  "prompt_tps": 674.6017077588436
+ },
+ "A31": {
+  "answer": "非個人的；無人格的",
+  "sec": 0.4,
+  "out_tokens": 7,
+  "gen_tps": 63.831824419928296,
+  "prompt_tps": 931.5751492488355
+ },
+ "A32": {
+  "answer": "埃及人",
+  "sec": 0.34,
+  "out_tokens": 3,
+  "gen_tps": 50.55611729019211,
+  "prompt_tps": 767.7023121387284
+ },
+ "A33": {
+  "answer": "鐵鏽病",
+  "sec": 0.4,
+  "out_tokens": 5,
+  "gen_tps": 57.79929195867351,
+  "prompt_tps": 975.8763369505816
+ },
+ "A34": {
+  "answer": "罐子",
+  "sec": 0.37,
+  "out_tokens": 3,
+  "gen_tps": 51.460182683648526,
+  "prompt_tps": 706.7078352024633
+ },
+ "A35": {
+  "answer": "午宴",
+  "sec": 0.37,
+  "out_tokens": 3,
+  "gen_tps": 53.530324929072314,
+  "prompt_tps": 746.2447896122725
+ },
+ "A36": {
+  "answer": "點狀的",
+  "sec": 0.34,
+  "out_tokens": 4,
+  "gen_tps": 57.7745252859839,
+  "prompt_tps": 915.5349637253951
+ },
+ "A37": {
+  "answer": "纏繞",
+  "sec": 0.32,
+  "out_tokens": 3,
+  "gen_tps": 53.935977994120975,
+  "prompt_tps": 979.2077319259871
+ },
+ "A38": {
+  "answer": "集中、中央",
+  "sec": 0.32,
+  "out_tokens": 4,
+  "gen_tps": 56.75905779964053,
+  "prompt_tps": 908.1560425764922
+ },
+ "A39": {
+  "answer": "浪費",
+  "sec": 0.32,
+  "out_tokens": 2,
+  "gen_tps": 47.70764753590001,
+  "prompt_tps": 889.9518869761104
+ },
+ "A40": {
+  "answer": "瓠瓜、南瓜",
+  "sec": 0.4,
+  "out_tokens": 6,
+  "gen_tps": 64.32026345579911,
+  "prompt_tps": 836.4136740145158
+ },
+ "A41": {
+  "answer": "橡皮擦",
+  "sec": 0.3,
+  "out_tokens": 3,
+  "gen_tps": 58.278454455387845,
+  "prompt_tps": 980.3921568627452
+ },
+ "A42": {
+  "answer": "課外活動",
+  "sec": 0.35,
+  "out_tokens": 4,
+  "gen_tps": 62.622635995491166,
+  "prompt_tps": 969.4888024043322
+ },
+ "A43": {
+  "answer": "帶子",
+  "sec": 0.29,
+  "out_tokens": 3,
+  "gen_tps": 57.43495491356039,
+  "prompt_tps": 959.2659530098706
+ },
+ "A44": {
+  "answer": "放棄、停止、離職",
+  "sec": 0.37,
+  "out_tokens": 7,
+  "gen_tps": 63.76195536663125,
+  "prompt_tps": 859.6436386370741
+ },
+ "A45": {
+  "answer": "以某種方式；不知何故；不知如何",
+  "sec": 0.48,
+  "out_tokens": 11,
+  "gen_tps": 63.53805293990571,
+  "prompt_tps": 685.2444038373687
+ },
+ "A46": {
+  "answer": "去旅行",
+  "sec": 0.32,
+  "out_tokens": 3,
+  "gen_tps": 56.636366210743915,
+  "prompt_tps": 946.9565096297123
+ },
+ "A47": {
+  "answer": "裝修者",
+  "sec": 0.32,
+  "out_tokens": 3,
+  "gen_tps": 54.42176870748299,
+  "prompt_tps": 870.2754086947209
+ },
+ "A48": {
+  "answer": "抵押",
+  "sec": 0.32,
+  "out_tokens": 2,
+  "gen_tps": 39.6620790861857,
+  "prompt_tps": 1092.0519923290008
+ },
+ "A49": {
+  "answer": "可可粉熱飲",
+  "sec": 0.36,
+  "out_tokens": 5,
+  "gen_tps": 61.34592969756457,
+  "prompt_tps": 955.7140934176873
+ },
+ "B50": {
+  "answer": "我受夠了，肚子已經撐飽了。",
+  "sec": 0.45,
+  "out_tokens": 12,
+  "gen_tps": 67.25648566519722,
+  "prompt_tps": 449.6724544962135
+ },
+ "B51": {
+  "answer": "危地馬拉曾一度被稱為香蕉共和國。",
+  "sec": 0.45,
+  "out_tokens": 11,
+  "gen_tps": 65.57549050466898,
+  "prompt_tps": 432.753237921548
+ },
+ "B52": {
+  "answer": "台灣菜比印度菜口味較淡。",
+  "sec": 0.44,
+  "out_tokens": 10,
+  "gen_tps": 67.94811783713591,
+  "prompt_tps": 455.41582569994307
+ },
+ "B53": {
+  "answer": "你不應該吃那麼多冰淇淋。",
+  "sec": 0.43,
+  "out_tokens": 8,
+  "gen_tps": 65.8346421887197,
+  "prompt_tps": 440.2805508626427
+ },
+ "B54": {
+  "answer": "一條新道路正在興建中。",
+  "sec": 0.44,
+  "out_tokens": 9,
+  "gen_tps": 64.81301445330222,
+  "prompt_tps": 394.11196720988437
+ },
+ "B55": {
+  "answer": "湯姆不完全清楚瑪麗希望他做什麼。",
+  "sec": 0.27,
+  "out_tokens": 12,
+  "gen_tps": 65.96108296105298,
+  "prompt_tps": 475.8977612976146
+ },
+ "B56": {
+  "answer": "走到車站要多久？",
+  "sec": 0.86,
+  "out_tokens": 6,
+  "gen_tps": 59.400765081854246,
+  "prompt_tps": 414.57026023705885
+ },
+ "B57": {
+  "answer": "瑪麗圍上圍裙，接著將火雞從烤箱裡取出。",
+  "sec": 0.56,
+  "out_tokens": 17,
+  "gen_tps": 64.44311083006754,
+  "prompt_tps": 456.9483021234656
+ },
+ "B58": {
+  "answer": "本處禁止吸菸。",
+  "sec": 0.49,
+  "out_tokens": 7,
+  "gen_tps": 48.92607270414404,
+  "prompt_tps": 284.5577616686467
+ },
+ "B59": {
+  "answer": "此藥品需經醫師處方方可購買。",
+  "sec": 0.32,
+  "out_tokens": 11,
+  "gen_tps": 57.75772942814072,
+  "prompt_tps": 300.2380458792328
+ },
+ "B60": {
+  "answer": "我餓到連電腦都覺得像食物了。",
+  "sec": 0.54,
+  "out_tokens": 13,
+  "gen_tps": 60.54826453536775,
+  "prompt_tps": 386.97360839990716
+ },
+ "B61": {
+  "answer": "他分不清左右。",
+  "sec": 0.4,
+  "out_tokens": 5,
+  "gen_tps": 56.73034648059113,
+  "prompt_tps": 378.2080144079244
+ },
+ "B62": {
+  "answer": "哪些文具不該買？",
+  "sec": 0.22,
+  "out_tokens": 7,
+  "gen_tps": 61.51700945311378,
+  "prompt_tps": 397.4216061648815
+ },
+ "B63": {
+  "answer": "華盛頓的櫻花已盛開。",
+  "sec": 0.26,
+  "out_tokens": 10,
+  "gen_tps": 61.986032480681025,
+  "prompt_tps": 394.995498888501
+ },
+ "B64": {
+  "answer": "喉嚨乾澀、粗糙且發癢。",
+  "sec": 0.52,
+  "out_tokens": 14,
+  "gen_tps": 62.053986968662734,
+  "prompt_tps": 396.48145757648405
+ },
+ "B65": {
+  "answer": "今晚我要吃酸甜排骨。",
+  "sec": 0.8,
+  "out_tokens": 7,
+  "gen_tps": 59.964021587047775,
+  "prompt_tps": 343.91120837892765
+ },
+ "B66": {
+  "answer": "部分分析人士認為索馬利亞是失敗國家的典範。",
+  "sec": 0.76,
+  "out_tokens": 14,
+  "gen_tps": 60.17738441313163,
+  "prompt_tps": 416.89564344052604
+ },
+ "B67": {
+  "answer": "活火山會定期噴發。",
+  "sec": 0.67,
+  "out_tokens": 8,
+  "gen_tps": 59.80401370366256,
+  "prompt_tps": 369.4678782867246
+ },
+ "B68": {
+  "answer": "大家的努力都促成了演出的成功。",
+  "sec": 0.26,
+  "out_tokens": 9,
+  "gen_tps": 60.05690391646085,
+  "prompt_tps": 364.1238683195684
+ },
+ "B69": {
+  "answer": "這尊雕像是由一塊櫻木雕刻而成。",
+  "sec": 0.53,
+  "out_tokens": 11,
+  "gen_tps": 62.14383812773044,
+  "prompt_tps": 392.62227060597684
+ },
+ "B70": {
+  "answer": "她打開一包餅乾。",
+  "sec": 0.41,
+  "out_tokens": 6,
+  "gen_tps": 57.82887279961138,
+  "prompt_tps": 360.58125698626185
+ },
+ "B71": {
+  "answer": "您需要重新裝潢您的房間。",
+  "sec": 0.26,
+  "out_tokens": 8,
+  "gen_tps": 56.17526683251745,
+  "prompt_tps": 333.879199325882
+ },
+ "B72": {
+  "answer": "是真的嗎？湯姆想把他家漆成綠色嗎？",
+  "sec": 0.34,
+  "out_tokens": 14,
+  "gen_tps": 60.0423067330519,
+  "prompt_tps": 372.256721771942
+ },
+ "B73": {
+  "answer": "你怎麼會說這門語言？",
+  "sec": 0.75,
+  "out_tokens": 9,
+  "gen_tps": 56.194771076551326,
+  "prompt_tps": 288.43960879539566
+ },
+ "B74": {
+  "answer": "一個人要自殺，心裡一定有多麼絕望啊。",
+  "sec": 0.74,
+  "out_tokens": 13,
+  "gen_tps": 60.808448320419984,
+  "prompt_tps": 363.0131782225862
+ },
+ "B75": {
+  "answer": "他的紀錄是百米賽跑的新世界紀錄。",
+  "sec": 0.78,
+  "out_tokens": 11,
+  "gen_tps": 60.292539401174494,
+  "prompt_tps": 423.2749386683252
+ },
+ "B76": {
+  "answer": "列車停下來時，所有乘客都好奇發生了什麼事。",
+  "sec": 0.58,
+  "out_tokens": 14,
+  "gen_tps": 62.850512473409395,
+  "prompt_tps": 404.4489383215369
+ },
+ "B77": {
+  "answer": "我聽說你兒子曾參與學生運動。",
+  "sec": 0.48,
+  "out_tokens": 10,
+  "gen_tps": 61.041779706999456,
+  "prompt_tps": 409.66443930593744
+ },
+ "B78": {
+  "answer": "我對這個專案大致上有所瞭解。",
+  "sec": 0.7,
+  "out_tokens": 10,
+  "gen_tps": 60.3322294769866,
+  "prompt_tps": 360.2999706732582
+ },
+ "B79": {
+  "answer": "赤道將地球分為南北兩個半球。",
+  "sec": 0.72,
+  "out_tokens": 9,
+  "gen_tps": 58.81790711182019,
+  "prompt_tps": 325.3113952967201
+ },
+ "C80": {
+  "answer": "My pastor and I are not in agreement on the issue of literal biblical interpretation.",
+  "sec": 0.58,
+  "out_tokens": 17,
+  "gen_tps": 60.55284749765357,
+  "prompt_tps": 620.4228607576458
+ },
+ "C81": {
+  "answer": "I am delighted to make your acquaintance.",
+  "sec": 0.64,
+  "out_tokens": 9,
+  "gen_tps": 59.45745076179858,
+  "prompt_tps": 434.8613879325965
+ },
+ "C82": {
+  "answer": "His comments on the book were favorable.",
+  "sec": 0.43,
+  "out_tokens": 9,
+  "gen_tps": 59.78894502406505,
+  "prompt_tps": 461.9456652017579
+ },
+ "C83": {
+  "answer": "Check the pantry to see if we have any jam.",
+  "sec": 0.47,
+  "out_tokens": 12,
+  "gen_tps": 60.51803437424352,
+  "prompt_tps": 540.5337456474463
+ },
+ "C84": {
+  "answer": "In Massachusetts, men are not allowed to marry their wife's grandmother.",
+  "sec": 0.53,
+  "out_tokens": 15,
+  "gen_tps": 62.331093866175145,
+  "prompt_tps": 622.482607103625
+ },
+ "C85": {
+  "answer": "Eagles are large and magnificent birds.",
+  "sec": 0.44,
+  "out_tokens": 10,
+  "gen_tps": 60.42580047400683,
+  "prompt_tps": 465.93628006548295
+ },
+ "C86": {
+  "answer": "All the houses on my street lost power this morning due to the storm.",
+  "sec": 0.53,
+  "out_tokens": 16,
+  "gen_tps": 61.89421041555773,
+  "prompt_tps": 617.252846921294
+ },
+ "C87": {
+  "answer": "The chemical symbol H denotes hydrogen.",
+  "sec": 0.91,
+  "out_tokens": 8,
+  "gen_tps": 57.02787033491653,
+  "prompt_tps": 410.72822113607424
+ },
+ "C88": {
+  "answer": "It is effective against bacterial infections.",
+  "sec": 0.67,
+  "out_tokens": 8,
+  "gen_tps": 57.10416615680805,
+  "prompt_tps": 447.23800314275354
+ },
+ "C89": {
+  "answer": "The mailman goes by here every three days.",
+  "sec": 0.73,
+  "out_tokens": 11,
+  "gen_tps": 57.7607319439952,
+  "prompt_tps": 348.68160657406185
+ },
+ "C90": {
+  "answer": "Apples and roses are in the same family.",
+  "sec": 0.47,
+  "out_tokens": 11,
+  "gen_tps": 61.409218751919035,
+  "prompt_tps": 431.9998181053398
+ },
+ "C91": {
+  "answer": "A vast plain stretches beyond the river.",
+  "sec": 0.42,
+  "out_tokens": 9,
+  "gen_tps": 58.81617738959101,
+  "prompt_tps": 524.1090146750524
+ },
+ "C92": {
+  "answer": "The coffee is so hot that I can't drink it.",
+  "sec": 0.64,
+  "out_tokens": 13,
+  "gen_tps": 60.74688292556988,
+  "prompt_tps": 496.031746031746
+ },
+ "C93": {
+  "answer": "She knew it thanks to her sixth sense.",
+  "sec": 0.44,
+  "out_tokens": 10,
+  "gen_tps": 59.69753250198992,
+  "prompt_tps": 437.33959419489236
+ },
+ "C94": {
+  "answer": "He practices playing the guitar until late at night.",
+  "sec": 0.48,
+  "out_tokens": 11,
+  "gen_tps": 61.19164611647218,
+  "prompt_tps": 541.5814177398001
+ },
+ "C95": {
+  "answer": "That triggered a chain reaction.",
+  "sec": 0.62,
+  "out_tokens": 7,
+  "gen_tps": 58.194797385113766,
+  "prompt_tps": 460.9356994699239
+ },
+ "C96": {
+  "answer": "A dish can be spicy without being hot.",
+  "sec": 0.67,
+  "out_tokens": 10,
+  "gen_tps": 60.32616345709135,
+  "prompt_tps": 455.2352048558422
+ },
+ "C97": {
+  "answer": "We have never forgotten our roots.",
+  "sec": 0.6,
+  "out_tokens": 8,
+  "gen_tps": 60.32402619786281,
+  "prompt_tps": 466.9064294277241
+ },
+ "C98": {
+  "answer": "He entered the room with his hat off.",
+  "sec": 0.45,
+  "out_tokens": 10,
+  "gen_tps": 59.173931910529014,
+  "prompt_tps": 489.31658783232746
+ },
+ "C99": {
+  "answer": "The press can't ignore us forever. sooner or later, they'll write an article about us.",
+  "sec": 0.59,
+  "out_tokens": 21,
+  "gen_tps": 64.02356067032669,
+  "prompt_tps": 642.3480291033069
+ }
+}
