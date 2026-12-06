@@ -670,5 +670,21 @@
  "E:autant": {
   "answer": "From popular Latin aliud tantum, itself derived from classical Latin alterum tantum, meaning \"as much again,\" altered into ali tantu, al tantu.",
   "sec": 2.45
+ },
+ "E:code": {
+  "answer": "(1236) From Latin codex, variant of caudex (“trunk”). The term designated books, then more precisely legal books compiling laws, and finally by metonymy, the word was used to designate the body of written laws contained in these books. (late 19th century) In the sense of “secret code, coded system of signs,” from English code attested in this sense as early as 1808. In this sense, French used chiffre.",
+  "sec": 8.88
+ },
+ "E:sang": {
+  "answer": "From Old French sanc, derived from Latin sanguis (\"blood\").",
+  "sec": 0.9
+ },
+ "E:état": {
+  "answer": "From Old French estat, derived from Latin status (\"to stand upright, to stand straight\").",
+  "sec": 1.03
+ },
+ "E:parce": {
+  "answer": "From par + ce",
+  "sec": 0.69
  }
 }

@@ -1,0 +1,1206 @@
+[
+ {
+  "id": "W:désavancer",
+  "kind": "word",
+  "task": "You are a French-English dictionary. Give the short English meaning (2-8 words) of the French word. If it is a proper name, an abbreviation, or you are not sure of its meaning, reply exactly UNKNOWN. Reply with the meaning only.\n\nFrench word: désavancer\n(It appears as a related/derived term of \"avancer\".)",
+  "X": "to put back",
+  "Y": "to move backward; to regress"
+ },
+ {
+  "id": "W:kilogramme-poids",
+  "kind": "word",
+  "task": "You are a French-English dictionary. Give the short English meaning (2-8 words) of the French word. If it is a proper name, an abbreviation, or you are not sure of its meaning, reply exactly UNKNOWN. Reply with the meaning only.\n\nFrench word: kilogramme-poids\n(It appears as a related/derived term of \"poids\".)",
+  "X": "kilogram-force",
+  "Y": "kilogram-force"
+ },
+ {
+  "id": "W:scénarimage",
+  "kind": "word",
+  "task": "You are a French-English dictionary. Give the short English meaning (2-8 words) of the French word. If it is a proper name, an abbreviation, or you are not sure of its meaning, reply exactly UNKNOWN. Reply with the meaning only.\n\nFrench word: scénarimage\n(It appears as a related/derived term of \"image\".)",
+  "X": "Script and visual story",
+  "Y": "Storyboard"
+ },
+ {
+  "id": "W:GPAO",
+  "kind": "word",
+  "task": "You are a French-English dictionary. Give the short English meaning (2-8 words) of the French word. If it is a proper name, an abbreviation, or you are not sure of its meaning, reply exactly UNKNOWN. Reply with the meaning only.\n\nFrench word: GPAO\n(It appears as a related/derived term of \"gestion\".)",
+  "X": "Production planning and control",
+  "Y": "Global Public Administration"
+ },
+ {
+  "id": "W:poirette",
+  "kind": "word",
+  "task": "You are a French-English dictionary. Give the short English meaning (2-8 words) of the French word. If it is a proper name, an abbreviation, or you are not sure of its meaning, reply exactly UNKNOWN. Reply with the meaning only.\n\nFrench word: poirette\n(It appears as a related/derived term of \"poire\".)",
+  "X": "Small pear",
+  "Y": "small pear"
+ },
+ {
+  "id": "W:dégommage",
+  "kind": "word",
+  "task": "You are a French-English dictionary. Give the short English meaning (2-8 words) of the French word. If it is a proper name, an abbreviation, or you are not sure of its meaning, reply exactly UNKNOWN. Reply with the meaning only.\n\nFrench word: dégommage\n(It appears as a related/derived term of \"gomme\".)",
+  "X": "removal of adhesive residue",
+  "Y": "removal of varnish or glaze"
+ },
+ {
+  "id": "W:VQ",
+  "kind": "word",
+  "task": "You are a French-English dictionary. Give the short English meaning (2-8 words) of the French word. If it is a proper name, an abbreviation, or you are not sure of its meaning, reply exactly UNKNOWN. Reply with the meaning only.\n\nFrench word: VQ\n(It appears as a related/derived term of \"version\".)",
+  "X": "Version quality",
+  "Y": "UNKNOWN"
+ },
+ {
+  "id": "W:cf.",
+  "kind": "word",
+  "task": "You are a French-English dictionary. Give the short English meaning (2-8 words) of the French word. If it is a proper name, an abbreviation, or you are not sure of its meaning, reply exactly UNKNOWN. Reply with the meaning only.\n\nFrench word: cf.\n(It appears as a synonym of \"voir\".)",
+  "X": "see",
+  "Y": "see"
+ },
+ {
+  "id": "W:bateau-porte",
+  "kind": "word",
+  "task": "You are a French-English dictionary. Give the short English meaning (2-8 words) of the French word. If it is a proper name, an abbreviation, or you are not sure of its meaning, reply exactly UNKNOWN. Reply with the meaning only.\n\nFrench word: bateau-porte\n(It appears as a related/derived term of \"porte\".)",
+  "X": "Door-shaped boat",
+  "Y": "floating gate or dock gate"
+ },
+ {
+  "id": "W:l’ouvrir",
+  "kind": "word",
+  "task": "You are a French-English dictionary. Give the short English meaning (2-8 words) of the French word. If it is a proper name, an abbreviation, or you are not sure of its meaning, reply exactly UNKNOWN. Reply with the meaning only.\n\nFrench word: l’ouvrir\n(It appears as a related/derived term of \"ouvrir\".)",
+  "X": "to open it",
+  "Y": "to open it"
+ },
+ {
+  "id": "W:port-musée",
+  "kind": "word",
+  "task": "You are a French-English dictionary. Give the short English meaning (2-8 words) of the French word. If it is a proper name, an abbreviation, or you are not sure of its meaning, reply exactly UNKNOWN. Reply with the meaning only.\n\nFrench word: port-musée\n(It appears as a related/derived term of \"port\".)",
+  "X": "Museum port",
+  "Y": "museum located in a port"
+ },
+ {
+  "id": "W:décroire",
+  "kind": "word",
+  "task": "You are a French-English dictionary. Give the short English meaning (2-8 words) of the French word. If it is a proper name, an abbreviation, or you are not sure of its meaning, reply exactly UNKNOWN. Reply with the meaning only.\n\nFrench word: décroire\n(It appears as a related/derived term of \"croire\".)",
+  "X": "to disbelieve",
+  "Y": "to decrease\nto decline\nto diminish\nto fall\nto drop\nto go down\nto diminish in value\nto decrease in amount"
+ },
+ {
+  "id": "W:mange-rave",
+  "kind": "word",
+  "task": "You are a French-English dictionary. Give the short English meaning (2-8 words) of the French word. If it is a proper name, an abbreviation, or you are not sure of its meaning, reply exactly UNKNOWN. Reply with the meaning only.\n\nFrench word: mange-rave\n(It appears as a related/derived term of \"manger\".)",
+  "X": "Rabbit",
+  "Y": "turnip eater"
+ },
+ {
+  "id": "W:sous-période",
+  "kind": "word",
+  "task": "You are a French-English dictionary. Give the short English meaning (2-8 words) of the French word. If it is a proper name, an abbreviation, or you are not sure of its meaning, reply exactly UNKNOWN. Reply with the meaning only.\n\nFrench word: sous-période\n(It appears as a related/derived term of \"période\".)",
+  "X": "sub-period",
+  "Y": "Subperiod"
+ },
+ {
+  "id": "W:avant-soirée",
+  "kind": "word",
+  "task": "You are a French-English dictionary. Give the short English meaning (2-8 words) of the French word. If it is a proper name, an abbreviation, or you are not sure of its meaning, reply exactly UNKNOWN. Reply with the meaning only.\n\nFrench word: avant-soirée\n(It appears as a related/derived term of \"soirée\".)",
+  "X": "evening party or social gathering",
+  "Y": "pre-party"
+ },
+ {
+  "id": "W:tout-voiture",
+  "kind": "word",
+  "task": "You are a French-English dictionary. Give the short English meaning (2-8 words) of the French word. If it is a proper name, an abbreviation, or you are not sure of its meaning, reply exactly UNKNOWN. Reply with the meaning only.\n\nFrench word: tout-voiture\n(It appears as a related/derived term of \"voiture\".)",
+  "X": "UNKNOWN",
+  "Y": "All-terrain vehicle"
+ },
+ {
+  "id": "W:dégrossissement",
+  "kind": "word",
+  "task": "You are a French-English dictionary. Give the short English meaning (2-8 words) of the French word. If it is a proper name, an abbreviation, or you are not sure of its meaning, reply exactly UNKNOWN. Reply with the meaning only.\n\nFrench word: dégrossissement\n(It appears as a related/derived term of \"gros\".)",
+  "X": "Roughening or smoothing",
+  "Y": "Roughing out; initial shaping"
+ },
+ {
+  "id": "W:CLE",
+  "kind": "word",
+  "task": "You are a French-English dictionary. Give the short English meaning (2-8 words) of the French word. If it is a proper name, an abbreviation, or you are not sure of its meaning, reply exactly UNKNOWN. Reply with the meaning only.\n\nFrench word: CLE\n(It appears as a related/derived term of \"entreprise\".)",
+  "X": "Key",
+  "Y": "KEY"
+ },
+ {
+  "id": "W:créable",
+  "kind": "word",
+  "task": "You are a French-English dictionary. Give the short English meaning (2-8 words) of the French word. If it is a proper name, an abbreviation, or you are not sure of its meaning, reply exactly UNKNOWN. Reply with the meaning only.\n\nFrench word: créable\n(It appears as a related/derived term of \"créer\".)",
+  "X": "able to create",
+  "Y": "capable of being created"
+ },
+ {
+  "id": "W:moutonnité",
+  "kind": "word",
+  "task": "You are a French-English dictionary. Give the short English meaning (2-8 words) of the French word. If it is a proper name, an abbreviation, or you are not sure of its meaning, reply exactly UNKNOWN. Reply with the meaning only.\n\nFrench word: moutonnité\n(It appears as a related/derived term of \"mouton\".)",
+  "X": "Sheep-like quality or characteristic",
+  "Y": "Sheep-like quality"
+ },
+ {
+  "id": "W:eurobanane",
+  "kind": "word",
+  "task": "You are a French-English dictionary. Give the short English meaning (2-8 words) of the French word. If it is a proper name, an abbreviation, or you are not sure of its meaning, reply exactly UNKNOWN. Reply with the meaning only.\n\nFrench word: eurobanane\n(It appears as a related/derived term of \"banane\".)",
+  "X": "European banana",
+  "Y": "European banana"
+ },
+ {
+  "id": "W:co-signer",
+  "kind": "word",
+  "task": "You are a French-English dictionary. Give the short English meaning (2-8 words) of the French word. If it is a proper name, an abbreviation, or you are not sure of its meaning, reply exactly UNKNOWN. Reply with the meaning only.\n\nFrench word: co-signer\n(It appears as a related/derived term of \"signer\".)",
+  "X": "Sign jointly with another person",
+  "Y": "A person who signs a loan or contract"
+ },
+ {
+  "id": "W:micro-opération",
+  "kind": "word",
+  "task": "You are a French-English dictionary. Give the short English meaning (2-8 words) of the French word. If it is a proper name, an abbreviation, or you are not sure of its meaning, reply exactly UNKNOWN. Reply with the meaning only.\n\nFrench word: micro-opération\n(It appears as a related/derived term of \"opération\".)",
+  "X": "Small-scale operation",
+  "Y": "micro-operation"
+ },
+ {
+  "id": "W:chasse-corps",
+  "kind": "word",
+  "task": "You are a French-English dictionary. Give the short English meaning (2-8 words) of the French word. If it is a proper name, an abbreviation, or you are not sure of its meaning, reply exactly UNKNOWN. Reply with the meaning only.\n\nFrench word: chasse-corps\n(It appears as a related/derived term of \"corps\".)",
+  "X": "military corps or body",
+  "Y": "Bodyguard or escort"
+ },
+ {
+  "id": "W:antipied",
+  "kind": "word",
+  "task": "You are a French-English dictionary. Give the short English meaning (2-8 words) of the French word. If it is a proper name, an abbreviation, or you are not sure of its meaning, reply exactly UNKNOWN. Reply with the meaning only.\n\nFrench word: antipied\n(It appears as a related/derived term of \"pied\".)",
+  "X": "Opposite foot",
+  "Y": "UNKNOWN"
+ },
+ {
+  "id": "W:brise-raison",
+  "kind": "word",
+  "task": "You are a French-English dictionary. Give the short English meaning (2-8 words) of the French word. If it is a proper name, an abbreviation, or you are not sure of its meaning, reply exactly UNKNOWN. Reply with the meaning only.\n\nFrench word: brise-raison\n(It appears as a related/derived term of \"raison\".)",
+  "X": "reason breaker",
+  "Y": "Windbreak or wind barrier"
+ },
+ {
+  "id": "W:paléohistoire",
+  "kind": "word",
+  "task": "You are a French-English dictionary. Give the short English meaning (2-8 words) of the French word. If it is a proper name, an abbreviation, or you are not sure of its meaning, reply exactly UNKNOWN. Reply with the meaning only.\n\nFrench word: paléohistoire\n(It appears as a related/derived term of \"histoire\".)",
+  "X": "Ancient history",
+  "Y": "prehistoric and early historic periods"
+ },
+ {
+  "id": "W:bleu-manteau",
+  "kind": "word",
+  "task": "You are a French-English dictionary. Give the short English meaning (2-8 words) of the French word. If it is a proper name, an abbreviation, or you are not sure of its meaning, reply exactly UNKNOWN. Reply with the meaning only.\n\nFrench word: bleu-manteau\n(It appears as a related/derived term of \"manteau\".)",
+  "X": "blue-winged teal",
+  "Y": "Blue coat"
+ },
+ {
+  "id": "W:bonnet-de-prêtre",
+  "kind": "word",
+  "task": "You are a French-English dictionary. Give the short English meaning (2-8 words) of the French word. If it is a proper name, an abbreviation, or you are not sure of its meaning, reply exactly UNKNOWN. Reply with the meaning only.\n\nFrench word: bonnet-de-prêtre\n(It appears as a related/derived term of \"bonnet\".)",
+  "X": "Priest's cap",
+  "Y": "bishop's mitre"
+ },
+ {
+  "id": "W:ACP",
+  "kind": "word",
+  "task": "You are a French-English dictionary. Give the short English meaning (2-8 words) of the French word. If it is a proper name, an abbreviation, or you are not sure of its meaning, reply exactly UNKNOWN. Reply with the meaning only.\n\nFrench word: ACP\n(It appears as a related/derived term of \"principal\".)",
+  "X": "UNKNOWN",
+  "Y": "Assistant for Principal"
+ },
+ {
+  "id": "W:APS",
+  "kind": "word",
+  "task": "You are a French-English dictionary. Give the short English meaning (2-8 words) of the French word. If it is a proper name, an abbreviation, or you are not sure of its meaning, reply exactly UNKNOWN. Reply with the meaning only.\n\nFrench word: APS\n(It appears as a related/derived term of \"projet\".)",
+  "X": "Advanced Project Support",
+  "Y": "UNKNOWN"
+ },
+ {
+  "id": "W:coupe-bourgeon",
+  "kind": "word",
+  "task": "You are a French-English dictionary. Give the short English meaning (2-8 words) of the French word. If it is a proper name, an abbreviation, or you are not sure of its meaning, reply exactly UNKNOWN. Reply with the meaning only.\n\nFrench word: coupe-bourgeon\n(It appears as a related/derived term of \"couper\".)",
+  "X": "bud cutter",
+  "Y": "Pruning shears"
+ },
+ {
+  "id": "W:criste-marine",
+  "kind": "word",
+  "task": "You are a French-English dictionary. Give the short English meaning (2-8 words) of the French word. If it is a proper name, an abbreviation, or you are not sure of its meaning, reply exactly UNKNOWN. Reply with the meaning only.\n\nFrench word: criste-marine\n(It appears as a related/derived term of \"marin\".)",
+  "X": "Seaweed\n</think>\n\nSeaweed",
+  "Y": "sea rocket"
+ },
+ {
+  "id": "W:cherche-fiche",
+  "kind": "word",
+  "task": "You are a French-English dictionary. Give the short English meaning (2-8 words) of the French word. If it is a proper name, an abbreviation, or you are not sure of its meaning, reply exactly UNKNOWN. Reply with the meaning only.\n\nFrench word: cherche-fiche\n(It appears as a related/derived term of \"chercher\".)",
+  "X": "Fishing rod holder",
+  "Y": "Index card catalog"
+ },
+ {
+  "id": "W:cherche-midi",
+  "kind": "word",
+  "task": "You are a French-English dictionary. Give the short English meaning (2-8 words) of the French word. If it is a proper name, an abbreviation, or you are not sure of its meaning, reply exactly UNKNOWN. Reply with the meaning only.\n\nFrench word: cherche-midi\n(It appears as a related/derived term of \"chercher\".)",
+  "X": "A device for finding the sun",
+  "Y": "person who overthinks or hesitates"
+ },
+ {
+  "id": "W:faux-frère",
+  "kind": "word",
+  "task": "You are a French-English dictionary. Give the short English meaning (2-8 words) of the French word. If it is a proper name, an abbreviation, or you are not sure of its meaning, reply exactly UNKNOWN. Reply with the meaning only.\n\nFrench word: faux-frère\n(It appears as a related/derived term of \"frère\".)",
+  "X": "false brother",
+  "Y": "False brother"
+ },
+ {
+  "id": "W:gnouf",
+  "kind": "word",
+  "task": "You are a French-English dictionary. Give the short English meaning (2-8 words) of the French word. If it is a proper name, an abbreviation, or you are not sure of its meaning, reply exactly UNKNOWN. Reply with the meaning only.\n\nFrench word: gnouf\n(It appears as a synonym of \"prison\".)",
+  "X": "prison",
+  "Y": "prison"
+ },
+ {
+  "id": "W:contre-poser",
+  "kind": "word",
+  "task": "You are a French-English dictionary. Give the short English meaning (2-8 words) of the French word. If it is a proper name, an abbreviation, or you are not sure of its meaning, reply exactly UNKNOWN. Reply with the meaning only.\n\nFrench word: contre-poser\n(It appears as a related/derived term of \"poser\".)",
+  "X": "to counterpose",
+  "Y": "to place in opposition"
+ },
+ {
+  "id": "W:sotto-voce",
+  "kind": "word",
+  "task": "You are a French-English dictionary. Give the short English meaning (2-8 words) of the French word. If it is a proper name, an abbreviation, or you are not sure of its meaning, reply exactly UNKNOWN. Reply with the meaning only.\n\nFrench word: sotto-voce\n(It appears as a related/derived term of \"voix\".)",
+  "X": "under voice",
+  "Y": "in a low voice"
+ },
+ {
+  "id": "W:copie-lettres",
+  "kind": "word",
+  "task": "You are a French-English dictionary. Give the short English meaning (2-8 words) of the French word. If it is a proper name, an abbreviation, or you are not sure of its meaning, reply exactly UNKNOWN. Reply with the meaning only.\n\nFrench word: copie-lettres\n(It appears as a related/derived term of \"lettre\".)",
+  "X": "carbon copy of a letter",
+  "Y": "Copy letters"
+ },
+ {
+  "id": "W:co-roi",
+  "kind": "word",
+  "task": "You are a French-English dictionary. Give the short English meaning (2-8 words) of the French word. If it is a proper name, an abbreviation, or you are not sure of its meaning, reply exactly UNKNOWN. Reply with the meaning only.\n\nFrench word: co-roi\n(It appears as a related/derived term of \"roi\".)",
+  "X": "co-king",
+  "Y": "co-king"
+ },
+ {
+  "id": "W:contre-modèle",
+  "kind": "word",
+  "task": "You are a French-English dictionary. Give the short English meaning (2-8 words) of the French word. If it is a proper name, an abbreviation, or you are not sure of its meaning, reply exactly UNKNOWN. Reply with the meaning only.\n\nFrench word: contre-modèle\n(It appears as a related/derived term of \"modèle\".)",
+  "X": "counter-model",
+  "Y": "counter-model"
+ },
+ {
+  "id": "W:maxi-manteau",
+  "kind": "word",
+  "task": "You are a French-English dictionary. Give the short English meaning (2-8 words) of the French word. If it is a proper name, an abbreviation, or you are not sure of its meaning, reply exactly UNKNOWN. Reply with the meaning only.\n\nFrench word: maxi-manteau\n(It appears as a related/derived term of \"manteau\".)",
+  "X": "Long coat",
+  "Y": "maxi coat"
+ },
+ {
+  "id": "W:fourchettée",
+  "kind": "word",
+  "task": "You are a French-English dictionary. Give the short English meaning (2-8 words) of the French word. If it is a proper name, an abbreviation, or you are not sure of its meaning, reply exactly UNKNOWN. Reply with the meaning only.\n\nFrench word: fourchettée\n(It appears as a related/derived term of \"fourchette\".)",
+  "X": "forked",
+  "Y": "forked"
+ },
+ {
+  "id": "W:ECL",
+  "kind": "word",
+  "task": "You are a French-English dictionary. Give the short English meaning (2-8 words) of the French word. If it is a proper name, an abbreviation, or you are not sure of its meaning, reply exactly UNKNOWN. Reply with the meaning only.\n\nFrench word: ECL\n(It appears as a related/derived term of \"entreprise\".)",
+  "X": "Establishment of commercial activity",
+  "Y": "Limited Liability Company"
+ },
+ {
+  "id": "W:langueyer",
+  "kind": "word",
+  "task": "You are a French-English dictionary. Give the short English meaning (2-8 words) of the French word. If it is a proper name, an abbreviation, or you are not sure of its meaning, reply exactly UNKNOWN. Reply with the meaning only.\n\nFrench word: langueyer\n(It appears as a related/derived term of \"langue\".)",
+  "X": "To flatter with excessive praise",
+  "Y": "to lick\nto lick one's wounds\nto lick one's chops"
+ },
+ {
+  "id": "W:méga-projet",
+  "kind": "word",
+  "task": "You are a French-English dictionary. Give the short English meaning (2-8 words) of the French word. If it is a proper name, an abbreviation, or you are not sure of its meaning, reply exactly UNKNOWN. Reply with the meaning only.\n\nFrench word: méga-projet\n(It appears as a related/derived term of \"projet\".)",
+  "X": "mega-project",
+  "Y": "mega-project"
+ },
+ {
+  "id": "W:cabourd",
+  "kind": "word",
+  "task": "You are a French-English dictionary. Give the short English meaning (2-8 words) of the French word. If it is a proper name, an abbreviation, or you are not sure of its meaning, reply exactly UNKNOWN. Reply with the meaning only.\n\nFrench word: cabourd\n(It appears as a synonym of \"fou\".)",
+  "X": "crazy, mad",
+  "Y": "confused or disoriented"
+ },
+ {
+  "id": "W:emmerder",
+  "kind": "word",
+  "task": "You are a French-English dictionary. Give the short English meaning (2-8 words) of the French word. If it is a proper name, an abbreviation, or you are not sure of its meaning, reply exactly UNKNOWN. Reply with the meaning only.\n\nFrench word: emmerder\n(It appears as a related/derived term of \"merde\".)",
+  "X": "To annoy or bother someone",
+  "Y": "to annoy, to bother"
+ },
+ {
+  "id": "W:anglifier",
+  "kind": "word",
+  "task": "You are a French-English dictionary. Give the short English meaning (2-8 words) of the French word. If it is a proper name, an abbreviation, or you are not sure of its meaning, reply exactly UNKNOWN. Reply with the meaning only.\n\nFrench word: anglifier\n(It appears as a related/derived term of \"anglais\".)",
+  "X": "To anglicize",
+  "Y": "to make English\nto anglicize"
+ },
+ {
+  "id": "W:icien",
+  "kind": "word",
+  "task": "You are a French-English dictionary. Give the short English meaning (2-8 words) of the French word. If it is a proper name, an abbreviation, or you are not sure of its meaning, reply exactly UNKNOWN. Reply with the meaning only.\n\nFrench word: icien\n(It appears as a related/derived term of \"ici\".)",
+  "X": "of or relating to here",
+  "Y": "inhabitant of this place"
+ },
+ {
+  "id": "W:franchouiller",
+  "kind": "word",
+  "task": "You are a French-English dictionary. Give the short English meaning (2-8 words) of the French word. If it is a proper name, an abbreviation, or you are not sure of its meaning, reply exactly UNKNOWN. Reply with the meaning only.\n\nFrench word: franchouiller\n(It appears as a related/derived term of \"français\".)",
+  "X": "To speak French poorly",
+  "Y": "To act like a French person"
+ },
+ {
+  "id": "W:écolâtre",
+  "kind": "word",
+  "task": "You are a French-English dictionary. Give the short English meaning (2-8 words) of the French word. If it is a proper name, an abbreviation, or you are not sure of its meaning, reply exactly UNKNOWN. Reply with the meaning only.\n\nFrench word: écolâtre\n(It appears as a related/derived term of \"école\".)",
+  "X": "Schoolboy",
+  "Y": "headmaster of a medieval school"
+ },
+ {
+  "id": "W:veauter",
+  "kind": "word",
+  "task": "You are a French-English dictionary. Give the short English meaning (2-8 words) of the French word. If it is a proper name, an abbreviation, or you are not sure of its meaning, reply exactly UNKNOWN. Reply with the meaning only.\n\nFrench word: veauter\n(It appears as a related/derived term of \"voter\".)",
+  "X": "UNKNOWN",
+  "Y": "to vote\nto cast a ballot\nto vote for"
+ },
+ {
+  "id": "W:AG",
+  "kind": "word",
+  "task": "You are a French-English dictionary. Give the short English meaning (2-8 words) of the French word. If it is a proper name, an abbreviation, or you are not sure of its meaning, reply exactly UNKNOWN. Reply with the meaning only.\n\nFrench word: AG\n(It appears as a related/derived term of \"assemblée\".)",
+  "X": "Assembly",
+  "Y": "General Assembly"
+ },
+ {
+  "id": "W:vouleur",
+  "kind": "word",
+  "task": "You are a French-English dictionary. Give the short English meaning (2-8 words) of the French word. If it is a proper name, an abbreviation, or you are not sure of its meaning, reply exactly UNKNOWN. Reply with the meaning only.\n\nFrench word: vouleur\n(It appears as a related/derived term of \"vouloir\".)",
+  "X": "willing person",
+  "Y": "one who wants"
+ },
+ {
+  "id": "W:indemandable",
+  "kind": "word",
+  "task": "You are a French-English dictionary. Give the short English meaning (2-8 words) of the French word. If it is a proper name, an abbreviation, or you are not sure of its meaning, reply exactly UNKNOWN. Reply with the meaning only.\n\nFrench word: indemandable\n(It appears as a related/derived term of \"demander\".)",
+  "X": "UNKNOWABLE",
+  "Y": "not requestable"
+ },
+ {
+  "id": "W:animalisable",
+  "kind": "word",
+  "task": "You are a French-English dictionary. Give the short English meaning (2-8 words) of the French word. If it is a proper name, an abbreviation, or you are not sure of its meaning, reply exactly UNKNOWN. Reply with the meaning only.\n\nFrench word: animalisable\n(It appears as a related/derived term of \"animal\".)",
+  "X": "capable of being turned into an animal",
+  "Y": "Capable of being made into an animal"
+ },
+ {
+  "id": "W:garde-vente",
+  "kind": "word",
+  "task": "You are a French-English dictionary. Give the short English meaning (2-8 words) of the French word. If it is a proper name, an abbreviation, or you are not sure of its meaning, reply exactly UNKNOWN. Reply with the meaning only.\n\nFrench word: garde-vente\n(It appears as a related/derived term of \"vente\".)",
+  "X": "Sales counter",
+  "Y": "consignment warehouse"
+ },
+ {
+  "id": "W:journaleux",
+  "kind": "word",
+  "task": "You are a French-English dictionary. Give the short English meaning (2-8 words) of the French word. If it is a proper name, an abbreviation, or you are not sure of its meaning, reply exactly UNKNOWN. Reply with the meaning only.\n\nFrench word: journaleux\n(It appears as a related/derived term of \"journal\".)",
+  "X": "derogatory term for a journalist",
+  "Y": "Relating to a newspaper"
+ },
+ {
+  "id": "W:game",
+  "kind": "word",
+  "task": "You are a French-English dictionary. Give the short English meaning (2-8 words) of the French word. If it is a proper name, an abbreviation, or you are not sure of its meaning, reply exactly UNKNOWN. Reply with the meaning only.\n\nFrench word: game\n(It appears as a synonym of \"match\".)",
+  "X": "competition or contest",
+  "Y": "UNKNOWN"
+ },
+ {
+  "id": "W:prochaineté",
+  "kind": "word",
+  "task": "You are a French-English dictionary. Give the short English meaning (2-8 words) of the French word. If it is a proper name, an abbreviation, or you are not sure of its meaning, reply exactly UNKNOWN. Reply with the meaning only.\n\nFrench word: prochaineté\n(It appears as a related/derived term of \"prochain\".)",
+  "X": "proximity, nearness",
+  "Y": "closeness or nearness"
+ },
+ {
+  "id": "W:gougouttes",
+  "kind": "word",
+  "task": "You are a French-English dictionary. Give the short English meaning (2-8 words) of the French word. If it is a proper name, an abbreviation, or you are not sure of its meaning, reply exactly UNKNOWN. Reply with the meaning only.\n\nFrench word: gougouttes\n(It appears as a synonym of \"sein\".)",
+  "X": "breasts",
+  "Y": "nipples"
+ },
+ {
+  "id": "W:cogestionnaire",
+  "kind": "word",
+  "task": "You are a French-English dictionary. Give the short English meaning (2-8 words) of the French word. If it is a proper name, an abbreviation, or you are not sure of its meaning, reply exactly UNKNOWN. Reply with the meaning only.\n\nFrench word: cogestionnaire\n(It appears as a related/derived term of \"gestion\".)",
+  "X": "co-manager",
+  "Y": "co-manager"
+ },
+ {
+  "id": "W:profilage-client",
+  "kind": "word",
+  "task": "You are a French-English dictionary. Give the short English meaning (2-8 words) of the French word. If it is a proper name, an abbreviation, or you are not sure of its meaning, reply exactly UNKNOWN. Reply with the meaning only.\n\nFrench word: profilage-client\n(It appears as a related/derived term of \"client\".)",
+  "X": "Client profiling",
+  "Y": "client profiling"
+ },
+ {
+  "id": "W:porte-photos",
+  "kind": "word",
+  "task": "You are a French-English dictionary. Give the short English meaning (2-8 words) of the French word. If it is a proper name, an abbreviation, or you are not sure of its meaning, reply exactly UNKNOWN. Reply with the meaning only.\n\nFrench word: porte-photos\n(It appears as a related/derived term of \"photo\".)",
+  "X": "photo holder",
+  "Y": "Photo frame holder"
+ },
+ {
+  "id": "W:cinéma-théâtre",
+  "kind": "word",
+  "task": "You are a French-English dictionary. Give the short English meaning (2-8 words) of the French word. If it is a proper name, an abbreviation, or you are not sure of its meaning, reply exactly UNKNOWN. Reply with the meaning only.\n\nFrench word: cinéma-théâtre\n(It appears as a related/derived term of \"cinéma\".)",
+  "X": "Cinema theater",
+  "Y": "cinema and theater venue"
+ },
+ {
+  "id": "W:advertance",
+  "kind": "word",
+  "task": "You are a French-English dictionary. Give the short English meaning (2-8 words) of the French word. If it is a proper name, an abbreviation, or you are not sure of its meaning, reply exactly UNKNOWN. Reply with the meaning only.\n\nFrench word: advertance\n(It appears as a synonym of \"attention\".)",
+  "X": "UNKNOWN",
+  "Y": "WARNING"
+ },
+ {
+  "id": "W:désencadrer",
+  "kind": "word",
+  "task": "You are a French-English dictionary. Give the short English meaning (2-8 words) of the French word. If it is a proper name, an abbreviation, or you are not sure of its meaning, reply exactly UNKNOWN. Reply with the meaning only.\n\nFrench word: désencadrer\n(It appears as a related/derived term of \"cadre\".)",
+  "X": "to remove from frame",
+  "Y": "to unframe"
+ },
+ {
+  "id": "W:EPM",
+  "kind": "word",
+  "task": "You are a French-English dictionary. Give the short English meaning (2-8 words) of the French word. If it is a proper name, an abbreviation, or you are not sure of its meaning, reply exactly UNKNOWN. Reply with the meaning only.\n\nFrench word: EPM\n(It appears as a related/derived term of \"public\".)",
+  "X": "UNKNOWN",
+  "Y": "Electronic Public Management"
+ },
+ {
+  "id": "W:justicialiste",
+  "kind": "word",
+  "task": "You are a French-English dictionary. Give the short English meaning (2-8 words) of the French word. If it is a proper name, an abbreviation, or you are not sure of its meaning, reply exactly UNKNOWN. Reply with the meaning only.\n\nFrench word: justicialiste\n(It appears as a related/derived term of \"justice\".)",
+  "X": "relating to justice",
+  "Y": "supporter of Peronism"
+ },
+ {
+  "id": "W:montre-chronomètre",
+  "kind": "word",
+  "task": "You are a French-English dictionary. Give the short English meaning (2-8 words) of the French word. If it is a proper name, an abbreviation, or you are not sure of its meaning, reply exactly UNKNOWN. Reply with the meaning only.\n\nFrench word: montre-chronomètre\n(It appears as a related/derived term of \"montre\".)",
+  "X": "stopwatch",
+  "Y": "watch and chronometer"
+ },
+ {
+  "id": "W:Côtes-de-Fer",
+  "kind": "word",
+  "task": "You are a French-English dictionary. Give the short English meaning (2-8 words) of the French word. If it is a proper name, an abbreviation, or you are not sure of its meaning, reply exactly UNKNOWN. Reply with the meaning only.\n\nFrench word: Côtes-de-Fer\n(It appears as a related/derived term of \"fer\".)",
+  "X": "Coastal hills of iron",
+  "Y": "Iron Hills"
+ },
+ {
+  "id": "W:stadière",
+  "kind": "word",
+  "task": "You are a French-English dictionary. Give the short English meaning (2-8 words) of the French word. If it is a proper name, an abbreviation, or you are not sure of its meaning, reply exactly UNKNOWN. Reply with the meaning only.\n\nFrench word: stadière\n(It appears as a related/derived term of \"stade\".)",
+  "X": "UNKNOWN",
+  "Y": "A stadium manager"
+ },
+ {
+  "id": "W:mòda",
+  "kind": "word",
+  "task": "You are a French-English dictionary. Give the short English meaning (2-8 words) of the French word. If it is a proper name, an abbreviation, or you are not sure of its meaning, reply exactly UNKNOWN. Reply with the meaning only.\n\nFrench word: mòda\n(It appears as a related/derived term of \"mode\".)",
+  "X": "fashionable style",
+  "Y": "UNKNOWN"
+ },
+ {
+  "id": "W:livre-catalogue",
+  "kind": "word",
+  "task": "You are a French-English dictionary. Give the short English meaning (2-8 words) of the French word. If it is a proper name, an abbreviation, or you are not sure of its meaning, reply exactly UNKNOWN. Reply with the meaning only.\n\nFrench word: livre-catalogue\n(It appears as a related/derived term of \"livre\".)",
+  "X": "catalogue book",
+  "Y": "Book-catalogue"
+ },
+ {
+  "id": "W:mal-jugé",
+  "kind": "word",
+  "task": "You are a French-English dictionary. Give the short English meaning (2-8 words) of the French word. If it is a proper name, an abbreviation, or you are not sure of its meaning, reply exactly UNKNOWN. Reply with the meaning only.\n\nFrench word: mal-jugé\n(It appears as a related/derived term of \"mal\".)",
+  "X": "poorly judged",
+  "Y": "misjudged"
+ },
+ {
+  "id": "W:télo",
+  "kind": "word",
+  "task": "You are a French-English dictionary. Give the short English meaning (2-8 words) of the French word. If it is a proper name, an abbreviation, or you are not sure of its meaning, reply exactly UNKNOWN. Reply with the meaning only.\n\nFrench word: télo\n(It appears as a related/derived term of \"hôtel\".)",
+  "X": "UNKNOWN",
+  "Y": "hotel"
+ },
+ {
+  "id": "W:Banania",
+  "kind": "word",
+  "task": "You are a French-English dictionary. Give the short English meaning (2-8 words) of the French word. If it is a proper name, an abbreviation, or you are not sure of its meaning, reply exactly UNKNOWN. Reply with the meaning only.\n\nFrench word: Banania\n(It appears as a related/derived term of \"banane\".)",
+  "X": "Banana",
+  "Y": "UNKNOWN"
+ },
+ {
+  "id": "W:passe-port",
+  "kind": "word",
+  "task": "You are a French-English dictionary. Give the short English meaning (2-8 words) of the French word. If it is a proper name, an abbreviation, or you are not sure of its meaning, reply exactly UNKNOWN. Reply with the meaning only.\n\nFrench word: passe-port\n(It appears as a related/derived term of \"port\".)",
+  "X": "Travel document for international identification",
+  "Y": "Passport"
+ },
+ {
+  "id": "W:SCP",
+  "kind": "word",
+  "task": "You are a French-English dictionary. Give the short English meaning (2-8 words) of the French word. If it is a proper name, an abbreviation, or you are not sure of its meaning, reply exactly UNKNOWN. Reply with the meaning only.\n\nFrench word: SCP\n(It appears as a related/derived term of \"principal\".)",
+  "X": "Principal's secretary",
+  "Y": "Short Communication Paper"
+ },
+ {
+  "id": "W:co-direction",
+  "kind": "word",
+  "task": "You are a French-English dictionary. Give the short English meaning (2-8 words) of the French word. If it is a proper name, an abbreviation, or you are not sure of its meaning, reply exactly UNKNOWN. Reply with the meaning only.\n\nFrench word: co-direction\n(It appears as a related/derived term of \"direction\".)",
+  "X": "co-direction",
+  "Y": "Joint leadership or co-management"
+ },
+ {
+  "id": "W:contre-lettre",
+  "kind": "word",
+  "task": "You are a French-English dictionary. Give the short English meaning (2-8 words) of the French word. If it is a proper name, an abbreviation, or you are not sure of its meaning, reply exactly UNKNOWN. Reply with the meaning only.\n\nFrench word: contre-lettre\n(It appears as a related/derived term of \"lettre\".)",
+  "X": "Counterletter",
+  "Y": "counterletter"
+ },
+ {
+  "id": "W:bien-aise",
+  "kind": "word",
+  "task": "You are a French-English dictionary. Give the short English meaning (2-8 words) of the French word. If it is a proper name, an abbreviation, or you are not sure of its meaning, reply exactly UNKNOWN. Reply with the meaning only.\n\nFrench word: bien-aise\n(It appears as a related/derived term of \"bien\".)",
+  "X": "comfortable, at ease",
+  "Y": "comfortable ease"
+ },
+ {
+  "id": "W:décrisser",
+  "kind": "word",
+  "task": "You are a French-English dictionary. Give the short English meaning (2-8 words) of the French word. If it is a proper name, an abbreviation, or you are not sure of its meaning, reply exactly UNKNOWN. Reply with the meaning only.\n\nFrench word: décrisser\n(It appears as a synonym of \"partir\".)",
+  "X": "to leave",
+  "Y": "to leave, to go away"
+ },
+ {
+  "id": "W:place-jardin",
+  "kind": "word",
+  "task": "You are a French-English dictionary. Give the short English meaning (2-8 words) of the French word. If it is a proper name, an abbreviation, or you are not sure of its meaning, reply exactly UNKNOWN. Reply with the meaning only.\n\nFrench word: place-jardin\n(It appears as a related/derived term of \"place\".)",
+  "X": "garden square",
+  "Y": "Garden square"
+ },
+ {
+  "id": "W:intercontrat",
+  "kind": "word",
+  "task": "You are a French-English dictionary. Give the short English meaning (2-8 words) of the French word. If it is a proper name, an abbreviation, or you are not sure of its meaning, reply exactly UNKNOWN. Reply with the meaning only.\n\nFrench word: intercontrat\n(It appears as a related/derived term of \"contrat\".)",
+  "X": "contractual agreement between two parties",
+  "Y": "intercontractual agreement"
+ },
+ {
+  "id": "W:revoter",
+  "kind": "word",
+  "task": "You are a French-English dictionary. Give the short English meaning (2-8 words) of the French word. If it is a proper name, an abbreviation, or you are not sure of its meaning, reply exactly UNKNOWN. Reply with the meaning only.\n\nFrench word: revoter\n(It appears as a related/derived term of \"voter\".)",
+  "X": "vote again",
+  "Y": "to vote again"
+ },
+ {
+  "id": "W:jouette",
+  "kind": "word",
+  "task": "You are a French-English dictionary. Give the short English meaning (2-8 words) of the French word. If it is a proper name, an abbreviation, or you are not sure of its meaning, reply exactly UNKNOWN. Reply with the meaning only.\n\nFrench word: jouette\n(It appears as a related/derived term of \"jouer\".)",
+  "X": "toy",
+  "Y": "rope, cord, or hawser"
+ },
+ {
+  "id": "W:rééviter",
+  "kind": "word",
+  "task": "You are a French-English dictionary. Give the short English meaning (2-8 words) of the French word. If it is a proper name, an abbreviation, or you are not sure of its meaning, reply exactly UNKNOWN. Reply with the meaning only.\n\nFrench word: rééviter\n(It appears as a related/derived term of \"éviter\".)",
+  "X": "to avoid again",
+  "Y": "to avoid again"
+ },
+ {
+  "id": "W:démaigrir",
+  "kind": "word",
+  "task": "You are a French-English dictionary. Give the short English meaning (2-8 words) of the French word. If it is a proper name, an abbreviation, or you are not sure of its meaning, reply exactly UNKNOWN. Reply with the meaning only.\n\nFrench word: démaigrir\n(It appears as a related/derived term of \"maigre\".)",
+  "X": "to lose weight",
+  "Y": "To lose weight; to become thinner"
+ },
+ {
+  "id": "W:placette",
+  "kind": "word",
+  "task": "You are a French-English dictionary. Give the short English meaning (2-8 words) of the French word. If it is a proper name, an abbreviation, or you are not sure of its meaning, reply exactly UNKNOWN. Reply with the meaning only.\n\nFrench word: placette\n(It appears as a related/derived term of \"place\".)",
+  "X": "small square or plaza",
+  "Y": "Small square of land"
+ },
+ {
+  "id": "W:banquable",
+  "kind": "word",
+  "task": "You are a French-English dictionary. Give the short English meaning (2-8 words) of the French word. If it is a proper name, an abbreviation, or you are not sure of its meaning, reply exactly UNKNOWN. Reply with the meaning only.\n\nFrench word: banquable\n(It appears as a related/derived term of \"banque\".)",
+  "X": "Capable of being banked",
+  "Y": "eligible for banking services"
+ },
+ {
+  "id": "W:vidéofliquer",
+  "kind": "word",
+  "task": "You are a French-English dictionary. Give the short English meaning (2-8 words) of the French word. If it is a proper name, an abbreviation, or you are not sure of its meaning, reply exactly UNKNOWN. Reply with the meaning only.\n\nFrench word: vidéofliquer\n(It appears as a related/derived term of \"vidéo\".)",
+  "X": "To video record or film secretly.",
+  "Y": "To record and play back video"
+ },
+ {
+  "id": "W:livre-programme",
+  "kind": "word",
+  "task": "You are a French-English dictionary. Give the short English meaning (2-8 words) of the French word. If it is a proper name, an abbreviation, or you are not sure of its meaning, reply exactly UNKNOWN. Reply with the meaning only.\n\nFrench word: livre-programme\n(It appears as a related/derived term of \"livre\".)",
+  "X": "Program book",
+  "Y": "curriculum"
+ },
+ {
+  "id": "W:fissa",
+  "kind": "word",
+  "task": "You are a French-English dictionary. Give the short English meaning (2-8 words) of the French word. If it is a proper name, an abbreviation, or you are not sure of its meaning, reply exactly UNKNOWN. Reply with the meaning only.\n\nFrench word: fissa\n(It appears as a synonym of \"rapidement\".)",
+  "X": "quickly, rapidly",
+  "Y": "quickly"
+ },
+ {
+  "id": "W:MP",
+  "kind": "word",
+  "task": "You are a French-English dictionary. Give the short English meaning (2-8 words) of the French word. If it is a proper name, an abbreviation, or you are not sure of its meaning, reply exactly UNKNOWN. Reply with the meaning only.\n\nFrench word: MP\n(It appears as a related/derived term of \"public\".)",
+  "X": "Municipal Public",
+  "Y": "Member of Parliament"
+ },
+ {
+  "id": "W:objectiviste",
+  "kind": "word",
+  "task": "You are a French-English dictionary. Give the short English meaning (2-8 words) of the French word. If it is a proper name, an abbreviation, or you are not sure of its meaning, reply exactly UNKNOWN. Reply with the meaning only.\n\nFrench word: objectiviste\n(It appears as a related/derived term of \"objectif\".)",
+  "X": "adherent of objectivism",
+  "Y": "one who advocates objectivity"
+ },
+ {
+  "id": "W:aucunement",
+  "kind": "word",
+  "task": "You are a French-English dictionary. Give the short English meaning (2-8 words) of the French word. If it is a proper name, an abbreviation, or you are not sure of its meaning, reply exactly UNKNOWN. Reply with the meaning only.\n\nFrench word: aucunement\n(It appears as a synonym of \"pas\".)",
+  "X": "Not at all",
+  "Y": "not at all"
+ },
+ {
+  "id": "W:coupe-ananas",
+  "kind": "word",
+  "task": "You are a French-English dictionary. Give the short English meaning (2-8 words) of the French word. If it is a proper name, an abbreviation, or you are not sure of its meaning, reply exactly UNKNOWN. Reply with the meaning only.\n\nFrench word: coupe-ananas\n(It appears as a related/derived term of \"couper\".)",
+  "X": "pineapple slicer",
+  "Y": "fruit slicer"
+ },
+ {
+  "id": "W:inframonde",
+  "kind": "word",
+  "task": "You are a French-English dictionary. Give the short English meaning (2-8 words) of the French word. If it is a proper name, an abbreviation, or you are not sure of its meaning, reply exactly UNKNOWN. Reply with the meaning only.\n\nFrench word: inframonde\n(It appears as a related/derived term of \"monde\".)",
+  "X": "The world below",
+  "Y": "underworld"
+ },
+ {
+  "id": "W:revoyager",
+  "kind": "word",
+  "task": "You are a French-English dictionary. Give the short English meaning (2-8 words) of the French word. If it is a proper name, an abbreviation, or you are not sure of its meaning, reply exactly UNKNOWN. Reply with the meaning only.\n\nFrench word: revoyager\n(It appears as a related/derived term of \"voyager\".)",
+  "X": "travel again",
+  "Y": "to travel back"
+ },
+ {
+  "id": "W:étêtage",
+  "kind": "word",
+  "task": "You are a French-English dictionary. Give the short English meaning (2-8 words) of the French word. If it is a proper name, an abbreviation, or you are not sure of its meaning, reply exactly UNKNOWN. Reply with the meaning only.\n\nFrench word: étêtage\n(It appears as a related/derived term of \"tête\".)",
+  "X": "floor or level",
+  "Y": "Topping (removing the top of a tree)"
+ },
+ {
+  "id": "W:lardosse",
+  "kind": "word",
+  "task": "You are a French-English dictionary. Give the short English meaning (2-8 words) of the French word. If it is a proper name, an abbreviation, or you are not sure of its meaning, reply exactly UNKNOWN. Reply with the meaning only.\n\nFrench word: lardosse\n(It appears as a synonym of \"manteau\".)",
+  "X": "Overcoat",
+  "Y": "thick coat"
+ },
+ {
+  "id": "W:cale-pied",
+  "kind": "word",
+  "task": "You are a French-English dictionary. Give the short English meaning (2-8 words) of the French word. If it is a proper name, an abbreviation, or you are not sure of its meaning, reply exactly UNKNOWN. Reply with the meaning only.\n\nFrench word: cale-pied\n(It appears as a related/derived term of \"pied\".)",
+  "X": "footrest",
+  "Y": "footrest"
+ },
+ {
+  "id": "W:infolettre",
+  "kind": "word",
+  "task": "You are a French-English dictionary. Give the short English meaning (2-8 words) of the French word. If it is a proper name, an abbreviation, or you are not sure of its meaning, reply exactly UNKNOWN. Reply with the meaning only.\n\nFrench word: infolettre\n(It appears as a related/derived term of \"lettre\".)",
+  "X": "newsletter",
+  "Y": "Informational letter"
+ },
+ {
+  "id": "W:entr’hiver",
+  "kind": "word",
+  "task": "You are a French-English dictionary. Give the short English meaning (2-8 words) of the French word. If it is a proper name, an abbreviation, or you are not sure of its meaning, reply exactly UNKNOWN. Reply with the meaning only.\n\nFrench word: entr’hiver\n(It appears as a related/derived term of \"hiver\".)",
+  "X": "Late winter",
+  "Y": "Between winter and spring"
+ },
+ {
+  "id": "W:sous-utiliser",
+  "kind": "word",
+  "task": "You are a French-English dictionary. Give the short English meaning (2-8 words) of the French word. If it is a proper name, an abbreviation, or you are not sure of its meaning, reply exactly UNKNOWN. Reply with the meaning only.\n\nFrench word: sous-utiliser\n(It appears as a related/derived term of \"utiliser\".)",
+  "X": "to underutilize",
+  "Y": "to use less than necessary"
+ },
+ {
+  "id": "W:auto-adresser",
+  "kind": "word",
+  "task": "You are a French-English dictionary. Give the short English meaning (2-8 words) of the French word. If it is a proper name, an abbreviation, or you are not sure of its meaning, reply exactly UNKNOWN. Reply with the meaning only.\n\nFrench word: auto-adresser\n(It appears as a related/derived term of \"adresser\".)",
+  "X": "to address oneself",
+  "Y": "to self-address"
+ },
+ {
+  "id": "W:gigacool",
+  "kind": "word",
+  "task": "You are a French-English dictionary. Give the short English meaning (2-8 words) of the French word. If it is a proper name, an abbreviation, or you are not sure of its meaning, reply exactly UNKNOWN. Reply with the meaning only.\n\nFrench word: gigacool\n(It appears as a related/derived term of \"cool\".)",
+  "X": "UNKNOWN",
+  "Y": "Extremely cool"
+ },
+ {
+  "id": "W:grand-peine",
+  "kind": "word",
+  "task": "You are a French-English dictionary. Give the short English meaning (2-8 words) of the French word. If it is a proper name, an abbreviation, or you are not sure of its meaning, reply exactly UNKNOWN. Reply with the meaning only.\n\nFrench word: grand-peine\n(It appears as a related/derived term of \"peine\".)",
+  "X": "severe punishment",
+  "Y": "with great difficulty"
+ },
+ {
+  "id": "W:gantelée",
+  "kind": "word",
+  "task": "You are a French-English dictionary. Give the short English meaning (2-8 words) of the French word. If it is a proper name, an abbreviation, or you are not sure of its meaning, reply exactly UNKNOWN. Reply with the meaning only.\n\nFrench word: gantelée\n(It appears as a related/derived term of \"gant\".)",
+  "X": "gloveful",
+  "Y": "A layer of snow"
+ },
+ {
+  "id": "W:claboter",
+  "kind": "word",
+  "task": "You are a French-English dictionary. Give the short English meaning (2-8 words) of the French word. If it is a proper name, an abbreviation, or you are not sure of its meaning, reply exactly UNKNOWN. Reply with the meaning only.\n\nFrench word: claboter\n(It appears as a synonym of \"mourir\".)",
+  "X": "to die",
+  "Y": "to die (slang)"
+ },
+ {
+  "id": "W:aquabus",
+  "kind": "word",
+  "task": "You are a French-English dictionary. Give the short English meaning (2-8 words) of the French word. If it is a proper name, an abbreviation, or you are not sure of its meaning, reply exactly UNKNOWN. Reply with the meaning only.\n\nFrench word: aquabus\n(It appears as a related/derived term of \"bus\".)",
+  "X": "water bus",
+  "Y": "Water bus"
+ },
+ {
+  "id": "W:calotype",
+  "kind": "word",
+  "task": "You are a French-English dictionary. Give the short English meaning (2-8 words) of the French word. If it is a proper name, an abbreviation, or you are not sure of its meaning, reply exactly UNKNOWN. Reply with the meaning only.\n\nFrench word: calotype\n(It appears as a related/derived term of \"type\".)",
+  "X": "Early photographic process",
+  "Y": "Early photographic process using paper negatives"
+ },
+ {
+  "id": "W:garde-port",
+  "kind": "word",
+  "task": "You are a French-English dictionary. Give the short English meaning (2-8 words) of the French word. If it is a proper name, an abbreviation, or you are not sure of its meaning, reply exactly UNKNOWN. Reply with the meaning only.\n\nFrench word: garde-port\n(It appears as a related/derived term of \"port\".)",
+  "X": "gatekeeper",
+  "Y": "Guard of the port"
+ },
+ {
+  "id": "W:pré-production",
+  "kind": "word",
+  "task": "You are a French-English dictionary. Give the short English meaning (2-8 words) of the French word. If it is a proper name, an abbreviation, or you are not sure of its meaning, reply exactly UNKNOWN. Reply with the meaning only.\n\nFrench word: pré-production\n(It appears as a related/derived term of \"production\".)",
+  "X": "Pre-production phase",
+  "Y": "pre-production phase"
+ },
+ {
+  "id": "W:chauffe-double",
+  "kind": "word",
+  "task": "You are a French-English dictionary. Give the short English meaning (2-8 words) of the French word. If it is a proper name, an abbreviation, or you are not sure of its meaning, reply exactly UNKNOWN. Reply with the meaning only.\n\nFrench word: chauffe-double\n(It appears as a related/derived term of \"double\".)",
+  "X": "double heating",
+  "Y": "double boiler"
+ },
+ {
+  "id": "W:TEP",
+  "kind": "word",
+  "task": "You are a French-English dictionary. Give the short English meaning (2-8 words) of the French word. If it is a proper name, an abbreviation, or you are not sure of its meaning, reply exactly UNKNOWN. Reply with the meaning only.\n\nFrench word: TEP\n(It appears as a related/derived term of \"émission\".)",
+  "X": "Total Energy Expenditure",
+  "Y": "UNKNOWN"
+ },
+ {
+  "id": "W:archifou",
+  "kind": "word",
+  "task": "You are a French-English dictionary. Give the short English meaning (2-8 words) of the French word. If it is a proper name, an abbreviation, or you are not sure of its meaning, reply exactly UNKNOWN. Reply with the meaning only.\n\nFrench word: archifou\n(It appears as a related/derived term of \"fou\".)",
+  "X": "very crazy",
+  "Y": "archifou\nUNKNOWN"
+ },
+ {
+  "id": "W:âge-pivot",
+  "kind": "word",
+  "task": "You are a French-English dictionary. Give the short English meaning (2-8 words) of the French word. If it is a proper name, an abbreviation, or you are not sure of its meaning, reply exactly UNKNOWN. Reply with the meaning only.\n\nFrench word: âge-pivot\n(It appears as a related/derived term of \"âge\".)",
+  "X": "Pivot age",
+  "Y": "pivot age"
+ },
+ {
+  "id": "W:septembriser",
+  "kind": "word",
+  "task": "You are a French-English dictionary. Give the short English meaning (2-8 words) of the French word. If it is a proper name, an abbreviation, or you are not sure of its meaning, reply exactly UNKNOWN. Reply with the meaning only.\n\nFrench word: septembriser\n(It appears as a related/derived term of \"septembre\".)",
+  "X": "To purge or remove in September",
+  "Y": "To make something September"
+ },
+ {
+  "id": "W:mot-dièse",
+  "kind": "word",
+  "task": "You are a French-English dictionary. Give the short English meaning (2-8 words) of the French word. If it is a proper name, an abbreviation, or you are not sure of its meaning, reply exactly UNKNOWN. Reply with the meaning only.\n\nFrench word: mot-dièse\n(It appears as a related/derived term of \"mot\".)",
+  "X": "musical note",
+  "Y": "hashtag"
+ },
+ {
+  "id": "W:JAM",
+  "kind": "word",
+  "task": "You are a French-English dictionary. Give the short English meaning (2-8 words) of the French word. If it is a proper name, an abbreviation, or you are not sure of its meaning, reply exactly UNKNOWN. Reply with the meaning only.\n\nFrench word: JAM\n(It appears as a related/derived term of \"juge\".)",
+  "X": "judge",
+  "Y": "JUDGE"
+ },
+ {
+  "id": "W:discobus",
+  "kind": "word",
+  "task": "You are a French-English dictionary. Give the short English meaning (2-8 words) of the French word. If it is a proper name, an abbreviation, or you are not sure of its meaning, reply exactly UNKNOWN. Reply with the meaning only.\n\nFrench word: discobus\n(It appears as a related/derived term of \"bus\".)",
+  "X": "Bus with a disc",
+  "Y": "bus for transporting discus throwers"
+ },
+ {
+  "id": "W:voiturage",
+  "kind": "word",
+  "task": "You are a French-English dictionary. Give the short English meaning (2-8 words) of the French word. If it is a proper name, an abbreviation, or you are not sure of its meaning, reply exactly UNKNOWN. Reply with the meaning only.\n\nFrench word: voiturage\n(It appears as a related/derived term of \"voiture\".)",
+  "X": "carpooling; ride-sharing",
+  "Y": "Transportation of goods"
+ },
+ {
+  "id": "E:dimanche",
+  "kind": "ety",
+  "task": "Translate the French dictionary etymology into English. Faithfully, nothing added, nothing dropped. Reply with the translation only.\n\n(1131) De l’ancien français dïenenche, venant du latin dies Dominicus (« jour du Seigneur »).",
+  "X": "(1131) From Old French dïenenche, coming from Latin dies Dominicus (\"Lord's day\").",
+  "Y": "(1131) From Old French dïenenche, from Latin dies Dominicus (“day of the Lord”)."
+ },
+ {
+  "id": "E:pareil",
+  "kind": "ety",
+  "task": "Translate the French dictionary etymology into English. Faithfully, nothing added, nothing dropped. Reply with the translation only.\n\nDu latin parilis (« semblable, égal »).",
+  "X": "From Latin parilis (\"similar, equal\").",
+  "Y": "From Latin parilis (\"similar, equal\")."
+ },
+ {
+  "id": "E:ni",
+  "kind": "ety",
+  "task": "Translate the French dictionary etymology into English. Faithfully, nothing added, nothing dropped. Reply with the translation only.\n\nDu latin nec « et… ne… pas ».",
+  "X": "From Latin nec « and… not ».",
+  "Y": "From Latin nec \"and... not...\""
+ },
+ {
+  "id": "E:chance",
+  "kind": "ety",
+  "task": "Translate the French dictionary etymology into English. Faithfully, nothing added, nothing dropped. Reply with the translation only.\n\nDe l’ancien français cheance (« façon de tomber »), déverbal de cheoir. On est passé du général « façon de tomber » au particulier « façon qu’ont les dés de tomber » puis au sens, lié au jeu de dés, d’aléa, de hasard (chacun de ces mots étant lié au jeu de dés) pour enfin, encore plus spécifique, d’aléa positif. Du latin cadentia, participe présent pluriel neutre de cadere, « tomber » ou « finir, se terminer » en parlant d’un mot. → voir cadence",
+  "X": "From Old French cheance (“manner of falling”), a deverbal from cheoir. We went from the general “manner of falling” to the specific “manner in which dice fall” and then to the sense, linked to dice games, of chance, of randomness (each of these words being linked to dice games) and finally, even more specifically, of positive chance. From Latin cadentia, neuter plural present participle of cadere, “to fall” or “to end, to finish” when speaking of a word. → see cadence",
+  "Y": "From Old French cheance (\"way of falling\"), a verbal noun from cheoir. One passed from the general \"way of falling\" to the particular \"way that dice have of falling\" and then to the sense, linked to dice games, of chance or luck (each of these words being linked to dice games) to finally, even more specifically, of positive chance. From Latin cadentia, neuter plural present participle of cadere, \"to fall\" or \"to finish\" when speaking of a word. → see cadence"
+ },
+ {
+  "id": "E:gouvernement",
+  "kind": "ety",
+  "task": "Translate the French dictionary etymology into English. Faithfully, nothing added, nothing dropped. Reply with the translation only.\n\n(XIIe siècle) governement. Dérivé de gouverner avec le suffixe nominal -ment.",
+  "X": "(XIIth century) government. Derived from govern with the nominal suffix -ment.",
+  "Y": "(12th century) government. Derived from gouverner with the nominal suffix -ment."
+ },
+ {
+  "id": "E:voici",
+  "kind": "ety",
+  "task": "Translate the French dictionary etymology into English. Faithfully, nothing added, nothing dropped. Reply with the translation only.\n\nDérivé du moyen français voicy, grammaticalisation de l’impératif vois ci.",
+  "X": "Derived from Middle French voicy, grammaticalization of the imperative vois ci.",
+  "Y": "Derived from Middle French voicy, grammaticalization of the imperative vois ci."
+ },
+ {
+  "id": "E:partir",
+  "kind": "ety",
+  "task": "Translate the French dictionary etymology into English. Faithfully, nothing added, nothing dropped. Reply with the translation only.\n\n(980) Du moyen français partir, de l’ancien français partir, du latin partire (« partager »), du latin classique partiri, « partager », de pars, « part ». (Sens de « quitter un lieu ») (XIIe siècle) De se partir, partir, « se séparer » (de quelqu’un, d’un lieu).",
+  "X": "(980) From Middle French partir, from Old French partir, from Latin partire (\"to share\"), from Classical Latin partiri, \"to share\", from pars, \"part\". (Sense of \"to leave a place\") (12th century) From se partir, partir, \"to separate oneself\" (from someone, from a place).",
+  "Y": "(980) From Middle French partir, from Old French partir, from Latin partire (“to divide”), from Classical Latin partiri, “to divide,” from pars, “part.” (Sense of “to leave a place”) (12th century) From se partir, partir, “to separate” (from someone, from a place)."
+ },
+ {
+  "id": "E:maladie",
+  "kind": "ety",
+  "task": "Translate the French dictionary etymology into English. Faithfully, nothing added, nothing dropped. Reply with the translation only.\n\n(1225) Dérivé de malade, avec le suffixe -ie, pour indiquer un état.",
+  "X": "(1225) Derived from malade, with the suffix -ie, to indicate a state.",
+  "Y": "(1225) Derived from malade, with the suffix -ie, to indicate a state."
+ },
+ {
+  "id": "E:physique",
+  "kind": "ety",
+  "task": "Translate the French dictionary etymology into English. Faithfully, nothing added, nothing dropped. Reply with the translation only.\n\n(Adjectif) Du latin physicus (« physique, naturel, des sciences naturelles ») tiré du grec ancien φυσικός, phusikós (« physique, naturel »). (Nom 1) Du latin physica (« physique, science de la nature »), du grec ancien φυσική, phusikế (« science de la nature ») dérivé de φύσις, phúsis (« nature »). (Nom 2) De l’adjectif physique (« relatif au corps humain »).",
+  "X": "(Adjective) From Latin physicus (\"physical, natural, of natural sciences\"), derived from Ancient Greek φυσικός, phusikós (\"physical, natural\"). (Noun 1) From Latin physica (\"physics, science of nature\"), from Ancient Greek φυσική, phusikē (\"science of nature\"), derived from φύσις, phusis (\"nature\"). (Noun 2) From the adjective physique (\"pertaining to the human body\").",
+  "Y": "(Adjective) From Latin physicus (\"physical, natural, of the natural sciences\") derived from Ancient Greek φυσικός, phusikós (\"physical, natural\"). (Noun 1) From Latin physica (\"physics, science of nature\"), from Ancient Greek φυσική, phusikế (\"science of nature\") derived from φύσις, phúsis (\"nature\"). (Noun 2) From the adjective physique (\"relating to the human body\")."
+ },
+ {
+  "id": "E:ouest",
+  "kind": "ety",
+  "task": "Translate the French dictionary etymology into English. Faithfully, nothing added, nothing dropped. Reply with the translation only.\n\n(1140) Du vieil anglais west, apparenté à l’allemand West, Westen et à l’anglais west.",
+  "X": "(1140) From Old English west, related to German West, Westen and to English west.",
+  "Y": "(1140) From Old English west, related to German West, Westen and to English west."
+ },
+ {
+  "id": "E:autour",
+  "kind": "ety",
+  "task": "Translate the French dictionary etymology into English. Faithfully, nothing added, nothing dropped. Reply with the translation only.\n\n(Adverbe) Composé de au et de tour. (Nom) Du latin acceptor (« autour, épervier »), variante tardive de accipiter ou de astur (« faucon »), mais astur aurait donné non austour, mais astre ; autour vient, non pas de astur, mais de asturius, qui a dû exister comme a existé vulturius, lequel, et non vultur, a donné vautour.",
+  "X": "(Adverb) Composed of au and of tour. (Noun) From Latin acceptor (\"around, kite\"), a late variant of accipiter or of astur (\"falcon\"), but astur would have given non austour, but astre; around comes, not from astur, but from asturius, which must have existed as vulturius existed, which, and not vultur, gave vautour.",
+  "Y": "(Adverb) Composed of au and tour. (Noun) From the Latin acceptor (« around, sparrowhawk »), a late variant of accipiter or astur (« falcon »), but astur would have yielded not austour, but astre; around comes, not from astur, but from asturius, which must have existed as vulturius did, which, and not vultur, gave rise to vautour."
+ },
+ {
+  "id": "E:pas",
+  "kind": "ety",
+  "task": "Translate the French dictionary etymology into English. Faithfully, nothing added, nothing dropped. Reply with the translation only.\n\n(Nom) Du latin passus (« pas, enjambée, marche » ou « trace de pas »). (Adverbe) De l’usage en ancien français d’ajouter un substantif signifiant « le moindre » après ne : Je ne bois goutte. — Je ne mange mie. — Je ne vois point. — Je ne marche pas. L’usage de pas s’est généralisé et la négation ne est pour sa part devenue optionnelle dans le langage courant par un cycle de Jespersen : Je marche pas dans cette combine. — J’vois pas où tu veux en venir.",
+  "X": "(Noun) From Latin passus (“step, stride, walk” or “footprint”). (Adverb) From the Old French usage of adding a noun meaning “the least” after ne: Je ne bois goutte. — Je ne mange mie. — Je ne vois point. — Je ne marche pas. The use of pas became generalized, and the negation ne, in turn, became optional in everyday speech through a Jespersen cycle: Je marche pas dans cette combine. — J’vois pas où tu veux en venir.",
+  "Y": "(Noun) From Latin passus (\"step, stride, walk\" or \"footprint\"). (Adverb) From the usage in Old French of adding a noun meaning \"the least\" after ne: Je ne bois goutte. — Je ne mange mie. — Je ne vois point. — Je ne marche pas. The usage of pas became generalized, and for its part the negation ne became optional in common language through a Jespersen cycle: Je marche pas dans cette combine. — J'vois pas où tu veux en venir."
+ },
+ {
+  "id": "E:affaire",
+  "kind": "ety",
+  "task": "Translate the French dictionary etymology into English. Faithfully, nothing added, nothing dropped. Reply with the translation only.\n\nComposé de à et de faire, une affaire est avant tout une chose à faire, puis une activité (le fait de le faire) pour enfin décrire le résultat.",
+  "X": "Composed of à and de faire, an affaire is first and foremost a thing to do, then an activity (the doing of it) to finally describe the result.",
+  "Y": "Composed of à and faire, an affaire is above all a thing to do, then an activity (the act of doing it), and finally describes the result."
+ },
+ {
+  "id": "E:village",
+  "kind": "ety",
+  "task": "Translate the French dictionary etymology into English. Faithfully, nothing added, nothing dropped. Reply with the translation only.\n\nDu latin villaticus.",
+  "X": "From Latin villaticus.",
+  "Y": "From Latin villaticus."
+ },
+ {
+  "id": "E:taille",
+  "kind": "ety",
+  "task": "Translate the French dictionary etymology into English. Faithfully, nothing added, nothing dropped. Reply with the translation only.\n\n(Vers 1140) Déverbal de tailler. Le sens de « impôt médiéval » dérive du sens de « baguette fendue en deux, dans laquelle on fait des entailles ». (XVIIe siècle) Au sens de « stature », taille est issu de (bien) taillé (en parlant d’une personne), il a alors le sens de « tronc, partie du corps humain depuis les épaules jusqu'aux hanches ». (1718) Il prend aussi le sens restreint de « partie plus ou moins resserrée du tronc entre les côtes et les hanches ». (1842) Par métonymie, il prend le sens de « corsage d'une robe de femme qui prend la taille, corset ».",
+  "X": "(Vers 1140) Derived from the verb tailler. The meaning \"medieval tax\" derives from the meaning \"split stick, in which cuts are made\". (17th century) In the sense of \"stature\", taille comes from (well) taillé (referring to a person), it then has the meaning \"trunk, part of the human body from the shoulders to the hips\". (1718) It also takes the restricted meaning of \"part of the trunk more or less narrowed between the ribs and the hips\". (1842) By metonymy, it takes the meaning of \"bodice of a woman's dress that fits the waist, corset\".",
+  "Y": "(About 1140) Deverbal from tailler. The meaning of “medieval tax” derives from the sense of “split stick, in which notches are made.” (17th century) In the sense of “stature,” taille comes from (bien) taillé (referring to a person), and then has the sense of “trunk, part of the human body from the shoulders to the hips.” (1718) It also takes the restricted sense of “the more or less constricted part of the trunk between the ribs and the hips.” (1842) By metonymy, it takes the sense of “bodice of a woman’s dress that takes the waist, corset.”"
+ },
+ {
+  "id": "E:mais",
+  "kind": "ety",
+  "task": "Translate the French dictionary etymology into English. Faithfully, nothing added, nothing dropped. Reply with the translation only.\n\n(Xe siècle) Du moyen français mais, de l’ancien français mais, mes (« mais, plus »), du latin magis (« plus, plutôt »). (Nom) substantivation de mais.",
+  "X": "(10th century) From Middle French mais, from Old French mais, mes (\"but, more\"), from Latin magis (\"more, rather\"). (Noun) Substantivation of mais.",
+  "Y": "(10th century) From Middle French mais, from Old French mais, mes (\"but, more\"), from Latin magis (\"more, rather\"). (Noun) substantivation of mais."
+ },
+ {
+  "id": "E:drôle",
+  "kind": "ety",
+  "task": "Translate the French dictionary etymology into English. Faithfully, nothing added, nothing dropped. Reply with the translation only.\n\n(XVe siècle) En moyen français drolle, du néerlandais drol (« lutin », « être joyeux et bon vivant »), apparenté à troll, à l’allemand drollig (« mignon, amusant, étrange »).",
+  "X": "(XVth century) In Middle French drolle, from Dutch drol (\"goblin\", \"cheerful and lively being\"), related to troll, to German drollig (\"cute, amusing, strange\").",
+  "Y": "(15th century) In Middle French drolle, from Dutch drol (“imp”, “cheerful and good-living person”), related to troll, to German drollig (“cute, amusing, strange”)."
+ },
+ {
+  "id": "E:nord",
+  "kind": "ety",
+  "task": "Translate the French dictionary etymology into English. Faithfully, nothing added, nothing dropped. Reply with the translation only.\n\n(XIIe siècle) Du vieil anglais norþ, lui-même issu du proto-germanique *nurtha de *ner (gauche [au lever du soleil]). Note : Employé d’abord en Normandie d’où il est progressivement passé dans l’usage des autres régions.",
+  "X": "(12th century) From Old English norþ, itself derived from Proto-Germanic *nurtha from *ner (left [at sunrise]). Note: Used first in Normandy, from where it gradually spread to the usage of other regions.",
+  "Y": "(XIIth century) From Old English norþ, itself derived from Proto-Germanic *nurtha from *ner (left [at sunrise]). Note: First used in Normandy, from where it gradually spread into the usage of other regions."
+ },
+ {
+  "id": "E:dieu",
+  "kind": "ety",
+  "task": "Translate the French dictionary etymology into English. Faithfully, nothing added, nothing dropped. Reply with the translation only.\n\nDu latin deus, de l’indo-européen commun *di- (« briller, soleil, jour, dieu »). Apparenté au grec ancien Ζεύς, Zeús (« Zeus »).",
+  "X": "From Latin deus, from Proto-Indo-European *di- (« to shine, sun, day, god »). Related to Ancient Greek Ζεύς, Zeús (« Zeus »).",
+  "Y": "From Latin deus, from Proto-Indo-European *di- (\"to shine, sun, day, god\"). Cognate with Ancient Greek Ζεύς, Zeús (\"Zeus\")."
+ },
+ {
+  "id": "E:contrôle",
+  "kind": "ety",
+  "task": "Translate the French dictionary etymology into English. Faithfully, nothing added, nothing dropped. Reply with the translation only.\n\nDu moyen français contrerole (« registre tenu en double pour vérification »), issu du latin médiéval contrarotulum (« rouleau tenu en contrepartie d’un autre »), formé de contra- (« en face de, en opposition à ») et rotulus (« petit rouleau de parchemin », diminutif de rota, « roue »). À l’origine, le contre-rôle est un registre parallèle permettant de confronter une liste à une autre afin d’en vérifier l’exactitude. Le mot désigne d’abord le document servant à la comparaison, puis l’action de confronter deux états, et enfin, par extension, l’opération de vérification elle-même.",
+  "X": "From Middle French contrerole (“register kept in duplicate for verification”), from Medieval Latin contrarotulum (“roll kept in counterpart to another”), formed from contra- (“opposite to, in opposition to”) and rotulus (“small parchment roll,” diminutive of rota, “wheel”). Originally, the contre-rôle was a parallel register used to compare one list with another to verify its accuracy. The word first referred to the document used for comparison, then to the act of comparing two records, and finally, by extension, to the verification process itself.",
+  "Y": "From Middle French contrerole (\"double register kept for verification\"), derived from Medieval Latin contrarotulum (\"roll kept in counterpoint to another\"), formed from contra- (\"opposite to, in opposition to\") and rotulus (\"small parchment roll\", diminutive of rota, \"wheel\"). Originally, the counter-roll is a parallel register used to confront one list with another in order to verify its accuracy. The word first designates the document used for comparison, then the action of confronting two states, and finally, by extension, the verification operation itself."
+ },
+ {
+  "id": "E:regarder",
+  "kind": "ety",
+  "task": "Translate the French dictionary etymology into English. Faithfully, nothing added, nothing dropped. Reply with the translation only.\n\n(1100) Du moyen français regarder, reguarder, de l’ancien français regarder, reguarder, dérivé de garder, avec le préfixe re-.",
+  "X": "(1100) From Middle French regarder, reguarder, from Old French regarder, reguarder, derived from garder, with the prefix re-.",
+  "Y": "(1100) From Middle French regarder, reguarder, from Old French regarder, reguarder, derived from garder, with the prefix re-."
+ },
+ {
+  "id": "E:maison",
+  "kind": "ety",
+  "task": "Translate the French dictionary etymology into English. Faithfully, nothing added, nothing dropped. Reply with the translation only.\n\n(Vers 980) Du moyen français maison, de l’ancien français maison, issu du latin mānsiō, -ōnem (« fait de séjourner ; lieu de séjour »). Le mot a subi le même processus de métonymie que habitation dérivant de l’action d’habiter vers le séjour comme endroit.",
+  "X": "(About 980) From Middle French maison, from Old French maison, derived from Latin mānsiō, -ōnem (“act of staying; place of stay”). The word underwent the same metonymic process as habitation, which derives from the action of inhabiting to refer to the place of stay.",
+  "Y": "(Vers 980) From Middle French maison, from Old French maison, derived from Latin mānsiō, -ōnem (\"made of dwelling; place of dwelling\"). The word has undergone the same process of metonymy as habitation, derived from the action of inhabiting, toward the dwelling as a place."
+ },
+ {
+  "id": "E:national",
+  "kind": "ety",
+  "task": "Translate the French dictionary etymology into English. Faithfully, nothing added, nothing dropped. Reply with the translation only.\n\n(1550) Dérivé de nation, avec le suffixe -al. Fut d’abord un terme d’organisation religieuse. (1534) nacional.",
+  "X": "(1550) Derived from nation, with the suffix -al. First used as a term for religious organization. (1534) national.",
+  "Y": "(1550) Derived from nation, with the suffix -al. It was first a term of religious organization. (1534) nacional."
+ },
+ {
+  "id": "E:table",
+  "kind": "ety",
+  "task": "Translate the French dictionary etymology into English. Faithfully, nothing added, nothing dropped. Reply with the translation only.\n\nDu latin tabŭla (« planche, planchette »). Des divers usages de cette planche originelle (meuble, partie plane de certains objets, tablette pour écrire) sont issus les différents sens actuels.",
+  "X": "From Latin tabŭla (\"plank, small board\"). From the various uses of this original plank (furniture, flat part of certain objects, tablet for writing) derive the different current meanings.",
+  "Y": "From Latin tabula (\"plank, small board\"). From the various usages of this original board (furniture, flat part of certain objects, writing tablet) have arisen the different current meanings."
+ },
+ {
+  "id": "E:nombreux",
+  "kind": "ety",
+  "task": "Translate the French dictionary etymology into English. Faithfully, nothing added, nothing dropped. Reply with the translation only.\n\nDu latin numerosus (« nombreux »), de numerus (« nombre »).",
+  "X": "From Latin numerosus (\"numerous\"), from numerus (\"number\").",
+  "Y": "From Latin numerosus (\"numerous\"), from numerus (\"number\")."
+ },
+ {
+  "id": "E:manger",
+  "kind": "ety",
+  "task": "Translate the French dictionary etymology into English. Faithfully, nothing added, nothing dropped. Reply with the translation only.\n\nréférence nécessaire (résoudre le problème) Du moyen français manger, de l’ancien français mangier, issu du latin manducare (« mâcher » et « manger » en latin populaire »), lui-même issu de mandere (« manger »). L’italien mangiare est sans conteste d’origine gallo-romane. Une évolution de manducare conforme aux lois de l’évolution phonétique de l’italien aurait donné *mandocare. De même, en occitan, manjar est dû à la langue d’oïl.",
+  "X": "necessary reference (resolve the problem) From Middle French manger, from Old French mangier, derived from Latin manducare (“to chew” and “to eat” in Vulgar Latin), itself derived from mandere (“to eat”). Italian mangiare is undoubtedly of Gallo-Roman origin. An evolution of manducare in accordance with the laws of Italian phonetic evolution would have yielded *mandocare. Similarly, in Occitan, manjar is due to the langue d’oïl.",
+  "Y": "necessary reference (to solve the problem) From Middle French manger, from Old French mangier, from Latin manducare (\"to chew\" and \"to eat\" in Vulgar Latin), itself from mandere (\"to eat\"). Italian mangiare is without doubt of Gallo-Roman origin. An evolution of manducare in accordance with the laws of Italian phonetic evolution would have given *mandocare. Similarly, in Occitan, manjar is due to the langue d'oïl."
+ },
+ {
+  "id": "E:ils",
+  "kind": "ety",
+  "task": "Translate the French dictionary etymology into English. Faithfully, nothing added, nothing dropped. Reply with the translation only.\n\nDe l'ancien français il, du latin illi, nominatif masculin pluriel de ille. Le -s final s'établit en moyen français, par analogie avec les autres pluriels.",
+  "X": "From Old French il, from Latin illi, the masculine nominative plural of ille. The final -s was established in Middle French by analogy with other plurals.",
+  "Y": "From Old French il, from Latin illi, masculine plural nominative of ille. The final -s was established in Middle French by analogy with other plurals."
+ },
+ {
+  "id": "E:point",
+  "kind": "ety",
+  "task": "Translate the French dictionary etymology into English. Faithfully, nothing added, nothing dropped. Reply with the translation only.\n\nDu moyen français poinct – graphie savante refaite par l’influence de l’étymon latin – de l’ancien français point, du latin pŭnctum (« piqûre, point »), supin du verbe pŭngĕre (« poindre »).",
+  "X": "From Middle French poinct – a learned spelling reshaped by the influence of the Latin etymon – from Old French point, from Latin pŭnctum (“prick, point”), supine of the verb pŭngĕre (“to prick”).",
+  "Y": "From Middle French poinct – a scholarly spelling refashioned under the influence of the Latin etymology – of Old French point, from Latin pŭnctum (\"puncture, dot\"), supine of the verb pŭngĕre (\"to prick\")."
+ },
+ {
+  "id": "E:ton",
+  "kind": "ety",
+  "task": "Translate the French dictionary etymology into English. Faithfully, nothing added, nothing dropped. Reply with the translation only.\n\n(Adjectif possessif) Du latin tuum, tuus, tua. (Nom commun 1) Du latin tonus, lui-même du grec ancien τόνος, tonos (« corde, tension de la corde de la lyre, mode musical, mesure d’un vers, accent tonique »). (Nom commun 2) Possible altération de tenon.",
+  "X": "(Possessive adjective) From Latin tuum, tuus, tua. (Common noun 1) From Latin tonus, itself from Ancient Greek τόνος, tonos (\"string, tension of the lyre string, musical mode, measure of a verse, tonic accent\"). (Common noun 2) Possible alteration of tenon.",
+  "Y": "(Possessive adjective) From Latin tuum, tuus, tua. (Noun 1) From Latin tonus, itself from Ancient Greek τόνος, tonos (« string, tension of the lyre string, musical mode, measure of a verse, tonic accent »). (Noun 2) Possible alteration of tenon."
+ },
+ {
+  "id": "E:cinq",
+  "kind": "ety",
+  "task": "Translate the French dictionary etymology into English. Faithfully, nothing added, nothing dropped. Reply with the translation only.\n\nDu latin populaire cinque (attesté sur des inscriptions), dissimilation du latin classique quinque (« cinq »). De l’indo-européen commun *pénkʷe qui se retrouve dans l’allemand fünf ou l’anglais five, le grec ancien πέντε, pente, le russe пять, piat, le tchèque pět, le persan پنجfa, pandj. Selon John Barrow (Pi in the Sky, Oxford University Press, USA, 1992), cette racine est apparentée au concept de poing, dans la mesure où l’on comptait en fermant progressivement les doigts de la main servant à compter ; à comparer avec l’anglais five et fist, l’allemand fünf et Faust, le tchèque pět et pěst…",
+  "X": "From popular Latin cinque (attested in inscriptions), a dissimilation of classical Latin quinque (“five”). From Proto-Indo-European *pénkʷe, which is found in German fünf, English five, Ancient Greek πέντε, pente, Russian пять, piat, Czech pět, Persian پنج, pandj. According to John Barrow (Pi in the Sky, Oxford University Press, USA, 1992), this root is related to the concept of fist, insofar as counting was done by progressively closing the fingers of the hand used for counting; compare English five and fist, German fünf and Faust, Czech pět and pěst…",
+  "Y": "From popular Latin cinque (attested on inscriptions), a dissimilation of classical Latin quinque (\"five\"). From the common Indo-European *pénkʷe, which is found in German fünf or English five, ancient Greek πέντε, pente, Russian пять, piat, Czech pět, Persian پنجfa, pandj. According to John Barrow (Pi in the Sky, Oxford University Press, USA, 1992), this root is related to the concept of fist, inasmuch as one counts by progressively closing the fingers of the hand used for counting; compare English five and fist, German fünf and Faust, Czech pět and pěst."
+ },
+ {
+  "id": "E:devenir",
+  "kind": "ety",
+  "task": "Translate the French dictionary etymology into English. Faithfully, nothing added, nothing dropped. Reply with the translation only.\n\nDu latin devenire (« aller, se rendre, arriver, parvenir, tomber dans (sur), recourir à, en venir à »), formé du préfixe de- et venire qui a donné « venir ».",
+  "X": "From Latin devenire (\"to go, to go to, to arrive, to reach, to fall into (upon), to resort to, to come to\"), formed from the prefix de- and venire which gave \"to come\".",
+  "Y": "From Latin devenire (\"to go, to make one's way, to arrive, to reach, to fall into (on), to resort to, to come to\"), formed from the prefix de- and venire, which gave rise to \"venir.\""
+ },
+ {
+  "id": "E:plus",
+  "kind": "ety",
+  "task": "Translate the French dictionary etymology into English. Faithfully, nothing added, nothing dropped. Reply with the translation only.\n\nDu latin plus. Cette forme dénote une supplétion, car son étymologie est distincte de celle de beaucoup.",
+  "X": "From Latin plus. This form denotes a suppletion, as its etymology is distinct from that of beaucoup.",
+  "Y": "From Latin plus. This form denotes a suppletion, as its etymology is distinct from that of beaucoup."
+ },
+ {
+  "id": "E:cinéma",
+  "kind": "ety",
+  "task": "Translate the French dictionary etymology into English. Faithfully, nothing added, nothing dropped. Reply with the translation only.\n\n(1899) Apocope de cinématographe.",
+  "X": "(1899) Apocope of cinématographe.",
+  "Y": "(1899) Apocope of cinématographe."
+ },
+ {
+  "id": "E:tour",
+  "kind": "ety",
+  "task": "Translate the French dictionary etymology into English. Faithfully, nothing added, nothing dropped. Reply with the translation only.\n\n(Nom commun 1) Du latin turris (« tour »). (Nom commun 2) Déverbal de tourner. (Nom commun 3) Du latin tornus (« tour de potier »).",
+  "X": "(Noun 1) From Latin turris (“tower”). (Noun 2) Deverbal from tourner. (Noun 3) From Latin tornus (“potter’s wheel”).",
+  "Y": "(Common noun 1) From Latin turris (\"tower\"). (Common noun 2) Verbal noun from tourner. (Common noun 3) From Latin tornus (\"potter's lathe\")."
+ },
+ {
+  "id": "E:vous",
+  "kind": "ety",
+  "task": "Translate the French dictionary etymology into English. Faithfully, nothing added, nothing dropped. Reply with the translation only.\n\nDu latin vos.",
+  "X": "From Latin vos.",
+  "Y": "From Latin vos."
+ },
+ {
+  "id": "E:monde",
+  "kind": "ety",
+  "task": "Translate the French dictionary etymology into English. Faithfully, nothing added, nothing dropped. Reply with the translation only.\n\n(XIIe siècle) Du latin mundus (« ce qui est arrangé, net, pur ») ; comparer cosmos, du grec ancien κόσμος, kósmos (« ce qui est arrangé, ordre »), apparenté à cosmétique.",
+  "X": "(12th century) From Latin mundus (“that which is arranged, clean, pure”); compare cosmos, from Ancient Greek κόσμος, kósmos (“that which is arranged, order”), related to cosmetic.",
+  "Y": "(XIIth century) From Latin mundus (\"that which is arranged, neat, pure\"); compare cosmos, from Ancient Greek κόσμος, kósmos (\"that which is arranged, order\"), related to cosmétique."
+ },
+ {
+  "id": "E:hors",
+  "kind": "ety",
+  "task": "Translate the French dictionary etymology into English. Faithfully, nothing added, nothing dropped. Reply with the translation only.\n\nDe l’ancien français fors issu du latin foras, foris qui dans la quasi-totalité des langues latines a remplacé le latin classique extra : fuera en espagnol, fuori en italien, fora en catalan et portugais, et fòra en occitan Fors a subi un changement de l’aspirée labiale en aspirée pure, rare en français mais habituel en espagnol et en occitan gascon : filius - hijo/hilh par exemple. Le gain et la perte tardifs de cette aspiration en font l'un des seuls mots d'origine latine dont le h soit aspiré. Voir haut et ahaner.",
+  "X": "From Old French fors, derived from Latin foras, foris, which in the vast majority of Latin languages replaced Classical Latin extra: fuera in Spanish, fuori in Italian, fora in Catalan and Portuguese, and fòra in Occitan. Fors has undergone a change from aspirated labial to pure aspirated, rare in French but common in Spanish and Occitan Gascon: filius - hijo/hilh for example. The late gain and loss of this aspiration make it one of the few Latin-origin words whose h is aspirated. See haut and ahaner.",
+  "Y": "From Old French fors, derived from Latin foras, foris, which in the vast majority of Romance languages replaced Classical Latin extra: fuera in Spanish, fuori in Italian, fora in Catalan and Portuguese, and fòra in Occitan. Fors underwent a change from the labial aspirate to a pure aspirate, rare in French but common in Spanish and Gascon Occitan: filius - hijo/hilh, for example. The late acquisition and loss of this aspiration make it one of the very few words of Latin origin with an aspirated h. See haut and ahaner."
+ },
+ {
+  "id": "E:régime",
+  "kind": "ety",
+  "task": "Translate the French dictionary etymology into English. Faithfully, nothing added, nothing dropped. Reply with the translation only.\n\n(Nom commun 1) (1408) Emprunté au latin regimen (« gouvernement »), dérivé de regere « diriger » → voir régir. (1190) regisme, « royaume ». (Nom commun 2) Emprunté à l’espagnol racimo (« grappe de raisin »).",
+  "X": "(Common noun 1) (1408) Borrowed from Latin regimen (“government”), derived from regere “to direct” → see régir. (1190) regisme, “kingdom”. (Common noun 2) Borrowed from Spanish racimo (“bunch of grapes”).",
+  "Y": "(Common noun 1) (1408) Borrowed from Latin regimen (\"government\"), derived from regere \"to guide\" → see régir. (1190) regisme, \"kingdom\". (Common noun 2) Borrowed from Spanish racimo (\"grape cluster\")."
+ },
+ {
+  "id": "E:agenda",
+  "kind": "ety",
+  "task": "Translate the French dictionary etymology into English. Faithfully, nothing added, nothing dropped. Reply with the translation only.\n\nDu latin agenda, adjectif verbal au neutre pluriel du verbe agere (« faire », « agir »), littéralement agenda signifie « les choses à faire », « ce qui doit être fait ».",
+  "X": "From Latin agenda, verbal adjective neuter plural of the verb agere (\"to do\", \"to act\"), literally agenda means \"things to be done\", \"what must be done\".",
+  "Y": "From Latin agenda, verbal adjective in the neuter plural of the verb agere (\"to do,\" \"to act\"), literally agenda means \"things to do,\" \"what must be done.\""
+ },
+ {
+  "id": "E:problème",
+  "kind": "ety",
+  "task": "Translate the French dictionary etymology into English. Faithfully, nothing added, nothing dropped. Reply with the translation only.\n\nEmprunté au latin problema (« problème, question à résoudre »), lui-même emprunté au grec ancien πρόϐλημα, próblêma (« ce qui est lancé en avant ou projeté », « obstacle », « promontoire »).",
+  "X": "Borrowed from Latin problema (“problem, question to be solved”), itself borrowed from Ancient Greek πρόϐλημα, próblêma (“that which is thrown forward or projected,” “obstacle,” “promontory”).",
+  "Y": "Borrowed from Latin problema (\"problem, question to be solved\"), itself borrowed from Ancient Greek πρόϐλημα, próblêma (\"what is thrown forward or projected\", \"obstacle\", \"promontory\")."
+ },
+ {
+  "id": "E:septembre",
+  "kind": "ety",
+  "task": "Translate the French dictionary etymology into English. Faithfully, nothing added, nothing dropped. Reply with the translation only.\n\nDu latin September (« septième mois ») car le calendrier romain commençait en mars.",
+  "X": "From Latin September (\"seventh month\") because the Roman calendar began in March.",
+  "Y": "From Latin September (\"seventh month\") because the Roman calendar began in March."
+ },
+ {
+  "id": "E:autant",
+  "kind": "ety",
+  "task": "Translate the French dictionary etymology into English. Faithfully, nothing added, nothing dropped. Reply with the translation only.\n\nDu latin populaire aliud tantum lui-même issu du latin classique alterum tantum, « une autre fois autant », altéré en ali tantu, al tantu.",
+  "X": "From popular Latin aliud tantum, itself derived from classical Latin alterum tantum, meaning \"as much again,\" altered into ali tantu, al tantu.",
+  "Y": "From popular Latin aliud tantum, itself derived from classical Latin alterum tantum, \"another time as much\", altered into ali tantu, al tantu."
+ },
+ {
+  "id": "E:code",
+  "kind": "ety",
+  "task": "Translate the French dictionary etymology into English. Faithfully, nothing added, nothing dropped. Reply with the translation only.\n\n(1236) Du latin codex, variante de caudex (« tronc »). Le terme a désigné les livres, puis plus précisément les livres juridiques rassemblants les lois, et finalement par métonymie, le mot a été employé pour désigner l’ensemble des lois écrites dans ces livres. (fin XIXe siècle) Au sens de « code secret, système codé de signes », de l’anglais code attesté en ce sens dès 1808. En ce sens, le français utilisait chiffre.",
+  "X": "(1236) From Latin codex, variant of caudex (\"trunk\"). The term designated books, then more specifically the legal books gathering the laws, and finally, by metonymy, the word was used to designate the whole of the laws written in these books. (late 19th century) In the sense of \"secret code, coded system of signs,\" from English code attested in this sense from 1808. In this sense, French used chiffre.",
+  "Y": "(1236) From Latin codex, variant of caudex (“trunk”). The term designated books, then more precisely legal books compiling laws, and finally by metonymy, the word was used to designate the body of written laws contained in these books. (late 19th century) In the sense of “secret code, coded system of signs,” from English code attested in this sense as early as 1808. In this sense, French used chiffre."
+ },
+ {
+  "id": "E:sang",
+  "kind": "ety",
+  "task": "Translate the French dictionary etymology into English. Faithfully, nothing added, nothing dropped. Reply with the translation only.\n\nDe l’ancien français sanc, issu du latin sanguis (« sang »).",
+  "X": "From Old French sanc, derived from Latin sanguis (\"blood\").",
+  "Y": "From Old French sanc, derived from Latin sanguis (\"blood\")."
+ },
+ {
+  "id": "E:état",
+  "kind": "ety",
+  "task": "Translate the French dictionary etymology into English. Faithfully, nothing added, nothing dropped. Reply with the translation only.\n\nDe l’ancien français estat, issu du latin status (« tenir debout, tenir droit »).",
+  "X": "From Old French estat, derived from Latin status (\"to stand upright, to stand straight\").",
+  "Y": "From Old French estat, derived from Latin status (\"to stand upright, to stand straight\")."
+ },
+ {
+  "id": "E:parce",
+  "kind": "ety",
+  "task": "Translate the French dictionary etymology into English. Faithfully, nothing added, nothing dropped. Reply with the translation only.\n\nDu par + ce",
+  "X": "From par + ce",
+  "Y": "From + this"
+ }
+]

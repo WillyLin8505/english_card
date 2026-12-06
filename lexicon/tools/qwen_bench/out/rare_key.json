@@ -1,0 +1,690 @@
+{
+ "W:d\u00e9savancer": {
+  "X": "q4b",
+  "Y": "q35b"
+ },
+ "W:kilogramme-poids": {
+  "X": "q35b",
+  "Y": "q4b"
+ },
+ "W:sc\u00e9narimage": {
+  "X": "q4b",
+  "Y": "q35b"
+ },
+ "W:GPAO": {
+  "X": "q35b",
+  "Y": "q4b"
+ },
+ "W:poirette": {
+  "X": "q4b",
+  "Y": "q35b"
+ },
+ "W:d\u00e9gommage": {
+  "X": "q35b",
+  "Y": "q4b"
+ },
+ "W:VQ": {
+  "X": "q4b",
+  "Y": "q35b"
+ },
+ "W:cf.": {
+  "X": "q35b",
+  "Y": "q4b"
+ },
+ "W:bateau-porte": {
+  "X": "q4b",
+  "Y": "q35b"
+ },
+ "W:l\u2019ouvrir": {
+  "X": "q35b",
+  "Y": "q4b"
+ },
+ "W:port-mus\u00e9e": {
+  "X": "q4b",
+  "Y": "q35b"
+ },
+ "W:d\u00e9croire": {
+  "X": "q35b",
+  "Y": "q4b"
+ },
+ "W:mange-rave": {
+  "X": "q4b",
+  "Y": "q35b"
+ },
+ "W:sous-p\u00e9riode": {
+  "X": "q35b",
+  "Y": "q4b"
+ },
+ "W:avant-soir\u00e9e": {
+  "X": "q4b",
+  "Y": "q35b"
+ },
+ "W:tout-voiture": {
+  "X": "q35b",
+  "Y": "q4b"
+ },
+ "W:d\u00e9grossissement": {
+  "X": "q4b",
+  "Y": "q35b"
+ },
+ "W:CLE": {
+  "X": "q35b",
+  "Y": "q4b"
+ },
+ "W:cr\u00e9able": {
+  "X": "q4b",
+  "Y": "q35b"
+ },
+ "W:moutonnit\u00e9": {
+  "X": "q35b",
+  "Y": "q4b"
+ },
+ "W:eurobanane": {
+  "X": "q4b",
+  "Y": "q35b"
+ },
+ "W:co-signer": {
+  "X": "q35b",
+  "Y": "q4b"
+ },
+ "W:micro-op\u00e9ration": {
+  "X": "q4b",
+  "Y": "q35b"
+ },
+ "W:chasse-corps": {
+  "X": "q35b",
+  "Y": "q4b"
+ },
+ "W:antipied": {
+  "X": "q4b",
+  "Y": "q35b"
+ },
+ "W:brise-raison": {
+  "X": "q35b",
+  "Y": "q4b"
+ },
+ "W:pal\u00e9ohistoire": {
+  "X": "q4b",
+  "Y": "q35b"
+ },
+ "W:bleu-manteau": {
+  "X": "q35b",
+  "Y": "q4b"
+ },
+ "W:bonnet-de-pr\u00eatre": {
+  "X": "q4b",
+  "Y": "q35b"
+ },
+ "W:ACP": {
+  "X": "q35b",
+  "Y": "q4b"
+ },
+ "W:APS": {
+  "X": "q4b",
+  "Y": "q35b"
+ },
+ "W:coupe-bourgeon": {
+  "X": "q35b",
+  "Y": "q4b"
+ },
+ "W:criste-marine": {
+  "X": "q4b",
+  "Y": "q35b"
+ },
+ "W:cherche-fiche": {
+  "X": "q35b",
+  "Y": "q4b"
+ },
+ "W:cherche-midi": {
+  "X": "q4b",
+  "Y": "q35b"
+ },
+ "W:faux-fr\u00e8re": {
+  "X": "q35b",
+  "Y": "q4b"
+ },
+ "W:gnouf": {
+  "X": "q4b",
+  "Y": "q35b"
+ },
+ "W:contre-poser": {
+  "X": "q35b",
+  "Y": "q4b"
+ },
+ "W:sotto-voce": {
+  "X": "q4b",
+  "Y": "q35b"
+ },
+ "W:copie-lettres": {
+  "X": "q35b",
+  "Y": "q4b"
+ },
+ "W:co-roi": {
+  "X": "q4b",
+  "Y": "q35b"
+ },
+ "W:contre-mod\u00e8le": {
+  "X": "q35b",
+  "Y": "q4b"
+ },
+ "W:maxi-manteau": {
+  "X": "q4b",
+  "Y": "q35b"
+ },
+ "W:fourchett\u00e9e": {
+  "X": "q35b",
+  "Y": "q4b"
+ },
+ "W:ECL": {
+  "X": "q4b",
+  "Y": "q35b"
+ },
+ "W:langueyer": {
+  "X": "q35b",
+  "Y": "q4b"
+ },
+ "W:m\u00e9ga-projet": {
+  "X": "q4b",
+  "Y": "q35b"
+ },
+ "W:cabourd": {
+  "X": "q35b",
+  "Y": "q4b"
+ },
+ "W:emmerder": {
+  "X": "q4b",
+  "Y": "q35b"
+ },
+ "W:anglifier": {
+  "X": "q35b",
+  "Y": "q4b"
+ },
+ "W:icien": {
+  "X": "q4b",
+  "Y": "q35b"
+ },
+ "W:franchouiller": {
+  "X": "q35b",
+  "Y": "q4b"
+ },
+ "W:\u00e9col\u00e2tre": {
+  "X": "q4b",
+  "Y": "q35b"
+ },
+ "W:veauter": {
+  "X": "q35b",
+  "Y": "q4b"
+ },
+ "W:AG": {
+  "X": "q4b",
+  "Y": "q35b"
+ },
+ "W:vouleur": {
+  "X": "q35b",
+  "Y": "q4b"
+ },
+ "W:indemandable": {
+  "X": "q4b",
+  "Y": "q35b"
+ },
+ "W:animalisable": {
+  "X": "q35b",
+  "Y": "q4b"
+ },
+ "W:garde-vente": {
+  "X": "q4b",
+  "Y": "q35b"
+ },
+ "W:journaleux": {
+  "X": "q35b",
+  "Y": "q4b"
+ },
+ "W:game": {
+  "X": "q4b",
+  "Y": "q35b"
+ },
+ "W:prochainet\u00e9": {
+  "X": "q35b",
+  "Y": "q4b"
+ },
+ "W:gougouttes": {
+  "X": "q4b",
+  "Y": "q35b"
+ },
+ "W:cogestionnaire": {
+  "X": "q35b",
+  "Y": "q4b"
+ },
+ "W:profilage-client": {
+  "X": "q4b",
+  "Y": "q35b"
+ },
+ "W:porte-photos": {
+  "X": "q35b",
+  "Y": "q4b"
+ },
+ "W:cin\u00e9ma-th\u00e9\u00e2tre": {
+  "X": "q4b",
+  "Y": "q35b"
+ },
+ "W:advertance": {
+  "X": "q35b",
+  "Y": "q4b"
+ },
+ "W:d\u00e9sencadrer": {
+  "X": "q4b",
+  "Y": "q35b"
+ },
+ "W:EPM": {
+  "X": "q35b",
+  "Y": "q4b"
+ },
+ "W:justicialiste": {
+  "X": "q4b",
+  "Y": "q35b"
+ },
+ "W:montre-chronom\u00e8tre": {
+  "X": "q35b",
+  "Y": "q4b"
+ },
+ "W:C\u00f4tes-de-Fer": {
+  "X": "q4b",
+  "Y": "q35b"
+ },
+ "W:stadi\u00e8re": {
+  "X": "q35b",
+  "Y": "q4b"
+ },
+ "W:m\u00f2da": {
+  "X": "q4b",
+  "Y": "q35b"
+ },
+ "W:livre-catalogue": {
+  "X": "q35b",
+  "Y": "q4b"
+ },
+ "W:mal-jug\u00e9": {
+  "X": "q4b",
+  "Y": "q35b"
+ },
+ "W:t\u00e9lo": {
+  "X": "q35b",
+  "Y": "q4b"
+ },
+ "W:Banania": {
+  "X": "q4b",
+  "Y": "q35b"
+ },
+ "W:passe-port": {
+  "X": "q35b",
+  "Y": "q4b"
+ },
+ "W:SCP": {
+  "X": "q4b",
+  "Y": "q35b"
+ },
+ "W:co-direction": {
+  "X": "q35b",
+  "Y": "q4b"
+ },
+ "W:contre-lettre": {
+  "X": "q4b",
+  "Y": "q35b"
+ },
+ "W:bien-aise": {
+  "X": "q35b",
+  "Y": "q4b"
+ },
+ "W:d\u00e9crisser": {
+  "X": "q4b",
+  "Y": "q35b"
+ },
+ "W:place-jardin": {
+  "X": "q35b",
+  "Y": "q4b"
+ },
+ "W:intercontrat": {
+  "X": "q4b",
+  "Y": "q35b"
+ },
+ "W:revoter": {
+  "X": "q35b",
+  "Y": "q4b"
+ },
+ "W:jouette": {
+  "X": "q4b",
+  "Y": "q35b"
+ },
+ "W:r\u00e9\u00e9viter": {
+  "X": "q35b",
+  "Y": "q4b"
+ },
+ "W:d\u00e9maigrir": {
+  "X": "q4b",
+  "Y": "q35b"
+ },
+ "W:placette": {
+  "X": "q35b",
+  "Y": "q4b"
+ },
+ "W:banquable": {
+  "X": "q4b",
+  "Y": "q35b"
+ },
+ "W:vid\u00e9ofliquer": {
+  "X": "q35b",
+  "Y": "q4b"
+ },
+ "W:livre-programme": {
+  "X": "q4b",
+  "Y": "q35b"
+ },
+ "W:fissa": {
+  "X": "q35b",
+  "Y": "q4b"
+ },
+ "W:MP": {
+  "X": "q4b",
+  "Y": "q35b"
+ },
+ "W:objectiviste": {
+  "X": "q35b",
+  "Y": "q4b"
+ },
+ "W:aucunement": {
+  "X": "q4b",
+  "Y": "q35b"
+ },
+ "W:coupe-ananas": {
+  "X": "q35b",
+  "Y": "q4b"
+ },
+ "W:inframonde": {
+  "X": "q4b",
+  "Y": "q35b"
+ },
+ "W:revoyager": {
+  "X": "q35b",
+  "Y": "q4b"
+ },
+ "W:\u00e9t\u00eatage": {
+  "X": "q4b",
+  "Y": "q35b"
+ },
+ "W:lardosse": {
+  "X": "q35b",
+  "Y": "q4b"
+ },
+ "W:cale-pied": {
+  "X": "q4b",
+  "Y": "q35b"
+ },
+ "W:infolettre": {
+  "X": "q35b",
+  "Y": "q4b"
+ },
+ "W:entr\u2019hiver": {
+  "X": "q4b",
+  "Y": "q35b"
+ },
+ "W:sous-utiliser": {
+  "X": "q35b",
+  "Y": "q4b"
+ },
+ "W:auto-adresser": {
+  "X": "q4b",
+  "Y": "q35b"
+ },
+ "W:gigacool": {
+  "X": "q35b",
+  "Y": "q4b"
+ },
+ "W:grand-peine": {
+  "X": "q4b",
+  "Y": "q35b"
+ },
+ "W:gantel\u00e9e": {
+  "X": "q35b",
+  "Y": "q4b"
+ },
+ "W:claboter": {
+  "X": "q4b",
+  "Y": "q35b"
+ },
+ "W:aquabus": {
+  "X": "q35b",
+  "Y": "q4b"
+ },
+ "W:calotype": {
+  "X": "q4b",
+  "Y": "q35b"
+ },
+ "W:garde-port": {
+  "X": "q35b",
+  "Y": "q4b"
+ },
+ "W:pr\u00e9-production": {
+  "X": "q4b",
+  "Y": "q35b"
+ },
+ "W:chauffe-double": {
+  "X": "q35b",
+  "Y": "q4b"
+ },
+ "W:TEP": {
+  "X": "q4b",
+  "Y": "q35b"
+ },
+ "W:archifou": {
+  "X": "q35b",
+  "Y": "q4b"
+ },
+ "W:\u00e2ge-pivot": {
+  "X": "q4b",
+  "Y": "q35b"
+ },
+ "W:septembriser": {
+  "X": "q35b",
+  "Y": "q4b"
+ },
+ "W:mot-di\u00e8se": {
+  "X": "q4b",
+  "Y": "q35b"
+ },
+ "W:JAM": {
+  "X": "q35b",
+  "Y": "q4b"
+ },
+ "W:discobus": {
+  "X": "q4b",
+  "Y": "q35b"
+ },
+ "W:voiturage": {
+  "X": "q35b",
+  "Y": "q4b"
+ },
+ "E:dimanche": {
+  "X": "q4b",
+  "Y": "q35b"
+ },
+ "E:pareil": {
+  "X": "q35b",
+  "Y": "q4b"
+ },
+ "E:ni": {
+  "X": "q4b",
+  "Y": "q35b"
+ },
+ "E:chance": {
+  "X": "q35b",
+  "Y": "q4b"
+ },
+ "E:gouvernement": {
+  "X": "q4b",
+  "Y": "q35b"
+ },
+ "E:voici": {
+  "X": "q35b",
+  "Y": "q4b"
+ },
+ "E:partir": {
+  "X": "q4b",
+  "Y": "q35b"
+ },
+ "E:maladie": {
+  "X": "q35b",
+  "Y": "q4b"
+ },
+ "E:physique": {
+  "X": "q4b",
+  "Y": "q35b"
+ },
+ "E:ouest": {
+  "X": "q35b",
+  "Y": "q4b"
+ },
+ "E:autour": {
+  "X": "q4b",
+  "Y": "q35b"
+ },
+ "E:pas": {
+  "X": "q35b",
+  "Y": "q4b"
+ },
+ "E:affaire": {
+  "X": "q4b",
+  "Y": "q35b"
+ },
+ "E:village": {
+  "X": "q35b",
+  "Y": "q4b"
+ },
+ "E:taille": {
+  "X": "q4b",
+  "Y": "q35b"
+ },
+ "E:mais": {
+  "X": "q35b",
+  "Y": "q4b"
+ },
+ "E:dr\u00f4le": {
+  "X": "q4b",
+  "Y": "q35b"
+ },
+ "E:nord": {
+  "X": "q35b",
+  "Y": "q4b"
+ },
+ "E:dieu": {
+  "X": "q4b",
+  "Y": "q35b"
+ },
+ "E:contr\u00f4le": {
+  "X": "q35b",
+  "Y": "q4b"
+ },
+ "E:regarder": {
+  "X": "q4b",
+  "Y": "q35b"
+ },
+ "E:maison": {
+  "X": "q35b",
+  "Y": "q4b"
+ },
+ "E:national": {
+  "X": "q4b",
+  "Y": "q35b"
+ },
+ "E:table": {
+  "X": "q35b",
+  "Y": "q4b"
+ },
+ "E:nombreux": {
+  "X": "q4b",
+  "Y": "q35b"
+ },
+ "E:manger": {
+  "X": "q35b",
+  "Y": "q4b"
+ },
+ "E:ils": {
+  "X": "q4b",
+  "Y": "q35b"
+ },
+ "E:point": {
+  "X": "q35b",
+  "Y": "q4b"
+ },
+ "E:ton": {
+  "X": "q4b",
+  "Y": "q35b"
+ },
+ "E:cinq": {
+  "X": "q35b",
+  "Y": "q4b"
+ },
+ "E:devenir": {
+  "X": "q4b",
+  "Y": "q35b"
+ },
+ "E:plus": {
+  "X": "q35b",
+  "Y": "q4b"
+ },
+ "E:cin\u00e9ma": {
+  "X": "q4b",
+  "Y": "q35b"
+ },
+ "E:tour": {
+  "X": "q35b",
+  "Y": "q4b"
+ },
+ "E:vous": {
+  "X": "q4b",
+  "Y": "q35b"
+ },
+ "E:monde": {
+  "X": "q35b",
+  "Y": "q4b"
+ },
+ "E:hors": {
+  "X": "q4b",
+  "Y": "q35b"
+ },
+ "E:r\u00e9gime": {
+  "X": "q35b",
+  "Y": "q4b"
+ },
+ "E:agenda": {
+  "X": "q4b",
+  "Y": "q35b"
+ },
+ "E:probl\u00e8me": {
+  "X": "q35b",
+  "Y": "q4b"
+ },
+ "E:septembre": {
+  "X": "q4b",
+  "Y": "q35b"
+ },
+ "E:autant": {
+  "X": "q35b",
+  "Y": "q4b"
+ },
+ "E:code": {
+  "X": "q4b",
+  "Y": "q35b"
+ },
+ "E:sang": {
+  "X": "q35b",
+  "Y": "q4b"
+ },
+ "E:\u00e9tat": {
+  "X": "q4b",
+  "Y": "q35b"
+ },
+ "E:parce": {
+  "X": "q35b",
+  "Y": "q4b"
+ }
+}

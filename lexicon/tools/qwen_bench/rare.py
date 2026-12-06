@@ -57,6 +57,8 @@ def pairs():
     q35 = json.loads((OUT / 'rare_q35b.json').read_text(encoding='utf-8'))
     pairs, key = [], {}
     for i, it in enumerate(load()):
+        if it['id'] not in q35:  # run stopped early (owner 12/6: PC too slow)
+            continue
         kind, k = it['id'].split(':', 1)
         four = (g4.get(k) or ['UNKNOWN'])[0] if kind == 'W' else e4.get(k, '')
         a, b = (four, q35[it['id']]['answer']), ('q4b', 'q35b')
