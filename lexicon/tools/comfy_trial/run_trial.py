@@ -18,15 +18,23 @@ import night_ety35 as n  # noqa: E402  (stop_4b / start_4b / guard / wait / api 
 COMFY = Path(r'D:\ComfyUI\ComfyUI_windows_portable')
 OUT = HERE / 'out'
 n.LOG = n.ROOT / 'lexicon' / 'logs' / 'comfy_trial.log'
-STYLE = ('cute kawaii chibi cartoon hamster, round fluffy body, big shiny eyes, pink cheeks, '
+STYLE = ('exaggerated funny expressive cartoon, cute kawaii chibi hamster, round fluffy body, big shiny eyes, pink cheeks, '
          'thick clean outlines, flat pastel colors, simple colorful background, children book illustration, ')
 NEG = 'realistic, photo, ugly, deformed, extra limbs, text, watermark, blurry, dark, scary'
+# Owner 12/7: 越誇張越好記, show how the word is used. One scene per word (its meaning), exaggerated.
 PROMPTS = {
-    'sept': 'seven cute hamsters in sports jerseys jumping together on a green stadium field, cheering, confetti',
-    'boire': 'a cute hamster gulping water from a giant glass in a sunny desert, water splashing, sweat drops',
-    'courir': 'a cute hamster wearing sunglasses running very fast on a road, speed lines, trees passing',
-    'ouvrir': 'a cute hamster opening a big door, gifts and sparkling stars bursting out, surprised happy face',
+    'heure': 'a shocked hamster staring at a giant wall clock, the clock hands spinning wildly, alarm bells ringing, motion lines',
+    'huit': 'a hamster proudly holding a giant golden number 8 balloon above its head, eight cupcakes around, party, confetti',
+    'sept': 'a hamster holding seven colorful balloons floating up into the sky, lifting off the ground, surprised, rainbow',
+    'fils': 'a big father hamster tossing his tiny baby son hamster high in the air, both laughing, cozy living room',
+    'femme': 'an elegant lady hamster in a red dress and big pink bow, dancing, hearts and sparkles around, ballroom',
+    'courir': 'a hamster sprinting super fast on a running track, huge dust cloud behind, speed lines, sweat drops flying',
+    'marcher': 'a hamster marching with giant steps in a sunny park, swinging its arms high, big footprints, birds',
+    'boire': 'a hamster drinking from a giant glass of water through a straw, cheeks bulging, water splashing everywhere',
+    'ouvrir': 'a hamster pulling open a giant door, bright light and gift boxes and stars bursting out, amazed face',
+    'jouer': 'a hamster jumping with joy while playing with a big bouncing beach ball, confetti, playground',
 }
+SEEDS = (7, 21, 42)
 
 
 def post(path, body=None):
@@ -36,12 +44,13 @@ def post(path, body=None):
         return json.load(r)
 
 
-def graph(word, prompt, seed=7):
+def graph(word, prompt, seed=7, scale=1.0):
     return {
         '1': {'class_type': 'CheckpointLoaderSimple', 'inputs': {'ckpt_name': 'DreamShaper_8_pruned.safetensors'}},
         '2': {'class_type': 'ADE_AnimateDiffLoaderGen1', 'inputs': {
             'model': ['1', 0], 'model_name': 'animatediff_lightning_4step_comfyui.safetensors',
-            'beta_schedule': 'sqrt_linear (AnimateDiff)'}},
+            'beta_schedule': 'sqrt_linear (AnimateDiff)', 'scale_multival': ['9', 0]}},
+        '9': {'class_type': 'ADE_MultivalDynamic', 'inputs': {'float_val': scale}},  # motion strength (owner: 越誇張越好)
         '3': {'class_type': 'CLIPTextEncode', 'inputs': {'clip': ['1', 1], 'text': STYLE + prompt}},
         '4': {'class_type': 'CLIPTextEncode', 'inputs': {'clip': ['1', 1], 'text': NEG}},
         '5': {'class_type': 'EmptyLatentImage', 'inputs': {'width': 512, 'height': 384, 'batch_size': 16}},
@@ -55,9 +64,18 @@ def graph(word, prompt, seed=7):
     }
 
 
-def make(word, prompt):
+def small(path):
+    """Owner 12/7: small GIFs are enough -> 240x180, 64 colours (~200-300 KB)."""
+    from PIL import Image, ImageSequence
+    im = Image.open(path)
+    fr = [f.convert('RGB').resize((240, 180), Image.LANCZOS).quantize(64, method=Image.Quantize.MEDIANCUT)
+          for f in ImageSequence.Iterator(im)]
+    fr[0].save(path.with_name(path.stem + '_small.gif'), save_all=True, append_images=fr[1:], duration=120, loop=0, optimize=True)
+
+
+def make(word, prompt, seed=7, scale=1.0):
     t0 = time.time()
-    pid = post('/prompt', {'prompt': graph(word, prompt)})['prompt_id']
+    pid = post('/prompt', {'prompt': graph(word, prompt, seed, scale)})['prompt_id']
     while True:
         time.sleep(2)
         h = post(f'/history/{pid}')
@@ -73,10 +91,11 @@ def make(word, prompt):
     src = COMFY / 'ComfyUI' / 'output' / gifs[0].get('subfolder', '') / gifs[0]['filename']
     dst = OUT / f'{word}.gif'
     dst.write_bytes(src.read_bytes())
+    small(dst)
     return round(time.time() - t0, 1), dst.stat().st_size // 1024
 
 
-def main(words):
+def main(words, seeds=SEEDS, scales=(1.0,)):
     OUT.mkdir(exist_ok=True)
     times, proc = {}, None
     try:
@@ -97,11 +116,14 @@ def main(words):
                 time.sleep(3)
         n.log('ComfyUI ready', n.ps('nvidia-smi --query-gpu=memory.used --format=csv,noheader'))
         for w in words:
-            try:
-                times[w] = make(w, PROMPTS[w])
-                n.log(w, times[w], 's / KB', '| GPU', n.ps('nvidia-smi --query-gpu=memory.used,temperature.gpu --format=csv,noheader'))
-            except Exception as e:
-                n.log('fail', w, e)
+            for seed in seeds:
+             for sc in scales:
+              k = f'{w}_s{seed}' + (f'_m{sc}' if sc != 1.0 else '')
+              try:
+                times[k] = make(k, PROMPTS[w], seed, sc)
+                n.log(k, times[k], 's / KB', '| GPU', n.ps('nvidia-smi --query-gpu=memory.used,temperature.gpu --format=csv,noheader'))
+              except Exception as e:
+                n.log('fail', w, seed, e)
         (OUT / 'times.json').write_text(json.dumps(times, indent=1), encoding='utf-8')
     finally:
         if proc:
@@ -118,4 +140,10 @@ def main(words):
 
 
 if __name__ == '__main__':
-    main(sys.argv[1:] or list(PROMPTS))
+    import argparse
+    a = argparse.ArgumentParser()
+    a.add_argument('words', nargs='*')
+    a.add_argument('--seeds', default=','.join(map(str, SEEDS)))
+    a.add_argument('--scales', default='1.0')
+    o = a.parse_args()
+    main(o.words or list(PROMPTS), [int(x) for x in o.seeds.split(',')], [float(x) for x in o.scales.split(',')])

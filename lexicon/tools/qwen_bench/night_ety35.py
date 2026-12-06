@@ -70,9 +70,10 @@ def stop_4b():
 
 
 def start_4b():
-    subprocess.Popen(['cmd', '/c', 'start', '"LLM server (llama-server, 4 slots)"', '/min', 'cmd', '/k',
-                      f'python "{ROOT / "tagger" / "start_llm.py"}" >> "{ROOT / "lexicon" / "logs" / "llm.log"}" 2>&1'],
-                     cwd=ROOT / 'tagger')
+    # 12/7: the old `cmd /c start "title" ...` list form got its quoting mangled and the 4B never came back
+    # (twice). Same call that works by hand: a new minimized console running cmd /k start_llm.py.
+    ps(f"Start-Process cmd -ArgumentList '/k','python \"{ROOT / 'tagger' / 'start_llm.py'}\" >> "
+       f"\"{ROOT / 'lexicon' / 'logs' / 'llm.log'}\" 2>&1' -WorkingDirectory '{ROOT / 'tagger'}' -WindowStyle Minimized")
 
 
 def main(limit=None):

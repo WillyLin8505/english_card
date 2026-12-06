@@ -61,3 +61,24 @@ def test_reverse_verb_to_noun_guard(monkeypatch):
     monkeypatch.setattr(local, "_fr_other_lemma", lambda w: True)
     assert local._usage_pos_fr("La place est libre.", {"placer", "place"}, {"place"}) == "other"
     assert local._usage_pos_fr("Il la place ici.", {"placer", "place"}, {"place"}) == "verb"
+
+
+@pytest.mark.parametrize("boundary", [". ", "! ", "? ", "; ", ": ", "\n", "\u2026 "])
+def test_clause_boundary_does_not_borrow_a_determiner(boundary):
+    sentence = "Tu dois en ouvrir un autre" + boundary + "Clique l\u00e0."
+    assert local.fr_noun_verb_use(sentence, {"clique"}, {"noun"}) == "verb"
+    test_both_adapters_hold_foreign_or_uncertain("clique", sentence)
+
+
+def test_mixed_sentences_keep_real_noun_evidence():
+    assert local.fr_noun_verb_use("Il la porte. La porte est lourde.", {"porte"}, {"noun"}) is None
+    assert local.fr_noun_verb_use("La porte est lourde. Il la porte.", {"porte"}, {"noun"}) is None
+    assert local.fr_noun_verb_use("Ouvre un autre. Clique rapidement !", {"clique"}, {"noun"}) == "uncertain"
+
+
+@pytest.mark.parametrize("sentence", [
+    "Ne laisse pas le chat s'\u00e9chapper ! Ferme la porte !",
+    "Ne laissez pas le chat s'\u00e9chapper ! Fermez la porte !",
+])
+def test_new_sentence_article_is_not_previous_sentence_clitic(sentence):
+    assert local.fr_noun_verb_use(sentence, {"porte"}, {"noun"}) is None
