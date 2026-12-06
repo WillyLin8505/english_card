@@ -574,5 +574,45 @@
  "E:nord": {
   "answer": "(12th century) From Old English norþ, itself derived from Proto-Germanic *nurtha from *ner (left [at sunrise]). Note: Used first in Normandy, from where it gradually spread to the usage of other regions.",
   "sec": 4.44
+ },
+ "E:dieu": {
+  "answer": "From Latin deus, from Proto-Indo-European *di- (\"to shine, sun, day, god\"). Cognate with Ancient Greek Ζεύς, Zeús (\"Zeus\").",
+  "sec": 3.09
+ },
+ "E:contrôle": {
+  "answer": "From Middle French contrerole (“register kept in duplicate for verification”), from Medieval Latin contrarotulum (“roll kept in counterpart to another”), formed from contra- (“opposite to, in opposition to”) and rotulus (“small parchment roll,” diminutive of rota, “wheel”). Originally, the contre-rôle was a parallel register used to compare one list with another to verify its accuracy. The word first referred to the document used for comparison, then to the act of comparing two records, and finally, by extension, to the verification process itself.",
+  "sec": 8.79
+ },
+ "E:regarder": {
+  "answer": "(1100) From Middle French regarder, reguarder, from Old French regarder, reguarder, derived from garder, with the prefix re-.",
+  "sec": 3.04
+ },
+ "E:maison": {
+  "answer": "(About 980) From Middle French maison, from Old French maison, derived from Latin mānsiō, -ōnem (“act of staying; place of stay”). The word underwent the same metonymic process as habitation, which derives from the action of inhabiting to refer to the place of stay.",
+  "sec": 17.55
+ },
+ "E:national": {
+  "answer": "(1550) Derived from nation, with the suffix -al. It was first a term of religious organization. (1534) nacional.",
+  "sec": 3.35
+ },
+ "E:table": {
+  "answer": "From Latin tabŭla (\"plank, small board\"). From the various uses of this original plank (furniture, flat part of certain objects, tablet for writing) derive the different current meanings.",
+  "sec": 3.76
+ },
+ "E:nombreux": {
+  "answer": "From Latin numerosus (\"numerous\"), from numerus (\"number\").",
+  "sec": 1.51
+ },
+ "E:manger": {
+  "answer": "necessary reference (resolve the problem) From Middle French manger, from Old French mangier, derived from Latin manducare (“to chew” and “to eat” in Vulgar Latin), itself derived from mandere (“to eat”). Italian mangiare is undoubtedly of Gallo-Roman origin. An evolution of manducare in accordance with the laws of Italian phonetic evolution would have yielded *mandocare. Similarly, in Occitan, manjar is due to the langue d’oïl.",
+  "sec": 14.27
+ },
+ "E:ils": {
+  "answer": "From Old French il, from Latin illi, masculine plural nominative of ille. The final -s was established in Middle French by analogy with other plurals.",
+  "sec": 5.79
+ },
+ "E:point": {
+  "answer": "From Middle French poinct – a learned spelling reshaped by the influence of the Latin etymon – from Old French point, from Latin pŭnctum (“prick, point”), supine of the verb pŭngĕre (“to prick”).",
+  "sec": 5.44
  }
 }
