@@ -523,5 +523,180 @@
   "out_tokens": 13,
   "gen_tps": 29.833083895604094,
   "prompt_tps": 45.30127924635145
+ },
+ "B75": {
+  "answer": "他的成績是100公尺短跑的新世界紀錄。",
+  "sec": 1.88,
+  "out_tokens": 14,
+  "gen_tps": 24.02748744563781,
+  "prompt_tps": 39.37848155000004
+ },
+ "B76": {
+  "answer": "當火車停下時，所有乘客都好奇到底發生了什麼事。",
+  "sec": 1.67,
+  "out_tokens": 15,
+  "gen_tps": 28.470677236066656,
+  "prompt_tps": 45.818397434169746
+ },
+ "B77": {
+  "answer": "聽說你兒子參與了學生運動。",
+  "sec": 1.34,
+  "out_tokens": 9,
+  "gen_tps": 27.550391387747652,
+  "prompt_tps": 46.25756210580512
+ },
+ "B78": {
+  "answer": "我對這個專案大致上有所了解。",
+  "sec": 1.27,
+  "out_tokens": 9,
+  "gen_tps": 35.67892535076843,
+  "prompt_tps": 44.639188540714485
+ },
+ "B79": {
+  "answer": "赤道將地球分為兩個半球。",
+  "sec": 1.2,
+  "out_tokens": 8,
+  "gen_tps": 34.643689651929904,
+  "prompt_tps": 49.016264875370815
+ },
+ "C80": {
+  "answer": "My pastor and I disagree on the issue of literal interpretation of the Bible.",
+  "sec": 1.71,
+  "out_tokens": 16,
+  "gen_tps": 26.307989385603214,
+  "prompt_tps": 47.1530643944437
+ },
+ "C81": {
+  "answer": "It's a pleasure to meet you.",
+  "sec": 1.13,
+  "out_tokens": 9,
+  "gen_tps": 30.249063224323272,
+  "prompt_tps": 44.427057558955326
+ },
+ "C82": {
+  "answer": "His comments on the book were favorable.",
+  "sec": 1.35,
+  "out_tokens": 9,
+  "gen_tps": 31.15531704429507,
+  "prompt_tps": 35.812458864067516
+ },
+ "C83": {
+  "answer": "Check the pantry to see if we have any jam.",
+  "sec": 1.33,
+  "out_tokens": 12,
+  "gen_tps": 29.822987016155924,
+  "prompt_tps": 47.54223242844618
+ },
+ "C84": {
+  "answer": "In Massachusetts, men are not allowed to marry their wife's grandmother.",
+  "sec": 1.55,
+  "out_tokens": 15,
+  "gen_tps": 27.732821992920208,
+  "prompt_tps": 52.059674678072156
+ },
+ "C85": {
+  "answer": "Cranes are large and magnificent birds.",
+  "sec": 1.25,
+  "out_tokens": 10,
+  "gen_tps": 29.066575376089187,
+  "prompt_tps": 42.16826963075412
+ },
+ "C86": {
+  "answer": "All the houses on my street lost power this morning due to the storm.",
+  "sec": 1.6,
+  "out_tokens": 16,
+  "gen_tps": 30.229380539533985,
+  "prompt_tps": 46.56621668496053
+ },
+ "C87": {
+  "answer": "The chemical symbol H stands for hydrogen.",
+  "sec": 1.27,
+  "out_tokens": 9,
+  "gen_tps": 32.571168002084555,
+  "prompt_tps": 41.834396449933124
+ },
+ "C88": {
+  "answer": "It is effective against bacterial infections.",
+  "sec": 1.26,
+  "out_tokens": 8,
+  "gen_tps": 23.323304312478967,
+  "prompt_tps": 41.283538691044036
+ },
+ "C89": {
+  "answer": "The mail carrier comes by here every three days.",
+  "sec": 1.42,
+  "out_tokens": 11,
+  "gen_tps": 26.302015523449562,
+  "prompt_tps": 38.06623524933384
+ },
+ "C90": {
+  "answer": "The apple and the rose belong to the same family.",
+  "sec": 1.4,
+  "out_tokens": 12,
+  "gen_tps": 33.17269706089904,
+  "prompt_tps": 38.50495396631424
+ },
+ "C91": {
+  "answer": "A vast plain stretches out beyond the river.",
+  "sec": 1.31,
+  "out_tokens": 10,
+  "gen_tps": 30.06212839869063,
+  "prompt_tps": 43.09656152507169
+ },
+ "C92": {
+  "answer": "The coffee is so hot that I can't drink it.",
+  "sec": 1.36,
+  "out_tokens": 13,
+  "gen_tps": 34.22879668665248,
+  "prompt_tps": 42.75020626974525
+ },
+ "C93": {
+  "answer": "She knew thanks to her sixth sense.",
+  "sec": 1.14,
+  "out_tokens": 9,
+  "gen_tps": 32.746488962386564,
+  "prompt_tps": 45.490622347627365
+ },
+ "C94": {
+  "answer": "He practices playing the guitar until late at night.",
+  "sec": 1.33,
+  "out_tokens": 11,
+  "gen_tps": 29.580110333811547,
+  "prompt_tps": 48.554269646675976
+ },
+ "C95": {
+  "answer": "It triggered a chain reaction.",
+  "sec": 1.2,
+  "out_tokens": 7,
+  "gen_tps": 27.38050690445116,
+  "prompt_tps": 41.755718060996315
+ },
+ "C96": {
+  "answer": "A dish can be spicy without being hot.",
+  "sec": 1.3,
+  "out_tokens": 10,
+  "gen_tps": 26.550473925959583,
+  "prompt_tps": 43.019672123914305
+ },
+ "C97": {
+  "answer": "We have never forgotten our roots.",
+  "sec": 1.23,
+  "out_tokens": 8,
+  "gen_tps": 26.244455858699848,
+  "prompt_tps": 41.23555084009076
+ },
+ "C98": {
+  "answer": "He entered the room with his hat off.",
+  "sec": 1.31,
+  "out_tokens": 10,
+  "gen_tps": 29.76072378080235,
+  "prompt_tps": 45.15789134151193
+ },
+ "C99": {
+  "answer": "The press can’t ignore us forever. Sooner or later, they’ll write an article about us.",
+  "sec": 1.65,
+  "out_tokens": 22,
+  "gen_tps": 32.939264701499674,
+  "prompt_tps": 55.61985115272142
  }
 }

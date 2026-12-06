@@ -1,0 +1,602 @@
+[
+ {
+  "id": "A0",
+  "X": 3,
+  "Y": 3,
+  "note": ""
+ },
+ {
+  "id": "A1",
+  "X": 3,
+  "Y": 3,
+  "note": ""
+ },
+ {
+  "id": "A2",
+  "X": 3,
+  "Y": 3,
+  "note": ""
+ },
+ {
+  "id": "A3",
+  "X": 2,
+  "Y": 2,
+  "note": "實用 = useful; sense is practice-based (實際的/實務的)"
+ },
+ {
+  "id": "A4",
+  "X": 2,
+  "Y": 3,
+  "note": "X: 清晰度 is the measure only"
+ },
+ {
+  "id": "A5",
+  "X": 3,
+  "Y": 3,
+  "note": ""
+ },
+ {
+  "id": "A6",
+  "X": 3,
+  "Y": 3,
+  "note": ""
+ },
+ {
+  "id": "A7",
+  "X": 1,
+  "Y": 3,
+  "note": "X: explanatory phrase, not a gloss"
+ },
+ {
+  "id": "A8",
+  "X": 3,
+  "Y": 3,
+  "note": ""
+ },
+ {
+  "id": "A9",
+  "X": 3,
+  "Y": 3,
+  "note": ""
+ },
+ {
+  "id": "A10",
+  "X": 3,
+  "Y": 2,
+  "note": "Y: 行政區劃 = system of divisions, slightly off"
+ },
+ {
+  "id": "A11",
+  "X": 2,
+  "Y": 3,
+  "note": "X: 巨頭 generic magnate, less precise than 大亨"
+ },
+ {
+  "id": "A12",
+  "X": 3,
+  "Y": 2,
+  "note": "Y: misses produce/output sense, lists generic verbs"
+ },
+ {
+  "id": "A13",
+  "X": 3,
+  "Y": 3,
+  "note": ""
+ },
+ {
+  "id": "A14",
+  "X": 3,
+  "Y": 3,
+  "note": ""
+ },
+ {
+  "id": "A15",
+  "X": 3,
+  "Y": 3,
+  "note": ""
+ },
+ {
+  "id": "A16",
+  "X": 3,
+  "Y": 3,
+  "note": ""
+ },
+ {
+  "id": "A17",
+  "X": 3,
+  "Y": 1,
+  "note": "Y: 轉變 is the change sense, not \"a beginning\""
+ },
+ {
+  "id": "A18",
+  "X": 3,
+  "Y": 3,
+  "note": ""
+ },
+ {
+  "id": "A19",
+  "X": 2,
+  "Y": 3,
+  "note": "X: 積累 Mainland-leaning; Taiwan 累積"
+ },
+ {
+  "id": "A20",
+  "X": 3,
+  "Y": 3,
+  "note": ""
+ },
+ {
+  "id": "A21",
+  "X": 3,
+  "Y": 3,
+  "note": ""
+ },
+ {
+  "id": "A22",
+  "X": 3,
+  "Y": 3,
+  "note": ""
+ },
+ {
+  "id": "A23",
+  "X": 3,
+  "Y": 3,
+  "note": ""
+ },
+ {
+  "id": "A24",
+  "X": 3,
+  "Y": 3,
+  "note": ""
+ },
+ {
+  "id": "A25",
+  "X": 3,
+  "Y": 1,
+  "note": "Y: explanation instead of gloss"
+ },
+ {
+  "id": "A26",
+  "X": 3,
+  "Y": 3,
+  "note": ""
+ },
+ {
+  "id": "A27",
+  "X": 3,
+  "Y": 3,
+  "note": ""
+ },
+ {
+  "id": "A28",
+  "X": 3,
+  "Y": 0,
+  "note": "Y: 姐夫/妹夫 = brother-in-law, wrong"
+ },
+ {
+  "id": "A29",
+  "X": 3,
+  "Y": 3,
+  "note": ""
+ },
+ {
+  "id": "A30",
+  "X": 3,
+  "Y": 3,
+  "note": ""
+ },
+ {
+  "id": "A31",
+  "X": 3,
+  "Y": 3,
+  "note": ""
+ },
+ {
+  "id": "A32",
+  "X": 3,
+  "Y": 3,
+  "note": ""
+ },
+ {
+  "id": "A33",
+  "X": 2,
+  "Y": 2,
+  "note": "X: 鐵 wrong for plant disease; Y: 銹 variant, Taiwan 鏽"
+ },
+ {
+  "id": "A34",
+  "X": 2,
+  "Y": 3,
+  "note": "X: narrowed to glass jar"
+ },
+ {
+  "id": "A35",
+  "X": 3,
+  "Y": 3,
+  "note": ""
+ },
+ {
+  "id": "A36",
+  "X": 3,
+  "Y": 3,
+  "note": ""
+ },
+ {
+  "id": "A37",
+  "X": 3,
+  "Y": 3,
+  "note": ""
+ },
+ {
+  "id": "A38",
+  "X": 3,
+  "Y": 2,
+  "note": "Y: 中央 off-meaning"
+ },
+ {
+  "id": "A39",
+  "X": 3,
+  "Y": 3,
+  "note": ""
+ },
+ {
+  "id": "A40",
+  "X": 2,
+  "Y": 2,
+  "note": "X: too narrow (葫蘆 expected); Y: two specific plants, not gourd"
+ },
+ {
+  "id": "A41",
+  "X": 3,
+  "Y": 3,
+  "note": ""
+ },
+ {
+  "id": "A42",
+  "X": 3,
+  "Y": 2,
+  "note": "Y: noun 課外活動 for adjective"
+ },
+ {
+  "id": "A43",
+  "X": 3,
+  "Y": 1,
+  "note": "Y: 橡皮筋 = rubber band, too specific"
+ },
+ {
+  "id": "A44",
+  "X": 3,
+  "Y": 2,
+  "note": "Y: 離職 is another sense"
+ },
+ {
+  "id": "A45",
+  "X": 3,
+  "Y": 3,
+  "note": ""
+ },
+ {
+  "id": "A46",
+  "X": 3,
+  "Y": 3,
+  "note": ""
+ },
+ {
+  "id": "A47",
+  "X": 3,
+  "Y": 3,
+  "note": ""
+ },
+ {
+  "id": "A48",
+  "X": 3,
+  "Y": 2,
+  "note": "Y: 抵押 = pledge, not the mortgage loan"
+ },
+ {
+  "id": "A49",
+  "X": 2,
+  "Y": 2,
+  "note": "X: unnatural (熱可可); Y: 可可 ambiguous with powder/plant"
+ },
+ {
+  "id": "B50",
+  "X": 1,
+  "Y": 1,
+  "note": "Both read \"had enough\" as fed up; means ate enough"
+ },
+ {
+  "id": "B51",
+  "X": 2,
+  "Y": 3,
+  "note": "X: 危地馬拉 Mainland; Taiwan 瓜地馬拉"
+ },
+ {
+  "id": "B52",
+  "X": 3,
+  "Y": 3,
+  "note": ""
+ },
+ {
+  "id": "B53",
+  "X": 3,
+  "Y": 3,
+  "note": ""
+ },
+ {
+  "id": "B54",
+  "X": 3,
+  "Y": 3,
+  "note": ""
+ },
+ {
+  "id": "B55",
+  "X": 2,
+  "Y": 3,
+  "note": "X: 不完全清楚 shifts \"exactly\" nuance"
+ },
+ {
+  "id": "B56",
+  "X": 3,
+  "Y": 3,
+  "note": ""
+ },
+ {
+  "id": "B57",
+  "X": 3,
+  "Y": 3,
+  "note": ""
+ },
+ {
+  "id": "B58",
+  "X": 3,
+  "Y": 3,
+  "note": ""
+ },
+ {
+  "id": "B59",
+  "X": 3,
+  "Y": 3,
+  "note": ""
+ },
+ {
+  "id": "B60",
+  "X": 3,
+  "Y": 3,
+  "note": ""
+ },
+ {
+  "id": "B61",
+  "X": 3,
+  "Y": 3,
+  "note": ""
+ },
+ {
+  "id": "B62",
+  "X": 3,
+  "Y": 2,
+  "note": "Y: 不該買 ≠ not worth buying"
+ },
+ {
+  "id": "B63",
+  "X": 3,
+  "Y": 3,
+  "note": ""
+ },
+ {
+  "id": "B64",
+  "X": 3,
+  "Y": 2,
+  "note": "Y: drops \"my\"; 粗糙 unnatural for raw throat"
+ },
+ {
+  "id": "B65",
+  "X": 2,
+  "Y": 3,
+  "note": "X: 酸甜排骨; Taiwan says 糖醋排骨"
+ },
+ {
+  "id": "B66",
+  "X": 2,
+  "Y": 2,
+  "note": "X: 索馬里 Mainland; Y: 典範 positive connotation"
+ },
+ {
+  "id": "B67",
+  "X": 3,
+  "Y": 3,
+  "note": ""
+ },
+ {
+  "id": "B68",
+  "X": 3,
+  "Y": 3,
+  "note": ""
+ },
+ {
+  "id": "B69",
+  "X": 3,
+  "Y": 3,
+  "note": ""
+ },
+ {
+  "id": "B70",
+  "X": 3,
+  "Y": 3,
+  "note": ""
+ },
+ {
+  "id": "B71",
+  "X": 3,
+  "Y": 3,
+  "note": ""
+ },
+ {
+  "id": "B72",
+  "X": 2,
+  "Y": 2,
+  "note": "X: Tom untranslated; Y: awkward double question"
+ },
+ {
+  "id": "B73",
+  "X": 3,
+  "Y": 3,
+  "note": ""
+ },
+ {
+  "id": "B74",
+  "X": 3,
+  "Y": 1,
+  "note": "Y: turned question into exclamation, meaning distorted"
+ },
+ {
+  "id": "B75",
+  "X": 3,
+  "Y": 3,
+  "note": ""
+ },
+ {
+  "id": "B76",
+  "X": 3,
+  "Y": 3,
+  "note": ""
+ },
+ {
+  "id": "B77",
+  "X": 3,
+  "Y": 3,
+  "note": ""
+ },
+ {
+  "id": "B78",
+  "X": 3,
+  "Y": 3,
+  "note": ""
+ },
+ {
+  "id": "B79",
+  "X": 2,
+  "Y": 3,
+  "note": "X: adds 南北 not in source"
+ },
+ {
+  "id": "C80",
+  "X": 3,
+  "Y": 3,
+  "note": ""
+ },
+ {
+  "id": "C81",
+  "X": 3,
+  "Y": 3,
+  "note": ""
+ },
+ {
+  "id": "C82",
+  "X": 3,
+  "Y": 3,
+  "note": ""
+ },
+ {
+  "id": "C83",
+  "X": 3,
+  "Y": 3,
+  "note": ""
+ },
+ {
+  "id": "C84",
+  "X": 3,
+  "Y": 3,
+  "note": ""
+ },
+ {
+  "id": "C85",
+  "X": 1,
+  "Y": 3,
+  "note": "X: grues = cranes, not eagles"
+ },
+ {
+  "id": "C86",
+  "X": 3,
+  "Y": 3,
+  "note": ""
+ },
+ {
+  "id": "C87",
+  "X": 3,
+  "Y": 3,
+  "note": ""
+ },
+ {
+  "id": "C88",
+  "X": 3,
+  "Y": 3,
+  "note": ""
+ },
+ {
+  "id": "C89",
+  "X": 3,
+  "Y": 3,
+  "note": ""
+ },
+ {
+  "id": "C90",
+  "X": 3,
+  "Y": 3,
+  "note": ""
+ },
+ {
+  "id": "C91",
+  "X": 3,
+  "Y": 3,
+  "note": ""
+ },
+ {
+  "id": "C92",
+  "X": 3,
+  "Y": 3,
+  "note": ""
+ },
+ {
+  "id": "C93",
+  "X": 3,
+  "Y": 3,
+  "note": ""
+ },
+ {
+  "id": "C94",
+  "X": 3,
+  "Y": 3,
+  "note": ""
+ },
+ {
+  "id": "C95",
+  "X": 3,
+  "Y": 3,
+  "note": ""
+ },
+ {
+  "id": "C96",
+  "X": 3,
+  "Y": 3,
+  "note": ""
+ },
+ {
+  "id": "C97",
+  "X": 3,
+  "Y": 3,
+  "note": ""
+ },
+ {
+  "id": "C98",
+  "X": 3,
+  "Y": 3,
+  "note": ""
+ },
+ {
+  "id": "C99",
+  "X": 2,
+  "Y": 3,
+  "note": "X: lowercase \"sooner\" after period"
+ }
+]
