@@ -23,9 +23,11 @@ n.LOG = n.ROOT / 'lexicon' / 'logs' / 'comfy_trial.log'
 CKPT = 'DreamShaper_8_pruned.safetensors'
 W, H, FRAMES = 512, 384, 16  # SD1.5 draws far better at its native 512 (12/7); shrunk to 240x180 after
 # Owner 12/7 「仓鼠的风格一致化…可爱一点」: one fixed character, described the same way in every prompt.
-HERO = ('kawaii golden hamster cartoon character, white belly, big sparkly black eyes, pink blush cheeks, ')
-STYLE = 'exaggerated cartoon proportions, rubber hose cartoon, cute simple flat cartoon illustration, children picture book, clean bold outlines, soft pastel colors, plain simple background, '
-NEG = ('cat, dog, rat, mouse, long tail, realistic fur, scary, abstract, psychedelic, swirls, busy background, confetti, sparkles, bubbles, rainbow, text, letters, watermark, '
+# 12/7 SDXL test: a long hero description made every picture a front-facing standing mascot. Action first + side view
+# + a short hero text gave real running/drinking poses (posetest.py), so prompts now lead with the action.
+HERO = 'cute cartoon golden hamster with white belly and pink cheeks, '
+STYLE = 'side view, dynamic action pose, full body, cute cartoon illustration, clean outlines, simple background, '
+NEG = ('front view, standing still, looking at viewer, mascot pose, cat, dog, rat, mouse, long tail, realistic fur, scary, abstract, psychedelic, swirls, busy background, confetti, sparkles, bubbles, rainbow, text, letters, watermark, '
        'deformed, extra limbs, extra fingers, blurry, photo, realistic')
 # Each word: the character doing the word's everyday action, in the place it usually happens (simple background).
 SCENES = {

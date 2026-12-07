@@ -144,7 +144,7 @@
   "background": 10
  },
  "boire~v1_0": {
-  "what_it_shows": "A cute cartoon hamster holding a small glass of dark liquid.",
+  "what_it_shows": "A cartoon hamster drinking water in a kitchen",
   "q1": "yes",
   "q2": "yes",
   "q3": "yes",
@@ -152,7 +152,7 @@
   "background": 10
  },
  "boire~v1_1": {
-  "what_it_shows": "Two cute cartoon hamsters standing together",
+  "what_it_shows": "A cute hamster standing between two glasses of water in a kitchen.",
   "q1": "no",
   "q2": "yes",
   "q3": "yes",
@@ -160,7 +160,7 @@
   "background": 10
  },
  "boire~v1_2": {
-  "what_it_shows": "A cute cartoon hamster drinking juice.",
+  "what_it_shows": "A cute hamster drinking pink liquid in a kitchen.",
   "q1": "yes",
   "q2": "yes",
   "q3": "yes",
@@ -168,7 +168,7 @@
   "background": 10
  },
  "boire~v1_3": {
-  "what_it_shows": "A cartoon hamster drinking from a glass.",
+  "what_it_shows": "A cute hamster standing next to a glass of water in a kitchen.",
   "q1": "no",
   "q2": "yes",
   "q3": "yes",
@@ -176,7 +176,7 @@
   "background": 10
  },
  "boire~v2_0": {
-  "what_it_shows": "A pink-haired girl feeding a chef hamster.",
+  "what_it_shows": "A cute cartoon hamster drinking water from a glass.",
   "q1": "yes",
   "q2": "yes",
   "q3": "yes",
@@ -184,39 +184,39 @@
   "background": 10
  },
  "boire~v2_1": {
-  "what_it_shows": "Two cute cartoon hamsters talking",
-  "q1": "no",
+  "what_it_shows": "A cartoon hamster drinking water from a cup next to a glass.",
+  "q1": "yes",
   "q2": "yes",
   "q3": "yes",
-  "action": 0,
+  "action": 10,
   "background": 10
  },
  "boire~v2_2": {
-  "what_it_shows": "A cute cartoon hamster sitting next to a glass of juice.",
-  "q1": "no",
+  "what_it_shows": "A cute cartoon hamster drinking water from a glass.",
+  "q1": "yes",
   "q2": "yes",
   "q3": "yes",
-  "action": 0,
+  "action": 10,
   "background": 10
  },
  "boire~v2_3": {
-  "what_it_shows": "A cute cartoon hamster with a happy expression.",
-  "q1": "no",
+  "what_it_shows": "A cute cartoon hamster holding a glass of water.",
+  "q1": "yes",
   "q2": "yes",
   "q3": "yes",
-  "action": 0,
+  "action": 10,
   "background": 10
  },
  "boire~v3_0": {
-  "what_it_shows": "A cute cartoon hamster holding a black ball.",
-  "q1": "no",
+  "what_it_shows": "A cute hamster drinking water in a kitchen",
+  "q1": "yes",
   "q2": "yes",
   "q3": "yes",
-  "action": 0,
+  "action": 10,
   "background": 10
  },
  "boire~v3_1": {
-  "what_it_shows": "Two cute pink cartoon hamsters",
+  "what_it_shows": "A cute hamster standing next to a glass of water.",
   "q1": "no",
   "q2": "yes",
   "q3": "yes",
@@ -224,15 +224,15 @@
   "background": 10
  },
  "boire~v3_2": {
-  "what_it_shows": "A cute cartoon hamster drinking from a glass.",
+  "what_it_shows": "A cute hamster drinking water from a glass in a kitchen.",
   "q1": "yes",
-  "q2": "no",
+  "q2": "yes",
   "q3": "yes",
   "action": 10,
-  "background": 0
+  "background": 10
  },
  "boire~v3_3": {
-  "what_it_shows": "A cute pink cartoon hamster standing on its hind legs.",
+  "what_it_shows": "A cute hamster standing next to a glass of water.",
   "q1": "no",
   "q2": "yes",
   "q3": "yes",
@@ -240,47 +240,47 @@
   "background": 10
  },
  "boire~v4_0": {
-  "what_it_shows": "A cute hamster swimming in a pink ball.",
+  "what_it_shows": "A cartoon hamster happily sitting in a glass bowl of water.",
   "q1": "no",
-  "q2": "no",
+  "q2": "yes",
   "q3": "yes",
   "action": 0,
-  "background": 0
+  "background": 10
  },
  "boire~v4_1": {
-  "what_it_shows": "A cute hamster swimming in water holding a cup.",
-  "q1": "no",
-  "q2": "yes",
-  "q3": "yes",
-  "action": 0,
-  "background": 10
- },
- "boire~v4_2": {
-  "what_it_shows": "A cute cartoon hamster swimming happily in water.",
-  "q1": "no",
-  "q2": "yes",
-  "q3": "yes",
-  "action": 0,
-  "background": 10
- },
- "boire~v4_3": {
-  "what_it_shows": "A cartoon hamster swimming in water with a small yellow creature.",
-  "q1": "no",
-  "q2": "yes",
-  "q3": "yes",
-  "action": 0,
-  "background": 10
- },
- "boire~v5_0": {
-  "what_it_shows": "A cute cartoon hamster holding a glass of milk.",
+  "what_it_shows": "A cute cartoon hamster holding a glass of water.",
   "q1": "yes",
   "q2": "yes",
   "q3": "yes",
   "action": 10,
   "background": 10
  },
+ "boire~v4_2": {
+  "what_it_shows": "A cute hamster drinking water from a glass",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "boire~v4_3": {
+  "what_it_shows": "A cute cartoon hamster holding a glass of water.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "boire~v5_0": {
+  "what_it_shows": "A cute hamster eating a snack in a kitchen",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10
+ },
  "boire~v5_1": {
-  "what_it_shows": "Two cute cartoon hamsters talking",
+  "what_it_shows": "A cute hamster standing next to a glass of water.",
   "q1": "no",
   "q2": "yes",
   "q3": "yes",
@@ -288,7 +288,7 @@
   "background": 10
  },
  "boire~v5_2": {
-  "what_it_shows": "A cute cartoon hamster sitting next to a glass of juice.",
+  "what_it_shows": "A cartoon hamster pouring water into a glass",
   "q1": "no",
   "q2": "yes",
   "q3": "yes",
@@ -296,15 +296,15 @@
   "background": 10
  },
  "boire~v5_3": {
-  "what_it_shows": "A cute cartoon hamster sitting in a glass of pink liquid.",
-  "q1": "no",
+  "what_it_shows": "A cute hamster holding a glass of water in a kitchen.",
+  "q1": "yes",
   "q2": "yes",
   "q3": "yes",
-  "action": 0,
+  "action": 10,
   "background": 10
  },
  "courir~v1_0": {
-  "what_it_shows": "A cartoon hamster running on a plain background.",
+  "what_it_shows": "A large, animated hamster running down a city street.",
   "q1": "yes",
   "q2": "yes",
   "q3": "yes",
@@ -312,7 +312,7 @@
   "background": 10
  },
  "courir~v1_1": {
-  "what_it_shows": "A cartoon hamster running on a path",
+  "what_it_shows": "A cute hamster running on a city street",
   "q1": "yes",
   "q2": "yes",
   "q3": "yes",
@@ -320,15 +320,15 @@
   "background": 10
  },
  "courir~v1_2": {
-  "what_it_shows": "A person running in pink shoes",
+  "what_it_shows": "A cartoon hamster running down a city street",
   "q1": "yes",
   "q2": "yes",
-  "q3": "no",
-  "action": 0,
+  "q3": "yes",
+  "action": 10,
   "background": 10
  },
  "courir~v1_3": {
-  "what_it_shows": "A cute pink cartoon hamster running in mid-air.",
+  "what_it_shows": "A cute hamster running down a city street",
   "q1": "yes",
   "q2": "yes",
   "q3": "yes",
@@ -336,7 +336,7 @@
   "background": 10
  },
  "courir~v2_0": {
-  "what_it_shows": "A cartoon hamster running on a plain background.",
+  "what_it_shows": "A large hamster running down a city street",
   "q1": "yes",
   "q2": "yes",
   "q3": "yes",
@@ -344,23 +344,23 @@
   "background": 10
  },
  "courir~v2_1": {
-  "what_it_shows": "A cartoon boy running in a spotlight",
+  "what_it_shows": "A large, anthropomorphic hamster running on a city street.",
   "q1": "yes",
   "q2": "yes",
-  "q3": "no",
-  "action": 0,
+  "q3": "yes",
+  "action": 10,
   "background": 10
  },
  "courir~v2_2": {
-  "what_it_shows": "A cute cartoon hamster peeking out from a blanket.",
-  "q1": "no",
+  "what_it_shows": "A cartoon hamster running down a city street",
+  "q1": "yes",
   "q2": "yes",
   "q3": "yes",
-  "action": 0,
+  "action": 10,
   "background": 10
  },
  "courir~v2_3": {
-  "what_it_shows": "A cute cartoon hamster jumping in the air",
+  "what_it_shows": "A cute hamster running down a city street",
   "q1": "yes",
   "q2": "yes",
   "q3": "yes",
@@ -368,39 +368,39 @@
   "background": 10
  },
  "courir~v3_0": {
-  "what_it_shows": "A pair of pink sneakers on a person's legs.",
-  "q1": "no",
+  "what_it_shows": "A cartoon hamster running happily",
+  "q1": "yes",
   "q2": "yes",
-  "q3": "no",
-  "action": 0,
+  "q3": "yes",
+  "action": 10,
   "background": 10
  },
  "courir~v3_1": {
-  "what_it_shows": "A pair of pink Nike sneakers on a gray background.",
-  "q1": "no",
+  "what_it_shows": "A cartoon hamster running happily",
+  "q1": "yes",
   "q2": "yes",
-  "q3": "no",
-  "action": 0,
+  "q3": "yes",
+  "action": 10,
   "background": 10
  },
  "courir~v3_2": {
-  "what_it_shows": "A pink and white Nike sneaker",
-  "q1": "no",
+  "what_it_shows": "A cute cartoon hamster running happily.",
+  "q1": "yes",
   "q2": "yes",
-  "q3": "no",
-  "action": 0,
+  "q3": "yes",
+  "action": 10,
   "background": 10
  },
  "courir~v3_3": {
-  "what_it_shows": "A pink Nike running shoe",
-  "q1": "no",
+  "what_it_shows": "A cartoon hamster running happily",
+  "q1": "yes",
   "q2": "yes",
-  "q3": "no",
-  "action": 0,
+  "q3": "yes",
+  "action": 10,
   "background": 10
  },
  "courir~v4_0": {
-  "what_it_shows": "A cute cartoon hamster running on a road with sunglasses.",
+  "what_it_shows": "A cute hamster running down a city street",
   "q1": "yes",
   "q2": "yes",
   "q3": "yes",
@@ -408,23 +408,23 @@
   "background": 10
  },
  "courir~v4_1": {
-  "what_it_shows": "A cartoon character running with sunglasses",
+  "what_it_shows": "A golden hamster running on a city street",
   "q1": "yes",
-  "q2": "no",
-  "q3": "no",
-  "action": 0,
-  "background": 0
- },
- "courir~v4_2": {
-  "what_it_shows": "A cartoon hamster wearing sunglasses and a cape.",
-  "q1": "no",
   "q2": "yes",
   "q3": "yes",
-  "action": 0,
+  "action": 10,
+  "background": 10
+ },
+ "courir~v4_2": {
+  "what_it_shows": "A cute hamster running down a city street",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
   "background": 10
  },
  "courir~v4_3": {
-  "what_it_shows": "A cartoon hamster running with sunglasses",
+  "what_it_shows": "A hamster wearing glasses running down a city street.",
   "q1": "yes",
   "q2": "yes",
   "q3": "yes",
@@ -432,7 +432,7 @@
   "background": 10
  },
  "courir~v5_0": {
-  "what_it_shows": "A cartoon hamster running with a pink tail",
+  "what_it_shows": "A cartoon hamster running with a cucumber",
   "q1": "yes",
   "q2": "yes",
   "q3": "yes",
@@ -440,27 +440,27 @@
   "background": 10
  },
  "courir~v5_1": {
-  "what_it_shows": "A cartoon hamster standing next to a large green vegetable.",
-  "q1": "no",
+  "what_it_shows": "A cartoon hamster running with a watermelon",
+  "q1": "yes",
   "q2": "yes",
   "q3": "yes",
-  "action": 0,
+  "action": 10,
   "background": 10
  },
  "courir~v5_2": {
-  "what_it_shows": "A cute cartoon hamster peeking out of a green bag with a small pig nearby.",
-  "q1": "no",
+  "what_it_shows": "A cute hamster running with a watermelon on its back",
+  "q1": "yes",
   "q2": "yes",
   "q3": "yes",
-  "action": 0,
+  "action": 10,
   "background": 10
  },
  "courir~v5_3": {
-  "what_it_shows": "A cute cartoon hamster standing on its hind legs",
-  "q1": "no",
+  "what_it_shows": "A cartoon hamster joyfully running with a cucumber.",
+  "q1": "yes",
   "q2": "yes",
   "q3": "yes",
-  "action": 0,
+  "action": 10,
   "background": 10
  }
 }

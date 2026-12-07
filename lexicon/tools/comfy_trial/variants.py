@@ -9,20 +9,22 @@ v5 funny        humour / emotion
 import sys
 import pipeline as p
 
-V = {
+DRINK = 'drinking: a hamster tilting its head back and drinking from a glass held to its mouth with both paws, water going into its mouth'
+RUN = 'running: a hamster sprinting to the right, legs stretched far apart mid-stride, body leaning forward, ears flying back, motion lines'
+V = {  # 12/7: action first (posetest.py showed SDXL then draws the action)
     'boire': {
-        'v1': ('', 'a cute hamster drinking water from a glass, glass at its mouth, normal proportions, simple kitchen'),
-        'v2': ('giant oversized head, huge wide open mouth gulping, oversized glass, ', 'a cute hamster drinking water from a glass, simple kitchen'),
-        'v3': ('black and white grayscale picture, only the water is bright blue, ', 'a cute hamster drinking water from a glass, simple kitchen'),
-        'v4': ('', 'a cute hamster drinking from a glass while a huge ocean wave splashes out of the glass, hamster shouting wow with surprised face, simple kitchen'),  # 波哇
-        'v5': ('', 'a cute hamster drinking water from a glass too fast, water spraying out of its nose, funny laughing face, simple kitchen'),
+        'v1': ('', DRINK + ', in a kitchen'),
+        'v2': ('', DRINK + ', the hamster has a giant oversized head and a huge wide open mouth, oversized glass, in a kitchen'),
+        'v3': ('', DRINK + ', black and white picture, only the water is bright blue, in a kitchen'),
+        'v4': ('', DRINK + ', a huge ocean wave splashing out of the glass, the hamster shouting wow'),  # 波哇
+        'v5': ('', DRINK + ' too fast, water spraying out of its nose, funny face, in a kitchen'),
     },
     'courir': {
-        'v1': ('', 'a cute hamster running on a sidewalk, legs mid-stride, normal proportions, simple street'),
-        'v2': ('extremely long stretchy legs, body stretched forward, ', 'a cute hamster running on a sidewalk, simple street'),
-        'v3': ('black and white grayscale picture, only the running shoes are bright red, ', 'a cute hamster running on a sidewalk, simple street'),
-        'v4': ('', 'a cute hamster wearing cool black sunglasses running fast on a sidewalk, giving a thumbs up, simple street'),  # 酷里: 酷 = cool
-        'v5': ('', 'a cute hamster running away in panic from a giant cucumber, sweating, funny scared face, simple street'),
+        'v1': ('', RUN + ', on a street'),
+        'v2': ('', RUN + ', the hamster has extremely long stretchy legs, on a street'),
+        'v3': ('', RUN + ', black and white picture, only the running shoes are bright red, on a street'),
+        'v4': ('', RUN + ', wearing cool black sunglasses, on a street'),  # 酷里: 酷 = cool
+        'v5': ('', RUN + ' away in panic from a giant green cucumber chasing it, funny scared face, on a street'),
     },
 }
 
