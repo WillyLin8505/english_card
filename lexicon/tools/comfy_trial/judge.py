@@ -12,7 +12,7 @@ CHECK = {  # what must be visible, in plain words (the action, then the place)
     'courir': 'an animal running: legs in a running stride, body leaning forward',
     'marcher': 'an animal walking calmly, one foot in front of the other, outdoors',
     'jouer': 'an animal playing with a ball, touching or kicking it',
-    'femme': 'a female animal character in a dress',
+    'femme': 'a female animal character (a lady) in a dress',
     'fils': 'a big parent animal with a small child animal together',
     'heure': 'an animal next to a clock, pointing at it or looking at it',
     'huit': 'an animal with a group of apples on a table',

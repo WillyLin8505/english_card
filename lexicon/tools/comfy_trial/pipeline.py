@@ -30,41 +30,28 @@ STYLE = 'side view, dynamic action pose, full body, cute cartoon illustration, c
 NEG = ('front view, standing still, looking at viewer, mascot pose, cat, dog, rat, mouse, long tail, realistic fur, scary, abstract, psychedelic, swirls, busy background, confetti, sparkles, bubbles, rainbow, text, letters, watermark, '
        'deformed, extra limbs, extra fingers, blurry, photo, realistic')
 # Each word: the character doing the word's everyday action, in the place it usually happens (simple background).
-SCENES = {
-    'boire': 'a cute hamster drinking water from a glass, holding the glass with both paws, glass at its mouth, in a simple kitchen',
-    # owner 12/7 「换场景」: SD1.5 never drew a box/door being opened (18 tries); these two show "open" as a clear state.
-    'ouvrir': ['a cute hamster opening a big red umbrella in the rain, holding the umbrella handle up, umbrella wide open, simple rainy street',
-               'a cute hamster pushing a window wide open with both paws, leaning out, curtains blowing, simple house wall'],
-    'courir': 'a cute hamster running fast on a sidewalk, legs mid-stride, leaning forward, simple street with houses',
-    'marcher': 'a cute hamster walking on a path in a park, one foot forward, calm, simple park with trees',
-    'jouer': 'a cute hamster playing with a red ball, kicking the ball, simple living room floor',
-    'femme': 'a cute lady hamster wearing a dress, standing and waving, simple living room',
-    'fils': 'a big father hamster holding the paw of his small son hamster, walking home, simple street',
-    'heure': 'a cute hamster pointing at a big wall clock, simple living room wall',
-    'huit': 'a cute hamster counting eight apples on a table, simple kitchen',
-    'sept': 'seven cute hamsters standing in a row, simple classroom',
+SCENES = {  # owner 12/7 picked v1 平實: the word's everyday action, action first (SDXL draws it then), simple place
+    'boire': 'drinking: a hamster tilting its head back and drinking from a glass held to its mouth with both paws, water going into its mouth, in a kitchen',
+    'courir': 'running: a hamster sprinting to the right, legs stretched far apart mid-stride, body leaning forward, ears flying back, motion lines, on a street',
+    'ouvrir': 'opening: a hamster opening a big umbrella above its head with both paws, umbrella wide open, on a rainy street',
+    'marcher': 'walking: a hamster walking calmly to the right, one leg forward, on a park path with trees',
+    'jouer': 'playing: a hamster kicking a red ball, the ball flying, on a living room floor',
+    'femme': 'a woman: a lady hamster wearing a long dress and a necklace, walking, in a living room',
+    'fils': 'son: a big father hamster holding the paw of his small son hamster, walking together, on a sidewalk',
+    'heure': 'hour: a hamster pointing at a big round wall clock, in a living room',
+    'huit': 'eight: a hamster counting eight red apples lined up on a table, in a kitchen',
+    'sept': 'seven: seven small hamsters standing in a row, in a classroom',
 }
 # Owner 12/7 「更夸张…手变长、脚变长、头变长，或是变大变小…容易记忆就好，我不管那个仓鼠本来是什么样子」:
 # the body part that does the action is blown up.
-EXAGG = {
-    'boire': 'giant oversized head, huge wide open mouth gulping, oversized glass, ',
-    'courir': 'extremely long stretchy legs, body stretched forward, ',
-    'ouvrir': 'extremely long stretchy arms reaching up, huge umbrella, ',
-    'marcher': 'extremely long legs taking a giant step, ',
-    'jouer': 'huge bouncing ball, very long stretchy arms, ',
-    'femme': 'huge bow on the head, very big eyes, ',
-    'fils': 'giant father next to a tiny son, ',
-    'heure': 'giant wall clock, tiny hamster, ',
-    'huit': 'huge pile of apples, ',
-    'sept': '',
-}
+EXAGG = {}  # owner 12/7 chose 平實 (v1); the exaggerated/contrast versions were not drawn by SDXL anyway
 BIG = {'huit': '8', 'sept': '7', 'heure': '12:00'}
 
 
 # Owner 12/7 「Try SDXL」: SD1.5 could not draw actions/objects on request. Stills now come from DreamShaper XL
 # Lightning (model card: 4-6 steps, CFG 2, dpmpp_sde karras, ~1 MP); the SD1.5 AnimateDiff step animates a shrunk copy.
 KEY_XL = 'DreamShaperXL_Lightning-SFW.safetensors'
-XW, XH = 1024, 768
+XW, XH = 832, 624  # owner 12/7 「加快」: final GIF is 240x180, ~0.5 MP is plenty (was 1024x768)
 
 
 def key_graph(prompt, seed, xl=True):
@@ -202,7 +189,7 @@ def anim(picks, denoise=0.38):  # 0.55 let the scene drift (courir grew flying j
     with_comfy(work)
 
 
-def auto(words, rounds=3, per_round=6):
+def auto(words, rounds=3, per_round=2):  # 12/7 加快: SDXL passed most words in round 1 (was 6)
     """Draw stills, let Qwen (judge.py) check them, redraw the failures with new seeds, then animate the winners."""
     import judge
     picks, todo = {}, list(words)
