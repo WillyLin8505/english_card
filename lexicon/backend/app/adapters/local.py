@@ -1636,6 +1636,22 @@ def fr_agreement_use(text: str, forms, verb_only, own_pos, form_pos, lemma: str 
                              for i in idx)
 
 
+# Object pronouns and articles that can stand between an inverted subject and its noun.
+_FR_INVERTED_OBJ = r"(?:(?:en|y|le|la|les|l|lui|leur)[\s']+)*"
+
+
+def _fr_after_inverted_subject(clause: str, toks: list[str], i: int) -> bool:
+    """toks[i] follows a subject pronoun hyphenated after its verb (card 1631):
+    «Remettez-vous en cause», «Aime-t-il la musique», «Es-tu en mesure de…»,
+    «Libérez-lui le passage». That pronoun is the subject, so no object clitic
+    can stand before the word."""
+    low = (clause or "").lower().replace("’", "'")
+    t = re.escape(toks[i])
+    return any(re.search(r"-\s*" + re.escape(toks[j]) + r"\s+" + _FR_INVERTED_OBJ + t + r"\b", low)
+               for j in (i - 1, i - 2)
+               if j >= 0 and toks[j] in _FR_SUBJ_CLITICS | {"lui", "leur"})
+
+
 def fr_noun_verb_use(text: str, forms, own_pos) -> str | None:
     """Guard noun entries against another lemma's conjugation (card 1620).
 
@@ -1667,6 +1683,13 @@ def fr_noun_verb_use(text: str, forms, own_pos) -> str | None:
         # Subject/object clitics: je la porte, il cire, elle clique.
         # A hyphenated inverted pronoun (avez-vous...) is not a subject here.
         inverted = i and re.search(r"-\s*" + re.escape(prev) + r"\s+" + re.escape(t), clause, re.I)
+        if i and _fr_after_inverted_subject(clause, toks, i):
+            # «Aime-t-il la musique», «Remettez-vous en cause»: a noun phrase after the subject
+            # The article is not an object clitic here: the subject already took that place.
+            if prev in _FR_NOUN_DET | _FR_ARTICLE or (prev == "en" and _fr_noun_only(t)):
+                return None
+            uses.append("uncertain")
+            continue
         if (prev in _FR_SUBJ_CLITICS or (prev in _FR_ARTICLE | {"lui", "leur", "y", "en"}
                 and i > 1 and toks[i - 2] in _FR_CLITIC_HOSTS)) and not inverted:
             uses.append("verb")

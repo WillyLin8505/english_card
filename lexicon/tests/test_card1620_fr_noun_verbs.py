@@ -82,3 +82,16 @@ def test_mixed_sentences_keep_real_noun_evidence():
 ])
 def test_new_sentence_article_is_not_previous_sentence_clitic(sentence):
     assert local.fr_noun_verb_use(sentence, {"porte"}, {"noun"}) is None
+
+
+@pytest.mark.parametrize("word,text", [
+    ("cause", "Remettez-vous en cause mon jugement ?"),
+    ("musique", "« Aime-t-il la musique ? » « Oui, il aime ça. »"),
+    ("mesure", "Es-tu en mesure de le faire plus rapidement ?"),
+    ("mesure", "À quelle heure seras-tu en mesure d’être là ?"),
+    ("passage", "Libérez-lui le passage, s’il vous plaît."),
+])
+def test_noun_after_inverted_subject_is_not_verb(monkeypatch, word, text):
+    # Inversion (card 1631): the hyphenated subject ends the clitic; the noun phrase stays a noun.
+    monkeypatch.setattr(local, "_fr_form_verbs", lambda w: ((w + "r", True),) if w == word else ())
+    assert local.fr_noun_verb_use(text, {word}, {"noun"}) is None
