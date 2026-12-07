@@ -35,6 +35,8 @@ PROMPTS = {
     'jouer': 'a hamster jumping with joy while playing with a big bouncing beach ball, confetti, playground',
 }
 SEEDS = (7, 21, 42)
+# Owner 12/7 「做的时间再更快一点」: final GIF is 240x180, so draw at 384x288 (SD1.5 needs multiples of 64)
+W, H, FRAMES = 384, 288, 16
 
 
 def post(path, body=None):
@@ -53,7 +55,7 @@ def graph(word, prompt, seed=7, scale=1.0):
         '9': {'class_type': 'ADE_MultivalDynamic', 'inputs': {'float_val': scale}},  # motion strength (owner: 越誇張越好)
         '3': {'class_type': 'CLIPTextEncode', 'inputs': {'clip': ['1', 1], 'text': STYLE + prompt}},
         '4': {'class_type': 'CLIPTextEncode', 'inputs': {'clip': ['1', 1], 'text': NEG}},
-        '5': {'class_type': 'EmptyLatentImage', 'inputs': {'width': 512, 'height': 384, 'batch_size': 16}},
+        '5': {'class_type': 'EmptyLatentImage', 'inputs': {'width': W, 'height': H, 'batch_size': FRAMES}},
         '6': {'class_type': 'KSampler', 'inputs': {
             'model': ['2', 0], 'positive': ['3', 0], 'negative': ['4', 0], 'latent_image': ['5', 0],
             'seed': seed, 'steps': 4, 'cfg': 1.0, 'sampler_name': 'euler', 'scheduler': 'sgm_uniform', 'denoise': 1.0}},
