@@ -59,7 +59,25 @@ EXAGG = {
 BIG = {'huit': '8', 'sept': '7', 'heure': '12:00'}
 
 
-def key_graph(prompt, seed):
+# Owner 12/7 「Try SDXL」: SD1.5 could not draw actions/objects on request. Stills now come from DreamShaper XL
+# Lightning (model card: 4-6 steps, CFG 2, dpmpp_sde karras, ~1 MP); the SD1.5 AnimateDiff step animates a shrunk copy.
+KEY_XL = 'DreamShaperXL_Lightning-SFW.safetensors'
+XW, XH = 1024, 768
+
+
+def key_graph(prompt, seed, xl=True):
+    if xl:
+        return {
+            '1': {'class_type': 'CheckpointLoaderSimple', 'inputs': {'ckpt_name': KEY_XL}},
+            '3': {'class_type': 'CLIPTextEncode', 'inputs': {'clip': ['1', 1], 'text': STYLE + HERO + prompt.replace('a cute hamster', 'the hamster').replace('cute ', '')}},
+            '4': {'class_type': 'CLIPTextEncode', 'inputs': {'clip': ['1', 1], 'text': NEG}},
+            '5': {'class_type': 'EmptyLatentImage', 'inputs': {'width': XW, 'height': XH, 'batch_size': 1}},
+            '6': {'class_type': 'KSampler', 'inputs': {
+                'model': ['1', 0], 'positive': ['3', 0], 'negative': ['4', 0], 'latent_image': ['5', 0], 'seed': seed,
+                'steps': 6, 'cfg': 2.0, 'sampler_name': 'dpmpp_sde', 'scheduler': 'karras', 'denoise': 1.0}},
+            '7': {'class_type': 'VAEDecode', 'inputs': {'samples': ['6', 0], 'vae': ['1', 2]}},
+            '8': {'class_type': 'SaveImage', 'inputs': {'images': ['7', 0], 'filename_prefix': 'keyxl'}},
+        }
     return {
         '1': {'class_type': 'CheckpointLoaderSimple', 'inputs': {'ckpt_name': CKPT}},
         '3': {'class_type': 'CLIPTextEncode', 'inputs': {'clip': ['1', 1], 'text': STYLE + HERO + prompt.replace('a cute hamster', 'the hamster').replace('cute ', '')}},
@@ -157,7 +175,7 @@ def keys(words, seeds=(11, 22, 33, 44)):
                 sc = SCENES[w] if isinstance(SCENES[w], str) else SCENES[w][i % len(SCENES[w])]
                 src, sec = run(key_graph(EXAGG.get(w, '') + sc, s), 'images')
                 shutil.copy(src, d / f'{w}_{i}.png')
-                n.log('key', w, i, sec, 's')
+                n.log('key', w, i, sec, 's | GPU', n.ps('nvidia-smi --query-gpu=memory.used,temperature.gpu --format=csv,noheader'))
     with_comfy(work)
     sheet = Image.new('RGB', (len(seeds) * W // 2, len(words) * H // 2), 'white')  # for Claude's own check
     for r, w in enumerate(words):
@@ -172,7 +190,8 @@ def anim(picks, denoise=0.38):  # 0.55 let the scene drift (courir grew flying j
     def work():
         for w, i in picks:
             name = f'key_{w}_{i}.png'
-            shutil.copy(OUT / 'keys' / f'{w}_{i}.png', inp / name)
+            from PIL import Image  # SDXL stills are 1024x768; AnimateDiff (SD1.5) works at 512x384
+            Image.open(OUT / 'keys' / f'{w}_{i}.png').convert('RGB').resize((W, H), Image.LANCZOS).save(inp / name)
             sc = SCENES[w] if isinstance(SCENES[w], str) else SCENES[w][i % len(SCENES[w])]
             src, sec = run(anim_graph(name, EXAGG.get(w, '') + sc, 5, denoise), 'gifs')
             shutil.copy(src, OUT / f'{w}.gif')
