@@ -34,4 +34,11 @@ def make(src, word, big=None, out=None):
         res.append(f.quantize(64, method=Image.Quantize.MEDIANCUT))
     out = Path(out or Path(src).parent / 'final' / f'{word}.gif')
     out.parent.mkdir(exist_ok=True)
-    res[0].save(out, save_all=True, append_images=res[1:], duration=12
+    res[0].save(out, save_all=True, append_images=res[1:], duration=120, loop=0, optimize=True)
+    return out
+
+
+if __name__ == '__main__':
+    a = sys.argv[1:]
+    big = a[a.index('--big') + 1] if '--big' in a else None
+    print(make(a[0], a[1], big))
