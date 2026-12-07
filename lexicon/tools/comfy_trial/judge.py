@@ -8,7 +8,7 @@ from pathlib import Path
 KEYS = Path(__file__).resolve().parent / 'out2' / 'keys'
 CHECK = {  # what must be visible, in plain words (the action, then the place)
     'boire': 'an animal drinking: it holds a cup or glass up to its mouth (NOT sitting inside a glass or bowl)',
-    'ouvrir': 'an animal opening a box: its paws lift the lid and the box is open',
+    'ouvrir': 'an animal holding an open umbrella, or pushing a window open: the umbrella or window is clearly open',
     'courir': 'an animal running: legs in a running stride, body leaning forward',
     'marcher': 'an animal walking calmly, one foot in front of the other, outdoors',
     'jouer': 'an animal playing with a ball, touching or kicking it',

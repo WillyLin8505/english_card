@@ -32,31 +32,31 @@
   "background": 10
  },
  "ouvrir_0": {
-  "what_it_shows": "A cute hamster peeking out of a bowl",
-  "q1": "no",
+  "what_it_shows": "A cute cartoon hamster holding a pink umbrella",
+  "q1": "yes",
   "q2": "yes",
   "q3": "yes",
-  "action": 0,
+  "action": 10,
   "background": 10
  },
  "ouvrir_1": {
-  "what_it_shows": "A cute cartoon hamster peeking out of a bowl.",
-  "q1": "no",
+  "what_it_shows": "A cute cartoon hamster peeking out from a window.",
+  "q1": "yes",
   "q2": "yes",
   "q3": "yes",
-  "action": 0,
+  "action": 10,
   "background": 10
  },
  "ouvrir_2": {
-  "what_it_shows": "A cute cartoon hamster holding a blank white paper.",
-  "q1": "no",
-  "q2": "yes",
+  "what_it_shows": "A cute cartoon hamster holding a black umbrella",
+  "q1": "yes",
+  "q2": "no",
   "q3": "yes",
-  "action": 0,
-  "background": 10
+  "action": 10,
+  "background": 0
  },
  "ouvrir_3": {
-  "what_it_shows": "A cute cartoon hamster standing on a plain background.",
+  "what_it_shows": "A cute cartoon hamster with a crown",
   "q1": "no",
   "q2": "yes",
   "q3": "yes",
@@ -110,15 +110,15 @@
   "background": 10
  },
  "ouvrir_4": {
-  "what_it_shows": "A cute hamster peeking out of a round box.",
-  "q1": "no",
+  "what_it_shows": "A cute cartoon cat holding two open umbrellas.",
+  "q1": "yes",
   "q2": "yes",
   "q3": "yes",
-  "action": 0,
+  "action": 10,
   "background": 10
  },
  "ouvrir_5": {
-  "what_it_shows": "A cute hamster peeking out of a green bowl",
+  "what_it_shows": "A cute cartoon hamster peeking from behind a curtain.",
   "q1": "no",
   "q2": "yes",
   "q3": "yes",

@@ -31,7 +31,9 @@ NEG = ('rat, mouse, long tail, thin body, realistic fur, scary, abstract, psyche
 # Each word: the character doing the word's everyday action, in the place it usually happens (simple background).
 SCENES = {
     'boire': 'a cute hamster drinking water from a glass, holding the glass with both paws, glass at its mouth, in a simple kitchen',
-    'ouvrir': 'a cute hamster standing outside next to a gift box, both paws lifting the lid off the box, lid raised in the air, surprised happy face, simple room',  # door was never drawn opening (12/7)
+    # owner 12/7 「换场景」: SD1.5 never drew a box/door being opened (18 tries); these two show "open" as a clear state.
+    'ouvrir': ['a cute hamster opening a big red umbrella in the rain, holding the umbrella handle up, umbrella wide open, simple rainy street',
+               'a cute hamster pushing a window wide open with both paws, leaning out, curtains blowing, simple house wall'],
     'courir': 'a cute hamster running fast on a sidewalk, legs mid-stride, leaning forward, simple street with houses',
     'marcher': 'a cute hamster walking on a path in a park, one foot forward, calm, simple park with trees',
     'jouer': 'a cute hamster playing with a red ball, kicking the ball, simple living room floor',
@@ -139,7 +141,8 @@ def keys(words, seeds=(11, 22, 33, 44)):
     def work():
         for w in words:
             for i, s in enumerate(seeds):
-                src, sec = run(key_graph(SCENES[w], s), 'images')
+                sc = SCENES[w] if isinstance(SCENES[w], str) else SCENES[w][i % len(SCENES[w])]
+                src, sec = run(key_graph(sc, s), 'images')
                 shutil.copy(src, d / f'{w}_{i}.png')
                 n.log('key', w, i, sec, 's')
     with_comfy(work)
@@ -157,7 +160,8 @@ def anim(picks, denoise=0.38):  # 0.55 let the scene drift (courir grew flying j
         for w, i in picks:
             name = f'key_{w}_{i}.png'
             shutil.copy(OUT / 'keys' / f'{w}_{i}.png', inp / name)
-            src, sec = run(anim_graph(name, SCENES[w], 5, denoise), 'gifs')
+            sc = SCENES[w] if isinstance(SCENES[w], str) else SCENES[w][i % len(SCENES[w])]
+            src, sec = run(anim_graph(name, sc, 5, denoise), 'gifs')
             shutil.copy(src, OUT / f'{w}.gif')
             overlay.make(OUT / f'{w}.gif', w, BIG.get(w), OUT / 'final' / f'{w}.gif')
             n.log('anim', w, i, sec, 's')
