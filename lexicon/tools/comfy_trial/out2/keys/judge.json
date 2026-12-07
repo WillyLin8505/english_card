@@ -240,31 +240,31 @@
   "background": 10
  },
  "boire~v4_0": {
-  "what_it_shows": "A cute cartoon hamster swimming underwater.",
+  "what_it_shows": "A cute hamster swimming in a pink ball.",
+  "q1": "no",
+  "q2": "no",
+  "q3": "yes",
+  "action": 0,
+  "background": 0
+ },
+ "boire~v4_1": {
+  "what_it_shows": "A cute hamster swimming in water holding a cup.",
   "q1": "no",
   "q2": "yes",
   "q3": "yes",
   "action": 0,
   "background": 10
  },
- "boire~v4_1": {
-  "what_it_shows": "A cartoon hamster swimming happily in the ocean.",
-  "q1": "no",
-  "q2": "no",
-  "q3": "yes",
-  "action": 0,
-  "background": 0
- },
  "boire~v4_2": {
-  "what_it_shows": "A cute hamster surfing on a blue wave",
+  "what_it_shows": "A cute cartoon hamster swimming happily in water.",
   "q1": "no",
-  "q2": "no",
+  "q2": "yes",
   "q3": "yes",
   "action": 0,
-  "background": 0
+  "background": 10
  },
  "boire~v4_3": {
-  "what_it_shows": "A cute hamster in a glass bowl underwater",
+  "what_it_shows": "A cartoon hamster swimming in water with a small yellow creature.",
   "q1": "no",
   "q2": "yes",
   "q3": "yes",
@@ -368,7 +368,7 @@
   "background": 10
  },
  "courir~v3_0": {
-  "what_it_shows": "A white and pink Nike sneaker",
+  "what_it_shows": "A pair of pink sneakers on a person's legs.",
   "q1": "no",
   "q2": "yes",
   "q3": "no",
@@ -376,7 +376,7 @@
   "background": 10
  },
  "courir~v3_1": {
-  "what_it_shows": "A white Nike sneaker with pink heel.",
+  "what_it_shows": "A pair of pink Nike sneakers on a gray background.",
   "q1": "no",
   "q2": "yes",
   "q3": "no",
@@ -384,7 +384,7 @@
   "background": 10
  },
  "courir~v3_2": {
-  "what_it_shows": "A pair of white sneakers with pink soles on a person's legs.",
+  "what_it_shows": "A pink and white Nike sneaker",
   "q1": "no",
   "q2": "yes",
   "q3": "no",
@@ -392,7 +392,7 @@
   "background": 10
  },
  "courir~v3_3": {
-  "what_it_shows": "A pink and white Nike sneaker on a gray background.",
+  "what_it_shows": "A pink Nike running shoe",
   "q1": "no",
   "q2": "yes",
   "q3": "no",
