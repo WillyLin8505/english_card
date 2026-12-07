@@ -5,7 +5,7 @@ from app.adapters.tatoeba import Tatoeba
 
 @pytest.fixture(autouse=True)
 def dictionary(monkeypatch):
-    monkeypatch.setattr(guard, '_name', lambda w: w == 'rose')
+    monkeypatch.setattr(guard, '_name', lambda w: w == 'Rose')
     monkeypatch.setattr(local, '_fr_form_verbs', lambda w: (('vouloir', True),) if w in {'veut', 'plus', 'donne'} else ())
 
 @pytest.mark.parametrize('word,pos,sentence,reason', [
@@ -45,3 +45,18 @@ def test_adapters_hold_even_explicit_sense(word,pos,sentence):
     assert not Tatoeba().normalize('example_sentences',{'sentences':[
         {'id':1,'text':sentence,'translations':[]}]},ctx)
     assert not local.LocalCalc().normalize('example_sense',None,ctx)
+
+
+def test_name_spelling_keeps_acronyms_separate(monkeypatch):
+    monkeypatch.undo()
+    monkeypatch.setattr(guard.kaikki_index, 'lookup', lambda *args: [
+        {'word': 'CE', 'pos': 'name'}, {'word': 'Rose', 'pos': 'name'}])
+    guard._name.cache_clear()
+    try:
+        assert not guard._name('Ce')
+        assert guard._name('CE')
+        assert guard._name('Rose')
+        assert guard.exclusion('Ce livre.', {'ce'}, {'noun', 'det'}) is None
+        assert guard.exclusion('CE existe.', {'ce'}, {'det'}) == 'proper_or_uncertain'
+    finally:
+        guard._name.cache_clear()

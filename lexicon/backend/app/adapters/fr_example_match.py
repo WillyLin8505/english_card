@@ -9,8 +9,8 @@ CLITICS = {"je", "tu", "il", "elle", "on", "nous", "vous", "ils", "elles", "le",
 
 @lru_cache(maxsize=8192)
 def _name(word):
-    return any(e.get("pos") == "name" and e.get("word", "")[:1].isupper()
-               for e in kaikki_index.lookup("fr", word) or [])
+    return any(e.get("pos") == "name" and e.get("word", "") == word
+               for e in kaikki_index.lookup("fr", word.lower()) or [])
 
 def exclusion(text, forms, own_pos):
     """Hold only sentences whose every matching occurrence is suspect.
@@ -46,7 +46,7 @@ def exclusion(text, forms, own_pos):
         if raw[:1].isupper() and "name" not in own_pos:
             start = index == 0 or bool(re.search(r"[.!?]\s*$", text[:match.start()]))
             nxt = tokens[index + 1].group().lower() if index + 1 < len(tokens) else ""
-            if _name(parts[0]) or not start or ("verb" in own_pos and _fr_form_verbs(nxt)):
+            if _name(raw) or not start or ("verb" in own_pos and _fr_form_verbs(nxt)):
                 reasons.append("proper_or_uncertain")
                 continue
         return None
