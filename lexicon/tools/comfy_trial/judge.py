@@ -16,12 +16,14 @@ CHECK = {  # what must be visible, in plain words (the action, then the place)
     'fils': 'a big parent animal with a small child animal together',
     'heure': 'an animal next to a clock, pointing at it or looking at it',
     'huit': 'an animal with a group of apples on a table',
-    'sept': 'several animals standing in a row',
+    'sept': 'several animals standing in a row',  # (q3 is skipped in spirit for sept: many hamsters)
 }
 # 12/7: 0-10 scores were inconsistent (said "drinking" but scored 1); a plain yes/no per question matches Claude's checks.
-Q = ('First describe the picture in 5-10 words. Then answer two questions with yes or no.\n'
-     'Q1: Does it clearly show {c}?\nQ2: Is the background simple and calm, a real place, no abstract swirls?\n'
-     'Reply in JSON only: {{"what_it_shows": "...", "q1": "yes|no", "q2": "yes|no"}}')
+Q = ('First describe the picture in 5-10 words. Then answer three questions with yes or no.\n'
+     'Q1: Does it clearly show {c}? Be strict: if unsure, answer no.\n'
+     'Q2: Is the background simple and calm, a real place, no abstract swirls or flying objects?\n'
+     'Q3: Is the main character a chubby round cute cartoon hamster (not a rat or mouse, no long tail)?\n'
+     'Reply in JSON only: {{"what_it_shows": "...", "q1": "yes|no", "q2": "yes|no", "q3": "yes|no"}}')
 
 
 def score(path, word):
@@ -38,6 +40,8 @@ def score(path, word):
     v = json.loads(m.group(0)) if m else {'what_it_shows': txt[:60]}
     v['action'] = 10 if str(v.get('q1', '')).lower().startswith('y') else 0
     v['background'] = 10 if str(v.get('q2', '')).lower().startswith('y') else 0
+    if not str(v.get('q3', '')).lower().startswith('y'):  # wrong character -> fail too (consistency)
+        v['action'] = 0
     return v
 
 

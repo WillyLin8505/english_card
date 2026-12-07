@@ -1,86 +1,142 @@
 {
  "boire_0": {
-  "what_it_shows": "A cartoon hamster drinking water next to a glass of milk.",
-  "q1": "yes",
+  "what_it_shows": "Two cute hamsters inside a glass bowl",
+  "q1": "no",
   "q2": "yes",
-  "action": 10,
+  "q3": "yes",
+  "action": 0,
   "background": 10
  },
  "boire_1": {
-  "what_it_shows": "A cartoon mouse in a glass of water.",
+  "what_it_shows": "A cute cartoon hamster drinking milk from a glass.",
   "q1": "yes",
   "q2": "yes",
+  "q3": "yes",
   "action": 10,
   "background": 10
  },
  "boire_2": {
-  "what_it_shows": "A cartoon hamster sitting next to a glass of milk.",
+  "what_it_shows": "Two cute cartoon hamsters standing together",
   "q1": "no",
   "q2": "yes",
+  "q3": "yes",
   "action": 0,
   "background": 10
  },
  "boire_3": {
-  "what_it_shows": "A cute hamster in a glass of water",
-  "q1": "yes",
+  "what_it_shows": "A cute, chubby cartoon hamster",
+  "q1": "no",
   "q2": "yes",
-  "action": 10,
+  "q3": "yes",
+  "action": 0,
   "background": 10
  },
  "ouvrir_0": {
-  "what_it_shows": "A cartoon hamster peeking through a doorway.",
+  "what_it_shows": "A cute hamster peeking out of a bowl",
   "q1": "no",
   "q2": "yes",
+  "q3": "yes",
   "action": 0,
   "background": 10
  },
  "ouvrir_1": {
-  "what_it_shows": "A teal door with a window and handle.",
+  "what_it_shows": "A cute cartoon hamster peeking out of a bowl.",
   "q1": "no",
   "q2": "yes",
+  "q3": "yes",
   "action": 0,
   "background": 10
  },
  "ouvrir_2": {
-  "what_it_shows": "A small hamster sitting in front of a closed door.",
+  "what_it_shows": "A cute cartoon hamster holding a blank white paper.",
   "q1": "no",
   "q2": "yes",
+  "q3": "yes",
   "action": 0,
   "background": 10
  },
  "ouvrir_3": {
-  "what_it_shows": "A cartoon hamster standing in front of a closed door.",
+  "what_it_shows": "A cute cartoon hamster standing on a plain background.",
   "q1": "no",
   "q2": "yes",
+  "q3": "yes",
   "action": 0,
   "background": 10
  },
  "courir_0": {
-  "what_it_shows": "A cartoon hamster running on a dark surface.",
-  "q1": "yes",
-  "q2": "yes",
-  "action": 10,
-  "background": 10
+  "what_it_shows": "A cute cartoon hamster standing on a gray background",
+  "q1": "no",
+  "q2": "no",
+  "q3": "yes",
+  "action": 0,
+  "background": 0
  },
  "courir_1": {
-  "what_it_shows": "A white hamster running towards a brown hamster.",
-  "q1": "yes",
+  "what_it_shows": "A cute, chubby cartoon hamster standing still.",
+  "q1": "no",
   "q2": "yes",
-  "action": 10,
+  "q3": "yes",
+  "action": 0,
   "background": 10
  },
  "courir_2": {
-  "what_it_shows": "A cartoon mouse standing on a ledge.",
+  "what_it_shows": "Two cartoon hamsters standing on a gray floor.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10
+ },
+ "courir_3": {
+  "what_it_shows": "A cute cartoon hamster running on a road.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "boire_4": {
+  "what_it_shows": "A hamster sitting inside a glass.",
   "q1": "no",
   "q2": "yes",
   "action": 0,
   "background": 10
  },
- "courir_3": {
-  "what_it_shows": "A cartoon hamster running in mid-air.",
+ "boire_5": {
+  "what_it_shows": "A cartoon hamster holding a glass of green liquid.",
   "q1": "yes",
   "q2": "yes",
   "action": 10,
+  "background": 10
+ },
+ "ouvrir_4": {
+  "what_it_shows": "A cute hamster peeking out of a round box.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10
+ },
+ "ouvrir_5": {
+  "what_it_shows": "A cute hamster peeking out of a green bowl",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10
+ },
+ "courir_4": {
+  "what_it_shows": "A cute hamster standing on a gray background.",
+  "q1": "no",
+  "q2": "yes",
+  "action": 0,
+  "background": 10
+ },
+ "courir_5": {
+  "what_it_shows": "A cartoon hamster standing on a surface.",
+  "q1": "no",
+  "q2": "yes",
+  "action": 0,
   "background": 10
  }
 }

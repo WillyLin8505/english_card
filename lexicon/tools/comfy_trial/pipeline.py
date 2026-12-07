@@ -21,14 +21,17 @@ import overlay  # noqa: E402
 OUT = HERE / 'out2'
 n.LOG = n.ROOT / 'lexicon' / 'logs' / 'comfy_trial.log'
 CKPT = 'DreamShaper_8_pruned.safetensors'
-W, H, FRAMES = 384, 288, 16
-STYLE = 'simple flat cartoon illustration, cute chibi character, clean outlines, soft colors, plain simple background, '
-NEG = ('abstract, psychedelic, swirls, busy background, confetti, sparkles, bubbles, rainbow, text, letters, watermark, '
+W, H, FRAMES = 512, 384, 16  # SD1.5 draws far better at its native 512 (12/7); shrunk to 240x180 after
+# Owner 12/7 「仓鼠的风格一致化…可爱一点」: one fixed character, described the same way in every prompt.
+HERO = ('kawaii chibi golden hamster mascot, very round chubby body, white belly, big sparkly black eyes, '
+        'pink blush cheeks, tiny pink paws, short stubby legs, ')
+STYLE = 'cute simple flat cartoon illustration, children picture book, clean bold outlines, soft pastel colors, plain simple background, '
+NEG = ('rat, mouse, long tail, thin body, realistic fur, scary, abstract, psychedelic, swirls, busy background, confetti, sparkles, bubbles, rainbow, text, letters, watermark, '
        'deformed, extra limbs, extra fingers, blurry, photo, realistic')
 # Each word: the character doing the word's everyday action, in the place it usually happens (simple background).
 SCENES = {
     'boire': 'a cute hamster drinking water from a glass, holding the glass with both paws, glass at its mouth, in a simple kitchen',
-    'ouvrir': 'a cute hamster opening a cardboard box, lifting the lid with both paws, surprised face, simple room with a table',  # door was never drawn opening (12/7)
+    'ouvrir': 'a cute hamster standing outside next to a gift box, both paws lifting the lid off the box, lid raised in the air, surprised happy face, simple room',  # door was never drawn opening (12/7)
     'courir': 'a cute hamster running fast on a sidewalk, legs mid-stride, leaning forward, simple street with houses',
     'marcher': 'a cute hamster walking on a path in a park, one foot forward, calm, simple park with trees',
     'jouer': 'a cute hamster playing with a red ball, kicking the ball, simple living room floor',
@@ -44,7 +47,7 @@ BIG = {'huit': '8', 'sept': '7', 'heure': '12:00'}
 def key_graph(prompt, seed):
     return {
         '1': {'class_type': 'CheckpointLoaderSimple', 'inputs': {'ckpt_name': CKPT}},
-        '3': {'class_type': 'CLIPTextEncode', 'inputs': {'clip': ['1', 1], 'text': STYLE + prompt}},
+        '3': {'class_type': 'CLIPTextEncode', 'inputs': {'clip': ['1', 1], 'text': STYLE + HERO + prompt.replace('a cute hamster', 'the hamster').replace('cute ', '')}},
         '4': {'class_type': 'CLIPTextEncode', 'inputs': {'clip': ['1', 1], 'text': NEG}},
         '5': {'class_type': 'EmptyLatentImage', 'inputs': {'width': W, 'height': H, 'batch_size': 1}},
         '6': {'class_type': 'KSampler', 'inputs': {
@@ -62,7 +65,7 @@ def anim_graph(image_name, prompt, seed, denoise=0.55, scale=1.0):
             'model': ['1', 0], 'model_name': 'animatediff_lightning_4step_comfyui.safetensors',
             'beta_schedule': 'sqrt_linear (AnimateDiff)', 'scale_multival': ['9', 0]}},
         '9': {'class_type': 'ADE_MultivalDynamic', 'inputs': {'float_val': scale}},
-        '3': {'class_type': 'CLIPTextEncode', 'inputs': {'clip': ['1', 1], 'text': STYLE + prompt}},
+        '3': {'class_type': 'CLIPTextEncode', 'inputs': {'clip': ['1', 1], 'text': STYLE + HERO + prompt.replace('a cute hamster', 'the hamster').replace('cute ', '')}},
         '4': {'class_type': 'CLIPTextEncode', 'inputs': {'clip': ['1', 1], 'text': NEG}},
         '10': {'class_type': 'LoadImage', 'inputs': {'image': image_name}},
         '11': {'class_type': 'VAEEncode', 'inputs': {'pixels': ['10', 0], 'vae': ['1', 2]}},
@@ -147,7 +150,7 @@ def keys(words, seeds=(11, 22, 33, 44)):
     sheet.save(d / 'sheet.png')
 
 
-def anim(picks, denoise=0.55):
+def anim(picks, denoise=0.38):  # 0.55 let the scene drift (courir grew flying junk, 12/7)
     inp = rt.COMFY / 'ComfyUI' / 'input'
 
     def work():

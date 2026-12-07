@@ -18,12 +18,17 @@ def text(d, xy, s, size, fill, anchor):
            stroke_width=max(2, size // 9), stroke_fill=(40, 25, 50))
 
 
-def make(src, word, big=None, out=None):
+def make(src, word, big=None, out=None, punch=True):
     frames = [f.convert('RGB').resize(SIZE, Image.LANCZOS) for f in ImageSequence.Iterator(Image.open(src))]
     n, res = len(frames), []
     for i, f in enumerate(frames):
-        d = ImageDraw.Draw(f)
         t = 2 * math.pi * i / n
+        if punch:  # 12/7: low-denoise AnimateDiff keeps the drawing right but barely moves -> zoom punch + wobble
+            z = 1 + 0.14 * abs(math.sin(2 * t))
+            g = f.resize((int(SIZE[0] * z), int(SIZE[1] * z)), Image.LANCZOS).rotate(4 * math.sin(2 * t), Image.BICUBIC)
+            l, u = (g.width - SIZE[0]) // 2, int((g.height - SIZE[1]) * 0.7)  # keep the feet in view
+            f = g.crop((l, u, l + SIZE[0], u + SIZE[1]))
+        d = ImageDraw.Draw(f)
         if big:  # giant number, pulsing and wobbling in the upper right (long text: smaller, centred at the top)
             short = len(big) <= 2
             size = int((54 if short else 40) * (1 + 0.22 * abs(math.sin(2 * t))))
