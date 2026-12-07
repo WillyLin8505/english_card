@@ -23,10 +23,9 @@ n.LOG = n.ROOT / 'lexicon' / 'logs' / 'comfy_trial.log'
 CKPT = 'DreamShaper_8_pruned.safetensors'
 W, H, FRAMES = 512, 384, 16  # SD1.5 draws far better at its native 512 (12/7); shrunk to 240x180 after
 # Owner 12/7 「仓鼠的风格一致化…可爱一点」: one fixed character, described the same way in every prompt.
-HERO = ('kawaii chibi golden hamster mascot, very round chubby body, white belly, big sparkly black eyes, '
-        'pink blush cheeks, tiny pink paws, short stubby legs, ')
-STYLE = 'cute simple flat cartoon illustration, children picture book, clean bold outlines, soft pastel colors, plain simple background, '
-NEG = ('rat, mouse, long tail, thin body, realistic fur, scary, abstract, psychedelic, swirls, busy background, confetti, sparkles, bubbles, rainbow, text, letters, watermark, '
+HERO = ('kawaii golden hamster cartoon character, white belly, big sparkly black eyes, pink blush cheeks, ')
+STYLE = 'exaggerated cartoon proportions, rubber hose cartoon, cute simple flat cartoon illustration, children picture book, clean bold outlines, soft pastel colors, plain simple background, '
+NEG = ('cat, dog, rat, mouse, long tail, realistic fur, scary, abstract, psychedelic, swirls, busy background, confetti, sparkles, bubbles, rainbow, text, letters, watermark, '
        'deformed, extra limbs, extra fingers, blurry, photo, realistic')
 # Each word: the character doing the word's everyday action, in the place it usually happens (simple background).
 SCENES = {
@@ -42,6 +41,20 @@ SCENES = {
     'heure': 'a cute hamster pointing at a big wall clock, simple living room wall',
     'huit': 'a cute hamster counting eight apples on a table, simple kitchen',
     'sept': 'seven cute hamsters standing in a row, simple classroom',
+}
+# Owner 12/7 「更夸张…手变长、脚变长、头变长，或是变大变小…容易记忆就好，我不管那个仓鼠本来是什么样子」:
+# the body part that does the action is blown up.
+EXAGG = {
+    'boire': 'giant oversized head, huge wide open mouth gulping, oversized glass, ',
+    'courir': 'extremely long stretchy legs, body stretched forward, ',
+    'ouvrir': 'extremely long stretchy arms reaching up, huge umbrella, ',
+    'marcher': 'extremely long legs taking a giant step, ',
+    'jouer': 'huge bouncing ball, very long stretchy arms, ',
+    'femme': 'huge bow on the head, very big eyes, ',
+    'fils': 'giant father next to a tiny son, ',
+    'heure': 'giant wall clock, tiny hamster, ',
+    'huit': 'huge pile of apples, ',
+    'sept': '',
 }
 BIG = {'huit': '8', 'sept': '7', 'heure': '12:00'}
 
@@ -142,7 +155,7 @@ def keys(words, seeds=(11, 22, 33, 44)):
         for w in words:
             for i, s in enumerate(seeds):
                 sc = SCENES[w] if isinstance(SCENES[w], str) else SCENES[w][i % len(SCENES[w])]
-                src, sec = run(key_graph(sc, s), 'images')
+                src, sec = run(key_graph(EXAGG.get(w, '') + sc, s), 'images')
                 shutil.copy(src, d / f'{w}_{i}.png')
                 n.log('key', w, i, sec, 's')
     with_comfy(work)
@@ -161,7 +174,7 @@ def anim(picks, denoise=0.38):  # 0.55 let the scene drift (courir grew flying j
             name = f'key_{w}_{i}.png'
             shutil.copy(OUT / 'keys' / f'{w}_{i}.png', inp / name)
             sc = SCENES[w] if isinstance(SCENES[w], str) else SCENES[w][i % len(SCENES[w])]
-            src, sec = run(anim_graph(name, sc, 5, denoise), 'gifs')
+            src, sec = run(anim_graph(name, EXAGG.get(w, '') + sc, 5, denoise), 'gifs')
             shutil.copy(src, OUT / f'{w}.gif')
             overlay.make(OUT / f'{w}.gif', w, BIG.get(w), OUT / 'final' / f'{w}.gif')
             n.log('anim', w, i, sec, 's')

@@ -22,7 +22,7 @@ CHECK = {  # what must be visible, in plain words (the action, then the place)
 Q = ('First describe the picture in 5-10 words. Then answer three questions with yes or no.\n'
      'Q1: Does it clearly show {c}? Be strict: if unsure, answer no.\n'
      'Q2: Is the background simple and calm, a real place, no abstract swirls or flying objects?\n'
-     'Q3: Is the main character a chubby round cute cartoon hamster (not a rat or mouse, no long tail)?\n'
+     'Q3: Is the main character a cartoon hamster (long arms or legs or a big head are fine), not a cat, dog, rat or mouse?\n'
      'Reply in JSON only: {{"what_it_shows": "...", "q1": "yes|no", "q2": "yes|no", "q3": "yes|no"}}')
 
 
@@ -60,7 +60,8 @@ def judge(words):
 
 def best(word, judged, need=7):
     """Highest action score for the word, or None if nothing reaches `need` (-> redraw with new seeds)."""
-    c = [(v['action'] + 0.3 * v['background'], k) for k, v in judged.items() if k.startswith(word + '_') and v['action'] >= need]
+    c = [(v['action'] + 0.3 * v['background'], k) for k, v in judged.items() if k.startswith(word + '_') and v['action'] >= need
+         and 'hamster' in v.get('what_it_shows', '').lower()]  # 12/7: q3 said yes to "a cartoon cat"; trust the description
     return max(c)[1] if c else None
 
 

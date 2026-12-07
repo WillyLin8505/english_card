@@ -24,8 +24,10 @@ def make(src, word, big=None, out=None, punch=True):
     for i, f in enumerate(frames):
         t = 2 * math.pi * i / n
         if punch:  # 12/7: low-denoise AnimateDiff keeps the drawing right but barely moves -> zoom punch + wobble
-            z = 1 + 0.14 * abs(math.sin(2 * t))
-            g = f.resize((int(SIZE[0] * z), int(SIZE[1] * z)), Image.LANCZOS).rotate(4 * math.sin(2 * t), Image.BICUBIC)
+            # squash and stretch (owner 12/7: 变长、变大变小): tall-thin <-> short-wide, like a rubber toy
+            k = math.sin(2 * t)
+            zx, zy = 1.13 - 0.12 * k, 1.16 + 0.14 * k  # both stay >= 1 so no black edges
+            g = f.resize((int(SIZE[0] * zx), int(SIZE[1] * zy)), Image.LANCZOS).rotate(3 * math.sin(t), Image.BICUBIC)
             l, u = (g.width - SIZE[0]) // 2, int((g.height - SIZE[1]) * 0.7)  # keep the feet in view
             f = g.crop((l, u, l + SIZE[0], u + SIZE[1]))
         d = ImageDraw.Draw(f)
