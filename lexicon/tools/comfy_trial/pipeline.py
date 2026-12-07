@@ -176,7 +176,7 @@ def anim(picks, denoise=0.38):  # 0.55 let the scene drift (courir grew flying j
             sc = SCENES[w] if isinstance(SCENES[w], str) else SCENES[w][i % len(SCENES[w])]
             src, sec = run(anim_graph(name, EXAGG.get(w, '') + sc, 5, denoise), 'gifs')
             shutil.copy(src, OUT / f'{w}.gif')
-            overlay.make(OUT / f'{w}.gif', w, BIG.get(w), OUT / 'final' / f'{w}.gif')
+            overlay.make(OUT / f'{w}.gif', w.split('~')[0], BIG.get(w.split('~')[0]), OUT / 'final' / f'{w}.gif')
             n.log('anim', w, i, sec, 's')
     with_comfy(work)
 

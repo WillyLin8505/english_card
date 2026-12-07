@@ -241,5 +241,7 @@
     ],
     "until": "2026-11-30T19:00:00+08:00"
   },
-  "_codex_only_note": "owner 11/27「現在暫時先交給 Codex，到週一再用 Claude」：Claude 本週額度剩 11%（11/30 19:00 重置）。標題以 prefixes 開頭的卡在 until 之前只派給 Codex，Codex 忙就等，不改派 Claude；過了 until 恢復一般規則。"
+  "_codex_only_note": "owner 11/27「現在暫時先交給 Codex，到週一再用 Claude」：Claude 本週額度剩 11%（11/30 19:00 重置）。標題以 prefixes 開頭的卡在 until 之前只派給 Codex，Codex 忙就等，不改派 Claude；過了 until 恢復一般規則。",
+  "qwen_gpu_guard": false,
+  "_qwen_gpu_guard_note": "night_ety35.py: off only while 35B runs; removed again when it ends"
 }

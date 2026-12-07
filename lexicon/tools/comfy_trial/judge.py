@@ -30,7 +30,7 @@ def score(path, word):
     img = base64.b64encode(path.read_bytes()).decode()
     body = {'messages': [{'role': 'user', 'content': [
         {'type': 'image_url', 'image_url': {'url': 'data:image/png;base64,' + img}},
-        {'type': 'text', 'text': Q.format(c=CHECK[word])}]}],
+        {'type': 'text', 'text': Q.format(c=CHECK[word.split('~')[0]])}]}],
         'temperature': 0, 'max_tokens': 120, 'chat_template_kwargs': {'enable_thinking': False}}
     req = urllib.request.Request('http://127.0.0.1:8790/v1/chat/completions', json.dumps(body).encode(),
                                  {'Content-Type': 'application/json'})
