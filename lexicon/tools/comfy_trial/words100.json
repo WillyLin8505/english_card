@@ -1,0 +1,602 @@
+[
+ {
+  "rank": 15,
+  "word": "ce",
+  "pos": "noun",
+  "gloss": "a part of the primary school; works council"
+ },
+ {
+  "rank": 19,
+  "word": "ne",
+  "pos": "noun",
+  "gloss": "not (used alone to negate a verb, now chiefly with only a few particular verbs; see usage notes); not, no (used before a verb, with a coordinating negative element usually following; see usage notes)"
+ },
+ {
+  "rank": 27,
+  "word": "son",
+  "pos": "noun",
+  "gloss": "sound; A piece (of music); a (musical) work; an opus."
+ },
+ {
+  "rank": 34,
+  "word": "être",
+  "pos": "verb",
+  "gloss": "to be; to be located; to be situated"
+ },
+ {
+  "rank": 49,
+  "word": "avoir",
+  "pos": "verb",
+  "gloss": "to have; to own; to possess; to get; to have (to experience or suffer from a state or condition)"
+ },
+ {
+  "rank": 50,
+  "word": "fait",
+  "pos": "noun",
+  "gloss": "fact"
+ },
+ {
+  "rank": 51,
+  "word": "faire",
+  "pos": "verb",
+  "gloss": "to do; to make"
+ },
+ {
+  "rank": 54,
+  "word": "été",
+  "pos": "noun",
+  "gloss": "summer"
+ },
+ {
+  "rank": 57,
+  "word": "autre",
+  "pos": "adj",
+  "gloss": "other; another"
+ },
+ {
+  "rank": 70,
+  "word": "soit",
+  "pos": "verb",
+  "gloss": "let be"
+ },
+ {
+  "rank": 77,
+  "word": "pendant",
+  "pos": "adj",
+  "gloss": "hanging"
+ },
+ {
+  "rank": 83,
+  "word": "aller",
+  "pos": "verb",
+  "gloss": "to go; to attend (school, church regularly)"
+ },
+ {
+  "rank": 87,
+  "word": "pouvoir",
+  "pos": "verb",
+  "gloss": "can, to be able to; may (of a choice)"
+ },
+ {
+  "rank": 96,
+  "word": "or",
+  "pos": "noun",
+  "gloss": "gold; or (yellow in heraldry)"
+ },
+ {
+  "rank": 98,
+  "word": "voilà",
+  "pos": "verb",
+  "gloss": "there (it) is, there (it) comes; here (it) is, here (it) comes"
+ },
+ {
+  "rank": 104,
+  "word": "tel",
+  "pos": "adj",
+  "gloss": "such"
+ },
+ {
+  "rank": 106,
+  "word": "voici",
+  "pos": "verb",
+  "gloss": "here (it) is; introduces something or someone through its action"
+ },
+ {
+  "rank": 107,
+  "word": "sauf",
+  "pos": "adj",
+  "gloss": "safe (free from harm)"
+ },
+ {
+  "rank": 112,
+  "word": "certain",
+  "pos": "adj",
+  "gloss": "certain, guaranteed (sure, positive); certain (specified, particular)"
+ },
+ {
+  "rank": 114,
+  "word": "suivre",
+  "pos": "verb",
+  "gloss": "to follow (literal sense); to follow; to get (figurative sense; to understand what someone is saying)"
+ },
+ {
+  "rank": 119,
+  "word": "temps",
+  "pos": "noun",
+  "gloss": "time (in general); weather"
+ },
+ {
+  "rank": 120,
+  "word": "an",
+  "pos": "noun",
+  "gloss": "year"
+ },
+ {
+  "rank": 121,
+  "word": "dire",
+  "pos": "verb",
+  "gloss": "to say, to tell (to express through speech); to tell (to order, to advise)"
+ },
+ {
+  "rank": 124,
+  "word": "monde",
+  "pos": "noun",
+  "gloss": "world; people"
+ },
+ {
+  "rank": 126,
+  "word": "voir",
+  "pos": "verb",
+  "gloss": "to see (visually); to see (to understand)"
+ },
+ {
+  "rank": 127,
+  "word": "bon",
+  "pos": "adj",
+  "gloss": "good; right, correct, appropriate"
+ },
+ {
+  "rank": 130,
+  "word": "vie",
+  "pos": "noun",
+  "gloss": "life, the state of organisms (organic beings) prior to death; life, period in which one is alive, between birth and death"
+ },
+ {
+  "rank": 133,
+  "word": "gens",
+  "pos": "noun",
+  "gloss": "set of people"
+ },
+ {
+  "rank": 134,
+  "word": "juste",
+  "pos": "adj",
+  "gloss": "fair, just; reasonable, appropriate, grounded"
+ },
+ {
+  "rank": 138,
+  "word": "grand",
+  "pos": "adj",
+  "gloss": "big; tall"
+ },
+ {
+  "rank": 139,
+  "word": "pays",
+  "pos": "noun",
+  "gloss": "land; region; home ground; homeland; home country; country; nation; country"
+ },
+ {
+  "rank": 140,
+  "word": "français",
+  "pos": "adj",
+  "gloss": "French; Franco-American or Francophone"
+ },
+ {
+  "rank": 142,
+  "word": "jour",
+  "pos": "noun",
+  "gloss": "day; daylight, light"
+ },
+ {
+  "rank": 144,
+  "word": "premier",
+  "pos": "adj",
+  "gloss": "first; prime (number etc)"
+ },
+ {
+  "rank": 146,
+  "word": "homme",
+  "pos": "noun",
+  "gloss": "man (adult male human); man, Man (species)"
+ },
+ {
+  "rank": 148,
+  "word": "cas",
+  "pos": "noun",
+  "gloss": "case, situation; case"
+ },
+ {
+  "rank": 149,
+  "word": "chose",
+  "pos": "noun",
+  "gloss": "thing"
+ },
+ {
+  "rank": 150,
+  "word": "devoir",
+  "pos": "verb",
+  "gloss": "must, to have to, should (as a requirement); must"
+ },
+ {
+  "rank": 151,
+  "word": "parti",
+  "pos": "adj",
+  "gloss": "drunk; divided into two equal parts vertically, per pale; said of an escutcheon"
+ },
+ {
+  "rank": 152,
+  "word": "partie",
+  "pos": "noun",
+  "gloss": "part (portion, amount); party"
+ },
+ {
+  "rank": 153,
+  "word": "mal",
+  "pos": "noun",
+  "gloss": "trouble, difficulty; pain"
+ },
+ {
+  "rank": 154,
+  "word": "bonne",
+  "pos": "noun",
+  "gloss": "maid"
+ },
+ {
+  "rank": 155,
+  "word": "fin",
+  "pos": "noun",
+  "gloss": "end, close, finish; end, end goal, objective, purpose"
+ },
+ {
+  "rank": 157,
+  "word": "petit",
+  "pos": "adj",
+  "gloss": "small; little"
+ },
+ {
+  "rank": 158,
+  "word": "année",
+  "pos": "noun",
+  "gloss": "year (period)"
+ },
+ {
+  "rank": 159,
+  "word": "moment",
+  "pos": "noun",
+  "gloss": "moment (point in time); moment (short period of time)"
+ },
+ {
+  "rank": 160,
+  "word": "place",
+  "pos": "noun",
+  "gloss": "place, square, plaza, piazza; place, space, room"
+ },
+ {
+  "rank": 166,
+  "word": "placer",
+  "pos": "verb",
+  "gloss": "to place (to put in a specific location); to seat (to put an object into a place where it will rest)"
+ },
+ {
+  "rank": 167,
+  "word": "plusieurs",
+  "pos": "adj",
+  "gloss": "several, many, a lot"
+ },
+ {
+  "rank": 169,
+  "word": "ville",
+  "pos": "noun",
+  "gloss": "town, city"
+ },
+ {
+  "rank": 170,
+  "word": "mois",
+  "pos": "noun",
+  "gloss": "month; period, menstruation"
+ },
+ {
+  "rank": 171,
+  "word": "histoire",
+  "pos": "noun",
+  "gloss": "story; history"
+ },
+ {
+  "rank": 172,
+  "word": "mort",
+  "pos": "adj",
+  "gloss": "dead"
+ },
+ {
+  "rank": 173,
+  "word": "mourir",
+  "pos": "verb",
+  "gloss": "to die; to be dying; to be dying (of)"
+ },
+ {
+  "rank": 174,
+  "word": "savoir",
+  "pos": "verb",
+  "gloss": "to know (something); to know how (to do something)"
+ },
+ {
+  "rank": 175,
+  "word": "nouveau",
+  "pos": "adj",
+  "gloss": "new, novel"
+ },
+ {
+  "rank": 176,
+  "word": "part",
+  "pos": "noun",
+  "gloss": "share; portion, part, slice"
+ },
+ {
+  "rank": 177,
+  "word": "partir",
+  "pos": "verb",
+  "gloss": "to go away, leave, depart; to originate"
+ },
+ {
+  "rank": 178,
+  "word": "travail",
+  "pos": "noun",
+  "gloss": "work; labor; job"
+ },
+ {
+  "rank": 179,
+  "word": "compte",
+  "pos": "noun",
+  "gloss": "account (bank or user account); count (the action of counting)"
+ },
+ {
+  "rank": 180,
+  "word": "compter",
+  "pos": "verb",
+  "gloss": "to count; to reckon, allow"
+ },
+ {
+  "rank": 182,
+  "word": "prendre",
+  "pos": "verb",
+  "gloss": "to take; to eat; to drink"
+ },
+ {
+  "rank": 183,
+  "word": "vouloir",
+  "pos": "verb",
+  "gloss": "to want, wish, desire; to expect; to think; forms rhetorical questions, perhaps better translated to English by rephrasing with would or should"
+ },
+ {
+  "rank": 184,
+  "word": "état",
+  "pos": "noun",
+  "gloss": "state, condition; state, nation"
+ },
+ {
+  "rank": 185,
+  "word": "courir",
+  "pos": "verb",
+  "gloss": "to run; to hurry; to rush"
+ },
+ {
+  "rank": 186,
+  "word": "cour",
+  "pos": "noun",
+  "gloss": "courtyard,; backyard"
+ },
+ {
+  "rank": 187,
+  "word": "cours",
+  "pos": "noun",
+  "gloss": "stream of water, river; course (of events)"
+ },
+ {
+  "rank": 188,
+  "word": "politique",
+  "pos": "adj",
+  "gloss": "political"
+ },
+ {
+  "rank": 189,
+  "word": "rester",
+  "pos": "verb",
+  "gloss": "to stay; to remain, be left over"
+ },
+ {
+  "rank": 190,
+  "word": "reste",
+  "pos": "noun",
+  "gloss": "rest, remainder; a trace or vestige which remains"
+ },
+ {
+  "rank": 191,
+  "word": "chaque",
+  "pos": "adj",
+  "gloss": "each; every"
+ },
+ {
+  "rank": 192,
+  "word": "femme",
+  "pos": "noun",
+  "gloss": "woman; wife"
+ },
+ {
+  "rank": 193,
+  "word": "nom",
+  "pos": "noun",
+  "gloss": "name; last name, family name"
+ },
+ {
+  "rank": 194,
+  "word": "prix",
+  "pos": "noun",
+  "gloss": "prize; price"
+ },
+ {
+  "rank": 196,
+  "word": "point",
+  "pos": "noun",
+  "gloss": "point (small mark); point"
+ },
+ {
+  "rank": 197,
+  "word": "seul",
+  "pos": "adj",
+  "gloss": "lonely; alone"
+ },
+ {
+  "rank": 198,
+  "word": "lieu",
+  "pos": "noun",
+  "gloss": "place; locus (set of all points whose location satisfies or is determined by one or more specified conditions)"
+ },
+ {
+  "rank": 200,
+  "word": "vrai",
+  "pos": "adj",
+  "gloss": "true; real, proper"
+ },
+ {
+  "rank": 201,
+  "word": "droit",
+  "pos": "noun",
+  "gloss": "right (entitlement); law (study of law)"
+ },
+ {
+  "rank": 202,
+  "word": "coup",
+  "pos": "noun",
+  "gloss": "sound of the action; physical consequences of the action (marks)"
+ },
+ {
+  "rank": 203,
+  "word": "mettre",
+  "pos": "verb",
+  "gloss": "to put; to place; to put on"
+ },
+ {
+  "rank": 204,
+  "word": "penser",
+  "pos": "verb",
+  "gloss": "to think, reflect, concentrate one's mind on something; to think, imagine, believe"
+ },
+ {
+  "rank": 206,
+  "word": "groupe",
+  "pos": "noun",
+  "gloss": "group"
+ },
+ {
+  "rank": 207,
+  "word": "maintenir",
+  "pos": "verb",
+  "gloss": "to maintain; to stick to"
+ },
+ {
+  "rank": 208,
+  "word": "maison",
+  "pos": "noun",
+  "gloss": "house"
+ },
+ {
+  "rank": 209,
+  "word": "saint",
+  "pos": "noun",
+  "gloss": "a male saint; masculine of sainte"
+ },
+ {
+  "rank": 210,
+  "word": "tête",
+  "pos": "noun",
+  "gloss": "head (part of the body); head (leader)"
+ },
+ {
+  "rank": 211,
+  "word": "aimer",
+  "pos": "verb",
+  "gloss": "to love (usually of a person, otherwise the meaning is closer to English like); to like (often with bien)"
+ },
+ {
+  "rank": 212,
+  "word": "enfant",
+  "pos": "noun",
+  "gloss": "child (someone who is not yet an adult); child (offspring of any age)"
+ },
+ {
+  "rank": 213,
+  "word": "famille",
+  "pos": "noun",
+  "gloss": "family (group of related people); family"
+ },
+ {
+  "rank": 214,
+  "word": "parler",
+  "pos": "verb",
+  "gloss": "to speak, talk; to be able to communicate in a language; to speak"
+ },
+ {
+  "rank": 215,
+  "word": "suite",
+  "pos": "noun",
+  "gloss": "result; sequel"
+ },
+ {
+  "rank": 217,
+  "word": "besoin",
+  "pos": "noun",
+  "gloss": "need; want (state of being in need)"
+ },
+ {
+  "rank": 218,
+  "word": "demander",
+  "pos": "verb",
+  "gloss": "to ask; to request"
+ },
+ {
+  "rank": 219,
+  "word": "demande",
+  "pos": "noun",
+  "gloss": "request (act of requesting); demand"
+ },
+ {
+  "rank": 220,
+  "word": "genre",
+  "pos": "noun",
+  "gloss": "kind; style, look, type"
+ },
+ {
+  "rank": 221,
+  "word": "société",
+  "pos": "noun",
+  "gloss": "society; company, firm"
+ },
+ {
+  "rank": 222,
+  "word": "trouver",
+  "pos": "verb",
+  "gloss": "to find; to retrieve something lost, turn up something hidden, or encounter something previously unknown to one; to find (something to be the case); to think or consider (something to be so)"
+ },
+ {
+  "rank": 223,
+  "word": "passer",
+  "pos": "verb",
+  "gloss": "to go past; to cross (a border)"
+ },
+ {
+  "rank": 224,
+  "word": "question",
+  "pos": "noun",
+  "gloss": "question (sentence, phrase or word which asks for information, reply or response); issue, matter, topic, problem"
+ }
+]

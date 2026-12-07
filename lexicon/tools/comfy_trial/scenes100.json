@@ -1,0 +1,758 @@
+{
+ "ce": {
+  "scene": "a hamster pointing at a large chalkboard in a classroom",
+  "check": "a hamster pointing at a large chalkboard in a classroom",
+  "gloss": "a part of the primary school; works council",
+  "pos": "noun",
+  "by": "qwen"
+ },
+ "ne": {
+  "scene": "not: a hamster shaking its head firmly while standing in front of a closed door.",
+  "check": "a hamster shaking its head in front of a closed door",
+  "gloss": "not (used alone to negate a verb, now chiefly with only a few particular verbs; see usage notes); not, no (used before a verb, with a coordinating negative element usually following; see usage notes)",
+  "pos": "noun",
+  "by": "qwen"
+ },
+ "son": {
+  "scene": "playing: a hamster holding a small violin and bowing it in a music room",
+  "check": "a hamster holding a small violin and bowing it in a music room",
+  "gloss": "sound; A piece (of music); a (musical) work; an opus.",
+  "pos": "noun",
+  "by": "qwen"
+ },
+ "être": {
+  "scene": "being: a hamster sitting calmly on a wooden chair in a cozy bedroom.",
+  "check": "a hamster sitting on a chair in a bedroom",
+  "gloss": "to be; to be located; to be situated",
+  "pos": "verb",
+  "by": "qwen"
+ },
+ "avoir": {
+  "scene": "drinking: a hamster tilting its head back and drinking from a glass held to its mouth, in a kitchen",
+  "check": "a hamster drinking from a glass held to its mouth",
+  "gloss": "to have; to own; to possess; to get; to have (to experience or suffer from a state or condition)",
+  "pos": "verb",
+  "by": "qwen"
+ },
+ "fait": {
+  "scene": "fact: a hamster pointing at a large, clear fact card on a table in a classroom.",
+  "check": "a hamster pointing at a large, clear fact card on a table in a classroom",
+  "gloss": "fact",
+  "pos": "noun",
+  "by": "qwen"
+ },
+ "faire": {
+  "scene": "building: a hamster wearing a tiny hard hat and hammering a nail into a wooden plank, in a workshop",
+  "check": "a hamster hammering a nail into a wooden plank",
+  "gloss": "to do; to make",
+  "pos": "verb",
+  "by": "qwen"
+ },
+ "été": {
+  "scene": "summer: a hamster wearing sunglasses and lying on a sunny beach with blue water in the background",
+  "check": "a hamster wearing sunglasses on a sunny beach",
+  "gloss": "summer",
+  "pos": "noun",
+  "by": "qwen"
+ },
+ "autre": {
+  "scene": "another: a hamster pointing at a second cookie on a plate, in a kitchen.",
+  "check": "a hamster pointing at a second cookie on a plate",
+  "gloss": "other; another",
+  "pos": "adj",
+  "by": "qwen"
+ },
+ "soit": {
+  "scene": "let be: a hamster sitting calmly on a soft rug in a bedroom, ignoring a toy that is rolling nearby.",
+  "check": "a hamster sitting calmly on a soft rug in a bedroom",
+  "gloss": "let be",
+  "pos": "verb",
+  "by": "qwen"
+ },
+ "pendant": {
+  "scene": "hanging: a hamster looking up at a string of colorful beads suspended from the ceiling in a bedroom.",
+  "check": "a hamster looking up at a string of colorful beads suspended from the ceiling in a bedroom",
+  "gloss": "hanging",
+  "pos": "adj",
+  "by": "qwen"
+ },
+ "aller": {
+  "scene": "going: a hamster wearing tiny shoes and walking briskly down a paved street.",
+  "check": "a hamster wearing tiny shoes and walking down a street",
+  "gloss": "to go; to attend (school, church regularly)",
+  "pos": "verb",
+  "by": "qwen"
+ },
+ "pouvoir": {
+  "scene": "can: a hamster confidently lifting a heavy block of cheese off the kitchen counter.",
+  "check": "a hamster lifting a heavy block of cheese off the kitchen counter",
+  "gloss": "can, to be able to; may (of a choice)",
+  "pos": "verb",
+  "by": "qwen"
+ },
+ "or": {
+  "scene": "gold: a hamster holding a shiny yellow nuggle in its paws, in a bedroom",
+  "check": "a hamster holding a shiny yellow nuggle in its paws",
+  "gloss": "gold; or (yellow in heraldry)",
+  "pos": "noun",
+  "by": "qwen"
+ },
+ "voilà": {
+  "scene": "there: a hamster pointing excitedly at a shiny red apple sitting on a wooden table in a kitchen.",
+  "check": "a hamster pointing at an apple on a table",
+  "gloss": "there (it) is, there (it) comes; here (it) is, here (it) comes",
+  "pos": "verb",
+  "by": "qwen"
+ },
+ "tel": {
+  "scene": "such: a hamster pointing proudly at a shiny red ball in a bedroom.",
+  "check": "a hamster pointing at a shiny red ball",
+  "gloss": "such",
+  "pos": "adj",
+  "by": "qwen"
+ },
+ "voici": {
+  "scene": "here: a hamster pointing at a shiny red ball on the floor in a bedroom",
+  "check": "a hamster pointing at a shiny red ball on the floor",
+  "gloss": "here (it) is; introduces something or someone through its action",
+  "pos": "verb",
+  "by": "qwen"
+ },
+ "sauf": {
+  "scene": "safe: a hamster sitting calmly inside a sturdy wooden box in a bedroom.",
+  "check": "a hamster sitting calmly inside a sturdy wooden box in a bedroom",
+  "gloss": "safe (free from harm)",
+  "pos": "adj",
+  "by": "qwen"
+ },
+ "certain": {
+  "scene": "certain: a hamster confidently pointing at a single red apple in a kitchen.",
+  "check": "a hamster confidently pointing at a single red apple in a kitchen",
+  "gloss": "certain, guaranteed (sure, positive); certain (specified, particular)",
+  "pos": "adj",
+  "by": "qwen"
+ },
+ "suivre": {
+  "scene": "following: a hamster trotting behind a human foot on a sidewalk",
+  "check": "a hamster trotting behind a human foot on a sidewalk",
+  "gloss": "to follow (literal sense); to follow; to get (figurative sense; to understand what someone is saying)",
+  "pos": "verb",
+  "by": "qwen"
+ },
+ "temps": {
+  "scene": "looking: a hamster standing on a sunny park bench gazing at a blue sky, in a park",
+  "check": "a hamster looking at a blue sky in a park",
+  "gloss": "time (in general); weather",
+  "pos": "noun",
+  "by": "qwen"
+ },
+ "an": {
+  "scene": "year: a hamster standing next to a large wooden calendar showing the number 2024, in a bedroom.",
+  "check": "a hamster standing next to a large wooden calendar showing the number 2024",
+  "gloss": "year",
+  "pos": "noun",
+  "by": "qwen"
+ },
+ "dire": {
+  "scene": "saying: a hamster pointing its paw at a small chalkboard in a classroom while looking at a teacher.",
+  "check": "a hamster pointing its paw at a small chalkboard in a classroom while looking at a teacher",
+  "gloss": "to say, to tell (to express through speech); to tell (to order, to advise)",
+  "pos": "verb",
+  "by": "qwen"
+ },
+ "monde": {
+  "scene": "world: a hamster standing on a small globe and pointing at it, in a bedroom",
+  "check": "a hamster standing on a small globe and pointing at it",
+  "gloss": "world; people",
+  "pos": "noun",
+  "by": "qwen"
+ },
+ "voir": {
+  "scene": "seeing: a hamster tilting its head to look at a bright red apple on a table in a kitchen",
+  "check": "a hamster looking at an apple",
+  "gloss": "to see (visually); to see (to understand)",
+  "pos": "verb",
+  "by": "qwen"
+ },
+ "bon": {
+  "scene": "good: a hamster wearing a tiny tie and standing straight in a neat room",
+  "check": "a hamster wearing a tiny tie and standing straight in a neat room",
+  "gloss": "good; right, correct, appropriate",
+  "pos": "adj",
+  "by": "qwen"
+ },
+ "vie": {
+  "scene": "living: a hamster running happily on a wooden floor in a bedroom.",
+  "check": "a hamster running on a wooden floor in a bedroom",
+  "gloss": "life, the state of organisms (organic beings) prior to death; life, period in which one is alive, between birth and death",
+  "pos": "noun",
+  "by": "qwen"
+ },
+ "gens": {
+  "scene": "people: a hamster pointing at a group of three cartoon humans standing together in a park",
+  "check": "a hamster pointing at a group of three cartoon humans standing together in a park",
+  "gloss": "set of people",
+  "pos": "noun",
+  "by": "qwen"
+ },
+ "juste": {
+  "scene": "fair: a hamster standing on a small wooden platform in a classroom, holding up a balanced scale with equal weights on both sides.",
+  "check": "a hamster standing on a small wooden platform in a classroom, holding up a balanced scale with equal weights on both sides",
+  "gloss": "fair, just; reasonable, appropriate, grounded",
+  "pos": "adj",
+  "by": "qwen"
+ },
+ "grand": {
+  "scene": "big: a hamster standing tall on its hind legs to reach a high shelf in a bedroom.",
+  "check": "a hamster standing tall on its hind legs to reach a high shelf in a bedroom",
+  "gloss": "big; tall",
+  "pos": "adj",
+  "by": "qwen"
+ },
+ "pays": {
+  "scene": "country: a hamster standing on a large green hill with a blue sky and distant trees in the background",
+  "check": "a hamster standing on a large green hill",
+  "gloss": "land; region; home ground; homeland; home country; country; nation; country",
+  "pos": "noun",
+  "by": "qwen"
+ },
+ "français": {
+  "scene": "French: a hamster wearing a small beret and holding a book in a library.",
+  "check": "a hamster wearing a beret and holding a book",
+  "gloss": "French; Franco-American or Francophone",
+  "pos": "adj",
+  "by": "qwen"
+ },
+ "jour": {
+  "scene": "daylight: a hamster standing in a bright sunlit park with eyes wide open, basking in the warm light.",
+  "check": "a hamster standing in a bright sunlit park with eyes wide open",
+  "gloss": "day; daylight, light",
+  "pos": "noun",
+  "by": "qwen"
+ },
+ "premier": {
+  "scene": "first: a hamster proudly standing on top of the tallest block in a toy city, in a bedroom.",
+  "check": "a hamster standing on top of the tallest block",
+  "gloss": "first; prime (number etc)",
+  "pos": "adj",
+  "by": "qwen"
+ },
+ "homme": {
+  "scene": "man: a hamster standing tall on two legs and pointing at a large, clear silhouette of a human figure, in a classroom.",
+  "check": "a hamster standing tall on two legs and pointing at a large, clear silhouette of a human figure",
+  "gloss": "man (adult male human); man, Man (species)",
+  "pos": "noun",
+  "by": "qwen"
+ },
+ "cas": {
+  "scene": "looking: a hamster pointing at a small open box on a table in a bedroom",
+  "check": "a hamster pointing at a small open box on a table in a bedroom",
+  "gloss": "case, situation; case",
+  "pos": "noun",
+  "by": "qwen"
+ },
+ "chose": {
+  "scene": "thing: a hamster holding a shiny red apple in its paws, in a kitchen",
+  "check": "a hamster holding a shiny red apple in its paws",
+  "gloss": "thing",
+  "pos": "noun",
+  "by": "qwen"
+ },
+ "devoir": {
+  "scene": "must: a hamster wearing a tiny graduation cap and holding a diploma, in a classroom.",
+  "check": "a hamster wearing a tiny graduation cap and holding a diploma",
+  "gloss": "must, to have to, should (as a requirement); must",
+  "pos": "verb",
+  "by": "qwen"
+ },
+ "parti": {
+  "scene": "drunk: a hamster wobbly walking on a kitchen table, divided vertically into two equal parts by a straight line drawn on its fur",
+  "check": "a hamster wobbly walking on a kitchen table, divided vertically into two equal parts by a straight line drawn on its fur",
+  "gloss": "drunk; divided into two equal parts vertically, per pale; said of an escutcheon",
+  "pos": "adj",
+  "by": "qwen"
+ },
+ "partie": {
+  "scene": "eating: a hamster holding a large slice of pizza in its paws, in a kitchen",
+  "check": "a hamster holding a large slice of pizza in its paws",
+  "gloss": "part (portion, amount); party",
+  "pos": "noun",
+  "by": "qwen"
+ },
+ "mal": {
+  "scene": "pain: a hamster clutching its paw and grimacing in a bedroom.",
+  "check": "a hamster clutching its paw and grimacing in a bedroom",
+  "gloss": "trouble, difficulty; pain",
+  "pos": "noun",
+  "by": "qwen"
+ },
+ "bonne": {
+  "scene": "maid: a hamster wearing a small apron and holding a broom, in a bedroom",
+  "check": "a hamster wearing a small apron and holding a broom",
+  "gloss": "maid",
+  "pos": "noun",
+  "by": "qwen"
+ },
+ "fin": {
+  "scene": "finish: a hamster standing at the edge of a finished puzzle, pointing at the last piece in a bedroom.",
+  "check": "a hamster pointing at a completed puzzle in a bedroom",
+  "gloss": "end, close, finish; end, end goal, objective, purpose",
+  "pos": "noun",
+  "by": "qwen"
+ },
+ "petit": {
+  "scene": "small: a hamster sitting inside a tiny wooden box in a bedroom",
+  "check": "a hamster sitting inside a tiny wooden box in a bedroom",
+  "gloss": "small; little",
+  "pos": "adj",
+  "by": "qwen"
+ },
+ "année": {
+  "scene": "year: a hamster standing next to a calendar showing the number 2024, in a bedroom",
+  "check": "a hamster standing next to a calendar showing the number 2024",
+  "gloss": "year (period)",
+  "pos": "noun",
+  "by": "qwen"
+ },
+ "moment": {
+  "scene": "a hamster standing on a single hour hand on a clock face, in a kitchen",
+  "check": "a hamster standing on a single hour hand on a clock face",
+  "gloss": "moment (point in time); moment (short period of time)",
+  "pos": "noun",
+  "by": "qwen"
+ },
+ "place": {
+  "scene": "a hamster standing in the middle of a large empty park with trees and grass around it",
+  "check": "a hamster standing in a park",
+  "gloss": "place, square, plaza, piazza; place, space, room",
+  "pos": "noun",
+  "by": "qwen"
+ },
+ "placer": {
+  "scene": "placing: a hamster carefully putting a red ball into a wooden box on a bedroom floor.",
+  "check": "a hamster putting a red ball into a wooden box",
+  "gloss": "to place (to put in a specific location); to seat (to put an object into a place where it will rest)",
+  "pos": "verb",
+  "by": "qwen"
+ },
+ "plusieurs": {
+  "scene": "several: a hamster surrounded by a large pile of colorful nuts in a kitchen",
+  "check": "a hamster surrounded by a large pile of colorful nuts in a kitchen",
+  "gloss": "several, many, a lot",
+  "pos": "adj",
+  "by": "qwen"
+ },
+ "ville": {
+  "scene": "city: a hamster standing on a large stone building in a park",
+  "check": "a hamster standing on a large stone building in a park",
+  "gloss": "town, city",
+  "pos": "noun",
+  "by": "qwen"
+ },
+ "mois": {
+  "scene": "calendar: a hamster pointing at the word 'mois' written on a wall calendar, in a bedroom",
+  "check": "a hamster pointing at a wall calendar",
+  "gloss": "month; period, menstruation",
+  "pos": "noun",
+  "by": "qwen"
+ },
+ "histoire": {
+  "scene": "reading: a hamster sitting on a cozy rug, holding a large open book with pictures, in a bedroom.",
+  "check": "a hamster holding a large open book",
+  "gloss": "story; history",
+  "pos": "noun",
+  "by": "qwen"
+ },
+ "mort": {
+  "scene": "dead: a cartoon hamster lying still on its back in a quiet bedroom.",
+  "check": "a hamster lying still on its back in a quiet bedroom",
+  "gloss": "dead",
+  "pos": "adj",
+  "by": "qwen"
+ },
+ "mourir": {
+  "scene": "dying: a small hamster lying still on a soft blanket in a bedroom.",
+  "check": "a hamster lying still on a soft blanket in a bedroom",
+  "gloss": "to die; to be dying; to be dying (of)",
+  "pos": "verb",
+  "by": "qwen"
+ },
+ "savoir": {
+  "scene": "knowing: a hamster confidently pointing at a picture of a door handle, in a bedroom.",
+  "check": "a hamster pointing at a picture of a door handle",
+  "gloss": "to know (something); to know how (to do something)",
+  "pos": "verb",
+  "by": "qwen"
+ },
+ "nouveau": {
+  "scene": "new: a hamster wearing a shiny, brand-new red hat in a bedroom.",
+  "check": "a hamster wearing a shiny, brand-new red hat in a bedroom",
+  "gloss": "new, novel",
+  "pos": "adj",
+  "by": "qwen"
+ },
+ "part": {
+  "scene": "sharing: a hamster holding a large slice of pizza up to show a friend, in a kitchen",
+  "check": "a hamster holding a large slice of pizza up to show a friend",
+  "gloss": "share; portion, part, slice",
+  "pos": "noun",
+  "by": "qwen"
+ },
+ "partir": {
+  "scene": "leaving: a hamster hopping out the front door of a house",
+  "check": "a hamster hopping out the front door of a house",
+  "gloss": "to go away, leave, depart; to originate",
+  "pos": "verb",
+  "by": "qwen"
+ },
+ "travail": {
+  "scene": "working: a hamster typing on a small keyboard at a desk in a bedroom",
+  "check": "a hamster typing on a small keyboard at a desk in a bedroom",
+  "gloss": "work; labor; job",
+  "pos": "noun",
+  "by": "qwen"
+ },
+ "compte": {
+  "scene": "counting: a hamster holding a stack of coins and tapping them together, in a kitchen",
+  "check": "a hamster holding a stack of coins",
+  "gloss": "account (bank or user account); count (the action of counting)",
+  "pos": "noun",
+  "by": "qwen"
+ },
+ "compter": {
+  "scene": "counting: a hamster tapping its paw on a row of five identical acorns lined up on a wooden table in a kitchen.",
+  "check": "a hamster tapping its paw on a row of five identical acorns lined up on a wooden table in a kitchen",
+  "gloss": "to count; to reckon, allow",
+  "pos": "verb",
+  "by": "qwen"
+ },
+ "prendre": {
+  "scene": "eating: a hamster holding a large red apple in its paws and taking a big bite, in a kitchen.",
+  "check": "a hamster eating a red apple in a kitchen",
+  "gloss": "to take; to eat; to drink",
+  "pos": "verb",
+  "by": "qwen"
+ },
+ "vouloir": {
+  "scene": "wanting: a hamster eagerly reaching for a shiny red apple on a kitchen table.",
+  "check": "a hamster reaching for a shiny red apple on a kitchen table",
+  "gloss": "to want, wish, desire; to expect; to think; forms rhetorical questions, perhaps better translated to English by rephrasing with would or should",
+  "pos": "verb",
+  "by": "qwen"
+ },
+ "état": {
+  "scene": "state: a hamster standing proudly next to a large, clear map of France on a table in a classroom.",
+  "check": "a hamster standing next to a large map of France in a classroom",
+  "gloss": "state, condition; state, nation",
+  "pos": "noun",
+  "by": "qwen"
+ },
+ "courir": {
+  "scene": "running: a hamster sprinting across a grassy park field.",
+  "check": "a hamster running across a grassy park field",
+  "gloss": "to run; to hurry; to rush",
+  "pos": "verb",
+  "by": "qwen"
+ },
+ "cour": {
+  "scene": "courtyard: a hamster standing on a small wooden deck surrounded by green grass and a white fence, in a backyard.",
+  "check": "a hamster standing on a small wooden deck surrounded by green grass and a white fence",
+  "gloss": "courtyard,; backyard",
+  "pos": "noun",
+  "by": "qwen"
+ },
+ "cours": {
+  "scene": "stream: a hamster standing on a log next to a clear river flowing in a park",
+  "check": "a hamster standing on a log next to a clear river flowing in a park",
+  "gloss": "stream of water, river; course (of events)",
+  "pos": "noun",
+  "by": "qwen"
+ },
+ "politique": {
+  "scene": "political: a hamster wearing a tiny red tie and standing confidently in front of a small podium with a single flag.",
+  "check": "a hamster wearing a tiny red tie and standing confidently in front of a small podium with a single flag",
+  "gloss": "political",
+  "pos": "adj",
+  "by": "qwen"
+ },
+ "rester": {
+  "scene": "staying: a hamster sitting calmly on a cozy rug in a bedroom.",
+  "check": "a hamster sitting calmly on a cozy rug in a bedroom",
+  "gloss": "to stay; to remain, be left over",
+  "pos": "verb",
+  "by": "qwen"
+ },
+ "reste": {
+  "scene": "rest: a hamster sitting alone on a small pile of scattered crumbs in a kitchen.",
+  "check": "a hamster sitting on a pile of scattered crumbs",
+  "gloss": "rest, remainder; a trace or vestige which remains",
+  "pos": "noun",
+  "by": "qwen"
+ },
+ "chaque": {
+  "scene": "every: a hamster wearing a tiny hat and standing next to a row of identical blue bowls in a kitchen.",
+  "check": "a hamster standing next to a row of identical blue bowls in a kitchen",
+  "gloss": "each; every",
+  "pos": "adj",
+  "by": "qwen"
+ },
+ "femme": {
+  "scene": "woman: a hamster wearing a red dress and holding a bouquet of flowers, in a bedroom.",
+  "check": "a hamster wearing a red dress and holding a bouquet of flowers",
+  "gloss": "woman; wife",
+  "pos": "noun",
+  "by": "qwen"
+ },
+ "nom": {
+  "scene": "name: a hamster pointing at a small wooden sign with the letters N-O-M carved on it, in a classroom.",
+  "check": "a hamster pointing at a small wooden sign with the letters N-O-M carved on it",
+  "gloss": "name; last name, family name",
+  "pos": "noun",
+  "by": "qwen"
+ },
+ "prix": {
+  "scene": "prize: a hamster proudly holding up a shiny gold trophy in a bedroom.",
+  "check": "a hamster holding up a shiny gold trophy",
+  "gloss": "prize; price",
+  "pos": "noun",
+  "by": "qwen"
+ },
+ "point": {
+  "scene": "point: a hamster carefully placing a tiny black dot on a white piece of paper, in a bedroom",
+  "check": "a hamster placing a tiny black dot on a white piece of paper",
+  "gloss": "point (small mark); point",
+  "pos": "noun",
+  "by": "qwen"
+ },
+ "seul": {
+  "scene": "lonely: a hamster sitting alone on a small wooden bench in a quiet park.",
+  "check": "a hamster sitting alone on a small wooden bench in a quiet park",
+  "gloss": "lonely; alone",
+  "pos": "adj",
+  "by": "qwen"
+ },
+ "lieu": {
+  "scene": "place: a hamster sitting comfortably on a soft rug in a cozy bedroom.",
+  "check": "a hamster sitting on a rug in a bedroom",
+  "gloss": "place; locus (set of all points whose location satisfies or is determined by one or more specified conditions)",
+  "pos": "noun",
+  "by": "qwen"
+ },
+ "vrai": {
+  "scene": "true: a hamster proudly holding up a shiny red apple in a kitchen.",
+  "check": "a hamster holding up a shiny red apple",
+  "gloss": "true; real, proper",
+  "pos": "adj",
+  "by": "qwen"
+ },
+ "droit": {
+  "scene": "holding a large open book: a hamster standing on a wooden desk in a classroom, pointing at the pages with its tiny paw.",
+  "check": "a hamster holding a large open book",
+  "gloss": "right (entitlement); law (study of law)",
+  "pos": "noun",
+  "by": "qwen"
+ },
+ "coup": {
+  "scene": "a hamster pointing at a red bruise on its arm in a bedroom",
+  "check": "a hamster pointing at a red bruise on its arm",
+  "gloss": "sound of the action; physical consequences of the action (marks)",
+  "pos": "noun",
+  "by": "qwen"
+ },
+ "mettre": {
+  "scene": "putting: a hamster carefully placing a red apple into a wooden bowl on a kitchen counter.",
+  "check": "a hamster placing an apple into a bowl",
+  "gloss": "to put; to place; to put on",
+  "pos": "verb",
+  "by": "qwen"
+ },
+ "penser": {
+  "scene": "thinking: a hamster sitting quietly on a soft cushion with eyes closed and a thoughtful expression, in a bedroom",
+  "check": "a hamster sitting quietly with eyes closed in a bedroom",
+  "gloss": "to think, reflect, concentrate one's mind on something; to think, imagine, believe",
+  "pos": "verb",
+  "by": "qwen"
+ },
+ "groupe": {
+  "scene": "group: a hamster standing on a small pile of three other hamsters in a park",
+  "check": "a hamster standing on a small pile of three other hamsters",
+  "gloss": "group",
+  "pos": "noun",
+  "by": "qwen"
+ },
+ "maintenir": {
+  "scene": "maintaining: a hamster firmly gripping a small wooden sign with both paws while standing in a classroom.",
+  "check": "a hamster gripping a small wooden sign with both paws",
+  "gloss": "to maintain; to stick to",
+  "pos": "verb",
+  "by": "qwen"
+ },
+ "maison": {
+  "scene": "house: a hamster standing on a large wooden door in a bedroom.",
+  "check": "a hamster standing on a large wooden door in a bedroom",
+  "gloss": "house",
+  "pos": "noun",
+  "by": "qwen"
+ },
+ "saint": {
+  "scene": "a hamster wearing a tiny robe and holding a small statue of a man, in a bedroom.",
+  "check": "a hamster wearing a tiny robe and holding a small statue of a man",
+  "gloss": "a male saint; masculine of sainte",
+  "pos": "noun",
+  "by": "qwen"
+ },
+ "tête": {
+  "scene": "head: a hamster pointing its paw to its own round head while standing in a bedroom.",
+  "check": "a hamster pointing to its own head in a bedroom",
+  "gloss": "head (part of the body); head (leader)",
+  "pos": "noun",
+  "by": "qwen"
+ },
+ "aimer": {
+  "scene": "loving: a hamster hugging a teddy bear tightly in a bedroom",
+  "check": "a hamster hugging a teddy bear tightly in a bedroom",
+  "gloss": "to love (usually of a person, otherwise the meaning is closer to English like); to like (often with bien)",
+  "pos": "verb",
+  "by": "qwen"
+ },
+ "enfant": {
+  "scene": "child: a hamster wearing a tiny blue shirt and holding a small red toy car, in a bedroom.",
+  "check": "a hamster wearing a tiny blue shirt and holding a small red toy car",
+  "gloss": "child (someone who is not yet an adult); child (offspring of any age)",
+  "pos": "noun",
+  "by": "qwen"
+ },
+ "famille": {
+  "scene": "family: a hamster sitting happily on a small wooden table surrounded by four other cartoon animals in a cozy living room.",
+  "check": "a hamster surrounded by four other animals in a living room",
+  "gloss": "family (group of related people); family",
+  "pos": "noun",
+  "by": "qwen"
+ },
+ "parler": {
+  "scene": "speaking: a hamster holding a small microphone and gesturing with its paws, in a classroom",
+  "check": "a hamster holding a small microphone",
+  "gloss": "to speak, talk; to be able to communicate in a language; to speak",
+  "pos": "verb",
+  "by": "qwen"
+ },
+ "suite": {
+  "scene": "result: a hamster pointing at a shiny gold coin on a table in a bedroom.",
+  "check": "a hamster pointing at a shiny gold coin on a table in a bedroom",
+  "gloss": "result; sequel",
+  "pos": "noun",
+  "by": "qwen"
+ },
+ "besoin": {
+  "scene": "need: a hamster clutching a single crumb of bread tightly in its paws, in a kitchen",
+  "check": "a hamster clutching a single crumb of bread tightly in its paws",
+  "gloss": "need; want (state of being in need)",
+  "pos": "noun",
+  "by": "qwen"
+ },
+ "demander": {
+  "scene": "asking: a hamster holding up a small toy and looking expectantly at a human hand in a living room.",
+  "check": "a hamster holding up a small toy and looking expectantly at a human hand",
+  "gloss": "to ask; to request",
+  "pos": "verb",
+  "by": "qwen"
+ },
+ "demande": {
+  "scene": "request: a hamster holding out a shiny coin toward a human hand, in a kitchen",
+  "check": "a hamster holding out a shiny coin toward a human hand",
+  "gloss": "request (act of requesting); demand",
+  "pos": "noun",
+  "by": "qwen"
+ },
+ "genre": {
+  "scene": "looking: a hamster pointing at a colorful striped scarf in a bedroom",
+  "check": "a hamster pointing at a colorful striped scarf in a bedroom",
+  "gloss": "kind; style, look, type",
+  "pos": "noun",
+  "by": "qwen"
+ },
+ "société": {
+  "scene": "society: a hamster standing next to a large wooden sign that reads 'Société', in a park.",
+  "check": "a hamster standing next to a large wooden sign that reads 'Société', in a park",
+  "gloss": "society; company, firm",
+  "pos": "noun",
+  "by": "qwen"
+ },
+ "trouver": {
+  "scene": "finding: a hamster digging in the dirt and pulling out a shiny acorn, in a park",
+  "check": "a hamster digging in the dirt and pulling out a shiny acorn",
+  "gloss": "to find; to retrieve something lost, turn up something hidden, or encounter something previously unknown to one; to find (something to be the case); to think or consider (something to be so)",
+  "pos": "verb",
+  "by": "qwen"
+ },
+ "passer": {
+  "scene": "crossing: a hamster trotting confidently across a wooden bridge in a park",
+  "check": "a hamster trotting across a wooden bridge",
+  "gloss": "to go past; to cross (a border)",
+  "pos": "verb",
+  "by": "qwen"
+ },
+ "question": {
+  "scene": "question: a hamster holding up a blank sign with a question mark, in a classroom.",
+  "check": "a hamster holding up a blank sign with a question mark",
+  "gloss": "question (sentence, phrase or word which asks for information, reply or response); issue, matter, topic, problem",
+  "pos": "noun",
+  "by": "qwen"
+ },
+ "fils": {
+  "scene": "son: a hamster wearing a tiny graduation cap and holding a diploma, in a classroom.",
+  "check": "a hamster wearing a tiny graduation cap and holding a diploma",
+  "gloss": "son; any male descendant",
+  "pos": "noun",
+  "by": "qwen"
+ },
+ "heure": {
+  "scene": "looking at a clock: a hamster standing on a wooden floor pointing at a round clock face showing the time, in a bedroom.",
+  "check": "a hamster pointing at a clock face showing the time",
+  "gloss": "hour, time; o'clock",
+  "pos": "noun",
+  "by": "qwen"
+ },
+ "boire": {
+  "scene": "drinking: a cute cartoon hamster tilting its head back and drinking from a glass held to its mouth, in a kitchen",
+  "check": "a hamster drinking from a glass held to its mouth",
+  "gloss": "to drink",
+  "pos": "verb",
+  "by": "qwen"
+ },
+ "jouer": {
+  "scene": "playing: a hamster happily rolling a colorful ball across a wooden floor in a bedroom.",
+  "check": "a hamster rolling a colorful ball across a wooden floor in a bedroom",
+  "gloss": "to play (engage in games or play); to play (produce music from a musical instrument)",
+  "pos": "verb",
+  "by": "qwen"
+ },
+ "marcher": {
+  "scene": "walking: a hamster trotting along a paved sidewalk in a park",
+  "check": "a hamster walking on a sidewalk in a park",
+  "gloss": "to walk; to travel; to move; to march",
+  "pos": "verb",
+  "by": "qwen"
+ },
+ "sept": {
+  "scene": "seven: a hamster standing on a pile of seven colorful blocks in a classroom.",
+  "check": "a hamster standing on a pile of seven colorful blocks",
+  "gloss": "seven",
+  "pos": "num",
+  "by": "qwen"
+ },
+ "huit": {
+  "scene": "eight: a hamster pointing at a large, clear number eight on a whiteboard in a classroom.",
+  "check": "a hamster pointing at a large number eight on a whiteboard",
+  "gloss": "eight",
+  "pos": "num",
+  "by": "qwen"
+ },
+ "ouvrir": {
+  "scene": "opening: a hamster pushing open a wooden door to step outside, in a bedroom",
+  "check": "a hamster pushing open a wooden door",
+  "gloss": "to open; to begin, to initiate",
+  "pos": "verb",
+  "by": "qwen"
+ }
+}
