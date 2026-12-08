@@ -570,8 +570,25 @@ class LexiconPack extends ChangeNotifier {
       _request('missing_lexeme', c.word, c.pos);
       return c.lexemeId == null ? c : c.copyWith(lexemeId: () => null);
     }
-    final e = hit.entry;
-    final sense = e.senseForEvidence(c.evidence);
+    var e = hit.entry;
+    var sense = e.senseForEvidence(c.evidence);
+    // Card #1660 / 問題回報 #1962: the recognizer's part of speech can be the
+    // wrong one for the photo (mount as a verb 「騎」 for a wall mount). When
+    // no sense of that entry matches the photo's meaning but another part of
+    // speech of the same word does, the photo's meaning wins.
+    var switched = false;
+    if (sense == null && c.evidence.trim().isNotEmpty) {
+      for (final other in entriesFor(e.lemma)) {
+        if (other.id == e.id || other.pos == e.pos) continue;
+        final s = other.senseForEvidence(c.evidence);
+        if (s != null) {
+          e = other;
+          sense = s;
+          switched = true;
+          break;
+        }
+      }
+    }
     final meaning = sense?.native?.trim() ?? e.learnerMeaning;
     if (meaning == null) {
       _request('missing_localization', e.lemma, e.pos, lexemeId: e.id);
@@ -579,7 +596,7 @@ class LexiconPack extends ChangeNotifier {
     return c.copyWith(
       word: hit.via == 'form' || hit.via == 'family' ? e.normalized : null,
       // The common entry replaced a guessed rare part of speech (card #1313).
-      pos: hit.via == 'lemma' && e.pos != packPos(c.pos)
+      pos: (hit.via == 'lemma' || switched) && e.pos != packPos(c.pos)
           ? switch (e.pos) { 'adj' => 'adj.', 'adv' => 'adv.', final p => p }
           : null,
       meaning: meaning ?? (c.meaning.isEmpty ? null : c.meaning),
