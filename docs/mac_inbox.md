@@ -9300,3 +9300,31 @@ commit `ae782178`（Windows：flutter analyze 無 error、01:28 +1124 ~2: All te
 commit `c120b7f6`（Windows：flutter analyze 無 error、01:28 +1124 ~2: All tests passed!）。`git pull` 後在 iPhone 模擬器逐張驗證下面的卡（owner 10/28：用 owner 的 iPad 驗證，模擬器只做快速檢查；不用 owner 的 iPhone）：照卡上的結果實際操作一次、截圖，結果寫進 docs/mac_verify_results.md（每張卡一列：通過／不通過／注意＋原因；第一欄寫卡號 #N，表格加「裝置」欄寫 iPad 或 模擬器，階段依這些欄位自動前進）。不通過的開 `[Mac]` 問題回報，標題寫卡號。
 - 卡 #496：模擬使用者・法語（英語母語者學法語）
   結果：第283輪檢查完成：4/4模擬通過、17315詞、英文介面中文殘留0；學習內容仍未通過，補11則既有回報證據、未重開同根因。
+
+## M1171（2026-12-08 09:30）狀態：待做（owner 12/4 暫停中：解除後再做）
+卡 #1637（Claude · 影片 GIF）：卡片動畫要從 GIF 改成**動態 WebP**（同一支 4 秒倉鼠喝水：GIF 849 KB → WebP 278 KB，100 字平均 190 KB）。Windows 不確定 iPad 能不能播，請在 owner 的 iPad 驗證：
+1. `git pull`，把 `docs/webp_test_boire.webp` 和 `docs/webp_test_boire.gif` 用 Anki 桌面版（Mac）加到一張測試筆記（Front 放 `<img src="webp_test_boire.webp">`，Back 放 `<img src="webp_test_boire.gif">`），同步到 AnkiWeb，再在 iPad 的 AnkiMobile 同步後打開這張卡。
+2. 看 WebP 是否**會動**（不是只顯示第一格）、速度和 GIF 一樣（約 4 秒一輪）、會不會重複播放、顏色正常。
+3. 同一個 WebP 在 iPad Safari 直接開一次（AirDrop 或檔案 App），確認系統本身支援。
+4. 結果寫進 docs/mac_verify_results.md（第一欄 #1637，裝置欄 iPad，結果：通過／不通過＋原因與截圖），做完把測試筆記刪掉。
+
+## M1172（2026-12-08 12:01）狀態：參考（owner 的決定）
+卡：問題回報 #1844：[意見回饋] 照片詳情：為什麼他不會自己辨識？
+問題：[待決定] 卡 #1411：舊照片要不要在開啟時自動重新辨識？
+**owner 決定**：不做：維持現狀，使用者按「重新辨識」才改（選項 1）（Manager 12/8 代答，主人「先清掉」）
+App 畫面若和這個決定不同，請照決定改。
+
+## M1173（2026-12-08 12:01）狀態：參考（owner 的決定）
+卡：問題回報 #1849：[意見回饋] 照片詳情：這個照片標籤辨識的這個標籤也太爛了吧都是錯的，而且辨識也太快
+問題：[待決定] 卡 #1418：現在的 tagger 還在跑舊程式碼，新的標籤複查要重啟才會生效，要我重啟嗎？
+**owner 決定**：不做：照選項 1，下次 start_tagger.bat 或 watchdog 重啟就生效，不另外重啟（Manager 12/8 代答，主人「先清掉」）
+App 畫面若和這個決定不同，請照決定改。
+
+## M1174（2026-12-08 20:33）狀態：待做
+commit `985b14f5`（Windows：flutter analyze 無 error、flutter test 全過（2 檔在全部一起跑時失敗、單獨重跑通過））。`git pull` 後在 iPhone 模擬器逐張驗證下面的卡（owner 10/28：用 owner 的 iPad 驗證，模擬器只做快速檢查；不用 owner 的 iPhone）：照卡上的結果實際操作一次、截圖，結果寫進 docs/mac_verify_results.md（每張卡一列：通過／不通過／注意＋原因；第一欄寫卡號 #N，表格加「裝置」欄寫 iPad 或 模擬器，階段依這些欄位自動前進）。不通過的開 `[Mac]` 問題回報，標題寫卡號。
+- 卡 #1411：問題回報 #1844：[意見回饋] 照片詳情：為什麼他不會自己辨識？
+  結果：全部完成：owner 決定（#1847 選項 1）不做，維持現狀；本輪未改程式與資料。
+  需要 Mac：無新項目（iPad 按重新辨識驗證沿用 #1217）。
+    - 剩下：無。
+- 卡 #1057：問題回報 #1525：[owner] [owner] Google 登入需要你建立 OAuth Client ID（Go
+  結果：owner 已決定「先不做」Google 登入（問題回報 #1789、#1573）；本輪沒有可做的步驟，沒有改任何程式或資料。
