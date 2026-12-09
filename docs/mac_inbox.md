@@ -9328,3 +9328,12 @@ commit `985b14f5`（Windows：flutter analyze 無 error、flutter test 全過（
     - 剩下：無。
 - 卡 #1057：問題回報 #1525：[owner] [owner] Google 登入需要你建立 OAuth Client ID（Go
   結果：owner 已決定「先不做」Google 登入（問題回報 #1789、#1573）；本輪沒有可做的步驟，沒有改任何程式或資料。
+
+## M1175（2026-12-09 09:46）狀態：待做
+commit `52c5630c`（Windows：flutter analyze 無 error、03:16 +1124 ~2: All tests passed!）。`git pull` 後在 iPhone 模擬器逐張驗證下面的卡（owner 10/28：用 owner 的 iPad 驗證，模擬器只做快速檢查；不用 owner 的 iPhone）：照卡上的結果實際操作一次、截圖，結果寫進 docs/mac_verify_results.md（每張卡一列：通過／不通過／注意＋原因；第一欄寫卡號 #N，表格加「裝置」欄寫 iPad 或 模擬器，階段依這些欄位自動前進）。不通過的開 `[Mac]` 問題回報，標題寫卡號。
+- 卡 #1659：問題回報 #1525：[owner] [owner] Google 登入需要你建立 OAuth Client ID（Go
+  結果：本輪沒有可做的步驟：Google OAuth Client ID 只能 owner 本人登入 Google Cloud Console 建立，AI 無法代做。owner 已決定先不做 Google 登入（先只做 Email 登入），所以本卡維持等待，沒有改任何程式或資料。；- 問題回報 #1525 的 decision
+- 卡 #1588：問題回報 #1904：詞庫字義的中文與英文定義不符：dirt「Soil or earth」寫成「汙垢、穢物、汙」
+  結果：本輪不做：依問題回報 #1915 的決定（不做，與 #1912 同一件事，留 #1912 給主人），詞庫資料沒有改動。
+- 卡 #1661：問題回報 #1525：[owner] [owner] Google 登入需要你建立 OAuth Client ID（Go
+  結果：本輪無法完成：Google OAuth Client ID 只能由 owner 本人登入 Google Cloud Console 建立，AI 無法代做；repo 內只有範例佔位字串，沒有真的 Client ID。；需要你做的事（問題回報 #1525，你之前的決定是 A）：
