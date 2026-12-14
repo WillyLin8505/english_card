@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>倉鼠法語卡｜DELF A1–A2 Anki 單字卡</title>
+<meta name="description" content="給台灣人的法語 Anki 單字卡：中文意思、IPA、發音、例句、動詞變位和倉鼠 GIF。每月更新，重新匯入不會洗掉進度。">
+<meta property="og:title" content="倉鼠法語卡｜French Anki deck with hamster GIFs">
+<meta property="og:description" content="DELF A1–A2 法語單字，中文解釋＋倉鼠動畫，每月更新。">
+<meta property="og:image" content="/deck/courir.gif">
+<style>
+  :root { --ink:#2b2420; --soft:#6d625a; --bg:#fbf7f2; --card:#fff; --accent:#c8692c; --line:#eadfd3; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: -apple-system, "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+         color:var(--ink); background:var(--bg); line-height:1.6; }
+  main { max-width: 680px; margin: 0 auto; padding: 28px 18px 48px; }
+  h1 { font-size: 1.7rem; line-height:1.3; margin: 0 0 6px; }
+  .en { color: var(--soft); font-size: .95rem; margin: 0 0 20px; }
+  .gifs { display:grid; grid-template-columns: repeat(2, 1fr); gap:10px; margin: 18px 0 22px; }
+  .gifs img { width:100%; border-radius:12px; display:block; background:#eee; aspect-ratio: 4/3; object-fit: cover; }
+  ul { padding-left: 1.2em; margin: 0 0 18px; }
+  .buttons { display:flex; flex-direction:column; gap:10px; margin: 22px 0 10px; }
+  .btn { display:block; text-align:center; padding:14px 16px; border-radius:12px; text-decoration:none; font-weight:600;
+         border:1.5px solid var(--accent); color:var(--accent); background:var(--card); }
+  .btn.primary { background:var(--accent); color:#fff; }
+  .btn small { display:block; font-weight:400; opacity:.85; font-size:.85rem; }
+  .note { color:var(--soft); font-size:.85rem; margin-top: 26px; border-top:1px solid var(--line); padding-top:14px; }
+  .soon { background:#fff4e6; border:1px solid #f1d3ad; padding:10px 12px; border-radius:10px; margin:14px 0; display:none; }
+</style>
+</head>
+<body>
+<main>
+  <h1>倉鼠法語卡：DELF A1–A2 法語單字，搭配 Anki</h1>
+  <p class="en">French vocabulary cards for Anki, explained in Traditional Chinese — with animated hamster GIFs.</p>
+
+  <div class="gifs">
+    <img src="/deck/courir.gif" alt="courir 跑" loading="lazy">
+    <img src="/deck/boire.gif" alt="boire 喝" loading="lazy">
+    <img src="/deck/ouvrir.gif" alt="ouvrir 打開" loading="lazy">
+    <img src="/deck/maison.gif" alt="maison 房子" loading="lazy">
+  </div>
+
+  <ul>
+    <li>中文意思、陰陽性和冠詞、IPA 音標、法語發音（唸兩次）</li>
+    <li>例句和中文翻譯、動詞變位</li>
+    <li>常用動作和名詞有倉鼠 GIF，一看就記得</li>
+    <li>每月更新：新增單字、修正錯誤。重新匯入，<b>學習進度不會不見</b></li>
+  </ul>
+
+  <div class="soon" id="soon">這個平台的訂閱頁面還在準備中，很快就開放。先下載免費試用版看看！</div>
+
+  <div class="buttons">
+    <a class="btn primary" data-target="sample" href="#">免費試用（前 50 字）<small>Free sample deck</small></a>
+    <a class="btn" data-target="vocus" href="#">方格子訂閱　NT$60／月<small>台灣讀者</small></a>
+    <a class="btn" data-target="patreon" href="#">Patreon　US$2／月<small>International · PayPal / credit card</small></a>
+  </div>
+
+  <p class="note">
+    中文說明、部分翻譯和動畫由 AI 產生並經人工抽查，卡上標有「AI」。釋義與詞源取自 Wiktionary／Wiktionnaire 貢獻者，牌組文字內容以 CC BY-SA 4.0 授權。
+    本產品為自製備考教材，與 France Éducation international 無關。
+  </p>
+</main>
+<script>
+  // /go/<src> brought the visitor here; the buttons go back through /go/<src>/<target> so each click is counted per platform.
+  const q = new URLSearchParams(location.search);
+  const src = (q.get('src') || 'direct').replace(/[^a-z0-9]/gi, '').slice(0, 20) || 'direct';
+  document.querySelectorAll('[data-target]').forEach(a => { a.href = '/go/' + src + '/' + a.dataset.target; });
+  if (q.get('soon')) document.getElementById('soon').style.display = 'block';
+</script>
+</body>
+</html>

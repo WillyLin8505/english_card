@@ -1,0 +1,72 @@
+/* Landing page settings (board card #1681). Everything that changes without touching the page code lives here:
+ *   - mascot      → swap the character: name, hero picture, animations (files under mascots/<id>/)
+ *   - ui          → interface languages: add a file under lang/ and one line here
+ *   - decks       → learn-language × native-language combos; a combo not listed in `available` shows 尚未提供
+ *   - stores      → buttons (sample / 方格子 / Patreon); under /deck they go through /go/<src>/<id> so clicks are counted
+ * Text shown on the page is in lang/<code>.js; {mascot} in that text becomes the mascot's name.
+ */
+window.SITE_CONFIG = {
+  ui: {
+    default: "en",                       // used when the browser's language has no file
+    languages: [
+      { code: "zh-Hant", label: "繁體中文", file: "lang/zh-Hant.js?v=527bbeadf4", match: ["zh-TW", "zh-HK", "zh-Hant", "zh-MO"] },
+      { code: "en", label: "English", file: "lang/en.js?v=8e15452837", match: ["en"] }
+    ]
+  },
+
+  mascot: {
+    id: "hamster",
+    name: { "zh-Hant": "倉鼠", en: "Hamster" },
+    // brand shown in the header and the browser tab; {mascot} = name above
+    brand: { "zh-Hant": "{mascot}單字卡", en: "{mascot} Cards" },
+    hero: { word: "manger", file: "mascots/hamster/manger.webp" },
+    // gloss = the meaning shown under each animation in the gallery
+    animations: [
+      { word: "manger", file: "mascots/hamster/manger.webp", gloss: { en: "to eat", "zh-Hant": "吃" } },
+      { word: "aimer", file: "mascots/hamster/aimer.webp", gloss: { en: "to love", "zh-Hant": "愛" } },
+      { word: "boire", file: "mascots/hamster/boire.webp", gloss: { en: "to drink", "zh-Hant": "喝" } },
+      { word: "lire", file: "mascots/hamster/lire.webp", gloss: { en: "to read", "zh-Hant": "閱讀" } },
+      { word: "ouvrir", file: "mascots/hamster/ouvrir.webp", gloss: { en: "to open", "zh-Hant": "打開" } },
+      { word: "écouter", file: "mascots/hamster/ecouter.webp", gloss: { en: "to listen", "zh-Hant": "聽" } },
+      { word: "soleil", file: "mascots/hamster/soleil.webp", gloss: { en: "sun", "zh-Hant": "太陽" } },
+      { word: "chercher", file: "mascots/hamster/chercher.webp", gloss: { en: "to look for", "zh-Hant": "找" } },
+      { word: "courir", file: "mascots/hamster/courir.webp", gloss: { en: "to run", "zh-Hant": "跑" } },
+      { word: "fraise", file: "mascots/hamster/fraise.webp", gloss: { en: "strawberry", "zh-Hant": "草莓" } },
+      { word: "heureux", file: "mascots/hamster/heureux.webp", gloss: { en: "happy", "zh-Hant": "快樂的" } },
+      { word: "acheter", file: "mascots/hamster/acheter.webp", gloss: { en: "to buy", "zh-Hant": "買" } }
+    ]
+  },
+
+  decks: {
+    // order of the two pickers; names come from lang/<code>.js → langNames
+    learn: ["fr", "es", "de", "it", "ja", "ko", "en"],
+    native: ["en", "zh-Hant", "ja", "ko", "es"],
+    available: [
+      {
+        id: "fr-en-top1000",
+        learn: "fr",
+        native: "en",
+        words: 1000,
+        examplesPerWord: 10,
+        animations: 321,          // words that already have a mascot animation (more every month)
+        sampleWords: 50,
+        demoWords: ["manger", "boire", "lire"],   // real cards in samples/cards.js
+        stores: ["sample", "vocus", "patreon"]
+      }
+    ],
+    // first combo the pickers show
+    start: { learn: "fr", native: "en" }
+  },
+
+  stores: {
+    sample: { price: { "zh-Hant": "免費", en: "Free" }, primary: true },
+    vocus: { price: { "zh-Hant": "NT$60／月", en: "NT$60 / month" } },
+    patreon: { price: { "zh-Hant": "US$2／月", en: "US$2 / month" } }
+  },
+
+  // Under /deck (serve_app) the buttons go through /go/<src>/<store>; elsewhere (local preview) these direct
+  // links are used, and an empty one shows "coming soon".
+  directLinks: { sample: "", vocus: "", patreon: "" },
+
+  social: { ogImage: "mascots/hamster/manger.webp" }
+};
