@@ -1,0 +1,727 @@
+{
+ "boire": {
+  "scene": "side view, a hamster standing on a kitchen table drinking from a small glass of water, both front paws wrapped around the glass, the rim of the glass touching its mouth, the glass tilted toward its mouth",
+  "action": "The hamster keeps drinking, tilting the glass a little more, the water level inside dropping slowly; its paws stay on the glass.",
+  "check": "a hamster drinking from a glass it holds with both paws, the glass at its mouth"
+ },
+ "tasse": {
+  "scene": "close-up, a hamster sitting at a cafe table with both front paws around a big white cup standing on the table, steam rising",
+  "action": "The hamster leans over the cup and blows, the steam drifting away.",
+  "check": "a hamster with a cup of hot chocolate",
+  "by": "qwen 4B (AI), rewritten by Claude, #1679"
+ },
+ "crayon": {
+  "scene": "a hamster sitting on a sheet of white paper next to a big yellow crayon lying on the paper, its nose touching the crayon, a short yellow line on the paper",
+  "action": "The hamster pushes the crayon forward with its nose and the yellow line grows longer.",
+  "check": "a hamster pushing a yellow crayon across paper",
+  "by": "qwen 4B (AI), rewritten by Claude, #1679"
+ },
+ "lampe": {
+  "scene": "a hamster sitting on a desk at night right under a big glowing desk lamp, its nose lifted toward the lampshade, a warm circle of light around it",
+  "action": "The hamster sniffs up toward the glowing lamp, its fur lit by the warm light.",
+  "check": "a hamster under a glowing desk lamp",
+  "by": "qwen 4B (AI), rewritten by Claude, #1679"
+ },
+ "prendre": {
+  "scene": "close-up, a hamster on a kitchen table next to a small pile of sunflower seeds, picking up one seed with its mouth",
+  "action": "The hamster takes the seed and stuffs it into its cheek, the cheek puffing up.",
+  "check": "a hamster taking a seed from a pile with its mouth",
+  "by": "qwen 4B (AI), fixed by Claude, #1679"
+ },
+ "livre": {
+  "scene": "a hamster sitting on a table in front of a big open book lying flat, both tiny paws resting on the pages",
+  "action": "The hamster leans over the book and its eyes move along the lines.",
+  "check": "a hamster reading an open book",
+  "by": "qwen 4B (AI), rewritten by Claude, #1679"
+ },
+ "manger": {
+  "scene": "close-up, a small golden hamster sitting on a wooden table holding a bright red apple in both paws",
+  "action": "The hamster brings the apple to its mouth and takes a big bite, its cheeks puffing out.",
+  "check": "a hamster eating an apple",
+  "by": "qwen 4B (AI), #1679"
+ },
+ "besoin": {
+  "scene": "side view, a small golden hamster leaning forward with its nose pressed against a large, clear glass bottle of milk",
+  "action": "The hamster pushes its nose harder against the glass, trying to drink the milk.",
+  "check": "a hamster trying to drink milk from a bottle",
+  "by": "qwen 4B (AI), #1679"
+ },
+ "gant": {
+  "scene": "close up, a hamster sitting on a wooden table holding a single red woolen glove against its chest with both tiny paws",
+  "action": "The hamster gently rubs the soft fabric of the glove with its nose while looking at it.",
+  "check": "a hamster holding a red glove",
+  "by": "qwen 4B (AI), #1679"
+ },
+ "heureux": {
+  "scene": "side view, a small golden hamster sitting on a soft green cushion with both paws holding a bright red heart-shaped treat against its chest",
+  "action": "The hamster gently nibbles the treat while smiling, its cheeks puffing out happily.",
+  "check": "a hamster holding a treat against its chest",
+  "by": "qwen 4B (AI), #1679"
+ },
+ "plusieurs": {
+  "scene": "a hamster sitting on a table behind several sunflower seeds spread in front of it, its nose touching one seed",
+  "action": "The hamster sniffs from one seed to the next along the row.",
+  "check": "a hamster with several seeds in front of it",
+  "by": "qwen 4B (AI), rewritten by Claude, #1679"
+ },
+ "part": {
+  "scene": "side view, a hamster sitting on a wooden table holding a small slice of cheese against its chest with both paws",
+  "action": "The hamster gently nibbles the corner of the cheese slice while looking at the camera.",
+  "check": "a hamster holding a slice of cheese",
+  "by": "qwen 4B (AI), #1679"
+ },
+ "demander": {
+  "scene": "side view, a hamster sitting on a table holding a small empty bowl against its chest with both paws",
+  "action": "The hamster pushes the bowl forward with its nose, then looks up expectantly.",
+  "check": "a hamster holding a bowl and looking up",
+  "by": "qwen 4B (AI), #1679"
+ },
+ "société": {
+  "scene": "side view, a golden hamster sitting on a large wooden table holding a small wooden block against its chest with both paws",
+  "action": "The hamster gently pushes the block against its body while looking at the big table.",
+  "check": "a hamster holding a block on a table",
+  "by": "qwen 4B (AI), #1679"
+ },
+ "tomate": {
+  "scene": "close up, a golden hamster sitting on a wooden table holding a large red tomato against its chest with both paws",
+  "action": "The hamster gently nudges the tomato with its nose, the fruit resting firmly against its soft fur.",
+  "check": "a hamster holding a big red tomato",
+  "by": "qwen 4B (AI), #1679"
+ },
+ "téléphone": {
+  "scene": "a hamster sitting on a desk next to a big old red telephone, its ear pressed against the receiver lying on the desk",
+  "action": "The hamster keeps its ear on the receiver and its whiskers twitch as it listens.",
+  "check": "a hamster listening at a telephone receiver",
+  "by": "qwen 4B (AI), rewritten by Claude, #1679"
+ },
+ "appeler": {
+  "scene": "a hamster sitting on a desk with its cheek pressed against a big red telephone receiver lying on the desk, mouth open",
+  "action": "The hamster squeaks into the receiver, its mouth opening and closing.",
+  "check": "a hamster talking into a telephone receiver",
+  "by": "qwen 4B (AI), rewritten by Claude, #1679"
+ },
+ "radio": {
+  "scene": "a hamster sitting on a shelf right next to a big old wooden radio, its ear turned toward the speaker, a few music notes in the air",
+  "action": "The hamster sways its head gently to the music from the radio.",
+  "check": "a hamster listening to a radio",
+  "by": "qwen 4B (AI), rewritten by Claude, #1679"
+ },
+ "journal": {
+  "scene": "a hamster sitting on a big newspaper spread open flat on a table, looking down at the printed page",
+  "action": "The hamster leans down and sniffs along the lines of the newspaper.",
+  "check": "a hamster on an open newspaper",
+  "by": "qwen 4B (AI), rewritten by Claude, #1679"
+ },
+ "parc": {
+  "scene": "a hamster running on the green grass of a sunny park, trees and a park bench behind it",
+  "action": "The hamster runs across the grass and sniffs a flower.",
+  "check": "a hamster running in a park",
+  "by": "qwen 4B (AI), rewritten by Claude, #1679"
+ },
+ "procès": {
+  "scene": "side view, a hamster sitting on a large wooden table with a small gavel resting on its paw",
+  "action": "The hamster gently taps the gavel against the table, the sound echoing clearly.",
+  "check": "a hamster tapping a gavel on a table",
+  "by": "qwen 4B (AI), #1679"
+ },
+ "envoyer": {
+  "scene": "a hamster on a table pushing a small brown parcel with its nose into the open slot of a red mailbox",
+  "action": "The hamster pushes the parcel all the way into the mailbox slot.",
+  "check": "a hamster pushing a parcel into a mailbox",
+  "by": "qwen 4B (AI), rewritten by Claude, #1679"
+ },
+ "fête": {
+  "scene": "a hamster wearing a small party hat sitting at a table with a birthday cake with lit candles, confetti on the table",
+  "action": "The hamster leans toward the cake and blows, the candle flames flickering.",
+  "check": "a hamster at a birthday party with a cake",
+  "by": "qwen 4B (AI), rewritten by Claude, #1679"
+ },
+ "écrire": {
+  "scene": "a hamster sitting on an open notebook on a desk, a big pencil lying on the page next to a line of handwriting, its nose touching the pencil",
+  "action": "The hamster pushes the pencil along with its nose and the line of writing grows longer.",
+  "check": "a hamster writing in a notebook",
+  "by": "qwen 4B (AI), rewritten by Claude, #1679"
+ },
+ "ne": {
+  "scene": "side view, a hamster sitting on a wooden table pushing its nose against a single red apple",
+  "action": "The hamster presses hard against the apple, the fruit not moving an inch.",
+  "check": "a hamster pushing against an apple",
+  "by": "qwen 4B (AI), #1679"
+ },
+ "autre": {
+  "scene": "side view, a hamster holding a single red apple slice against its chest with both paws",
+  "action": "The hamster pushes the apple slice gently against its fur, the slice staying firmly in place.",
+  "check": "a hamster holding an apple slice",
+  "by": "qwen 4B (AI), #1679"
+ },
+ "voilà": {
+  "scene": "side view, a small golden hamster sitting on a wooden table with both paws holding a bright red apple against its chest",
+  "action": "The hamster gently pushes the apple forward, it rolls across the table surface.",
+  "check": "a hamster holding an apple",
+  "by": "qwen 4B (AI), #1679"
+ },
+ "temps": {
+  "scene": "side view, a hamster standing on a windowsill with its nose pressed against a large, clear glass window",
+  "action": "The hamster sniffs the glass intently, its small nose twitching as it looks out at the gray sky.",
+  "check": "a hamster looking out a window at the weather",
+  "by": "qwen 4B (AI), #1679"
+ },
+ "bon": {
+  "scene": "a hamster sitting on a table eating a small cookie held in both paws, eyes closed with pleasure",
+  "action": "The hamster chews happily, crumbs falling on the table.",
+  "check": "a hamster enjoying a tasty cookie",
+  "by": "qwen 4B (AI), rewritten by Claude, #1679"
+ },
+ "pays": {
+  "scene": "a hamster sitting on a big globe standing on a table, its nose touching one country on the globe",
+  "action": "The hamster sniffs the globe as it turns slowly under its paws.",
+  "check": "a hamster on a globe",
+  "by": "qwen 4B (AI), rewritten by Claude, #1679"
+ },
+ "français": {
+  "scene": "a hamster sitting on a table next to a small French flag and a baguette, nibbling the end of the baguette",
+  "action": "The hamster keeps nibbling the baguette, crumbs falling.",
+  "check": "a hamster eating a baguette next to a French flag",
+  "by": "qwen 4B (AI), rewritten by Claude, #1679"
+ },
+ "parti": {
+  "scene": "side view, a golden hamster holding a small golden shield vertically against its chest with both paws",
+  "action": "The hamster gently pushes the shield down, keeping it perfectly split into two equal halves.",
+  "check": "a hamster holding a vertically divided shield",
+  "by": "qwen 4B (AI), #1679"
+ },
+ "partie": {
+  "scene": "side view, a hamster sitting on a wooden table holding a single slice of pizza against its chest with both paws",
+  "action": "The hamster nibbles the corner of the slice, crumbs falling onto the table.",
+  "check": "a hamster holding a slice of pizza",
+  "by": "qwen 4B (AI), #1679"
+ },
+ "fin": {
+  "scene": "a hamster crossing a finish line ribbon on a race track, the ribbon touching its chest",
+  "action": "The hamster runs through the ribbon and it breaks and falls to the ground.",
+  "check": "a hamster breaking a finish line ribbon",
+  "by": "qwen 4B (AI), rewritten by Claude, #1679"
+ },
+ "petit": {
+  "scene": "a hamster sitting on a tiny wooden box next to a large wooden box, both on a table",
+  "action": "The hamster pushes the small box forward while the large box remains still beside it.",
+  "check": "a hamster next to a small and a large box",
+  "by": "qwen 4B (AI), #1679"
+ },
+ "place": {
+  "scene": "a hamster sitting on a big town square with a fountain behind it, cobblestones under its feet",
+  "action": "The hamster sniffs the cobblestones and looks at the fountain.",
+  "check": "a hamster in a town square with a fountain",
+  "by": "qwen 4B (AI), rewritten by Claude, #1679"
+ },
+ "ville": {
+  "scene": "a hamster sitting on a windowsill high above a city with tall buildings and streets below",
+  "action": "The hamster leans forward and looks down at the busy city streets.",
+  "check": "a hamster looking at a city from a window",
+  "by": "qwen 4B (AI), rewritten by Claude, #1679"
+ },
+ "partir": {
+  "scene": "side view, a hamster with a tiny backpack walking away down a country road toward the horizon",
+  "action": "The hamster keeps walking away along the road, getting smaller.",
+  "check": "a hamster walking away with a backpack",
+  "by": "qwen 4B (AI), rewritten by Claude, #1679"
+ },
+ "compte": {
+  "scene": "side view, a hamster sitting on a wooden table holding a small stack of shiny coins against its chest with both paws",
+  "action": "The hamster gently taps the coins together, the sound echoing softly in the quiet room.",
+  "check": "a hamster holding coins against its chest",
+  "by": "qwen 4B (AI), #1679"
+ },
+ "courir": {
+  "scene": "side view, a small golden hamster sprinting across a wooden floor with legs stretched far apart mid-stride",
+  "action": "The hamster moves quickly forward, its body leaning ahead and ears flying back in the rush.",
+  "check": "a hamster running across the floor",
+  "by": "qwen 4B (AI), #1679"
+ },
+ "politique": {
+  "scene": "side view, a hamster sitting on a wooden desk with a small red flag placed directly in front of it",
+  "action": "The hamster nudges the flag gently with its nose, the fabric shifting slightly against the wood.",
+  "check": "a hamster touching a flag on a desk",
+  "by": "qwen 4B (AI), #1679"
+ },
+ "point": {
+  "scene": "close up, a tiny golden hamster holding a small red dot against its chest with both paws",
+  "action": "The hamster presses the dot firmly against its fur, keeping it steady in place.",
+  "check": "a hamster holding a small red dot",
+  "by": "qwen 4B (AI), #1679"
+ },
+ "seul": {
+  "scene": "side view, a small golden hamster curled up alone on a soft rug with no other animals nearby",
+  "action": "The hamster snuggles deeper into the rug, its tiny paws tucked close to its chest.",
+  "check": "a hamster sleeping alone on a rug",
+  "by": "qwen 4B (AI), #1679"
+ },
+ "vrai": {
+  "scene": "side view, a hamster sitting on a wooden table holding a small red apple against its chest with both paws",
+  "action": "The hamster gently nibbles the apple, its tiny paws staying closed around the fruit.",
+  "check": "a hamster holding an apple",
+  "by": "qwen 4B (AI), #1679"
+ },
+ "trouver": {
+  "scene": "a hamster on brown dirt in a park digging with both paws, a big acorn half out of the ground in front of it",
+  "action": "The hamster pulls the acorn out of the dirt with its mouth.",
+  "check": "a hamster digging up an acorn",
+  "by": "qwen 4B (AI), rewritten by Claude, #1679"
+ },
+ "passer": {
+  "scene": "side view, a hamster walking across a small wooden bridge over a stream",
+  "action": "The hamster walks from one end of the bridge to the other.",
+  "check": "a hamster crossing a small bridge",
+  "by": "qwen 4B (AI), rewritten by Claude, #1679"
+ },
+ "fils": {
+  "scene": "two hamsters sitting together, a big parent hamster licking the head of a small young hamster",
+  "action": "The big hamster nuzzles the little hamster, who snuggles closer.",
+  "check": "a parent hamster with its baby",
+  "by": "qwen 4B (AI), rewritten by Claude, #1679"
+ },
+ "huit": {
+  "scene": "a hamster sitting on a table behind a row of eight sunflower seeds, the number 8 written on a card",
+  "action": "The hamster sniffs along the row of eight seeds.",
+  "check": "a hamster with eight seeds and the number 8",
+  "by": "qwen 4B (AI), rewritten by Claude, #1679"
+ },
+ "ouvrir": {
+  "scene": "side view, a hamster pushing a small wooden door with its nose until it swings open",
+  "action": "The door creaks open on its hinges, revealing a bright room behind it.",
+  "check": "a hamster opening a door",
+  "by": "qwen 4B (AI), #1679"
+ },
+ "oui": {
+  "scene": "side view, a small golden hamster sitting on a wooden table with its paws holding a bright red apple against its chest",
+  "action": "The hamster gently pushes the apple forward with its nose, then nods its head up and down while chewing.",
+  "check": "a hamster holding an apple and nodding its head",
+  "by": "qwen 4B (AI), #1679"
+ },
+ "jeu": {
+  "scene": "side view, a hamster sitting on a wooden floor with a colorful board game spread out in front of it",
+  "action": "The hamster pushes a large colorful game piece forward with its nose across the board.",
+  "check": "a hamster moving a game piece on a board",
+  "by": "qwen 4B (AI), #1679"
+ },
+ "donner": {
+  "scene": "two hamsters on a table, one pushing a sunflower seed with its nose toward the other",
+  "action": "The second hamster takes the seed in its mouth.",
+  "check": "a hamster giving a seed to another hamster",
+  "by": "qwen 4B (AI), rewritten by Claude, #1679"
+ },
+ "jeune": {
+  "scene": "two hamsters: a tiny baby hamster sleeping curled up in soft hay next to its big mother hamster",
+  "action": "The baby hamster stretches a little in its sleep.",
+  "check": "a baby hamster next to its mother",
+  "by": "qwen 4B (AI), rewritten by Claude, #1679"
+ },
+ "nuit": {
+  "scene": "side view, a small golden hamster curled up asleep on a dark blue pillow with a blanket over it",
+  "action": "The hamster breathes softly in its sleep, the blanket rising and falling gently.",
+  "check": "a hamster sleeping on a pillow",
+  "by": "qwen 4B (AI), #1679"
+ },
+ "film": {
+  "scene": "a hamster sitting in a cinema seat with a big bucket of popcorn, a bright movie screen in front of it",
+  "action": "The hamster nibbles a popcorn while watching the screen.",
+  "check": "a hamster watching a film in a cinema",
+  "by": "qwen 4B (AI), rewritten by Claude, #1679"
+ },
+ "fort": {
+  "scene": "side view, a small golden hamster sitting on a large wooden crate with both paws holding a heavy rock against its chest",
+  "action": "The hamster pushes the rock slightly forward, its tiny body straining against the heavy weight.",
+  "check": "a hamster pushing a heavy rock",
+  "by": "qwen 4B (AI), #1679"
+ },
+ "terre": {
+  "scene": "close up, a golden hamster sitting on a large mound of brown soil with its nose buried in it",
+  "action": "The hamster pushes the soft earth away with its nose, revealing the dark ground beneath.",
+  "check": "a hamster pushing brown soil with its nose",
+  "by": "qwen 4B (AI), #1679"
+ },
+ "matin": {
+  "scene": "a hamster waking up in a small bed by a window, the sun rising outside",
+  "action": "The hamster stretches and yawns as the sunlight falls on it.",
+  "check": "a hamster waking up in the morning",
+  "by": "qwen 4B (AI), rewritten by Claude, #1679"
+ },
+ "rue": {
+  "scene": "a hamster walking along the sidewalk of a city street with houses and a road beside it",
+  "action": "The hamster walks along the sidewalk past the houses.",
+  "check": "a hamster walking along a street",
+  "by": "qwen 4B (AI), rewritten by Claude, #1679"
+ },
+ "musique": {
+  "scene": "a hamster sitting on top of an old record player with a spinning record, music notes in the air",
+  "action": "The hamster sways its head to the music as the record turns.",
+  "check": "a hamster listening to music on a record player",
+  "by": "qwen 4B (AI), rewritten by Claude, #1679"
+ },
+ "lire": {
+  "scene": "a hamster sitting on a table in front of a big open book lying flat, its head bent over the page",
+  "action": "The hamster leans closer and its eyes move along the lines of the page.",
+  "check": "a hamster reading a book",
+  "by": "qwen 4B (AI), rewritten by Claude, #1679"
+ },
+ "marché": {
+  "scene": "a hamster sitting on a market stall among red apples, carrots and grapes, sniffing a carrot",
+  "action": "The hamster nibbles the carrot on the market stall.",
+  "check": "a hamster at a market stall",
+  "by": "qwen 4B (AI), rewritten by Claude, #1679"
+ },
+ "boulangerie": {
+  "scene": "a hamster inside a bakery sitting on the counter next to fresh baguettes and croissants, nibbling a croissant",
+  "action": "The hamster keeps nibbling the croissant, crumbs falling.",
+  "check": "a hamster in a bakery eating a croissant",
+  "by": "qwen 4B (AI), rewritten by Claude, #1679"
+ },
+ "casserole": {
+  "scene": "a hamster on a kitchen stove next to a big metal saucepan with steam rising, sniffing the steam",
+  "action": "The hamster leans toward the saucepan and sniffs the steam.",
+  "check": "a hamster next to a steaming saucepan",
+  "by": "qwen 4B (AI), rewritten by Claude, #1679"
+ },
+ "écharpe": {
+  "scene": "close up, a small golden hamster holding a red scarf against its chest with both tiny paws",
+  "action": "The hamster gently pulls the soft red fabric closer, tucking it securely around its neck.",
+  "check": "a hamster holding a red scarf against its chest",
+  "by": "qwen 4B (AI), #1679"
+ },
+ "carotte": {
+  "scene": "close up, a small golden hamster holding a tiny orange carrot against its chest with both paws",
+  "action": "The hamster gently nibbles the tip of the carrot, its small teeth clicking softly.",
+  "check": "a hamster holding and nibbling a carrot",
+  "by": "qwen 4B (AI), #1679"
+ },
+ "bonnet": {
+  "scene": "close up, a small golden hamster holding a red knitted beanie against its chest with both paws",
+  "action": "The hamster gently pulls the red beanie down over its head, covering its ears.",
+  "check": "a hamster wearing a red beanie",
+  "by": "qwen 4B (AI), #1679"
+ },
+ "fraise": {
+  "scene": "close up, a golden hamster holding a large red strawberry against its chest with both tiny paws",
+  "action": "The hamster gently nibbles the fruit, juice dripping onto the table while it looks up.",
+  "check": "a hamster holding and eating a strawberry",
+  "by": "qwen 4B (AI), #1679"
+ },
+ "jupe": {
+  "scene": "a hamster wearing a short pink skirt standing on a bedroom floor",
+  "action": "The hamster turns around once and the pink skirt swings out.",
+  "check": "a hamster wearing a pink skirt",
+  "by": "qwen 4B (AI), rewritten by Claude, #1679"
+ },
+ "pull": {
+  "scene": "a hamster wearing a red knitted sweater sitting on a sofa",
+  "action": "The hamster snuggles down into its warm sweater.",
+  "check": "a hamster wearing a sweater",
+  "by": "qwen 4B (AI), rewritten by Claude, #1679"
+ },
+ "cravate": {
+  "scene": "a hamster wearing a white collar and a red necktie sitting at an office desk",
+  "action": "The hamster lifts its chin proudly, the red tie hanging straight.",
+  "check": "a hamster wearing a necktie",
+  "by": "qwen 4B (AI), rewritten by Claude, #1679"
+ },
+ "sur": {
+  "scene": "side view, a small golden hamster sitting on a large wooden crate with its paws holding a red apple against its chest",
+  "action": "The hamster gently nibbles the apple while the crate remains firmly on the floor.",
+  "check": "a hamster sitting on a crate",
+  "by": "qwen 4B (AI), #1679"
+ },
+ "derrière": {
+  "scene": "a hamster hiding behind a big flower pot, only its head peeking out from behind the pot",
+  "action": "The hamster peeks out a little more from behind the pot.",
+  "check": "a hamster behind a flower pot",
+  "by": "qwen 4B (AI), rewritten by Claude, #1679"
+ },
+ "peur": {
+  "scene": "a hamster with wide eyes hiding in the corner of a room, a big black cat shadow on the wall",
+  "action": "The hamster trembles and presses itself against the wall.",
+  "check": "a frightened hamster",
+  "by": "qwen 4B (AI), rewritten by Claude, #1679"
+ },
+ "gomme": {
+  "scene": "a hamster sitting on a sheet of paper next to a big pink eraser, pushing the eraser with its nose over a pencil line",
+  "action": "The hamster pushes the eraser and the pencil line disappears.",
+  "check": "a hamster erasing a line with an eraser",
+  "by": "qwen 4B (AI), rewritten by Claude, #1679"
+ },
+ "cuillère": {
+  "scene": "a hamster on a table leaning down to lick a big silver spoon full of honey lying on the table",
+  "action": "The hamster licks the honey from the spoon.",
+  "check": "a hamster licking a spoon",
+  "by": "qwen 4B (AI), rewritten by Claude, #1679"
+ },
+ "coup": {
+  "scene": "side view, a hamster sitting on a wooden table with a small wooden block against its chest, both paws holding it tightly",
+  "action": "The hamster pushes the block forward with its nose, the wood sliding across the table surface.",
+  "check": "a hamster pushing a wooden block",
+  "by": "qwen 4B (AI), #1679"
+ },
+ "singe": {
+  "scene": "a hamster sitting on a tree branch next to a big brown monkey eating a banana",
+  "action": "The monkey peels the banana while the hamster watches.",
+  "check": "a hamster next to a monkey",
+  "by": "qwen 4B (AI), rewritten by Claude, #1679"
+ },
+ "cochon": {
+  "scene": "a hamster on a farm next to a big pink pig standing in mud",
+  "action": "The pig sniffs the hamster with its snout.",
+  "check": "a hamster next to a pink pig",
+  "by": "qwen 4B (AI), rewritten by Claude, #1679"
+ },
+ "soupe": {
+  "scene": "side view, a small golden hamster leaning down with its nose inside a large clear bowl of orange soup on a table",
+  "action": "The hamster pushes the soup up with its nose, then lifts its head with a small amount of soup on its whiskers.",
+  "check": "a hamster eating soup from a bowl",
+  "by": "qwen 4B (AI), #1679"
+ },
+ "presser": {
+  "scene": "a hamster on a kitchen table pressing down with both paws on half an orange on a juicer, juice in the glass below",
+  "action": "The hamster presses down and orange juice drips into the glass.",
+  "check": "a hamster squeezing an orange",
+  "by": "qwen 4B (AI), rewritten by Claude, #1679"
+ },
+ "pantalon": {
+  "scene": "side view, a hamster wearing blue trousers walking across a bedroom floor",
+  "action": "The hamster walks along, its little trouser legs moving.",
+  "check": "a hamster wearing trousers",
+  "by": "qwen 4B (AI), rewritten by Claude, #1679"
+ },
+ "chemise": {
+  "scene": "close up, a small golden hamster holding a white folded shirt against its chest with both tiny paws",
+  "action": "The hamster gently pats the fabric of the shirt against its body.",
+  "check": "a hamster holding a shirt",
+  "by": "qwen 4B (AI), #1679"
+ },
+ "valise": {
+  "scene": "a hamster climbing into a small open suitcase on a bedroom floor, clothes folded inside",
+  "action": "The hamster settles down inside the suitcase.",
+  "check": "a hamster in an open suitcase",
+  "by": "qwen 4B (AI), rewritten by Claude, #1679"
+ },
+ "cœur": {
+  "scene": "a hamster sitting on a table hugging a big red heart-shaped pillow with both paws",
+  "action": "The hamster snuggles its cheek against the heart pillow.",
+  "check": "a hamster hugging a red heart",
+  "by": "qwen 4B (AI), rewritten by Claude, #1679"
+ },
+ "bois": {
+  "scene": "side view, a small golden hamster sitting on a thick brown tree stump with its paws holding a small piece of wood against its chest",
+  "action": "The hamster gently nibbles the wood, its tiny paws staying closed against the brown surface.",
+  "check": "a hamster holding a piece of wood",
+  "by": "qwen 4B (AI), #1679"
+ },
+ "lit": {
+  "scene": "side view, a golden hamster lying curled up asleep on a large white mattress with a blanket",
+  "action": "The hamster breathes softly, the blanket rising and falling over its small body.",
+  "check": "a hamster sleeping in a bed",
+  "by": "qwen 4B (AI), #1679"
+ },
+ "poster": {
+  "scene": "a hamster on a table pushing a white envelope with its nose into the slot of a red mailbox",
+  "action": "The hamster pushes the envelope all the way into the slot.",
+  "check": "a hamster posting a letter",
+  "by": "qwen 4B (AI), rewritten by Claude, #1679"
+ },
+ "gaz": {
+  "scene": "a hamster sitting on a kitchen counter looking at a gas stove with a blue flame burning under a pot",
+  "action": "The hamster watches the blue flame flicker.",
+  "check": "a hamster next to a blue gas flame",
+  "by": "qwen 4B (AI), rewritten by Claude, #1679"
+ },
+ "île": {
+  "scene": "a hamster sitting on a tiny sandy island with one palm tree in the middle of blue sea",
+  "action": "The hamster digs a little in the sand, waves around the island.",
+  "check": "a hamster on a small island",
+  "by": "qwen 4B (AI), rewritten by Claude, #1679"
+ },
+ "port": {
+  "scene": "a hamster sitting on a wooden dock in a harbor with fishing boats tied up beside it",
+  "action": "The boats rock gently on the water as the hamster looks at them.",
+  "check": "a hamster on a dock in a harbor",
+  "by": "qwen 4B (AI), rewritten by Claude, #1679"
+ },
+ "hôtel": {
+  "scene": "a hamster with a tiny suitcase in front of a hotel reception desk with a bell on it",
+  "action": "The hamster presses the bell on the desk with its paw.",
+  "check": "a hamster at a hotel reception desk",
+  "by": "qwen 4B (AI), rewritten by Claude, #1679"
+ },
+ "prison": {
+  "scene": "a hamster sitting behind the metal bars of a small cage",
+  "action": "The hamster presses its nose between the bars and looks out sadly.",
+  "check": "a hamster behind bars",
+  "by": "qwen 4B (AI), rewritten by Claude, #1679"
+ },
+ "théâtre": {
+  "scene": "a hamster on a theater stage under a spotlight, red curtains open, rows of seats in front",
+  "action": "The hamster bows low to the audience.",
+  "check": "a hamster bowing on a theater stage",
+  "by": "qwen 4B (AI), rewritten by Claude, #1679"
+ },
+ "hiver": {
+  "scene": "a hamster curled up tightly in a small wooden box filled with soft hay, eyes closed",
+  "action": "The hamster shivers slightly as it curls deeper into the warm, cozy hay.",
+  "check": "a hamster sleeping in a cozy bed",
+  "by": "qwen 4B (AI), #1679"
+ },
+ "juge": {
+  "scene": "a hamster in a black judge robe sitting behind a big wooden judge bench with a gavel lying on it",
+  "action": "The hamster nods seriously behind the bench.",
+  "check": "a hamster judge behind a bench",
+  "by": "qwen 4B (AI), rewritten by Claude, #1679"
+ },
+ "joueur": {
+  "scene": "a hamster in a football shirt pushing a soccer ball with its nose on green grass",
+  "action": "The hamster pushes the ball forward across the grass.",
+  "check": "a hamster playing football",
+  "by": "qwen 4B (AI), rewritten by Claude, #1679"
+ },
+ "auteur": {
+  "scene": "a hamster sitting on a pile of books with its name on the cover, a pen lying next to it",
+  "action": "The hamster sits proudly on its books and looks around.",
+  "check": "a hamster author on a pile of books",
+  "by": "qwen 4B (AI), rewritten by Claude, #1679"
+ },
+ "dehors": {
+  "scene": "side view, a small golden hamster peeking out from under a large wooden door with its nose just touching the frame",
+  "action": "The hamster pushes its nose against the door, then steps out onto the grass.",
+  "check": "a hamster stepping outside through a door",
+  "by": "qwen 4B (AI), #1679"
+ },
+ "enquête": {
+  "scene": "a hamster sniffing along the floor next to a big magnifying glass and small footprints",
+  "action": "The hamster follows the footprints, sniffing each one.",
+  "check": "a hamster following footprints",
+  "by": "qwen 4B (AI), rewritten by Claude, #1679"
+ },
+ "couper": {
+  "scene": "a hamster on a kitchen table next to a carrot cut into slices, nibbling the carrot into pieces",
+  "action": "The hamster bites another slice off the carrot.",
+  "check": "a hamster biting a carrot into pieces",
+  "by": "qwen 4B (AI), rewritten by Claude, #1679"
+ },
+ "travailler": {
+  "scene": "a hamster running fast in a hamster wheel",
+  "action": "The hamster keeps running and the wheel spins.",
+  "check": "a hamster running in its wheel",
+  "by": "qwen 4B (AI), rewritten by Claude, #1679"
+ },
+ "construction": {
+  "scene": "a hamster wearing a tiny yellow hard hat pushing a small brick with its nose onto a little brick wall",
+  "action": "The hamster pushes the brick into place on the wall.",
+  "check": "a hamster building a small brick wall",
+  "by": "qwen 4B (AI), rewritten by Claude, #1679"
+ },
+ "tenir": {
+  "scene": "a hamster sitting on a table holding a big sunflower seed tightly in both paws against its chest",
+  "action": "The hamster holds the seed and turns it a little in its paws.",
+  "check": "a hamster holding a seed",
+  "by": "qwen 4B (AI), rewritten by Claude, #1679"
+ },
+ "bonjour": {
+  "scene": "close up, a small golden hamster sitting on a wooden table holding a large wooden block against its chest with both paws",
+  "action": "The hamster gently pushes the block forward with its nose, the block rolling slightly on the table surface.",
+  "check": "a hamster holding a large block",
+  "by": "qwen 4B (AI), #1679"
+ },
+ "ok": {
+  "scene": "side view, a small golden hamster sitting on a wooden table with both paws holding a bright green apple against its chest",
+  "action": "The hamster gently nuzzles the apple with its nose, pressing it firmly against its body.",
+  "check": "a hamster holding an apple against its chest",
+  "by": "qwen 4B (AI), #1679"
+ },
+ "bras": {
+  "scene": "side view, a small golden hamster sitting on a wooden chair with both tiny paws holding the backrest against its chest",
+  "action": "The hamster gently pushes the chair back with its body, the wood moving slightly.",
+  "check": "a hamster holding a chair back with its paws",
+  "by": "qwen 4B (AI), #1679"
+ },
+ "fêter": {
+  "scene": "three hamsters wearing party hats around a cake with lit candles, confetti falling",
+  "action": "The hamsters lean in and the candles flicker as confetti falls.",
+  "check": "hamsters celebrating with a cake",
+  "by": "qwen 4B (AI), rewritten by Claude, #1679"
+ },
+ "chanson": {
+  "scene": "a hamster standing on a small stage in front of a microphone on a stand, mouth open singing, music notes in the air",
+  "action": "The hamster sings, its mouth opening and closing.",
+  "check": "a hamster singing into a microphone",
+  "by": "qwen 4B (AI), rewritten by Claude, #1679"
+ },
+ "sport": {
+  "scene": "a hamster running on a red running track in a stadium",
+  "action": "The hamster runs fast along the track.",
+  "check": "a hamster running on a track",
+  "by": "qwen 4B (AI), rewritten by Claude, #1679"
+ },
+ "expérience": {
+  "scene": "side view, a hamster sitting on a wooden table holding a small wooden block against its chest with both paws",
+  "action": "The hamster gently pushes the block with its nose, then turns it over to inspect the other side.",
+  "check": "a hamster examining a block",
+  "by": "qwen 4B (AI), #1679"
+ },
+ "couleur": {
+  "scene": "a hamster sitting among open paint pots of red, blue, yellow and green paint, its nose touching the blue paint",
+  "action": "The hamster sniffs from one paint pot to the next.",
+  "check": "a hamster among colorful paint pots",
+  "by": "qwen 4B (AI), rewritten by Claude, #1679"
+ },
+ "blanc": {
+  "scene": "a white hamster sitting in white snow next to a white snowball",
+  "action": "The white hamster sniffs the white snowball.",
+  "check": "a white hamster in white snow",
+  "by": "qwen 4B (AI), rewritten by Claude, #1679"
+ },
+ "noir": {
+  "scene": "side view, a small golden hamster sitting on a large black rock with its paws resting on the surface",
+  "action": "The hamster pushes its nose against the rock, sniffing the dark texture.",
+  "check": "a hamster touching a black rock",
+  "by": "qwen 4B (AI), #1679"
+ },
+ "montrer": {
+  "scene": "side view, a small golden hamster holding a bright red apple against its chest with both tiny paws",
+  "action": "The hamster gently pushes the apple forward with its nose, moving it closer to the camera.",
+  "check": "a hamster showing an apple",
+  "by": "qwen 4B (AI), #1679"
+ },
+ "argent": {
+  "scene": "a hamster sitting on a wooden table holding a small stack of gold coins against its chest with both paws",
+  "action": "The hamster gently pushes the coins against its body, the metal clinking softly.",
+  "check": "a hamster holding gold coins",
+  "by": "qwen 4B (AI), #1679"
+ },
+ "montre": {
+  "scene": "side view, a small golden hamster holding a large silver wristwatch against its chest with both tiny paws",
+  "action": "The hamster gently nudges the watch face with its nose while keeping it securely held.",
+  "check": "a hamster holding a large wristwatch",
+  "by": "qwen 4B (AI), #1679"
+ },
+ "placer": {
+  "scene": "a hamster pushing a small red block with its nose into a matching hole in a toy board",
+  "action": "The hamster pushes the block into the hole.",
+  "check": "a hamster putting a block into place",
+  "by": "qwen 4B (AI), rewritten by Claude, #1679"
+ },
+ "demande": {
+  "scene": "side view, a small golden hamster holding a single red apple slice tightly against its chest with both paws",
+  "action": "The hamster presses the apple slice firmly against its fur as if protecting a precious request.",
+  "check": "a hamster holding an apple slice against its chest",
+  "by": "qwen 4B (AI), #1679"
+ },
+ "fourchette": {
+  "scene": "a hamster on a table sniffing a big silver fork with a piece of cheese stuck on its prongs",
+  "action": "The hamster nibbles the cheese off the fork.",
+  "check": "a hamster eating cheese from a fork",
+  "by": "qwen 4B (AI), rewritten by Claude, #1679"
+ },
+ "mort": {
+  "scene": "a hamster sitting next to a flower pot with a dead brown wilted flower drooping over",
+  "action": "The hamster lowers its head sadly next to the dead flower.",
+  "check": "a hamster next to a dead flower",
+  "by": "qwen 4B (AI), rewritten by Claude, #1679"
+ }
+}

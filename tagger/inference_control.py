@@ -55,6 +55,26 @@ class PrioritySlots:
 
 
 _FOREGROUND_FILE = Path(__file__).resolve().parents[1] / "lexicon" / "state" / "gpu_foreground.json"
+# Card #1684 / issue #1976: lexicon/tools/model_gate.py (other processes) keeps its rest time here.
+# The tagger shares it so the two background streams cannot fill each other's rest.
+SHARED_REST_FILE = Path(__file__).resolve().parents[1] / "lexicon" / "state" / "model_gate.json"
+
+
+def _read_shared_rest(path):
+    try:
+        return float(json.loads(path.read_text(encoding="utf-8"))["quiet_until"])
+    except (OSError, ValueError, KeyError, TypeError):
+        return 0.0
+
+
+def _write_shared_rest(path, until):
+    # Keeps the later end time: model_gate may have written a longer rest meanwhile.
+    try:
+        until = max(until, _read_shared_rest(path))
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(json.dumps({"quiet_until": until}), encoding="utf-8")
+    except OSError:
+        pass
 
 
 class GpuDuty:
@@ -66,10 +86,12 @@ class GpuDuty:
     learner's photo) never wait but still count. Cooperative: nothing is suspended
     (suspending llama-server preceded three VIDEO_TDR_FAILURE crashes)."""
 
-    def __init__(self, duty, clock=time.monotonic, sleep=time.sleep):
+    def __init__(self, duty, clock=time.monotonic, sleep=time.sleep, shared_rest=None, wall=time.time):
         self.duty = min(1.0, max(0.05, float(duty)))
         self.clock, self.sleep = clock, sleep
         self.quiet_until = 0.0
+        # Wall-clock rest end shared with model_gate (other processes). None = not shared.
+        self.shared_rest, self.wall = shared_rest, wall
         self.lock = threading.Lock()
         self.background_lock = threading.Lock()
         # 問題回報 #1842: while a learner's photo is being tagged, background
@@ -94,7 +116,10 @@ class GpuDuty:
 
     def wait_s(self):
         with self.lock:
-            return max(0.0, self.quiet_until - self.clock())
+            local = max(0.0, self.quiet_until - self.clock())
+        if self.shared_rest is None:
+            return local
+        return max(local, _read_shared_rest(self.shared_rest) - self.wall())
 
     @contextlib.contextmanager
     def run(self, wait=True):
@@ -131,9 +156,11 @@ class GpuDuty:
                 self._mark_foreground()
             if self.duty < 1:
                 ran = self.clock() - started
+                rest = ran * (1 - self.duty) / self.duty
                 with self.lock:
-                    self.quiet_until = max(self.quiet_until,
-                                           self.clock() + ran * (1 - self.duty) / self.duty)
+                    self.quiet_until = max(self.quiet_until, self.clock() + rest)
+                if self.shared_rest is not None:
+                    _write_shared_rest(self.shared_rest, self.wall() + rest)
 
 
 def is_background(path, headers):

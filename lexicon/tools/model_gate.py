@@ -149,7 +149,9 @@ def urlopen(req, timeout=None, source=None):
             finally:
                 ran = time.time() - started
                 if duty() < 1:
-                    STATE.write_text(json.dumps({"quiet_until": time.time() + ran * (1 - duty()) / duty()}))
+                    # Card #1684: keep the later end time; the tagger writes the same file (tagger/inference_control.py).
+                    rest_until = time.time() + ran * (1 - duty()) / duty()
+                    STATE.write_text(json.dumps({"quiet_until": max(rest_until, _quiet_until())}))
                 _log(source, ran, ok)
         finally:
             _unlock(lf)

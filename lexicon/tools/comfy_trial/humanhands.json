@@ -1,0 +1,1928 @@
+{
+ "ne": {
+  "human": false,
+  "score": 1,
+  "reason": "Paws are small and rounded, not human-like.",
+  "set": "ltx100"
+ },
+ "son": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and lack fingers or thumbs.",
+  "set": "ltx100"
+ },
+ "fait": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small and round, not human-like.",
+  "set": "ltx100"
+ },
+ "été": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and clearly hamster-like.",
+  "set": "ltx100"
+ },
+ "autre": {
+  "human": false,
+  "score": 1,
+  "reason": "Paws are small and rounded, not human-like.",
+  "set": "ltx100"
+ },
+ "soit": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and lack human fingers.",
+  "set": "ltx100"
+ },
+ "pendant": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and clearly hamster-like.",
+  "set": "ltx100"
+ },
+ "aller": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are not visible in the frames provided.",
+  "set": "ltx100"
+ },
+ "pouvoir": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small and round, not human-like.",
+  "set": "ltx100"
+ },
+ "or": {
+  "human": false,
+  "score": 0,
+  "reason": "The hamster has tiny round paws, not human hands.",
+  "set": "ltx100"
+ },
+ "voilà": {
+  "human": false,
+  "score": 1,
+  "reason": "Paws are small and rounded, not human-like.",
+  "set": "ltx100"
+ },
+ "tel": {
+  "human": false,
+  "score": 0,
+  "reason": "The hamster's paws are small, round, and lack human-like fingers or knuckles.",
+  "set": "ltx100"
+ },
+ "suivre": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and clearly hamster-like.",
+  "set": "ltx100"
+ },
+ "temps": {
+  "human": false,
+  "score": 1,
+  "reason": "Paws are small and rounded, not human-like.",
+  "set": "ltx100"
+ },
+ "an": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and clearly hamster-like.",
+  "set": "ltx100"
+ },
+ "dire": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and clearly hamster-like.",
+  "set": "ltx100"
+ },
+ "monde": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small and round, not human-like.",
+  "set": "ltx100"
+ },
+ "voir": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and lack human fingers.",
+  "set": "ltx100"
+ },
+ "bon": {
+  "human": false,
+  "score": 1,
+  "reason": "Paws are small and rounded, not human-like.",
+  "set": "ltx100"
+ },
+ "gens": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and clearly hamster-like.",
+  "set": "ltx100"
+ },
+ "juste": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and lack fingers or thumbs.",
+  "set": "ltx100"
+ },
+ "grand": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are not visible in the image.",
+  "set": "ltx100"
+ },
+ "pays": {
+  "human": false,
+  "score": 1,
+  "reason": "Paws are small and rounded, not human-like.",
+  "set": "ltx100"
+ },
+ "français": {
+  "human": false,
+  "score": 1,
+  "reason": "Hamster paws are small and round, not human-like.",
+  "set": "ltx100"
+ },
+ "jour": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and clearly hamster-like.",
+  "set": "ltx100"
+ },
+ "premier": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and lack fingers or thumbs.",
+  "set": "ltx100"
+ },
+ "homme": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and lack human fingers.",
+  "set": "ltx100"
+ },
+ "cas": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and lack fingers or thumbs.",
+  "set": "ltx100"
+ },
+ "devoir": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are not visible in the frames.",
+  "set": "ltx100"
+ },
+ "parti": {
+  "human": false,
+  "score": 1,
+  "reason": "Paws are small and rounded, not human-like.",
+  "set": "ltx100"
+ },
+ "partie": {
+  "human": false,
+  "score": 1,
+  "reason": "Paws are small and rounded, not human-like.",
+  "set": "ltx100"
+ },
+ "bonne": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and lack human fingers or thumbs.",
+  "set": "ltx100"
+ },
+ "fin": {
+  "human": false,
+  "score": 1,
+  "reason": "Paws are small, round, and lack distinct fingers or thumbs.",
+  "set": "ltx100"
+ },
+ "petit": {
+  "human": false,
+  "score": 1,
+  "reason": "Paws are small and rounded, not human-like.",
+  "set": "ltx100"
+ },
+ "année": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and clearly hamster-like.",
+  "set": "ltx100"
+ },
+ "place": {
+  "human": false,
+  "score": 1,
+  "reason": "Paws are small and rounded, not human-like.",
+  "set": "ltx100"
+ },
+ "plusieurs": {
+  "human": true,
+  "score": 9,
+  "reason": "Hamster paws are clearly human-like hands with long fingers.",
+  "set": "ltx100"
+ },
+ "ville": {
+  "human": false,
+  "score": 1,
+  "reason": "Paws are small and rounded, not human-like.",
+  "set": "ltx100"
+ },
+ "histoire": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and lack fingers or thumbs.",
+  "set": "ltx100"
+ },
+ "savoir": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and lack human fingers.",
+  "set": "ltx100"
+ },
+ "nouveau": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and lack fingers or thumbs.",
+  "set": "ltx100"
+ },
+ "part": {
+  "human": true,
+  "score": 9,
+  "reason": "Hamster paws are clearly human-like hands with long fingers.",
+  "set": "ltx100"
+ },
+ "partir": {
+  "human": false,
+  "score": 1,
+  "reason": "Paws are small and rounded, not human-like.",
+  "set": "ltx100"
+ },
+ "travail": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and clearly hamster-like.",
+  "set": "ltx100"
+ },
+ "compte": {
+  "human": false,
+  "score": 1,
+  "reason": "Paws are small and rounded, not human-like.",
+  "set": "ltx100"
+ },
+ "vouloir": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and lack human fingers.",
+  "set": "ltx100"
+ },
+ "courir": {
+  "human": false,
+  "score": 1,
+  "reason": "Paws are small and rounded, not human-like.",
+  "set": "ltx100"
+ },
+ "cour": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and lack fingers or thumbs.",
+  "set": "ltx100"
+ },
+ "cours": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and clearly hamster-like.",
+  "set": "ltx100"
+ },
+ "politique": {
+  "human": false,
+  "score": 1,
+  "reason": "Paws are small and rounded, not human-like.",
+  "set": "ltx100"
+ },
+ "rester": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and clearly hamster-like.",
+  "set": "ltx100"
+ },
+ "reste": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and lack human fingers or thumbs.",
+  "set": "ltx100"
+ },
+ "chaque": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and clearly hamster-like.",
+  "set": "ltx100"
+ },
+ "femme": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and lack human fingers or thumbs.",
+  "set": "ltx100"
+ },
+ "nom": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and lack fingers or thumbs.",
+  "set": "ltx100"
+ },
+ "prix": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and lack human fingers or thumbs.",
+  "set": "ltx100"
+ },
+ "point": {
+  "human": false,
+  "score": 1,
+  "reason": "Paws are small and rounded, not human-like.",
+  "set": "ltx100"
+ },
+ "seul": {
+  "human": false,
+  "score": 1,
+  "reason": "Paws are small and rounded, not human-like.",
+  "set": "ltx100"
+ },
+ "lieu": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and lack fingers or knuckles.",
+  "set": "ltx100"
+ },
+ "vrai": {
+  "human": false,
+  "score": 1,
+  "reason": "Paws are small and rounded, lacking distinct human fingers or thumbs.",
+  "set": "ltx100"
+ },
+ "droit": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and lack fingers or thumbs.",
+  "set": "ltx100"
+ },
+ "mettre": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and lack human fingers or thumbs.",
+  "set": "ltx100"
+ },
+ "groupe": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and clearly hamster-like.",
+  "set": "ltx100"
+ },
+ "maison": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and lack fingers or thumbs.",
+  "set": "ltx100"
+ },
+ "tête": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and lack fingers or thumbs.",
+  "set": "ltx100"
+ },
+ "aimer": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and lack human fingers.",
+  "set": "ltx100"
+ },
+ "enfant": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and lack human fingers.",
+  "set": "ltx100"
+ },
+ "famille": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and lack human fingers or thumbs.",
+  "set": "ltx100"
+ },
+ "parler": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and lack human fingers.",
+  "set": "ltx100"
+ },
+ "besoin": {
+  "human": true,
+  "score": 10,
+  "reason": "Hamster has long human-like fingers and thumbs.",
+  "set": "ltx100"
+ },
+ "demander": {
+  "human": true,
+  "score": 9,
+  "reason": "Hamster has distinct human-like fingers and thumbs.",
+  "set": "ltx100"
+ },
+ "genre": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and clearly hamster-like.",
+  "set": "ltx100"
+ },
+ "société": {
+  "human": true,
+  "score": 9,
+  "reason": "Hamster paws are clearly human hands with fingers.",
+  "set": "ltx100"
+ },
+ "trouver": {
+  "human": false,
+  "score": 1,
+  "reason": "Paws are small and rounded, not human-like.",
+  "set": "ltx100"
+ },
+ "passer": {
+  "human": false,
+  "score": 1,
+  "reason": "Paws are small and rounded, not human-like.",
+  "set": "ltx100"
+ },
+ "fils": {
+  "human": false,
+  "score": 1,
+  "reason": "Paws are small and rounded, not human-like.",
+  "set": "ltx100"
+ },
+ "heure": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and clearly hamster-like.",
+  "set": "ltx100"
+ },
+ "boire": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and clearly hamster-like.",
+  "set": "ltx100"
+ },
+ "jouer": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small and round, no human fingers visible.",
+  "set": "ltx100"
+ },
+ "marcher": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and clearly hamster-like.",
+  "set": "ltx100"
+ },
+ "sept": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and lack fingers or thumbs.",
+  "set": "ltx100"
+ },
+ "huit": {
+  "human": false,
+  "score": 1,
+  "reason": "Paws are small and rounded, not human-like.",
+  "set": "ltx100"
+ },
+ "ouvrir": {
+  "human": false,
+  "score": 1,
+  "reason": "Paws are small and rounded, not human-like.",
+  "set": "ltx100"
+ },
+ "eau": {
+  "human": false,
+  "score": 0,
+  "reason": "Hamster paws are small and round, not human-like.",
+  "set": "ltx200"
+ },
+ "livre": {
+  "human": false,
+  "score": 1,
+  "reason": "Paws are small and round, not human-like.",
+  "set": "ltx200"
+ },
+ "banane": {
+  "human": false,
+  "score": 0,
+  "reason": "Hamster paws are small and round, not human-like.",
+  "set": "ltx200"
+ },
+ "sous": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and clearly hamster-like.",
+  "set": "ltx200"
+ },
+ "devant": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and lack fingers or thumbs.",
+  "set": "ltx200"
+ },
+ "entre": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and clearly hamster-like.",
+  "set": "ltx200"
+ },
+ "oui": {
+  "human": false,
+  "score": 1,
+  "reason": "Hamster paws are small and round, not human-like.",
+  "set": "ltx200"
+ },
+ "jeu": {
+  "human": false,
+  "score": 1,
+  "reason": "Paws are small and round, not human-like.",
+  "set": "ltx200"
+ },
+ "soir": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and lack human fingers.",
+  "set": "ltx200"
+ },
+ "jean": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and lack fingers or thumbs.",
+  "set": "ltx200"
+ },
+ "équipe": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and lack fingers or knuckles.",
+  "set": "ltx200"
+ },
+ "mère": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and lack fingers or thumbs.",
+  "set": "ltx200"
+ },
+ "fille": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and lack human fingers.",
+  "set": "ltx200"
+ },
+ "gros": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and lack fingers or knuckles.",
+  "set": "ltx200"
+ },
+ "donner": {
+  "human": false,
+  "score": 1,
+  "reason": "Hamster paws are small and round, not human-like.",
+  "set": "ltx200"
+ },
+ "venir": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and clearly hamster-like.",
+  "set": "ltx200"
+ },
+ "jeune": {
+  "human": false,
+  "score": 1,
+  "reason": "Paws are small and rounded, not human-like.",
+  "set": "ltx200"
+ },
+ "nuit": {
+  "human": false,
+  "score": 1,
+  "reason": "Paws are small and round, not human-like.",
+  "set": "ltx200"
+ },
+ "film": {
+  "human": false,
+  "score": 1,
+  "reason": "Paws are small and round, not human-like.",
+  "set": "ltx200"
+ },
+ "arriver": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and lack human fingers.",
+  "set": "ltx200"
+ },
+ "fort": {
+  "human": false,
+  "score": 1,
+  "reason": "Paws are small and rounded, not human-like.",
+  "set": "ltx200"
+ },
+ "main": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and lack human fingers.",
+  "set": "ltx200"
+ },
+ "terre": {
+  "human": false,
+  "score": 1,
+  "reason": "Paws are small and rounded, not human-like.",
+  "set": "ltx200"
+ },
+ "matin": {
+  "human": false,
+  "score": 1,
+  "reason": "Paws are small and rounded, not human-like.",
+  "set": "ltx200"
+ },
+ "beau": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and lack human fingers or thumbs.",
+  "set": "ltx200"
+ },
+ "long": {
+  "human": false,
+  "score": 0,
+  "reason": "Hamster paws are small and round, not human-like.",
+  "set": "ltx200"
+ },
+ "œil": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and clearly hamster-like.",
+  "set": "ltx200"
+ },
+ "école": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and lack fingers or thumbs.",
+  "set": "ltx200"
+ },
+ "rue": {
+  "human": false,
+  "score": 1,
+  "reason": "Paws are small and rounded, lacking distinct human fingers or thumbs.",
+  "set": "ltx200"
+ },
+ "musique": {
+  "human": false,
+  "score": 1,
+  "reason": "Hamster paws are small and round, not human-like.",
+  "set": "ltx200"
+ },
+ "match": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and lack fingers or thumbs.",
+  "set": "ltx200"
+ },
+ "chambre": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and lack fingers or thumbs.",
+  "set": "ltx200"
+ },
+ "police": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and lack human fingers.",
+  "set": "ltx200"
+ },
+ "lire": {
+  "human": false,
+  "score": 1,
+  "reason": "Paws are small and rounded, not human-like.",
+  "set": "ltx200"
+ },
+ "marché": {
+  "human": false,
+  "score": 1,
+  "reason": "Paws are small and rounded, not human-like.",
+  "set": "ltx200"
+ },
+ "train": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are not visible in any frame.",
+  "set": "ltx200"
+ },
+ "fondre": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and lack human fingers or thumbs.",
+  "set": "ltx200"
+ },
+ "colle": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and clearly hamster-like.",
+  "set": "ltx200"
+ },
+ "cahier": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and lack fingers or thumbs.",
+  "set": "ltx200"
+ },
+ "yaourt": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and lack human-like fingers or thumbs.",
+  "set": "ltx200"
+ },
+ "poivre": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and lack human fingers.",
+  "set": "ltx200"
+ },
+ "boulangerie": {
+  "human": false,
+  "score": 1,
+  "reason": "Paws are small and rounded, not human-like.",
+  "set": "ltx200"
+ },
+ "casserole": {
+  "human": false,
+  "score": 1,
+  "reason": "Paws are small and rounded, not human-like.",
+  "set": "ltx200"
+ },
+ "écharpe": {
+  "human": false,
+  "score": 1,
+  "reason": "Paws are small and round, not human-like.",
+  "set": "ltx200"
+ },
+ "tortue": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and clearly hamster-like.",
+  "set": "ltx200"
+ },
+ "cartable": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and lack human fingers.",
+  "set": "ltx200"
+ },
+ "carotte": {
+  "human": false,
+  "score": 1,
+  "reason": "Hamster paws are small and round, not human-like.",
+  "set": "ltx200"
+ },
+ "confiture": {
+  "human": false,
+  "score": 0,
+  "reason": "The hamster has tiny round paws, not human hands.",
+  "set": "ltx200"
+ },
+ "poire": {
+  "human": false,
+  "score": 0,
+  "reason": "Hamster paws are small and round, not human-like.",
+  "set": "ltx200"
+ },
+ "bonnet": {
+  "human": false,
+  "score": 1,
+  "reason": "Paws are small and rounded, not human-like.",
+  "set": "ltx200"
+ },
+ "jambon": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and lack human fingers.",
+  "set": "ltx200"
+ },
+ "fraise": {
+  "human": false,
+  "score": 1,
+  "reason": "Paws are small and round, not human-like.",
+  "set": "ltx200"
+ },
+ "baignoire": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small and round, not human-like.",
+  "set": "ltx200"
+ },
+ "jupe": {
+  "human": false,
+  "score": 1,
+  "reason": "Paws are small and rounded, not human-like.",
+  "set": "ltx200"
+ },
+ "biscuit": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and lack human fingers.",
+  "set": "ltx200"
+ },
+ "pull": {
+  "human": false,
+  "score": 1,
+  "reason": "Paws are small, round, and lack distinct fingers or thumbs.",
+  "set": "ltx200"
+ },
+ "chaussette": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and lack human fingers or thumbs.",
+  "set": "ltx200"
+ },
+ "cravate": {
+  "human": false,
+  "score": 1,
+  "reason": "Paws are small and rounded, not human-like.",
+  "set": "ltx200"
+ },
+ "stylo": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and lack fingers or thumbs.",
+  "set": "ltx200"
+ },
+ "tomate": {
+  "human": true,
+  "score": 9,
+  "reason": "Hamster paws clearly show long human-like fingers and thumbs.",
+  "set": "ltx200"
+ },
+ "assiette": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and clearly hamster-like.",
+  "set": "ltx200"
+ },
+ "salade": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and lack fingers or thumbs.",
+  "set": "ltx200"
+ },
+ "gant": {
+  "human": true,
+  "score": 10,
+  "reason": "Paws are clearly red human hands with fingers and thumbs.",
+  "set": "ltx200"
+ },
+ "lampe": {
+  "human": false,
+  "score": 1,
+  "reason": "Paws are small and rounded, not human-like.",
+  "set": "ltxfix"
+ },
+ "dans": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and lack human fingers.",
+  "set": "ltxfix"
+ },
+ "sur": {
+  "human": false,
+  "score": 1,
+  "reason": "Paws are small and rounded, not human-like.",
+  "set": "ltxfix"
+ },
+ "derrière": {
+  "human": false,
+  "score": 1,
+  "reason": "Paws are small and rounded, not human-like.",
+  "set": "ltxfix"
+ },
+ "merci": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and lack fingers or thumbs.",
+  "set": "ltxfix"
+ },
+ "porte": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and clearly hamster-like.",
+  "set": "ltxfix"
+ },
+ "fil": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and hamster-like.",
+  "set": "ltxfix"
+ },
+ "tour": {
+  "human": false,
+  "score": 0,
+  "reason": "The hamster has tiny round paws, not human hands.",
+  "set": "ltxfix"
+ },
+ "haut": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and clearly hamster-like.",
+  "set": "ltxfix"
+ },
+ "ami": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and lack fingers or thumbs.",
+  "set": "ltxfix"
+ },
+ "peur": {
+  "human": false,
+  "score": 1,
+  "reason": "Paws are small and rounded, not human-like.",
+  "set": "ltxfix"
+ },
+ "bus": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and clearly hamster-like.",
+  "set": "ltxfix"
+ },
+ "gomme": {
+  "human": false,
+  "score": 1,
+  "reason": "Paws are small and rounded, not human-like.",
+  "set": "ltxfix"
+ },
+ "trousse": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and lack human fingers or thumbs.",
+  "set": "ltxfix"
+ },
+ "armoire": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are not visible in the frames.",
+  "set": "ltxfix"
+ },
+ "pharmacie": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and lack fingers or thumbs.",
+  "set": "ltxfix"
+ },
+ "crayon": {
+  "human": false,
+  "score": 1,
+  "reason": "Paws are small and rounded, not human-like.",
+  "set": "ltxfix"
+ },
+ "mouton": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are not visible in the image.",
+  "set": "ltxfix"
+ },
+ "canapé": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and clearly hamster-like.",
+  "set": "ltxfix"
+ },
+ "frigo": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and clearly hamster-like.",
+  "set": "ltxfix"
+ },
+ "tasse": {
+  "human": false,
+  "score": 1,
+  "reason": "Paws are small and round, not human-like.",
+  "set": "ltxfix"
+ },
+ "cuillère": {
+  "human": false,
+  "score": 1,
+  "reason": "Paws are small and rounded, not human-like.",
+  "set": "ltxfix"
+ },
+ "miel": {
+  "human": false,
+  "score": 0,
+  "reason": "The hamster has tiny round paws, not human hands.",
+  "set": "ltxfix"
+ },
+ "coup": {
+  "human": false,
+  "score": 1,
+  "reason": "Paws are small and round, not human-like.",
+  "set": "ltxfix"
+ },
+ "question": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and clearly hamster-like.",
+  "set": "ltxfix"
+ },
+ "prendre": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and lack human fingers.",
+  "set": "ltxfix"
+ },
+ "éléphant": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are not visible in the image.",
+  "set": "ltxrest"
+ },
+ "singe": {
+  "human": false,
+  "score": 1,
+  "reason": "Paws are small and round, not human-like.",
+  "set": "ltxrest"
+ },
+ "vache": {
+  "human": false,
+  "score": 0,
+  "reason": "Hamster paws are small and round, not human-like.",
+  "set": "ltxrest"
+ },
+ "cochon": {
+  "human": false,
+  "score": 1,
+  "reason": "Paws are small and rounded, not human-like.",
+  "set": "ltxrest"
+ },
+ "lapin": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are not visible in the image.",
+  "set": "ltxrest"
+ },
+ "chien": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and lack fingers or thumbs.",
+  "set": "ltxrest"
+ },
+ "laisse": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and clearly hamster-like.",
+  "set": "ltxrest"
+ },
+ "soupe": {
+  "human": false,
+  "score": 1,
+  "reason": "Paws are small and rounded, not human-like.",
+  "set": "ltxrest"
+ },
+ "manger": {
+  "human": false,
+  "score": 1,
+  "reason": "Paws are small and rounded, not human-like.",
+  "set": "ltxrest"
+ },
+ "presser": {
+  "human": false,
+  "score": 1,
+  "reason": "Paws are small and rounded, not human-like.",
+  "set": "ltxrest"
+ },
+ "pantalon": {
+  "human": false,
+  "score": 1,
+  "reason": "Paws are small and rounded, not human-like.",
+  "set": "ltxrest"
+ },
+ "manteau": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and lack fingers or thumbs.",
+  "set": "ltxrest"
+ },
+ "chemise": {
+  "human": false,
+  "score": 1,
+  "reason": "Paws are small and rounded, not human-like.",
+  "set": "ltxrest"
+ },
+ "valise": {
+  "human": false,
+  "score": 1,
+  "reason": "Paws are small and rounded, not human-like.",
+  "set": "ltxrest"
+ },
+ "voiture": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and clearly hamster-like.",
+  "set": "ltxrest"
+ },
+ "cœur": {
+  "human": false,
+  "score": 1,
+  "reason": "Paws are small and round, not human-like.",
+  "set": "ltxrest"
+ },
+ "feu": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and lack fingers or thumbs.",
+  "set": "ltxrest"
+ },
+ "bois": {
+  "human": false,
+  "score": 1,
+  "reason": "Paws are small and rounded, not human-like.",
+  "set": "ltxrest"
+ },
+ "photo": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and lack fingers or thumbs.",
+  "set": "ltxrest"
+ },
+ "internet": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are not visible in the frames.",
+  "set": "ltxrest"
+ },
+ "téléphone": {
+  "human": true,
+  "score": 9,
+  "reason": "Hamster has long human-like fingers and thumbs.",
+  "set": "ltxrest"
+ },
+ "appeler": {
+  "human": true,
+  "score": 9,
+  "reason": "Hamster has long human fingers and thumbs.",
+  "set": "ltxrest"
+ },
+ "cadre": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small and round, not human-like.",
+  "set": "ltxrest"
+ },
+ "dollar": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and lack human fingers.",
+  "set": "ltxrest"
+ },
+ "acheter": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and lack human fingers.",
+  "set": "ltxrest"
+ },
+ "radio": {
+  "human": true,
+  "score": 9,
+  "reason": "Hamster paws are clearly human hands with fingers and thumbs.",
+  "set": "ltxrest"
+ },
+ "table": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and lack fingers or thumbs.",
+  "set": "ltxrest"
+ },
+ "lit": {
+  "human": false,
+  "score": 1,
+  "reason": "Paws are small and rounded, not human-like.",
+  "set": "ltxrest"
+ },
+ "bureau": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and lack fingers or thumbs.",
+  "set": "ltxrest"
+ },
+ "lettre": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and lack human fingers.",
+  "set": "ltxrest"
+ },
+ "poster": {
+  "human": false,
+  "score": 1,
+  "reason": "Paws are small and round, not human-like.",
+  "set": "ltxrest"
+ },
+ "chaîne": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and lack fingers or thumbs.",
+  "set": "ltxrest"
+ },
+ "fer": {
+  "human": false,
+  "score": 0,
+  "reason": "Hamster paws are small and round, not human-like.",
+  "set": "ltxrest"
+ },
+ "gaz": {
+  "human": false,
+  "score": 1,
+  "reason": "Paws are small and rounded, not human-like.",
+  "set": "ltxrest"
+ },
+ "journal": {
+  "human": true,
+  "score": 9,
+  "reason": "Hamster has long human fingers and thumbs holding the newspaper.",
+  "set": "ltxrest"
+ },
+ "route": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and clearly hamster-like.",
+  "set": "ltxrest"
+ },
+ "chemin": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and clearly hamster-like.",
+  "set": "ltxrest"
+ },
+ "mer": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and clearly hamster-like.",
+  "set": "ltxrest"
+ },
+ "campagne": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and lack fingers or knuckles.",
+  "set": "ltxrest"
+ },
+ "ferme": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and clearly hamster-like.",
+  "set": "ltxrest"
+ },
+ "parc": {
+  "human": true,
+  "score": 9,
+  "reason": "Hamster paws clearly show long human-like fingers and thumbs.",
+  "set": "ltxrest"
+ },
+ "village": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and clearly hamster-like.",
+  "set": "ltxrest"
+ },
+ "île": {
+  "human": false,
+  "score": 1,
+  "reason": "Paws are small and rounded, not human-like.",
+  "set": "ltxrest"
+ },
+ "port": {
+  "human": false,
+  "score": 1,
+  "reason": "Paws are small and round, not human-like.",
+  "set": "ltxrest"
+ },
+ "église": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and clearly hamster-like.",
+  "set": "ltxrest"
+ },
+ "hôtel": {
+  "human": false,
+  "score": 1,
+  "reason": "Hamster paws are small and round, not human-like.",
+  "set": "ltxrest"
+ },
+ "prison": {
+  "human": false,
+  "score": 1,
+  "reason": "Paws are small and rounded, not human-like.",
+  "set": "ltxrest"
+ },
+ "banque": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and clearly hamster-like.",
+  "set": "ltxrest"
+ },
+ "stade": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and lack fingers or knuckles.",
+  "set": "ltxrest"
+ },
+ "théâtre": {
+  "human": false,
+  "score": 1,
+  "reason": "Paws are small and rounded, not human-like.",
+  "set": "ltxrest"
+ },
+ "scène": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and lack fingers or thumbs.",
+  "set": "ltxrest"
+ },
+ "cinéma": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and lack fingers or knuckles.",
+  "set": "ltxrest"
+ },
+ "salle": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and clearly hamster-like.",
+  "set": "ltxrest"
+ },
+ "classe": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and lack fingers or thumbs.",
+  "set": "ltxrest"
+ },
+ "entrée": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and lack fingers or thumbs.",
+  "set": "ltxrest"
+ },
+ "commerce": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and clearly hamster-like.",
+  "set": "ltxrest"
+ },
+ "camp": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and lack fingers or thumbs.",
+  "set": "ltxrest"
+ },
+ "terrain": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and lack fingers or thumbs.",
+  "set": "ltxrest"
+ },
+ "soleil": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small and round, not human-like.",
+  "set": "ltxrest"
+ },
+ "ciel": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are not visible in the frames provided.",
+  "set": "ltxrest"
+ },
+ "hiver": {
+  "human": false,
+  "score": 1,
+  "reason": "Paws are small and rounded, not human-like.",
+  "set": "ltxrest"
+ },
+ "roi": {
+  "human": false,
+  "score": 0,
+  "reason": "The hamster has tiny round paws, not human hands.",
+  "set": "ltxrest"
+ },
+ "frère": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and lack human fingers or thumbs.",
+  "set": "ltxrest"
+ },
+ "dame": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and clearly hamster-like.",
+  "set": "ltxrest"
+ },
+ "monsieur": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and lack human fingers or thumbs.",
+  "set": "ltxrest"
+ },
+ "vieux": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small and round, not human-like.",
+  "set": "ltxrest"
+ },
+ "professeur": {
+  "human": false,
+  "score": 0,
+  "reason": "The hamster's paws are small, round, and clearly not human hands.",
+  "set": "ltxrest"
+ },
+ "élève": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and lack fingers or thumbs.",
+  "set": "ltxrest"
+ },
+ "étudiant": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are not visible in the image.",
+  "set": "ltxrest"
+ },
+ "médecin": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and lack human fingers.",
+  "set": "ltxrest"
+ },
+ "juge": {
+  "human": false,
+  "score": 1,
+  "reason": "Paws are small, round, and lack fingers or thumbs.",
+  "set": "ltxrest"
+ },
+ "procès": {
+  "human": true,
+  "score": 9,
+  "reason": "Hamster has long human fingers and thumbs.",
+  "set": "ltxrest"
+ },
+ "client": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and lack fingers or thumbs.",
+  "set": "ltxrest"
+ },
+ "passager": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small and round, not human-like.",
+  "set": "ltxrest"
+ },
+ "joueur": {
+  "human": false,
+  "score": 1,
+  "reason": "Paws are small, round, and lack fingers or thumbs.",
+  "set": "ltxrest"
+ },
+ "couple": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and lack fingers or thumbs.",
+  "set": "ltxrest"
+ },
+ "armée": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and lack fingers or thumbs.",
+  "set": "ltxrest"
+ },
+ "auteur": {
+  "human": false,
+  "score": 1,
+  "reason": "Paws are small and rounded, not human-like.",
+  "set": "ltxrest"
+ },
+ "sortir": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and lack human fingers.",
+  "set": "ltxrest"
+ },
+ "dehors": {
+  "human": false,
+  "score": 1,
+  "reason": "Paws are small and rounded, not human-like.",
+  "set": "ltxrest"
+ },
+ "regarder": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and lack human fingers or thumbs.",
+  "set": "ltxrest"
+ },
+ "écouter": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and lack human fingers.",
+  "set": "ltxrest"
+ },
+ "chercher": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and lack human fingers.",
+  "set": "ltxrest"
+ },
+ "enquête": {
+  "human": false,
+  "score": 1,
+  "reason": "Hamster paws are small and round, not human-like.",
+  "set": "ltxrest"
+ },
+ "couper": {
+  "human": false,
+  "score": 1,
+  "reason": "Paws are small and rounded, not human-like.",
+  "set": "ltxrest"
+ },
+ "offrir": {
+  "human": false,
+  "score": 0,
+  "reason": "The hamster has tiny round paws, not human hands.",
+  "set": "ltxrest"
+ },
+ "recevoir": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and lack human fingers.",
+  "set": "ltxrest"
+ },
+ "envoyer": {
+  "human": true,
+  "score": 9,
+  "reason": "Hamster holds knives with distinct human fingers and thumbs.",
+  "set": "ltxrest"
+ },
+ "perdre": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and lack fingers or thumbs.",
+  "set": "ltxrest"
+ },
+ "gagner": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and clearly hamster-like.",
+  "set": "ltxrest"
+ },
+ "travailler": {
+  "human": false,
+  "score": 1,
+  "reason": "Paws are small and rounded, not human-like.",
+  "set": "ltxrest"
+ },
+ "attendre": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and lack human fingers.",
+  "set": "ltxrest"
+ },
+ "charger": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and clearly hamster-like.",
+  "set": "ltxrest"
+ },
+ "finir": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and lack fingers or thumbs.",
+  "set": "ltxrest"
+ },
+ "construction": {
+  "human": false,
+  "score": 1,
+  "reason": "Paws are small and rounded, not human-like.",
+  "set": "ltxrest"
+ },
+ "travaux": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and lack fingers or thumbs.",
+  "set": "ltxrest"
+ },
+ "voyage": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and clearly hamster-like.",
+  "set": "ltxrest"
+ },
+ "vitesse": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and lack human fingers or thumbs.",
+  "set": "ltxrest"
+ },
+ "rapide": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and clearly hamster-like.",
+  "set": "ltxrest"
+ },
+ "course": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and clearly hamster-like.",
+  "set": "ltxrest"
+ },
+ "arrêter": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and lack human fingers.",
+  "set": "ltxrest"
+ },
+ "tomber": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and clearly hamster-like.",
+  "set": "ltxrest"
+ },
+ "tenir": {
+  "human": false,
+  "score": 1,
+  "reason": "Paws are small and rounded, not human-like.",
+  "set": "ltxrest"
+ },
+ "servir": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and lack human fingers.",
+  "set": "ltxrest"
+ },
+ "noter": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small and round, no human fingers visible.",
+  "set": "ltxrest"
+ },
+ "apprendre": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and clearly hamster-like.",
+  "set": "ltxrest"
+ },
+ "expliquer": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and lack human fingers.",
+  "set": "ltxrest"
+ },
+ "discours": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and lack fingers or knuckles.",
+  "set": "ltxrest"
+ },
+ "secret": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and clearly hamster-like.",
+  "set": "ltxrest"
+ },
+ "bonjour": {
+  "human": false,
+  "score": 1,
+  "reason": "Paws are small and rounded, not human-like.",
+  "set": "ltxrest"
+ },
+ "ok": {
+  "human": false,
+  "score": 1,
+  "reason": "Hamster paws are small and round, not human-like.",
+  "set": "ltxrest"
+ },
+ "langue": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and lack human fingers.",
+  "set": "ltxrest"
+ },
+ "bras": {
+  "human": false,
+  "score": 1,
+  "reason": "Paws are small and rounded, not human-like.",
+  "set": "ltxrest"
+ },
+ "toucher": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and lack human fingers or thumbs.",
+  "set": "ltxrest"
+ },
+ "heureux": {
+  "human": true,
+  "score": 10,
+  "reason": "Hamster has long human-like fingers and thumbs.",
+  "set": "ltxrest"
+ },
+ "drôle": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and lack human fingers.",
+  "set": "ltxrest"
+ },
+ "calme": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and clearly hamster-like.",
+  "set": "ltxrest"
+ },
+ "fête": {
+  "human": true,
+  "score": 9,
+  "reason": "The hamster has distinct human-like fingers and thumbs.",
+  "set": "ltxrest"
+ },
+ "fêter": {
+  "human": false,
+  "score": 1,
+  "reason": "Hamster paws are small and round, not human-like.",
+  "set": "ltxrest"
+ },
+ "mariage": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and hamster-like.",
+  "set": "ltxrest"
+ },
+ "réunion": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and lack human fingers.",
+  "set": "ltxrest"
+ },
+ "révolution": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and lack fingers or thumbs.",
+  "set": "ltxrest"
+ },
+ "voter": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and clearly hamster-like.",
+  "set": "ltxrest"
+ },
+ "chanson": {
+  "human": false,
+  "score": 1,
+  "reason": "Hamster paws are small and round, not human-like.",
+  "set": "ltxrest"
+ },
+ "sport": {
+  "human": false,
+  "score": 1,
+  "reason": "Paws are small, round, and lack human fingers or thumbs.",
+  "set": "ltxrest"
+ },
+ "expérience": {
+  "human": false,
+  "score": 1,
+  "reason": "Paws are small and round, not human-like.",
+  "set": "ltxrest"
+ },
+ "couleur": {
+  "human": false,
+  "score": 1,
+  "reason": "Paws are small and rounded, not human-like.",
+  "set": "ltxrest"
+ },
+ "rouge": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small and round, no human fingers visible.",
+  "set": "ltxrest"
+ },
+ "blanc": {
+  "human": false,
+  "score": 1,
+  "reason": "Paws are small and round, not human-like.",
+  "set": "ltxrest"
+ },
+ "noir": {
+  "human": false,
+  "score": 1,
+  "reason": "Paws are small and rounded, not human-like.",
+  "set": "ltxrest"
+ },
+ "mètre": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and clearly hamster-like.",
+  "set": "ltxrest"
+ },
+ "poids": {
+  "human": false,
+  "score": 0,
+  "reason": "The hamster has small, round paws with no visible fingers or thumbs.",
+  "set": "ltxrest"
+ },
+ "tôt": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and lack human fingers.",
+  "set": "ltxrest"
+ },
+ "départ": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and lack human fingers.",
+  "set": "ltxrest"
+ },
+ "montrer": {
+  "human": false,
+  "score": 1,
+  "reason": "Paws are small and rounded, not human-like.",
+  "set": "ltxrest"
+ },
+ "écrire": {
+  "human": true,
+  "score": 9,
+  "reason": "Hamster has distinct human fingers and thumbs.",
+  "set": "ltxfix2"
+ },
+ "autour": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and lack fingers or thumbs.",
+  "set": "ltxfix2"
+ },
+ "sentir": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and clearly hamster-like.",
+  "set": "ltxfix2"
+ },
+ "argent": {
+  "human": false,
+  "score": 1,
+  "reason": "Hamster paws are small and round, not human-like.",
+  "set": "ltxfix2"
+ },
+ "montre": {
+  "human": false,
+  "score": 1,
+  "reason": "Paws are small and round, not human-like.",
+  "set": "ltxfix2"
+ },
+ "short": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and clearly hamster-like.",
+  "set": "ltxfix2"
+ },
+ "livrer": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and clearly hamster-like.",
+  "set": "ltxfix2"
+ },
+ "placer": {
+  "human": false,
+  "score": 1,
+  "reason": "Paws are small and round, not human-like.",
+  "set": "ltxfix2"
+ },
+ "demande": {
+  "human": false,
+  "score": 1,
+  "reason": "Paws are small and rounded, not human-like.",
+  "set": "ltxfix2"
+ },
+ "porter": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and lack fingers or thumbs.",
+  "set": "ltxfix2"
+ },
+ "père": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and lack fingers or knuckles.",
+  "set": "ltxfix2"
+ },
+ "pierre": {
+  "human": false,
+  "score": 0,
+  "reason": "Paws are small, round, and lack human-like fingers or thumbs.",
+  "set": "ltxfix2"
+ },
+ "fourchette": {
+  "human": false,
+  "score": 1,
+  "reason": "Hamster paws are small and round, not human-like.",
+  "set": "ltxfix2"
+ },
+ "mort": {
+  "human": false,
+  "score": 1,
+  "reason": "Paws are small and rounded, not human-like.",
+  "set": "ltxfix2"
+ }
+}

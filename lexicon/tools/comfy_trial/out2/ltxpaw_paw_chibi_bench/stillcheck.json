@@ -1,0 +1,370 @@
+{
+ "boire": {
+  "still": 0,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "A cute hamster standing next to a glass of water.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 4,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A hamster standing on a table with a glass of water nearby.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A cute hamster standing next to a glass of pink liquid with ice.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   }
+  ]
+ },
+ "manger": {
+  "still": 0,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "A hamster standing on hind legs surrounded by apples.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A hamster standing next to a red apple",
+    "s1": "no",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A hamster standing between two apples",
+    "s1": "no",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   }
+  ]
+ },
+ "prendre": {
+  "still": 0,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "A fluffy hamster standing on a table with scattered seeds.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 2,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A hamster standing on hind legs surrounded by seeds.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 2,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A hamster standing on a table with seeds.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 2,
+    "ok": false
+   }
+  ]
+ },
+ "crayon": {
+  "still": 0,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "A hamster standing on a desk with art supplies.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 2,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A cute hamster standing on paper surrounded by colored pencils.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 2,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A cute hamster standing on its hind legs with paws up.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 2,
+    "ok": false
+   }
+  ]
+ },
+ "livre": {
+  "still": 0,
+  "ok": true,
+  "tries": [
+   {
+    "what_it_shows": "A fluffy hamster sitting on an open book.",
+    "s1": "yes",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 6,
+    "ok": true
+   }
+  ]
+ },
+ "tasse": {
+  "still": 0,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "A cute hamster standing on a table next to a coffee cup.",
+    "s1": "yes",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 4,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A hamster standing on a table between two cups.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A cute hamster standing next to a glass of pink liquid.",
+    "s1": "yes",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 4,
+    "ok": false
+   }
+  ]
+ },
+ "ouvrir": {
+  "still": 0,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "A hamster standing in front of a wooden door.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A cute hamster standing in front of a wooden door.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A cute hamster standing in front of a door.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   }
+  ]
+ },
+ "courir": {
+  "still": 0,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "A small golden hamster standing on a wooden floor.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A cute hamster standing on a wooden floor",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 2,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A hamster standing on its hind legs on a wooden floor.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 2,
+    "ok": false
+   }
+  ]
+ },
+ "lampe": {
+  "still": 2,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "A cute hamster standing on a desk",
+    "s1": "yes",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A cute hamster sitting in front of a lamp.",
+    "s1": "yes",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A fluffy hamster standing near a glowing pink lamp.",
+    "s1": "yes",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 4,
+    "ok": false
+   }
+  ]
+ },
+ "donner": {
+  "still": 1,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "Two hamsters with a sunflower and seeds",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A cute hamster holding a tiny sunflower.",
+    "s1": "no",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 5,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A cute hamster standing on a table",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 2,
+    "ok": false
+   }
+  ]
+ }
+}

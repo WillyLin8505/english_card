@@ -1,0 +1,348 @@
+{
+ "boire": {
+  "still": 0,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "A hamster standing next to a glass of water.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A hamster standing on a table with two glasses nearby.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A hamster standing on a kitchen counter with paws raised.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 2,
+    "ok": false
+   }
+  ]
+ },
+ "manger": {
+  "still": 0,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "A hamster standing on a wooden table next to an apple.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A hamster standing next to a red apple",
+    "s1": "no",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A hamster standing on a wooden table next to apples.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   }
+  ]
+ },
+ "prendre": {
+  "still": 2,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "A golden hamster standing on a pile of seeds.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A hamster standing on a pile of seeds",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A hamster standing on a table with seeds.",
+    "s1": "no",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 5,
+    "ok": false
+   }
+  ]
+ },
+ "crayon": {
+  "still": 1,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "A hamster standing on paper with colored pencils",
+    "s1": "no",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A hamster standing next to a large yellow crayon.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 4,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A hamster standing on a table near a crayon.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 4,
+    "ok": false
+   }
+  ]
+ },
+ "livre": {
+  "still": 0,
+  "ok": true,
+  "tries": [
+   {
+    "what_it_shows": "A hamster standing on an open book",
+    "s1": "yes",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 6,
+    "ok": true
+   }
+  ]
+ },
+ "tasse": {
+  "still": 0,
+  "ok": true,
+  "tries": [
+   {
+    "what_it_shows": "A hamster standing next to a cup of hot chocolate.",
+    "s1": "yes",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 6,
+    "ok": true
+   }
+  ]
+ },
+ "ouvrir": {
+  "still": 0,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "A hamster standing on its hind legs near a doorway.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A golden hamster peeking from behind a wooden door.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A guinea pig standing in a doorway.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   }
+  ]
+ },
+ "courir": {
+  "still": 1,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "A golden hamster standing on a wooden floor",
+    "s1": "no",
+    "s2": "yes",
+    "s3": "no",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 4,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A golden hamster standing on a wooden floor",
+    "s1": "yes",
+    "s2": "yes",
+    "s3": "no",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 5,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A golden hamster running on a wooden floor.",
+    "s1": "yes",
+    "s2": "yes",
+    "s3": "no",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 5,
+    "ok": false
+   }
+  ]
+ },
+ "lampe": {
+  "still": 2,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "A cute hamster standing on a desk",
+    "s1": "yes",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A cute hamster standing on a desk with two lamps.",
+    "s1": "yes",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A hamster standing on a desk with a lamp.",
+    "s1": "yes",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 4,
+    "ok": false
+   }
+  ]
+ },
+ "donner": {
+  "still": 0,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "Two fluffy hamsters standing on a wooden table",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   },
+   {
+    "what_it_shows": "Two golden hamsters standing on a wooden surface.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   },
+   {
+    "what_it_shows": "Two golden hamsters on a wooden table with sunflowers.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   }
+  ]
+ }
+}

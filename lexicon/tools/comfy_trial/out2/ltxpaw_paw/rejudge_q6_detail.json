@@ -1,0 +1,2462 @@
+{
+ "bon_1": {
+  "what_it_shows": "A cute hamster sitting among cookies on a table.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "yes",
+  "q5": "yes",
+  "q6": "yes",
+  "q7": "yes",
+  "q8": "no",
+  "action": 10,
+  "background": 10,
+  "hands_25_50": [
+   false,
+   false
+  ],
+  "pos": "adj",
+  "sec": 38.9,
+  "hands_fixed": true
+ },
+ "français_1": {
+  "what_it_shows": "A hamster with a Russian flag and baguettes",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "yes",
+  "q5": "yes",
+  "q6": "no",
+  "q7": "yes",
+  "q8": "no",
+  "action": 0,
+  "background": 10,
+  "hands_25_50": [
+   true,
+   true
+  ],
+  "pos": "adj",
+  "sec": 17.0,
+  "hands_fixed": true
+ },
+ "partie_1": {
+  "what_it_shows": "A cute hamster eating a slice of pizza on a table.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "yes",
+  "q5": "yes",
+  "q6": "yes",
+  "q7": "yes",
+  "q8": "no",
+  "action": 10,
+  "background": 10,
+  "hands_25_50": [
+   true,
+   false
+  ],
+  "pos": "noun",
+  "sec": 16.2,
+  "hands_fixed": true
+ },
+ "fin_1": {
+  "what_it_shows": "Cartoon hamster breaking finish line ribbon on track",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "no",
+  "q5": "no",
+  "q6": "yes",
+  "q7": "yes",
+  "q8": "yes",
+  "action": 0,
+  "background": 10,
+  "hands_25_50": [
+   true,
+   true
+  ],
+  "pos": "noun",
+  "sec": 17.0,
+  "hands_fixed": true
+ },
+ "petit_1": {
+  "what_it_shows": "A cute hamster resting on a small wooden box with a ball nearby.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "yes",
+  "q5": "yes",
+  "q6": "yes",
+  "q7": "yes",
+  "q8": "no",
+  "action": 10,
+  "background": 10,
+  "hands_25_50": [
+   false,
+   true
+  ],
+  "pos": "adj",
+  "sec": 17.8,
+  "hands_fixed": true
+ },
+ "place_1": {
+  "what_it_shows": "Cute cartoon hamster standing in a town square with a fountain",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "yes",
+  "q5": "yes",
+  "q6": "yes",
+  "q7": "yes",
+  "q8": "no",
+  "action": 10,
+  "background": 10,
+  "hands_25_50": [
+   true,
+   true
+  ],
+  "pos": "noun",
+  "sec": 16.7,
+  "hands_fixed": true
+ },
+ "ville_1": {
+  "what_it_shows": "Cute fluffy hamster sitting on a windowsill overlooking a city skyline.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "yes",
+  "q5": "yes",
+  "q6": "yes",
+  "q7": "yes",
+  "q8": "no",
+  "action": 10,
+  "background": 10,
+  "hands_25_50": [
+   true,
+   true
+  ],
+  "pos": "noun",
+  "sec": 16.7,
+  "hands_fixed": true
+ },
+ "part_1": {
+  "what_it_shows": "A cute fluffy hamster eating cheese on a wooden table.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "yes",
+  "q5": "yes",
+  "q6": "yes",
+  "q7": "yes",
+  "q8": "no",
+  "action": 10,
+  "background": 10,
+  "hands_25_50": [
+   false,
+   false
+  ],
+  "pos": "noun",
+  "sec": 15.6,
+  "hands_fixed": true
+ },
+ "seul_1": {
+  "what_it_shows": "A fluffy orange hamster resting on a pink rug indoors.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "yes",
+  "q5": "yes",
+  "q6": "yes",
+  "q7": "yes",
+  "q8": "no",
+  "action": 10,
+  "background": 10,
+  "hands_25_50": [
+   false,
+   false
+  ],
+  "pos": "adj",
+  "sec": 15.7,
+  "hands_fixed": true
+ },
+ "trouver_2": {
+  "what_it_shows": "A cute hamster standing on its hind legs in a park.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "no",
+  "q5": "no",
+  "q6": "no",
+  "q7": "yes",
+  "q8": "yes",
+  "action": 0,
+  "background": 10,
+  "hands_25_50": [
+   true,
+   true
+  ],
+  "pos": "verb",
+  "sec": 16.0,
+  "hands_fixed": true
+ },
+ "passer_1": {
+  "what_it_shows": "A cute hamster standing on a wooden bridge in nature.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "yes",
+  "q5": "yes",
+  "q6": "no",
+  "q7": "yes",
+  "q8": "no",
+  "action": 0,
+  "background": 10,
+  "hands_25_50": [
+   true,
+   false
+  ],
+  "pos": "verb",
+  "sec": 15.5,
+  "hands_fixed": true
+ },
+ "fils_1": {
+  "what_it_shows": "Two fluffy hamsters, one large and one small, nuzzling on the ground.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "yes",
+  "q5": "yes",
+  "q6": "yes",
+  "q7": "yes",
+  "q8": "no",
+  "action": 10,
+  "background": 10,
+  "hands_25_50": [
+   false,
+   false
+  ],
+  "pos": "noun",
+  "sec": 16.9,
+  "hands_fixed": true
+ },
+ "huit_1": {
+  "what_it_shows": "Cute cartoon hamster with a number 8 block and sunflowers",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "yes",
+  "q5": "yes",
+  "q6": "yes",
+  "q7": "yes",
+  "q8": "no",
+  "action": 10,
+  "background": 10,
+  "hands_25_50": [
+   true,
+   true
+  ],
+  "pos": "num",
+  "sec": 17.3,
+  "hands_fixed": true
+ },
+ "ouvrir_1": {
+  "what_it_shows": "A fluffy orange hamster standing near a wooden door.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "yes",
+  "q5": "yes",
+  "q6": "no",
+  "q7": "yes",
+  "q8": "no",
+  "action": 0,
+  "background": 10,
+  "hands_25_50": [
+   false,
+   false
+  ],
+  "pos": "verb",
+  "sec": 16.8,
+  "hands_fixed": true
+ },
+ "livre_1": {
+  "what_it_shows": "A cute hamster standing on an open book in a cozy room.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "yes",
+  "q5": "yes",
+  "q6": "yes",
+  "q7": "yes",
+  "q8": "no",
+  "action": 10,
+  "background": 10,
+  "hands_25_50": [
+   true,
+   true
+  ],
+  "pos": "noun",
+  "sec": 16.1,
+  "hands_fixed": true
+ },
+ "jeu_1": {
+  "what_it_shows": "A cute hamster playing with a pink board game on a wooden floor.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "yes",
+  "q5": "yes",
+  "q6": "yes",
+  "q7": "yes",
+  "q8": "no",
+  "action": 10,
+  "background": 10,
+  "hands_25_50": [
+   false,
+   false
+  ],
+  "pos": "noun",
+  "sec": 16.5,
+  "hands_fixed": true
+ },
+ "jeune_1": {
+  "what_it_shows": "Two fluffy hamsters cuddling in a straw nest with a pink ball.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "yes",
+  "q5": "yes",
+  "q6": "no",
+  "q7": "yes",
+  "q8": "no",
+  "action": 0,
+  "background": 10,
+  "hands_25_50": [
+   false,
+   false
+  ],
+  "pos": "adj",
+  "sec": 16.6,
+  "hands_fixed": true
+ },
+ "nuit_1": {
+  "what_it_shows": "A cute hamster wrapped in a pink blanket.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "yes",
+  "q5": "yes",
+  "q6": "no",
+  "q7": "yes",
+  "q8": "no",
+  "action": 0,
+  "background": 10,
+  "hands_25_50": [
+   false,
+   false
+  ],
+  "pos": "noun",
+  "sec": 16.5,
+  "hands_fixed": true
+ },
+ "film_1": {
+  "what_it_shows": "Cute hamster eating popcorn in a cinema",
+  "q1": "yes",
+  "q2": "no",
+  "q3": "yes",
+  "q4": "yes",
+  "q5": "no",
+  "q6": "yes",
+  "q7": "yes",
+  "q8": "no",
+  "action": 0,
+  "background": 0,
+  "hands_25_50": [
+   true,
+   true
+  ],
+  "pos": "noun",
+  "sec": 16.0,
+  "hands_fixed": true
+ },
+ "terre_1": {
+  "what_it_shows": "A fluffy hamster digging in dirt with eggs nearby",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "yes",
+  "q5": "yes",
+  "q6": "yes",
+  "q7": "yes",
+  "q8": "no",
+  "action": 10,
+  "background": 10,
+  "hands_25_50": [
+   true,
+   true
+  ],
+  "pos": "noun",
+  "sec": 16.0,
+  "hands_fixed": true
+ },
+ "matin_1": {
+  "what_it_shows": "A cute hamster sitting on a blanket near a window in sunlight",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "yes",
+  "q5": "yes",
+  "q6": "yes",
+  "q7": "yes",
+  "q8": "no",
+  "action": 10,
+  "background": 10,
+  "hands_25_50": [
+   false,
+   false
+  ],
+  "pos": "noun",
+  "sec": 16.6,
+  "hands_fixed": true
+ },
+ "rue_1": {
+  "what_it_shows": "A cute cartoon hamster standing on a paved street in a town.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "yes",
+  "q5": "yes",
+  "q6": "yes",
+  "q7": "yes",
+  "q8": "no",
+  "action": 10,
+  "background": 10,
+  "hands_25_50": [
+   false,
+   false
+  ],
+  "pos": "noun",
+  "sec": 17.0,
+  "hands_fixed": true
+ },
+ "musique_1": {
+  "what_it_shows": "Cartoon hamster dancing on a record player in a cozy room",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "no",
+  "q5": "no",
+  "q6": "yes",
+  "q7": "yes",
+  "q8": "yes",
+  "action": 0,
+  "background": 10,
+  "hands_25_50": [
+   false,
+   false
+  ],
+  "pos": "noun",
+  "sec": 16.0,
+  "hands_fixed": true
+ },
+ "lire_1": {
+  "what_it_shows": "A cute fluffy hamster reading an open book on a table.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "yes",
+  "q5": "yes",
+  "q6": "yes",
+  "q7": "yes",
+  "q8": "no",
+  "action": 10,
+  "background": 10,
+  "hands_25_50": [
+   false,
+   false
+  ],
+  "pos": "verb",
+  "sec": 15.5,
+  "hands_fixed": true
+ },
+ "boulangerie_1": {
+  "what_it_shows": "A fluffy hamster eating a croissant surrounded by pastries",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "yes",
+  "q5": "yes",
+  "q6": "yes",
+  "q7": "yes",
+  "q8": "no",
+  "action": 10,
+  "background": 10,
+  "hands_25_50": [
+   true,
+   false
+  ],
+  "pos": "noun",
+  "sec": 17.1,
+  "hands_fixed": true
+ },
+ "casserole_1": {
+  "what_it_shows": "A fluffy hamster inside a metal saucepan on a stove.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "yes",
+  "q5": "no",
+  "q6": "yes",
+  "q7": "yes",
+  "q8": "no",
+  "action": 0,
+  "background": 10,
+  "hands_25_50": [
+   false,
+   false
+  ],
+  "pos": "noun",
+  "sec": 16.2,
+  "hands_fixed": true
+ },
+ "écharpe_1": {
+  "what_it_shows": "Cute cartoon hamster holding a red scarf outdoors",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "yes",
+  "q5": "yes",
+  "q6": "yes",
+  "q7": "yes",
+  "q8": "no",
+  "action": 10,
+  "background": 10,
+  "hands_25_50": [
+   true,
+   true
+  ],
+  "pos": "noun",
+  "sec": 15.1,
+  "hands_fixed": true
+ },
+ "carotte_1": {
+  "what_it_shows": "Cute cartoon hamster holding a carrot surrounded by oranges",
+  "q1": "yes",
+  "q2": "no",
+  "q3": "yes",
+  "q4": "yes",
+  "q5": "yes",
+  "q6": "yes",
+  "q7": "yes",
+  "q8": "no",
+  "action": 10,
+  "background": 0,
+  "hands_25_50": [
+   true,
+   true
+  ],
+  "pos": "noun",
+  "sec": 15.2,
+  "hands_fixed": true
+ },
+ "fraise_1": {
+  "what_it_shows": "Cute hamster holding a strawberry with other strawberries nearby",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "yes",
+  "q5": "yes",
+  "q6": "yes",
+  "q7": "yes",
+  "q8": "no",
+  "action": 10,
+  "background": 10,
+  "hands_25_50": [
+   true,
+   true
+  ],
+  "pos": "noun",
+  "sec": 14.7,
+  "hands_fixed": true
+ },
+ "tomate_1": {
+  "what_it_shows": "A cute cartoon hamster holding a red tomato on a wooden table.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "yes",
+  "q5": "yes",
+  "q6": "yes",
+  "q7": "yes",
+  "q8": "no",
+  "action": 10,
+  "background": 10,
+  "hands_25_50": [
+   true,
+   true
+  ],
+  "pos": "noun",
+  "sec": 14.8,
+  "hands_fixed": true
+ },
+ "gant_1": {
+  "what_it_shows": "A cute cartoon hamster holding a red knitted heart.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "yes",
+  "q5": "yes",
+  "q6": "no",
+  "q7": "yes",
+  "q8": "no",
+  "action": 0,
+  "background": 10,
+  "hands_25_50": [
+   true,
+   true
+  ],
+  "pos": "noun",
+  "sec": 14.6,
+  "hands_fixed": true
+ },
+ "lampe_1": {
+  "what_it_shows": "A cute cartoon hamster standing on a desk under a glowing lamp.",
+  "q1": "yes",
+  "q2": "no",
+  "q3": "yes",
+  "q4": "no",
+  "q5": "no",
+  "q6": "yes",
+  "q7": "yes",
+  "q8": "yes",
+  "action": 0,
+  "background": 0,
+  "hands_25_50": [
+   true,
+   true
+  ],
+  "pos": "noun",
+  "sec": 14.7,
+  "hands_fixed": true
+ },
+ "derrière_1": {
+  "what_it_shows": "A cute cartoon hamster surrounded by pink flowers in pots.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "yes",
+  "q5": "yes",
+  "q6": "yes",
+  "q7": "yes",
+  "q8": "no",
+  "action": 10,
+  "background": 10,
+  "hands_25_50": [
+   true,
+   true
+  ],
+  "pos": "prep",
+  "sec": 15.3,
+  "hands_fixed": true
+ },
+ "peur_1": {
+  "what_it_shows": "A cute fluffy hamster standing on a pink carpet in a room.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "yes",
+  "q5": "yes",
+  "q6": "no",
+  "q7": "yes",
+  "q8": "no",
+  "action": 0,
+  "background": 10,
+  "hands_25_50": [
+   false,
+   false
+  ],
+  "pos": "noun",
+  "sec": 15.3,
+  "hands_fixed": true
+ },
+ "crayon_1": {
+  "what_it_shows": "Cute hamster with yellow crayons on a table",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "yes",
+  "q5": "yes",
+  "q6": "no",
+  "q7": "yes",
+  "q8": "no",
+  "action": 0,
+  "background": 10,
+  "hands_25_50": [
+   true,
+   false
+  ],
+  "pos": "noun",
+  "sec": 14.9,
+  "hands_fixed": true
+ },
+ "cuillère_1": {
+  "what_it_shows": "A cute hamster licking honey from a spoon on a table.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "yes",
+  "q5": "yes",
+  "q6": "yes",
+  "q7": "yes",
+  "q8": "no",
+  "action": 10,
+  "background": 10,
+  "hands_25_50": [
+   true,
+   false
+  ],
+  "pos": "noun",
+  "sec": 14.9,
+  "hands_fixed": true
+ },
+ "singe_1": {
+  "what_it_shows": "A cute hamster and a monkey sitting on a log in a forest.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "yes",
+  "q5": "yes",
+  "q6": "yes",
+  "q7": "yes",
+  "q8": "no",
+  "action": 10,
+  "background": 10,
+  "hands_25_50": [
+   false,
+   true
+  ],
+  "pos": "noun",
+  "sec": 14.7,
+  "hands_fixed": true
+ },
+ "cochon_1": {
+  "what_it_shows": "A cute hamster standing next to a small pink pig in a field.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "yes",
+  "q5": "yes",
+  "q6": "yes",
+  "q7": "yes",
+  "q8": "no",
+  "action": 10,
+  "background": 10,
+  "hands_25_50": [
+   false,
+   false
+  ],
+  "pos": "noun",
+  "sec": 15.5,
+  "hands_fixed": true
+ },
+ "manger_1": {
+  "what_it_shows": "Cute hamster holding apple near mouth on wooden table",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "yes",
+  "q5": "yes",
+  "q6": "yes",
+  "q7": "yes",
+  "q8": "no",
+  "action": 10,
+  "background": 10,
+  "hands_25_50": [
+   true,
+   true
+  ],
+  "pos": "verb",
+  "sec": 14.7,
+  "hands_fixed": true
+ },
+ "presser_1": {
+  "what_it_shows": "A fluffy hamster on a kitchen counter with juice and fruit.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "yes",
+  "q5": "yes",
+  "q6": "yes",
+  "q7": "yes",
+  "q8": "no",
+  "action": 0,
+  "background": 10,
+  "hands_25_50": [
+   true,
+   true
+  ],
+  "pos": "verb",
+  "sec": 14.4,
+  "hands_fixed": true
+ },
+ "valise_1": {
+  "what_it_shows": "A fluffy hamster sitting inside an open black suitcase.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "yes",
+  "q5": "yes",
+  "q6": "yes",
+  "q7": "yes",
+  "q8": "no",
+  "action": 10,
+  "background": 10,
+  "hands_25_50": [
+   false,
+   false
+  ],
+  "pos": "noun",
+  "sec": 14.5,
+  "hands_fixed": true
+ },
+ "cœur_1": {
+  "what_it_shows": "Cute hamster hugging a red heart pillow indoors",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "yes",
+  "q5": "yes",
+  "q6": "yes",
+  "q7": "yes",
+  "q8": "no",
+  "action": 10,
+  "background": 10,
+  "hands_25_50": [
+   true,
+   true
+  ],
+  "pos": "noun",
+  "sec": 14.4,
+  "hands_fixed": true
+ },
+ "bois_1": {
+  "what_it_shows": "A cute cartoon hamster standing near a tree in a forest.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "yes",
+  "q5": "yes",
+  "q6": "no",
+  "q7": "yes",
+  "q8": "no",
+  "action": 0,
+  "background": 10,
+  "hands_25_50": [
+   true,
+   true
+  ],
+  "pos": "noun",
+  "sec": 14.6,
+  "hands_fixed": true
+ },
+ "téléphone_1": {
+  "what_it_shows": "A cute cartoon hamster listening to a pink rotary phone.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "yes",
+  "q5": "yes",
+  "q6": "yes",
+  "q7": "yes",
+  "q8": "no",
+  "action": 10,
+  "background": 10,
+  "hands_25_50": [
+   false,
+   false
+  ],
+  "pos": "noun",
+  "sec": 14.1,
+  "hands_fixed": true
+ },
+ "appeler_1": {
+  "what_it_shows": "A cute hamster using a pink rotary phone on a desk.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "yes",
+  "q5": "yes",
+  "q6": "yes",
+  "q7": "yes",
+  "q8": "no",
+  "action": 0,
+  "background": 10,
+  "hands_25_50": [
+   true,
+   true
+  ],
+  "pos": "verb",
+  "sec": 15.0,
+  "hands_fixed": true
+ },
+ "radio_1": {
+  "what_it_shows": "A cute hamster standing next to a vintage radio.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "yes",
+  "q5": "yes",
+  "q6": "yes",
+  "q7": "yes",
+  "q8": "no",
+  "action": 10,
+  "background": 10,
+  "hands_25_50": [
+   true,
+   true
+  ],
+  "pos": "noun",
+  "sec": 14.7,
+  "hands_fixed": true
+ },
+ "lit_1": {
+  "what_it_shows": "A fluffy orange and white hamster sitting on a pink blanket.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "yes",
+  "q5": "yes",
+  "q6": "no",
+  "q7": "yes",
+  "q8": "no",
+  "action": 0,
+  "background": 10,
+  "hands_25_50": [
+   true,
+   true
+  ],
+  "pos": "noun",
+  "sec": 14.8,
+  "hands_fixed": true
+ },
+ "poster_1": {
+  "what_it_shows": "A cute cartoon hamster holding a letter next to a red mailbox.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "yes",
+  "q5": "yes",
+  "q6": "yes",
+  "q7": "yes",
+  "q8": "no",
+  "action": 10,
+  "background": 10,
+  "hands_25_50": [
+   true,
+   true
+  ],
+  "pos": "verb",
+  "sec": 15.5,
+  "hands_fixed": true
+ },
+ "gaz_1": {
+  "what_it_shows": "A cute hamster cooking in a pan with a blue flame.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "yes",
+  "q5": "no",
+  "q6": "yes",
+  "q7": "yes",
+  "q8": "no",
+  "action": 0,
+  "background": 10,
+  "hands_25_50": [
+   true,
+   true
+  ],
+  "pos": "noun",
+  "sec": 15.3,
+  "hands_fixed": true
+ },
+ "journal_1": {
+  "what_it_shows": "A cute hamster standing on an open newspaper indoors.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "yes",
+  "q5": "yes",
+  "q6": "yes",
+  "q7": "yes",
+  "q8": "no",
+  "action": 10,
+  "background": 10,
+  "hands_25_50": [
+   false,
+   false
+  ],
+  "pos": "noun",
+  "sec": 15.3,
+  "hands_fixed": true
+ },
+ "parc_1": {
+  "what_it_shows": "A cute cartoon hamster standing near a park bench.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "yes",
+  "q5": "yes",
+  "q6": "yes",
+  "q7": "yes",
+  "q8": "no",
+  "action": 10,
+  "background": 10,
+  "hands_25_50": [
+   true,
+   true
+  ],
+  "pos": "noun",
+  "sec": 14.7,
+  "hands_fixed": true
+ },
+ "hôtel_1": {
+  "what_it_shows": "A cute hamster with a suitcase in a hotel lobby.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "yes",
+  "q5": "yes",
+  "q6": "yes",
+  "q7": "yes",
+  "q8": "no",
+  "action": 10,
+  "background": 10,
+  "hands_25_50": [
+   true,
+   true
+  ],
+  "pos": "noun",
+  "sec": 15.0,
+  "hands_fixed": true
+ },
+ "prison_1": {
+  "what_it_shows": "A cute hamster sitting behind metal bars in a cage.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "yes",
+  "q5": "yes",
+  "q6": "yes",
+  "q7": "yes",
+  "q8": "no",
+  "action": 10,
+  "background": 10,
+  "hands_25_50": [
+   true,
+   true
+  ],
+  "pos": "noun",
+  "sec": 15.0,
+  "hands_fixed": true
+ },
+ "théâtre_1": {
+  "what_it_shows": "Cute hamster bowing on a theater stage with audience.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "yes",
+  "q5": "yes",
+  "q6": "yes",
+  "q7": "yes",
+  "q8": "no",
+  "action": 10,
+  "background": 10,
+  "hands_25_50": [
+   true,
+   true
+  ],
+  "pos": "noun",
+  "sec": 14.7,
+  "hands_fixed": true
+ },
+ "juge_2": {
+  "what_it_shows": "A cute hamster judge in robes holding a gavel behind a bench.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "yes",
+  "q5": "yes",
+  "q6": "yes",
+  "q7": "yes",
+  "q8": "no",
+  "action": 10,
+  "background": 10,
+  "hands_25_50": [
+   true,
+   true
+  ],
+  "pos": "noun",
+  "sec": 14.2,
+  "hands_fixed": true
+ },
+ "joueur_1": {
+  "what_it_shows": "A cute hamster hugging a soccer ball on a green field.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "yes",
+  "q5": "yes",
+  "q6": "yes",
+  "q7": "yes",
+  "q8": "no",
+  "action": 10,
+  "background": 10,
+  "hands_25_50": [
+   true,
+   true
+  ],
+  "pos": "noun",
+  "sec": 15.5,
+  "hands_fixed": true
+ },
+ "enquête_1": {
+  "what_it_shows": "Cute cartoon hamster with magnifying glass and pink heart",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "yes",
+  "q5": "yes",
+  "q6": "no",
+  "q7": "yes",
+  "q8": "no",
+  "action": 0,
+  "background": 10,
+  "hands_25_50": [
+   true,
+   false
+  ],
+  "pos": "noun",
+  "sec": 15.4,
+  "hands_fixed": true
+ },
+ "couper_1": {
+  "what_it_shows": "A cute cartoon hamster eating a carrot in a kitchen.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "yes",
+  "q5": "yes",
+  "q6": "yes",
+  "q7": "yes",
+  "q8": "no",
+  "action": 0,
+  "background": 10,
+  "hands_25_50": [
+   true,
+   false
+  ],
+  "pos": "verb",
+  "sec": 14.7,
+  "hands_fixed": true
+ },
+ "envoyer_2": {
+  "what_it_shows": "A cartoon hamster stands next to a red mailbox with a flag up.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "yes",
+  "q5": "yes",
+  "q6": "no",
+  "q7": "yes",
+  "q8": "no",
+  "action": 0,
+  "background": 10,
+  "hands_25_50": [
+   false,
+   true
+  ],
+  "pos": "verb",
+  "sec": 14.4,
+  "hands_fixed": true
+ },
+ "travailler_1": {
+  "what_it_shows": "A cute cartoon hamster running in a wheel.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "yes",
+  "q5": "yes",
+  "q6": "no",
+  "q7": "yes",
+  "q8": "no",
+  "action": 0,
+  "background": 10,
+  "hands_25_50": [
+   true,
+   true
+  ],
+  "pos": "verb",
+  "sec": 14.5,
+  "hands_fixed": true
+ },
+ "tenir_1": {
+  "what_it_shows": "Cute fluffy hamster holding a seed with sunflowers nearby",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "yes",
+  "q5": "yes",
+  "q6": "yes",
+  "q7": "yes",
+  "q8": "no",
+  "action": 10,
+  "background": 10,
+  "hands_25_50": [
+   true,
+   true
+  ],
+  "pos": "verb",
+  "sec": 15.0,
+  "hands_fixed": true
+ },
+ "heureux_2": {
+  "what_it_shows": "Cute cartoon hamster holding a red heart-shaped treat on a green cushion.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "yes",
+  "q5": "yes",
+  "q6": "yes",
+  "q7": "yes",
+  "q8": "no",
+  "action": 10,
+  "background": 10,
+  "hands_25_50": [
+   false,
+   true
+  ],
+  "pos": "adj",
+  "sec": 14.8,
+  "hands_fixed": true
+ },
+ "fête_1": {
+  "what_it_shows": "Cute hamster wearing a party hat at a birthday celebration with cakes and balloons.",
+  "q1": "yes",
+  "q2": "no",
+  "q3": "yes",
+  "q4": "yes",
+  "q5": "no",
+  "q6": "yes",
+  "q7": "yes",
+  "q8": "no",
+  "action": 0,
+  "background": 0,
+  "hands_25_50": [
+   true,
+   true
+  ],
+  "pos": "noun",
+  "sec": 15.2,
+  "hands_fixed": true
+ },
+ "fêter_1": {
+  "what_it_shows": "Three hamsters in party hats celebrating with a cake",
+  "q1": "yes",
+  "q2": "no",
+  "q3": "yes",
+  "q4": "yes",
+  "q5": "yes",
+  "q6": "no",
+  "q7": "yes",
+  "q8": "no",
+  "action": 0,
+  "background": 0,
+  "hands_25_50": [
+   false,
+   false
+  ],
+  "pos": "verb",
+  "sec": 14.6,
+  "hands_fixed": true
+ },
+ "chanson_1": {
+  "what_it_shows": "A cute hamster singing between two microphones on a stage.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "yes",
+  "q5": "yes",
+  "q6": "yes",
+  "q7": "yes",
+  "q8": "no",
+  "action": 10,
+  "background": 10,
+  "hands_25_50": [
+   true,
+   true
+  ],
+  "pos": "noun",
+  "sec": 15.0,
+  "hands_fixed": true
+ },
+ "sport_1": {
+  "what_it_shows": "Cute hamster standing on a running track in a stadium.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "yes",
+  "q5": "yes",
+  "q6": "no",
+  "q7": "yes",
+  "q8": "no",
+  "action": 0,
+  "background": 10,
+  "hands_25_50": [
+   true,
+   true
+  ],
+  "pos": "noun",
+  "sec": 15.0,
+  "hands_fixed": true
+ },
+ "blanc_1": {
+  "what_it_shows": "A cute white hamster playing with a snowball in a snowy Christmas scene.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "yes",
+  "q5": "yes",
+  "q6": "yes",
+  "q7": "yes",
+  "q8": "no",
+  "action": 10,
+  "background": 10,
+  "hands_25_50": [
+   true,
+   true
+  ],
+  "pos": "adj",
+  "sec": 15.8,
+  "hands_fixed": true
+ },
+ "écrire_1": {
+  "what_it_shows": "Cute hamster standing on a notebook at a desk.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "yes",
+  "q5": "yes",
+  "q6": "no",
+  "q7": "yes",
+  "q8": "no",
+  "action": 0,
+  "background": 10,
+  "hands_25_50": [
+   false,
+   false
+  ],
+  "pos": "verb",
+  "sec": 14.9,
+  "hands_fixed": true
+ },
+ "argent_1": {
+  "what_it_shows": "Cute hamster surrounded by gold coins on a wooden table.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "yes",
+  "q5": "no",
+  "q6": "no",
+  "q7": "yes",
+  "q8": "no",
+  "action": 0,
+  "background": 10,
+  "hands_25_50": [
+   true,
+   true
+  ],
+  "pos": "noun",
+  "sec": 14.0,
+  "hands_fixed": true
+ },
+ "montre_2": {
+  "what_it_shows": "Cute cartoon hamster holding a large wristwatch on sandy ground",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "yes",
+  "q5": "yes",
+  "q6": "yes",
+  "q7": "yes",
+  "q8": "no",
+  "action": 10,
+  "background": 10,
+  "hands_25_50": [
+   true,
+   true
+  ],
+  "pos": "noun",
+  "sec": 14.7,
+  "hands_fixed": true
+ },
+ "placer_2": {
+  "what_it_shows": "Cute cartoon hamster playing with red and pink blocks on a carpet.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "yes",
+  "q5": "yes",
+  "q6": "yes",
+  "q7": "yes",
+  "q8": "no",
+  "action": 10,
+  "background": 10,
+  "hands_25_50": [
+   true,
+   false
+  ],
+  "pos": "verb",
+  "sec": 14.7,
+  "hands_fixed": true
+ },
+ "plusieurs_1": {
+  "what_it_shows": "A cute cartoon hamster surrounded by sunflowers and seeds.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "yes",
+  "q5": "yes",
+  "q6": "yes",
+  "q7": "yes",
+  "q8": "no",
+  "action": 10,
+  "background": 10,
+  "hands_25_50": [
+   true,
+   true
+  ],
+  "pos": "adj",
+  "sec": 14.5,
+  "hands_fixed": true
+ },
+ "plusieurs_2": {
+  "what_it_shows": "A cute hamster surrounded by sunflowers near a window.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "yes",
+  "q5": "yes",
+  "q6": "no",
+  "q7": "yes",
+  "q8": "no",
+  "action": 0,
+  "background": 10,
+  "hands_25_50": [
+   true,
+   false
+  ],
+  "pos": "adj",
+  "sec": 15.3,
+  "hands_fixed": true
+ },
+ "pays_1": {
+  "what_it_shows": "A cute fluffy hamster on a wooden desk with globes.",
+  "q1": "no",
+  "q2": "no",
+  "q3": "yes",
+  "q4": "yes",
+  "q5": "no",
+  "q6": "no",
+  "q7": "yes",
+  "q8": "no",
+  "action": 0,
+  "background": 0,
+  "hands_25_50": [
+   true,
+   true
+  ],
+  "pos": "noun",
+  "sec": 13.9,
+  "hands_fixed": true
+ },
+ "pays_2": {
+  "what_it_shows": "A cute hamster sitting on a table with globes.",
+  "q1": "no",
+  "q2": "no",
+  "q3": "yes",
+  "q4": "yes",
+  "q5": "yes",
+  "q6": "no",
+  "q7": "yes",
+  "q8": "no",
+  "action": 0,
+  "background": 0,
+  "hands_25_50": [
+   true,
+   true
+  ],
+  "pos": "noun",
+  "sec": 14.3,
+  "hands_fixed": true
+ },
+ "partir_1": {
+  "what_it_shows": "A blurred road with flowers and trees in a countryside setting.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "no",
+  "q4": "no",
+  "q5": "yes",
+  "q6": "no",
+  "q7": "no",
+  "q8": "no",
+  "action": 0,
+  "background": 10,
+  "hands_25_50": [
+   true,
+   false
+  ],
+  "pos": "verb",
+  "sec": 14.4,
+  "hands_fixed": true
+ },
+ "partir_2": {
+  "what_it_shows": "A hamster with a backpack on a country road.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "yes",
+  "q5": "yes",
+  "q6": "no",
+  "q7": "yes",
+  "q8": "no",
+  "action": 0,
+  "background": 10,
+  "hands_25_50": [
+   true,
+   true
+  ],
+  "pos": "verb",
+  "sec": 14.3,
+  "hands_fixed": true
+ },
+ "courir_1": {
+  "what_it_shows": "Fluffy golden hamster sniffing wooden floor indoors",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "yes",
+  "q5": "yes",
+  "q6": "no",
+  "q7": "yes",
+  "q8": "no",
+  "action": 0,
+  "background": 10,
+  "hands_25_50": [
+   false,
+   true
+  ],
+  "pos": "verb",
+  "sec": 14.5,
+  "hands_fixed": true
+ },
+ "courir_2": {
+  "what_it_shows": "A cute fluffy hamster standing on a wooden floor indoors.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "yes",
+  "q5": "yes",
+  "q6": "no",
+  "q7": "yes",
+  "q8": "no",
+  "action": 0,
+  "background": 10,
+  "hands_25_50": [
+   false,
+   false
+  ],
+  "pos": "verb",
+  "sec": 14.7,
+  "hands_fixed": true
+ },
+ "donner_1": {
+  "what_it_shows": "Two cute cartoon hamsters standing on a table with sunflowers.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "yes",
+  "q5": "yes",
+  "q6": "no",
+  "q7": "yes",
+  "q8": "no",
+  "action": 0,
+  "background": 10,
+  "hands_25_50": [
+   false,
+   true
+  ],
+  "pos": "verb",
+  "sec": 14.2,
+  "hands_fixed": true
+ },
+ "donner_2": {
+  "what_it_shows": "Two fluffy hamsters sitting together with sunflowers.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "yes",
+  "q5": "yes",
+  "q6": "no",
+  "q7": "yes",
+  "q8": "no",
+  "action": 0,
+  "background": 10,
+  "hands_25_50": [
+   true,
+   true
+  ],
+  "pos": "verb",
+  "sec": 14.8,
+  "hands_fixed": true
+ },
+ "marché_1": {
+  "what_it_shows": "A fluffy hamster at a fruit market stall",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "yes",
+  "q5": "yes",
+  "q6": "yes",
+  "q7": "yes",
+  "q8": "no",
+  "action": 10,
+  "background": 10,
+  "hands_25_50": [
+   true,
+   true
+  ],
+  "pos": "noun",
+  "sec": 14.7,
+  "hands_fixed": true
+ },
+ "marché_2": {
+  "what_it_shows": "A cute hamster eating an apple at a market stall.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "no",
+  "q5": "no",
+  "q6": "yes",
+  "q7": "yes",
+  "q8": "yes",
+  "action": 0,
+  "background": 10,
+  "hands_25_50": [
+   true,
+   true
+  ],
+  "pos": "noun",
+  "sec": 15.5,
+  "hands_fixed": true
+ },
+ "bonnet_1": {
+  "what_it_shows": "Cute cartoon hamster wearing a pink knitted hat on sandy ground.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "yes",
+  "q5": "yes",
+  "q6": "yes",
+  "q7": "yes",
+  "q8": "no",
+  "action": 0,
+  "background": 10,
+  "hands_25_50": [
+   true,
+   true
+  ],
+  "pos": "noun",
+  "sec": 15.4,
+  "hands_fixed": true
+ },
+ "bonnet_2": {
+  "what_it_shows": "Cute hamster in pink knit hat and scarf posing on sandy ground",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "yes",
+  "q5": "yes",
+  "q6": "yes",
+  "q7": "yes",
+  "q8": "no",
+  "action": 10,
+  "background": 10,
+  "hands_25_50": [
+   true,
+   true
+  ],
+  "pos": "noun",
+  "sec": 15.0,
+  "hands_fixed": true
+ },
+ "jupe_1": {
+  "what_it_shows": "A cute cartoon hamster wearing a pink skirt standing on a rug.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "yes",
+  "q5": "yes",
+  "q6": "yes",
+  "q7": "yes",
+  "q8": "yes",
+  "action": 0,
+  "background": 10,
+  "hands_25_50": [
+   true,
+   true
+  ],
+  "pos": "noun",
+  "sec": 14.5,
+  "hands_fixed": true
+ },
+ "jupe_2": {
+  "what_it_shows": "A cute cartoon hamster wearing a pink skirt standing in a room.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "yes",
+  "q5": "yes",
+  "q6": "yes",
+  "q7": "yes",
+  "q8": "yes",
+  "action": 0,
+  "background": 10,
+  "hands_25_50": [
+   true,
+   true
+  ],
+  "pos": "noun",
+  "sec": 14.9,
+  "hands_fixed": true
+ },
+ "pull_1": {
+  "what_it_shows": "A cute hamster in a pink sweater on a couch with a Christmas tree.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "yes",
+  "q5": "yes",
+  "q6": "yes",
+  "q7": "yes",
+  "q8": "no",
+  "action": 10,
+  "background": 10,
+  "hands_25_50": [
+   true,
+   false
+  ],
+  "pos": "noun",
+  "sec": 14.6,
+  "hands_fixed": true
+ },
+ "pull_2": {
+  "what_it_shows": "A cute hamster in a pink sweater on a couch with Christmas lights.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "yes",
+  "q5": "yes",
+  "q6": "yes",
+  "q7": "yes",
+  "q8": "no",
+  "action": 10,
+  "background": 10,
+  "hands_25_50": [
+   true,
+   true
+  ],
+  "pos": "noun",
+  "sec": 17.8,
+  "hands_fixed": true
+ },
+ "cravate_1": {
+  "what_it_shows": "A cute hamster in a tie standing on a desk.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "yes",
+  "q5": "yes",
+  "q6": "yes",
+  "q7": "yes",
+  "q8": "yes",
+  "action": 0,
+  "background": 10,
+  "hands_25_50": [
+   true,
+   true
+  ],
+  "pos": "noun",
+  "sec": 17.0,
+  "hands_fixed": true
+ },
+ "cravate_2": {
+  "what_it_shows": "A cute hamster in a tie standing on a desk.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "no",
+  "q5": "yes",
+  "q6": "yes",
+  "q7": "yes",
+  "q8": "yes",
+  "action": 0,
+  "background": 10,
+  "hands_25_50": [
+   true,
+   true
+  ],
+  "pos": "noun",
+  "sec": 16.2,
+  "hands_fixed": true
+ },
+ "sur_1": {
+  "what_it_shows": "A cute cartoon hamster eating an apple near a wooden crate.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "yes",
+  "q5": "yes",
+  "q6": "no",
+  "q7": "yes",
+  "q8": "no",
+  "action": 0,
+  "background": 10,
+  "hands_25_50": [
+   false,
+   false
+  ],
+  "pos": "prep",
+  "sec": 15.2,
+  "hands_fixed": true
+ },
+ "sur_2": {
+  "what_it_shows": "A cute cartoon hamster surrounded by apples near a wooden crate.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "yes",
+  "q5": "yes",
+  "q6": "no",
+  "q7": "yes",
+  "q8": "no",
+  "action": 0,
+  "background": 10,
+  "hands_25_50": [
+   true,
+   true
+  ],
+  "pos": "prep",
+  "sec": 15.9,
+  "hands_fixed": true
+ },
+ "gomme_1": {
+  "what_it_shows": "A cute cartoon hamster sitting at a desk with a pencil and eraser.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "yes",
+  "q5": "yes",
+  "q6": "no",
+  "q7": "yes",
+  "q8": "no",
+  "action": 0,
+  "background": 10,
+  "hands_25_50": [
+   true,
+   false
+  ],
+  "pos": "noun",
+  "sec": 16.3,
+  "hands_fixed": true
+ },
+ "gomme_2": {
+  "what_it_shows": "A cute cartoon hamster standing on a desk with a pink pencil nearby.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "yes",
+  "q5": "yes",
+  "q6": "no",
+  "q7": "yes",
+  "q8": "no",
+  "action": 0,
+  "background": 10,
+  "hands_25_50": [
+   false,
+   false
+  ],
+  "pos": "noun",
+  "sec": 15.6,
+  "hands_fixed": true
+ },
+ "tasse_1": {
+  "what_it_shows": "A cute hamster sitting at a cafe table with coffee cups.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "yes",
+  "q5": "yes",
+  "q6": "no",
+  "q7": "yes",
+  "q8": "no",
+  "action": 0,
+  "background": 10,
+  "hands_25_50": [
+   true,
+   true
+  ],
+  "pos": "noun",
+  "sec": 15.4,
+  "hands_fixed": true
+ },
+ "tasse_2": {
+  "what_it_shows": "A cute hamster sitting on a table with coffee cups.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "yes",
+  "q5": "yes",
+  "q6": "no",
+  "q7": "yes",
+  "q8": "no",
+  "action": 0,
+  "background": 10,
+  "hands_25_50": [
+   false,
+   false
+  ],
+  "pos": "noun",
+  "sec": 18.3,
+  "hands_fixed": true
+ },
+ "soupe_1": {
+  "what_it_shows": "A cute hamster standing in a bowl of orange soup.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "no",
+  "q5": "no",
+  "q6": "yes",
+  "q7": "yes",
+  "q8": "yes",
+  "action": 0,
+  "background": 10,
+  "hands_25_50": [
+   true,
+   true
+  ],
+  "pos": "noun",
+  "sec": 18.1,
+  "hands_fixed": true
+ },
+ "soupe_2": {
+  "what_it_shows": "A cute hamster standing behind a bowl of orange soup.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "no",
+  "q5": "no",
+  "q6": "yes",
+  "q7": "yes",
+  "q8": "yes",
+  "action": 0,
+  "background": 10,
+  "hands_25_50": [
+   true,
+   true
+  ],
+  "pos": "noun",
+  "sec": 18.0,
+  "hands_fixed": true
+ },
+ "pantalon_1": {
+  "what_it_shows": "A cute fluffy hamster standing on a carpet near a blue ball.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "yes",
+  "q5": "yes",
+  "q6": "no",
+  "q7": "yes",
+  "q8": "no",
+  "action": 0,
+  "background": 10,
+  "hands_25_50": [
+   true,
+   true
+  ],
+  "pos": "noun",
+  "sec": 17.2,
+  "hands_fixed": true
+ },
+ "pantalon_2": {
+  "what_it_shows": "A cute fluffy hamster sitting on a carpet near a blue ball.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "yes",
+  "q5": "yes",
+  "q6": "no",
+  "q7": "yes",
+  "q8": "no",
+  "action": 0,
+  "background": 10,
+  "hands_25_50": [
+   false,
+   false
+  ],
+  "pos": "noun",
+  "sec": 16.9,
+  "hands_fixed": true
+ },
+ "chemise_1": {
+  "what_it_shows": "A cute hamster sitting on a bed in a room",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "yes",
+  "q5": "yes",
+  "q6": "no",
+  "q7": "yes",
+  "q8": "no",
+  "action": 0,
+  "background": 10,
+  "hands_25_50": [
+   true,
+   true
+  ],
+  "pos": "noun",
+  "sec": 16.8,
+  "hands_fixed": true
+ },
+ "chemise_2": {
+  "what_it_shows": "A cute cartoon hamster sitting on a bed in a bedroom.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "yes",
+  "q5": "yes",
+  "q6": "no",
+  "q7": "yes",
+  "q8": "no",
+  "action": 0,
+  "background": 10,
+  "hands_25_50": [
+   true,
+   true
+  ],
+  "pos": "noun",
+  "sec": 17.6,
+  "hands_fixed": true
+ },
+ "île_1": {
+  "what_it_shows": "Cute cartoon hamster waving on a sunny beach with palm trees",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "no",
+  "q5": "yes",
+  "q6": "yes",
+  "q7": "yes",
+  "q8": "yes",
+  "action": 0,
+  "background": 10,
+  "hands_25_50": [
+   true,
+   true
+  ],
+  "pos": "noun",
+  "sec": 17.4,
+  "hands_fixed": true
+ },
+ "île_2": {
+  "what_it_shows": "Cartoon hamster with human hands on a beach",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "no",
+  "q5": "yes",
+  "q6": "yes",
+  "q7": "yes",
+  "q8": "yes",
+  "action": 0,
+  "background": 10,
+  "hands_25_50": [
+   true,
+   true
+  ],
+  "pos": "noun",
+  "sec": 18.0,
+  "hands_fixed": true
+ },
+ "port_1": {
+  "what_it_shows": "Cute hamster on a wooden dock in a harbor with boats.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "yes",
+  "q5": "yes",
+  "q6": "yes",
+  "q7": "yes",
+  "q8": "no",
+  "action": 10,
+  "background": 10,
+  "hands_25_50": [
+   true,
+   true
+  ],
+  "pos": "noun",
+  "sec": 18.1,
+  "hands_fixed": true
+ },
+ "port_2": {
+  "what_it_shows": "Cute hamster sitting on a wooden dock in a harbor with boats.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "yes",
+  "q5": "yes",
+  "q6": "yes",
+  "q7": "yes",
+  "q8": "no",
+  "action": 10,
+  "background": 10,
+  "hands_25_50": [
+   true,
+   true
+  ],
+  "pos": "noun",
+  "sec": 17.6,
+  "hands_fixed": true
+ },
+ "hiver_1": {
+  "what_it_shows": "A cute hamster sitting in hay under a wooden box.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "yes",
+  "q5": "yes",
+  "q6": "no",
+  "q7": "yes",
+  "q8": "no",
+  "action": 0,
+  "background": 10,
+  "hands_25_50": [
+   true,
+   true
+  ],
+  "pos": "noun",
+  "sec": 15.4,
+  "hands_fixed": true
+ },
+ "hiver_2": {
+  "what_it_shows": "A cute hamster sitting in hay under a wooden structure.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "yes",
+  "q5": "yes",
+  "q6": "no",
+  "q7": "yes",
+  "q8": "no",
+  "action": 0,
+  "background": 10,
+  "hands_25_50": [
+   true,
+   true
+  ],
+  "pos": "noun",
+  "sec": 15.6,
+  "hands_fixed": true
+ },
+ "auteur_1": {
+  "what_it_shows": "Cute fluffy hamster sitting on a book surrounded by stacks of books",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "yes",
+  "q5": "yes",
+  "q6": "yes",
+  "q7": "yes",
+  "q8": "no",
+  "action": 10,
+  "background": 10,
+  "hands_25_50": [
+   true,
+   true
+  ],
+  "pos": "noun",
+  "sec": 15.2,
+  "hands_fixed": true
+ },
+ "auteur_2": {
+  "what_it_shows": "Cute cartoon hamster standing on a book surrounded by stacks of books.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "yes",
+  "q5": "yes",
+  "q6": "yes",
+  "q7": "yes",
+  "q8": "no",
+  "action": 10,
+  "background": 10,
+  "hands_25_50": [
+   true,
+   true
+  ],
+  "pos": "noun",
+  "sec": 15.2,
+  "hands_fixed": true
+ },
+ "dehors_1": {
+  "what_it_shows": "Blurred hamster near wooden door frame",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "no",
+  "q5": "no",
+  "q6": "no",
+  "q7": "yes",
+  "q8": "no",
+  "action": 0,
+  "background": 10,
+  "hands_25_50": [
+   false,
+   false
+  ],
+  "pos": "adv",
+  "sec": 14.6,
+  "hands_fixed": true
+ },
+ "dehors_2": {
+  "what_it_shows": "A blurry hamster near a wooden door frame.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "yes",
+  "q5": "yes",
+  "q6": "no",
+  "q7": "yes",
+  "q8": "no",
+  "action": 0,
+  "background": 10,
+  "hands_25_50": [
+   false,
+   false
+  ],
+  "pos": "adv",
+  "sec": 14.8,
+  "hands_fixed": true
+ },
+ "construction_1": {
+  "what_it_shows": "A cute cartoon hamster wearing a yellow hard hat standing near bricks.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "no",
+  "q5": "yes",
+  "q6": "no",
+  "q7": "yes",
+  "q8": "yes",
+  "action": 0,
+  "background": 10,
+  "hands_25_50": [
+   true,
+   true
+  ],
+  "pos": "noun",
+  "sec": 16.5,
+  "hands_fixed": true
+ },
+ "construction_2": {
+  "what_it_shows": "Cute hamster in a yellow hard hat standing near bricks.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "yes",
+  "q5": "yes",
+  "q6": "no",
+  "q7": "yes",
+  "q8": "no",
+  "action": 0,
+  "background": 10,
+  "hands_25_50": [
+   true,
+   true
+  ],
+  "pos": "noun",
+  "sec": 17.7,
+  "hands_fixed": true
+ },
+ "couleur_1": {
+  "what_it_shows": "Cute hamster surrounded by colorful paint pots",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "yes",
+  "q5": "yes",
+  "q6": "yes",
+  "q7": "yes",
+  "q8": "no",
+  "action": 10,
+  "background": 10,
+  "hands_25_50": [
+   true,
+   true
+  ],
+  "pos": "noun",
+  "sec": 16.1,
+  "hands_fixed": true
+ },
+ "couleur_2": {
+  "what_it_shows": "A cute hamster surrounded by colorful paint pots in a workshop.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "yes",
+  "q5": "yes",
+  "q6": "yes",
+  "q7": "yes",
+  "q8": "no",
+  "action": 10,
+  "background": 10,
+  "hands_25_50": [
+   true,
+   true
+  ],
+  "pos": "noun",
+  "sec": 16.7,
+  "hands_fixed": true
+ },
+ "noir_1": {
+  "what_it_shows": "A cute cartoon hamster near large rocks with mountains in the background.",
+  "q1": "no",
+  "q2": "no",
+  "q3": "yes",
+  "q4": "yes",
+  "q5": "no",
+  "q6": "no",
+  "q7": "yes",
+  "q8": "no",
+  "action": 0,
+  "background": 0,
+  "hands_25_50": [
+   true,
+   true
+  ],
+  "pos": "adj",
+  "sec": 16.8,
+  "hands_fixed": true
+ },
+ "noir_2": {
+  "what_it_shows": "A cute hamster sitting near large rocks with mountains in the background.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "yes",
+  "q5": "yes",
+  "q6": "no",
+  "q7": "yes",
+  "q8": "no",
+  "action": 0,
+  "background": 10,
+  "hands_25_50": [
+   false,
+   false
+  ],
+  "pos": "adj",
+  "sec": 15.5,
+  "hands_fixed": true
+ },
+ "fourchette_1": {
+  "what_it_shows": "A cute hamster sitting at a table with cheese and a fork.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "yes",
+  "q5": "yes",
+  "q6": "no",
+  "q7": "yes",
+  "q8": "no",
+  "action": 0,
+  "background": 10,
+  "hands_25_50": [
+   true,
+   true
+  ],
+  "pos": "noun",
+  "sec": 16.4,
+  "hands_fixed": true
+ },
+ "fourchette_2": {
+  "what_it_shows": "A cute cartoon hamster standing on a table indoors.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "no",
+  "q5": "yes",
+  "q6": "no",
+  "q7": "yes",
+  "q8": "yes",
+  "action": 0,
+  "background": 10,
+  "hands_25_50": [
+   true,
+   true
+  ],
+  "pos": "noun",
+  "sec": 16.4,
+  "hands_fixed": true
+ },
+ "mort_1": {
+  "what_it_shows": "A fluffy hamster sitting on a table next to potted flowers.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "yes",
+  "q5": "yes",
+  "q6": "no",
+  "q7": "yes",
+  "q8": "no",
+  "action": 0,
+  "background": 10,
+  "hands_25_50": [
+   true,
+   false
+  ],
+  "pos": "adj",
+  "sec": 15.4,
+  "hands_fixed": true
+ },
+ "mort_2": {
+  "what_it_shows": "A cute fluffy hamster sitting on a table next to pink flowers.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "yes",
+  "q5": "yes",
+  "q6": "no",
+  "q7": "yes",
+  "q8": "no",
+  "action": 0,
+  "background": 10,
+  "hands_25_50": [
+   true,
+   true
+  ],
+  "pos": "adj",
+  "sec": 16.3,
+  "hands_fixed": true
+ }
+}

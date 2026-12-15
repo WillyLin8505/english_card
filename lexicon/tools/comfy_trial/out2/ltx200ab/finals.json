@@ -1,0 +1,26 @@
+{
+ "porter": {
+  "seed": 1,
+  "passed": false
+ },
+ "eau": {
+  "seed": 1,
+  "passed": true
+ },
+ "livre": {
+  "seed": 1,
+  "passed": true
+ },
+ "écrire": {
+  "seed": 1,
+  "passed": false
+ },
+ "banane": {
+  "seed": 1,
+  "passed": true
+ },
+ "lampe": {
+  "seed": 1,
+  "passed": false
+ }
+}

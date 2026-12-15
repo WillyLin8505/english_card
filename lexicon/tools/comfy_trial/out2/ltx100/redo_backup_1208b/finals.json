@@ -1,0 +1,444 @@
+{
+ "ce": {
+  "seed": 1,
+  "passed": false,
+  "no_anim": true
+ },
+ "ne": {
+  "seed": 1,
+  "passed": true
+ },
+ "son": {
+  "seed": 1,
+  "passed": true
+ },
+ "être": {
+  "seed": 1,
+  "passed": true
+ },
+ "avoir": {
+  "seed": 1,
+  "passed": false,
+  "no_anim": true
+ },
+ "fait": {
+  "seed": 1,
+  "passed": true
+ },
+ "faire": {
+  "seed": 1,
+  "passed": false,
+  "no_anim": true
+ },
+ "été": {
+  "seed": 1,
+  "passed": true
+ },
+ "autre": {
+  "seed": 1,
+  "passed": true
+ },
+ "soit": {
+  "seed": 1,
+  "passed": true
+ },
+ "pendant": {
+  "seed": 1,
+  "passed": true
+ },
+ "aller": {
+  "seed": 1,
+  "passed": true
+ },
+ "pouvoir": {
+  "seed": 1,
+  "passed": true
+ },
+ "or": {
+  "seed": 1,
+  "passed": true
+ },
+ "voilà": {
+  "seed": 1,
+  "passed": true
+ },
+ "tel": {
+  "seed": 1,
+  "passed": true
+ },
+ "voici": {
+  "seed": 1,
+  "passed": true
+ },
+ "sauf": {
+  "seed": 1,
+  "passed": true
+ },
+ "certain": {
+  "seed": 1,
+  "passed": false,
+  "no_anim": true
+ },
+ "suivre": {
+  "seed": 1,
+  "passed": true
+ },
+ "temps": {
+  "seed": 1,
+  "passed": true
+ },
+ "an": {
+  "seed": 1,
+  "passed": true
+ },
+ "dire": {
+  "seed": 1,
+  "passed": true
+ },
+ "monde": {
+  "seed": 1,
+  "passed": true
+ },
+ "voir": {
+  "seed": 1,
+  "passed": true
+ },
+ "bon": {
+  "seed": 1,
+  "passed": true
+ },
+ "vie": {
+  "seed": 1,
+  "passed": true
+ },
+ "gens": {
+  "seed": 1,
+  "passed": false
+ },
+ "juste": {
+  "seed": 1,
+  "passed": true
+ },
+ "grand": {
+  "seed": 1,
+  "passed": true
+ },
+ "pays": {
+  "seed": 1,
+  "passed": true
+ },
+ "français": {
+  "seed": 1,
+  "passed": true
+ },
+ "jour": {
+  "seed": 1,
+  "passed": true
+ },
+ "premier": {
+  "seed": 1,
+  "passed": true
+ },
+ "homme": {
+  "seed": 1,
+  "passed": true
+ },
+ "cas": {
+  "seed": 1,
+  "passed": true
+ },
+ "chose": {
+  "seed": 1,
+  "passed": false,
+  "no_anim": true
+ },
+ "devoir": {
+  "seed": 1,
+  "passed": true
+ },
+ "parti": {
+  "seed": 1,
+  "passed": true
+ },
+ "partie": {
+  "seed": 1,
+  "passed": true
+ },
+ "mal": {
+  "seed": 1,
+  "passed": false
+ },
+ "bonne": {
+  "seed": 1,
+  "passed": true
+ },
+ "fin": {
+  "seed": 1,
+  "passed": true
+ },
+ "petit": {
+  "seed": 1,
+  "passed": true
+ },
+ "année": {
+  "seed": 1,
+  "passed": true
+ },
+ "moment": {
+  "seed": 1,
+  "passed": false,
+  "no_anim": true
+ },
+ "place": {
+  "seed": 1,
+  "passed": true
+ },
+ "placer": {
+  "seed": 1,
+  "passed": true
+ },
+ "plusieurs": {
+  "seed": 1,
+  "passed": true
+ },
+ "ville": {
+  "seed": 1,
+  "passed": true
+ },
+ "mois": {
+  "seed": 1,
+  "passed": true
+ },
+ "histoire": {
+  "seed": 1,
+  "passed": true
+ },
+ "mort": {
+  "seed": 1,
+  "passed": false
+ },
+ "mourir": {
+  "seed": 1,
+  "passed": true
+ },
+ "savoir": {
+  "seed": 1,
+  "passed": true
+ },
+ "nouveau": {
+  "seed": 1,
+  "passed": true
+ },
+ "part": {
+  "seed": 1,
+  "passed": true
+ },
+ "partir": {
+  "seed": 1,
+  "passed": true
+ },
+ "travail": {
+  "seed": 1,
+  "passed": true
+ },
+ "compte": {
+  "seed": 1,
+  "passed": true
+ },
+ "compter": {
+  "seed": 1,
+  "passed": false
+ },
+ "prendre": {
+  "seed": 1,
+  "passed": true
+ },
+ "vouloir": {
+  "seed": 1,
+  "passed": true
+ },
+ "état": {
+  "seed": 1,
+  "passed": false,
+  "no_anim": true
+ },
+ "courir": {
+  "seed": 1,
+  "passed": true
+ },
+ "cour": {
+  "seed": 1,
+  "passed": true
+ },
+ "cours": {
+  "seed": 1,
+  "passed": true
+ },
+ "politique": {
+  "seed": 1,
+  "passed": true
+ },
+ "rester": {
+  "seed": 1,
+  "passed": true
+ },
+ "reste": {
+  "seed": 1,
+  "passed": true
+ },
+ "chaque": {
+  "seed": 1,
+  "passed": true
+ },
+ "femme": {
+  "seed": 1,
+  "passed": true
+ },
+ "nom": {
+  "seed": 1,
+  "passed": true
+ },
+ "prix": {
+  "seed": 1,
+  "passed": true
+ },
+ "point": {
+  "seed": 1,
+  "passed": true
+ },
+ "seul": {
+  "seed": 1,
+  "passed": true
+ },
+ "lieu": {
+  "seed": 1,
+  "passed": true
+ },
+ "vrai": {
+  "seed": 1,
+  "passed": true
+ },
+ "droit": {
+  "seed": 1,
+  "passed": true
+ },
+ "coup": {
+  "seed": 1,
+  "passed": true
+ },
+ "mettre": {
+  "seed": 1,
+  "passed": true
+ },
+ "penser": {
+  "seed": 1,
+  "passed": false,
+  "no_anim": true
+ },
+ "groupe": {
+  "seed": 1,
+  "passed": true
+ },
+ "maintenir": {
+  "seed": 1,
+  "passed": false,
+  "no_anim": true
+ },
+ "maison": {
+  "seed": 1,
+  "passed": true
+ },
+ "saint": {
+  "seed": 1,
+  "passed": false,
+  "no_anim": true
+ },
+ "tête": {
+  "seed": 1,
+  "passed": true
+ },
+ "aimer": {
+  "seed": 1,
+  "passed": false
+ },
+ "enfant": {
+  "seed": 1,
+  "passed": true
+ },
+ "famille": {
+  "seed": 1,
+  "passed": true
+ },
+ "parler": {
+  "seed": 1,
+  "passed": true
+ },
+ "suite": {
+  "seed": 1,
+  "passed": true
+ },
+ "besoin": {
+  "seed": 1,
+  "passed": true
+ },
+ "demander": {
+  "seed": 1,
+  "passed": true
+ },
+ "demande": {
+  "seed": 1,
+  "passed": true
+ },
+ "genre": {
+  "seed": 1,
+  "passed": true
+ },
+ "société": {
+  "seed": 1,
+  "passed": true
+ },
+ "trouver": {
+  "seed": 1,
+  "passed": true
+ },
+ "passer": {
+  "seed": 1,
+  "passed": true
+ },
+ "question": {
+  "seed": 1,
+  "passed": true
+ },
+ "fils": {
+  "seed": 1,
+  "passed": true
+ },
+ "heure": {
+  "seed": 1,
+  "passed": true
+ },
+ "boire": {
+  "seed": 1,
+  "passed": true
+ },
+ "jouer": {
+  "seed": 1,
+  "passed": true
+ },
+ "marcher": {
+  "seed": 1,
+  "passed": true
+ },
+ "sept": {
+  "seed": 1,
+  "passed": true
+ },
+ "huit": {
+  "seed": 1,
+  "passed": true
+ },
+ "ouvrir": {
+  "seed": 1,
+  "passed": false
+ }
+}

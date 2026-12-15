@@ -1,0 +1,336 @@
+# 換主角動物的檢查清單（踩過的坑）
+
+主人 12/14：「你现在踩的雷全部都要写到流程里面，所以我在下次不同动物的时候，应该可以套用这一次踩到的坑跟 bug」。
+第一隻主角是**倉鼠**（2026-11 ～ 12 月，法文 Top 1000，卡片 #1663 #1676 #1679）。換新動物時，**從頭到尾照這份做**；
+每次踩到新的坑，就把它補進這份文件（寫清楚：現象 → 原因 → 怎麼避免）。
+
+固定的單字流程在主人待辦頁的 `flows/word-pipeline`。這份文件只管第 7 步「動畫」，還有它前後跟主角有關的部分。
+
+---
+
+## 通用規則：所有動物共用（主人 12/14：之後可能是海獺、企鵝、禿鷹、恐龍…）
+
+倉鼠踩過的坑，大部分不是「倉鼠的問題」，而是「動物演人類單字」本身的問題。這裡整理成換任何動物都適用的規則。
+下面第 0～10 節是倉鼠的實際紀錄和技術細節。
+
+### 通則 0：所有規則的目的——讓角色看起來更可愛（主人 12/14）
+
+主人：「主要是为了让角色看起来更可爱」。手指像人手會被嫌「噁心」、站著張手顯得呆板、物理錯了顯得怪，這些都是「不可愛」的原因。
+有兩個做法衝突時，**選比較可愛的那個**。
+
+可愛的共通做法，換任何動物都一樣：
+- **比例**：頭大、身體小（頭約佔身高 1/3 到 1/2），四肢短而圓，整體輪廓圓滾滾的，沒有尖角。
+- **臉**：眼睛大而圓、有反光點，眼睛間距寬，嘴巴小，可以加淡淡的腮紅。表情開心、好奇或專心，不要面無表情。
+- **細節少**：不畫指節、指甲、爪尖、牙齒、肌肉線條。猛禽的爪子、恐龍的牙齒都收起來或畫成圓的。
+- **顏色和光**：暖色、柔和，毛或羽毛蓬鬆，柔光，背景淡、不搶戲。
+- **動作**：小步、輕快、有一點笨拙的可愛感（企鵝搖擺、倉鼠鼓起臉頰），不要僵直、不要像人。
+- **同一隻角色**：每個字都要看得出是同一隻（同樣的顏色、比例、特徵），不能每張長得不一樣。
+- **寫實的程度**：太寫實（真實的毛、真實的爪）會變得不可愛，甚至讓人不舒服。換新動物時，基準 10 字要同時試「現在的風格」和「更 Q 版的風格」兩種，讓主人挑。
+  - **倉鼠定案用 Q 版（chibi，主人 12/15）**：基準 10 字三排對照（舊版／current／chibi）後主人選 chibi。`hamster.json` 的 `default_style` 是 chibi，之後的新字和重畫不加 `--style` 就是 Q 版，輸出到 `*_chibi` 資料夾；要舊風格加 `--style current`。12/15 前匯入的是 current 風格。**不全部重畫（主人 12/15）**：沒有人手的舊動畫保留；只有新字、以及之後需要重做的字才用 Q 版。
+  - 新動物也一樣：設定檔寫 `default_style`，主人挑完就改這一格，不改程式。
+- **35B 檢查多一題**：「這隻角色看起來可愛、友善嗎？」答 no 就不合格。
+
+### 通則 1：先看「身體構造」，再決定牠能怎麼碰東西
+
+每隻動物先歸類：牠用哪個部位碰東西、拿東西。分鏡只能用這些部位。
+
+| 身體類型 | 例子 | 能怎麼拿東西 | 主要風險 |
+|---|---|---|---|
+| **小掌、會捧**（囓齒類） | 倉鼠、松鼠 | 雙掌捧、嘴叼、推 | 掌畫成人手（倉鼠的坑 1、2） |
+| **掌很靈活、會抓** | 海獺、浣熊、猴子 | 雙掌抱、拿石頭敲、抱在胸前 | **最容易畫成人手**：手指、拇指的反向提示詞要最強 |
+| **鰭或翅膀、不能抓** | 企鵝、海豹 | **只能用嘴叼**、用身體推、用肚子滑 | 鰭被畫成手臂拿東西；站著不動的畫面變多 |
+| **爪從上面抓** | 老鷹、禿鷹、貓頭鷹 | 爪子抓住（從上方）、嘴叼、站在上面 | 翅膀被畫成手臂；看起來太兇 |
+| **前肢很短或不用** | 暴龍、恐龍、狗 | 嘴叼、腳踩、頭頂、身體推 | 前肢被畫成人的手臂；體型比例；太嚇人 |
+
+### 通則 2：分鏡照「互動階梯」由上往下挑，挑到能用的第一個就停
+
+1. **這隻動物在牠的環境裡本來就會做的事**：企鵝滑冰、海獺浮在水上、老鷹俯衝、倉鼠鑽木屑。最自然，也最不會出錯。
+2. **用嘴（或喙）叼、咬、啃、喝**：所有動物都有嘴，這是最通用的拿東西方式。
+3. **用整個身體互動**：坐上去、躺在上面、鑽進去、推、頂、踩、抱住（只限會抱的）。
+4. **用牠自己的肢體做牠能做的動作**：捧（囓齒類）、抓（海獺、鳥爪）。不要用超出牠能力的抓握。
+5. **看著、靠近、對東西有反應**：好奇地聞、驚訝地看、躲在後面。最多佔 1 成，因為動作很小（lampe 那一版就是這樣）。
+6. **都不行就不做動畫**，在名單裡寫明原因。不要硬做出「站著張手」。
+
+> 永遠不用的：像人一樣用手指握筆、用工具做精細動作、站著揮手或張開雙手。這些換任何動物都會失敗。
+
+### 通則 3：外觀用「牠真正的部位名稱」描述，反向提示詞每隻都要排除人手
+
+- 正向：寫出該部位真正的樣子。
+  - 「tiny round paws held closed」（倉鼠）
+  - 「black flippers held at its sides」（企鵝）
+  - 「curved yellow talons」（老鷹）
+  - 「short tiny forearms」（暴龍）
+- 反向：**每隻動物都要有** human hands, fingers, thumbs, human arms, spread fingers, human-like hands。
+  - 寫 `human arms`，不要只寫 `arms`：暴龍、猴子的前肢本來就是 arm，只寫 arms 會把牠的前肢也去掉，或跟正向打架（Claude 12/14 改）。
+- **反向提示詞的力量很小，不能只靠它**（Claude 12/14 補，技術上的限制）：
+  - LTX 影片用 cfg 1.0，**cfg 1 時反向提示詞完全不起作用**。影片的反向那一串只是寫著好看。
+  - SDXL Lightning 起始圖用 cfg 2.0，反向只有一點點效果。
+  - 所以外觀和物理要靠：①正向寫清楚正確的樣子（「tiny round paws held closed」比反向寫「no fingers」有用）、
+    ②起始圖本來就畫對（影片會照著起始圖動）、③35B 檢查擋掉錯的。
+- **最穩的做法是根本不讓前掌出現**（Card Manager 12/15，主人看到 île：「這個手看起來還是很詭異」）：
+  - 趴著、坐著時前掌收在身體下面；用嘴或整個身體互動（通則 2 的階梯）。
+  - 起始圖不寫 arms/hands raised；`--hidepaws` 會把正向換成設定檔的 `limbs_positive_hidden`（前掌收在身體下面、圓圓一團），反向加 `negative_hidden`（waving、arms outstretched、visible fingers…），物理句也拿掉「掌碰著東西」。
+  - 倉鼠第一輪保留的 48 個舊版裡，47 個都有人手（張開的手指、舉手、揮手、比讚）；只有 courir 沒有。
+- **35B 第 8 題：前掌像不像人手**（分開的手指、手掌朝前、大拇指、手臂張開／舉起／揮手都算），答 yes 就不合格。
+  - 題目字句在設定檔 `judge_human_hands`。
+  - 影片除了 85 % 那一格，25 %、50 % 兩格也單獨問這一題（`judge.hands`），人手常出現在中間。
+  - 踩過的坑（12/15）：要求回 JSON，35B 常常只回一個字「no」。第一次只認 JSON，把 280 個「no」全當成有人手，140 支全部判不合格。現在兩種回答都認；**新題目上線先拿 1–2 張圖看原始回答，再整批跑**。
+  - 35B 人手題偏嚴（12/15）：題目寫「不確定就答 yes」，71 支判出 52 支有人手。抽 12 支看，fraise、appeler、tenir 是真人手，livre、crayon、parc、prison 只是正常前爪。**判定流程多一步：人手題沒過、且重畫也沒過的，Claude 逐支看原尺寸的 25/50/85 % 三格；確定沒人手才保留，有人手或看不清就清空。**不能只靠 35B 的 yes 直接清空。
+  - 同一天第二個坑：重跑掛在別人借用的 35B 上，借用時限（3 小時）一到 35B 被關，重跑做到一半斷掉。**補跑要自己開一段 35B（`judge.with_judge`），不要寄生在別人的時段上**；腳本要能從中斷處接著跑（`hands_fixed` 標記）。
+  - 主人寧可沒有動畫，也不要詭異的手：重做還不合格的字，Animation 欄位清空。
+  再加上這隻動物特有的錯誤，例如企鵝要排除 flippers used as hands、holding with flippers。
+- 反向也要排除**長得很像的別種動物**，避免畫錯種：
+  - 倉鼠：排除 rat、mouse、long tail
+  - 企鵝：排除 puffin、duck
+  - 海獺：排除 beaver、seal
+  - 禿鷹：排除 hawk、chicken
+
+### 通則 4：物理規則全部共用，加上「環境」的物理
+
+- 共用：東西有支撐、碰到才會動、液體往下流、不穿模、不中途變大變小、腳要踩在地上或水裡。
+- 環境：
+  - 會飛的：要拍翅才在空中。
+  - 會游的：在水面要浮著，水花往外濺。
+  - 大型動物：走路時地面和周圍的東西要有反應。
+- 35B 的物理題目每隻都問一樣的，只把「腳在地上」換成這隻動物對應的環境。
+
+### 通則 5：體型比例要先定
+
+- **小動物**（倉鼠、松鼠）：物品可以比牠大，這是正常的。
+- **大動物**（恐龍）：一般物品對牠來說很小。分鏡要用「縮小版場景」，或改用牠尺度的東西（例如一整棵樹、一塊大石頭）；不然東西小到看不見，就違反「東西要大、清楚」。
+- 判斷時，不要因為比例「不像真實世界」就扣分，只檢查同一支影片裡的比例有沒有前後一致。
+
+### 通則 6：可愛、不嚇人
+
+- 牌組是學習用的，主角要可愛、圓潤、眼睛大。
+- 猛禽和恐龍特別容易畫得兇。正向加 cute, friendly, rounded，反向加 scary, sharp teeth showing, aggressive, blood。
+
+### 通則 7：單字分類是共用的，分鏡要每隻動物重寫
+
+- **共用、不用重做**：哪些字是具體字、抽象字、手勢字、多字詞，以及不做動畫的「抽象字名單」，跟動物無關。
+- **每隻動物都要重做**：
+  - 分鏡：動作不同，要整批重寫，再經過 Claude 逐字看。
+  - 「這隻動物做不到」的名單：例如倉鼠能捧杯子，企鵝不行，要換成用嘴叼或改場景。
+
+### 通則 8：每隻新動物都跑同一組「基準字」試做
+
+- 用同一組 10 個字試做，涵蓋各種互動，這樣不同動物才能互相比較，也能一次看出這隻動物的弱點：
+  - **喝**：boire（液體、低頭）
+  - **吃**：manger（嘴、拿食物）
+  - **拿**：prendre（抓取）
+  - **細長物**：crayon（最難的抓握）
+  - **大物件**：livre（翻頁、物件變形）
+  - **小物件**：tasse（捧、放）
+  - **開**：ouvrir（推、拉）
+  - **移動**：courir（全身動作）
+  - **環境**：lampe（光線、小動作）
+  - **兩隻以上**：donner（一隻把東西給另一隻）
+  - 固定清單在 `comfy_trial/mascots/benchmark.json`，`python ltx100.py fast --mascot <動物> --benchmark` 就跑這 10 個。
+  - crayon 對大部分動物都做不到抓握，正常結果是改成「用嘴或身體推」。拿它來看這隻動物退到階梯第幾層，不是要求一定抓得住。
+- 試做結果做成「上排舊主角、下排新主角」的對照縮圖給主人看，主人說 OK 才大量做。
+
+### 通則 9：檢查題目跟著設定檔換，不改程式
+
+- 35B／4B 的題目裡，「是不是卡通倉鼠」「掌是不是小圓粉色」都改成從設定檔帶入：「是不是卡通〈動物〉」「〈部位〉像不像〈正確樣子〉，而不是人手」。
+- 「像人手」的掃描對每隻動物都要做，邊緣分數也要算進去（倉鼠的坑 8）。
+- 已經做好了（Claude 12/15）：題目字句在 `mascot.py`，動物的部分在設定檔（judge_species、judge_limbs、contact_part、judge_ground）。換動物不用改 judge.py。
+- **第 6 題照詞性問不同的題目**（Card Manager 12/15）：
+  - 動詞：「主角真的在做這個動作嗎，不是只站著或揮手？」（設定檔 `judge_action_verb`）
+  - 名詞、形容詞、地點和其他：「場景有沒有把這個字表現出來，主角有參與，不是只站在不相干的背景前？」（設定檔 `judge_action_other`）
+  - 原因：倉鼠 97 字那次，不合格的 68 個裡有 63 個卡在「真的在做動作」。地點、衣服、形容詞本來就沒有大動作，用動詞的題目問會全部被擋。
+  - 詞性從 scenes*.json 的 pos 欄位來；查不到的字當動詞問（比較嚴）。
+- 第 7 題「看起來可愛、友善嗎」（通則 0），答 no 就不合格。
+
+### 主角設定檔要有的欄位（`lexicon/tools/comfy_trial/mascots/<動物>.json`）
+
+| 欄位 | 說明 | 企鵝的例子 |
+|---|---|---|
+| `name`／`name_zh` | 名字 | penguin／企鵝 |
+| `body_type` | 通則 1 的哪一類 | flippers |
+| `look` | 外觀（起始圖 STYLE 用） | round baby emperor penguin, fluffy grey down, big glossy eyes |
+| `limbs_positive` | 部位真正的樣子 | small black flippers held at its sides, orange webbed feet |
+| `negative_extra` | 這隻特有的反向（人手那串程式會自動加） | puffin, duck, flippers used as hands |
+| `can_do` | 本來就會做的動作（通則 2 第 1～4 階） | waddle, belly-slide, swim, dive, peck, carry in beak, huddle, flap |
+| `cannot_do` | 做不到的動作 | hold, grip, carry with flippers, sit on chair like a human |
+| `habitat` | 環境（通則 4） | ice, snow, cold water |
+| `scale` | small／medium／large（通則 5） | small |
+| `crowd_word` | 多隻時用的字 | penguins |
+| `judge_species`／`judge_limbs` | 35B 題目帶入用 | a cartoon penguin／small black flippers |
+| `tone` | 可愛度（通則 6） | cute, friendly |
+
+### 開始一隻新動物的固定步驟
+
+1. 寫設定檔：照上表填，再依通則 1 和通則 3 補上反向提示詞。
+2. **給主人看設定**。主人對外觀的意見寫進 `look`、`limbs_positive`、`negative_extra`。
+3. 跑基準 10 字（通則 8），做對照縮圖，**主人說 OK 才繼續**。
+4. Qwen 依通則 2 的階梯重寫全部具體字的分鏡，Claude 逐字看過。
+5. 照第 6 節的 GPU 規則整批跑，新的合格才換。
+6. 跑 `word_check.py --gate 90`，過了才匯入。
+7. 這次踩到的新坑補進這份文件（通用的寫進通則，只跟這隻動物有關的寫進牠的設定檔）。
+
+---
+
+## 0. 開工前：先為新動物寫一份主角設定
+
+每隻動物一份設定，換動物只換設定，不改程式。設定要有：
+
+| 欄位 | 倉鼠的例子 | 為什麼要有 |
+|---|---|---|
+| 名字、外觀描述 | 圓滾滾的金黃色倉鼠、短腿 | 起始圖的提示詞要用 |
+| **身體構造** | 小圓肉掌、**沒有長手指、沒有拇指** | 不寫的話，模型會畫出人手（坑 1） |
+| **反向提示詞** | human hands, fingers, thumb, spread fingers… | 同上 |
+| **這隻動物本來就做得到的動作** | 低頭喝、雙掌捧、坐在上面、鑽進去、聞、啃、推、躺 | 分鏡只能從這裡挑（坑 3） |
+| **做不到的動作** | 握筆寫字、用工具、單手拿細長的東西 | 分鏡遇到就改寫或列成不做動畫 |
+| 體型比例 | 物品可以比牠大很多 | 杯子、書比牠大是正常的，判斷時不要扣分 |
+
+> 這張表要先給主人看過再開工。主人對外觀的意見（例如「手指太像人類、太噁心」）要寫進「身體構造」和「反向提示詞」。
+
+## 1. 外觀：手指和手掌（坑 1、坑 2）
+
+- **坑 1：動物的手畫成人手。** 倉鼠的第一版有長手指和拇指，主人覺得「太像人類、有點噁心」，結果舊動畫全部重掃，其中 97 個要重畫。
+  - 避免方法：身體構造和反向提示詞從第一張圖就要寫好。**每批先試做 5 個字**，給主人看對照縮圖，主人說可以才放量。
+- **坑 2：手指張得很開。** 主人：「手指不要張太開」。提示詞要寫「掌是合起來的、自然垂下或捧著東西」。
+
+## 2. 物理（坑 4）
+
+- 主人：「老鼠好像都沒有遵從物理定律」。
+  - 東西要有東西撐著，不能飄在空中。
+  - 喝水要低頭，碰到杯子才有喝的動作。
+  - 東西不能穿過身體。
+  - 影片中間物品的大小不能突然改變。livre 那一版的第 5 格書頁突然變很大，就整支作廢。
+- 35B 影片檢查的問題要包含：「有沒有東西飄著、穿模、或中途變大變小」。
+
+## 3. 動作要配合場景，而且是這隻動物做得到的（坑 3、坑 5）
+
+- **坑 3：大部分動畫都是「站在原地、手張開，只有背景不同」**（主人 12/14 指出）。
+  - 規則：「站著張手」不能超過 1 成。
+  - 每個字的分鏡都要寫出「做什麼動作，碰到什麼東西」。
+- **坑 5：起始圖模型（SDXL DreamShaper）不太會畫「動物用掌拿著東西」。** 15 張圖只有 1 張有碰到東西。
+  - 所以分鏡優先選「不用細抓」的動作：捧、推、坐上去、鑽進去、低頭喝、啃。
+  - 「握筆寫字」這類做不到的，就換一個表達方式。例如 crayon 改成在一堆彩色鉛筆上推一支筆。
+  - 真的沒辦法就列進「不做動畫」，並寫明原因。
+- 手勢字、抽象字（例如 bonjour、oui、besoin、société）不適合用動物演，這次 119 個裡有 22 個保留舊版（名單和原因在 `scenespaw_fix119.py` 的 SKIP）。一開始就把它們分出來。
+
+## 4. 分鏡（坑 6）
+
+- **坑 6：Qwen 寫的分鏡，字義常常錯。** 5 個裡只有 2 個對，例如 lampe 寫成燈泡、prendre 寫成推、livre 寫成抱大書。
+  - 規則：**Qwen 寫完，Claude 要逐字看過全部的分鏡文字**（只看字不看圖，約佔每週額度 0.5 %）。改正後才進 GPU。
+  - 影片照規定抽看 1/5。
+
+## 5. 檢查員（35B）的限制（坑 7、坑 8）
+
+- **坑 7：35B 檢查起始圖太嚴，15 張 0 張通過**，等於擋不了什麼，還花掉約 22 % 的時間。
+  - 改成用已經在跑的 4B 從 3 張裡挑最好的（12/14 決定，先跟 35B 比較 10 字，確認沒有變差才換）。
+- **坑 8：35B 掃「像人手」時漏掉很多。** 它只標出 17 個明顯的，但 1 分的 102 個裡也有很多手張開的。
+  - 規則：自動掃描的「邊緣分數」也要算進去，並抽看縮圖確認。不要只信最高分那一堆。
+
+## 6. 跑 GPU 的規則（坑 9、坑 10）
+
+- 顯示卡只有 8 GB，一次只放得下一個大模型（4B／SDXL／LTX／35B）。
+  - 每換一次要 25～60 秒，所以**每個階段一次跑完全部的字**：全部起始圖 → 全部檢查 → 全部影片 → 全部檢查 → 不合格的第二輪。整批只換 6 次模型。
+  - 每次換完都要把 App 用的 4B 恢復。
+- **坑 9：12/14 21:34 整批在第 75 張起始圖時被中斷**（可能是記憶體上限）。
+  - 程式要能從中斷的地方接著跑，而且中斷後要自動把 4B 恢復。
+- **坑 10：硬碟快滿**（12/14 D 槽 96 %、C 槽 88 %）。
+  - 開大批之前先看剩多少空間，中間檔案（keys、試做圖）跑完就清掉。
+- GPU 守在 80 % 以下；GPU_SUSPEND 不可以打開（會讓顯示卡驅動當機、筆電關機，0x116）。
+- 一字約 2.4～3.2 分鐘；100 字約 4～5 小時，排在晚上跑。
+
+## 7. 替換和匯入（坑 11、坑 12）
+
+- **新的合格才換，不合格就保留舊的**，並列出原因。重畫永遠不能讓牌組變差。
+- **坑 11：寫入 Anki 時 Anki 還沒完全關掉。**
+  - 寫入前先關 Anki，等程式真的結束（用迴圈檢查）。還開著就停手。
+  - 寫入前要備份 collection。
+  - 用 GUID 更新，前後比對學習統計（卡片數、間隔、到期、複習次數、revlog），不能動到學習進度。
+- **坑 12：篩選牌組用牌組名稱搜尋找不到**（名稱裡有全形括號）。改用 note type 搜尋：`"note:French Top (layout A)" Animation:_*`。
+- 匯入之前一定要跑 `python lexicon/tools/deck/word_check.py --gate 90`。動畫通過率要算「需要動畫的字」。
+
+## 8. 給主人看的方式
+
+- 每次試做都要做「上排舊版、下排新版」的對照縮圖，一張圖看完。
+- 新動畫另外放一個「動畫驗收」篩選牌組，主人看完可以刪掉。
+- 問主人的時候，建議的選項放第一個；要下載大檔（模型）一定要先問。
+
+## 9. 技術細節（照抄可用；12/14 補，Claude · 影片 GIF）
+
+程式都在 `lexicon/tools/comfy_trial/`：`ltx100.py`（整條流程）、`pipeline.py`（ComfyUI 與換模型）、`judge.py`（35B／4B 題目）、
+`video_test.py`（LTX、Wan 的 graph）、`shrink.py`（縮檔）、`anim_registry.py`（哪一版動畫算數）、`qwen_story.py`（Qwen 寫分鏡）、
+`hands_scan.py`（舊動畫掃人手）、`compare_rank.py`（4B 和 35B 挑圖比較）。牌組那端是 `lexicon/tools/deck/add_anim.py`、`word_check.py`。
+
+### 9.1 模型和參數
+
+| 步驟 | 模型 | 參數 |
+|---|---|---|
+| 起始圖 | SDXL `DreamShaperXL_Lightning-SFW` | 832×624、6 steps、cfg 2.0、dpmpp_sde／karras；seed 301（`--paw` 時 301／302／303 三張） |
+| 影片 | LTX-Video `ltxv-2b-0.9.8-distilled-fp8` | 512×384、73 格（24 fps，3 秒）、8 steps、cfg 1.0、euler_ancestral／linear_quadratic；seed 1，不合格才跑 seed 2 |
+| 影片（備用） | Wan 2.2 `wan2.2_ti2v_5B_fp16`（**已下載**） | 640×480、49 格、20 steps；12/7 測：每段 155～199 秒（LTX 約 45 秒），8 GB 跑得動 |
+| 影片檢查 | 35B（:8793） | 只看影片 85 % 位置的**一格**；temperature 0、不開 thinking |
+| 挑起始圖 | 4B（:8790，App 也在用） | 經 `lexicon/tools/model_gate.py` 呼叫，照 TAGGER_GPU_DUTY 節流 |
+| 縮檔 | `shrink.py` | 每檔上限 350 KB，先降品質再降格數；WebP 比 GIF 小一半、看不出差別 |
+
+### 9.2 提示詞（倉鼠版，換動物時照這個結構改）
+
+- **起始圖正向**：`<分鏡的 scene>, the objects big and clearly visible. ` + STYLE。
+  STYLE = soft 3D animated film still, adorable fluffy golden hamster with realistic soft fur and long whiskers, big glossy black eyes,
+  pink nose, **tiny round pink hamster paws held closed with no visible fingers, feet standing firmly on the ground, objects resting
+  on surfaces, realistic gravity**, white belly, full body, warm natural sunlight, shallow depth of field, softly blurred real background。
+  - **場景要放在最前面**：12/8 把風格放前面，SDXL 畫出正面吉祥物、道具都不見了。
+- **起始圖反向**：flat illustration, 2D, line art, outlines, anime, vector, cel shading, cat, dog, rat, mouse, long tail, scary, abstract,
+  text, letters, watermark, deformed, extra limbs, extra fingers, extra hamster, blurry subject, tiny objects, **human hands, fingers,
+  long fingers, spread fingers, open paws, knuckles, human-like hands, thumbs, floating objects, levitating, clipping, morphing,
+  objects passing through, floating hamster, sliding**。
+  - 畫面要多隻倉鼠的字（分鏡裡有 two／hamsters／crowd／another…），反向要拿掉 `extra hamster`（程式裡的 CROWD）。
+- **影片正向**：分鏡的 action + TAIL。TAIL = The paws touch the object the whole time it moves; it never floats, passes through anything,
+  appears, disappears or changes shape; liquids pour downward; the feet stay on the ground. The camera is static. Soft 3D animation,
+  smooth natural motion。
+- **影片反向**：blurry, distorted, deformed, extra limbs, morphing, text, watermark, camera shake, static image, no motion ＋ 上面粗體那串。
+
+### 9.3 35B／4B 的題目（`judge.py`）
+
+- **影片檢查**（每題只答 yes／no，12/7 試過 0～10 分，結果前後不一致）：先用 5～10 字描述畫面，再答
+  Q1 有沒有清楚演出〈check〉、Q2 背景是不是簡單真實、Q3 主角是不是卡通倉鼠、Q4 掌是不是小圓粉色（不是人手）、
+  Q5 是否符合物理、Q6 是否真的在做事（不是站著或揮手）。Q1、Q3～Q6 有一題 no 就不合格。
+- **起始圖檢查**（QS，S1～S6）：有沒有演出〈check〉且動作已經在進行、掌有沒有碰到東西、東西是否完整可辨識、
+  是否只是站著張手、掌像不像人手、有沒有東西飄著或穿模。S1～S3 要 yes、S4～S6 要 no，算 0～6 分。
+- **舊動畫掃人手**（`hands_scan.py`）：影片 25 %、50 %、85 % 三格並排成一張，一次問 0～10 分。
+
+### 9.4 試過、沒用的做法
+
+| 做法 | 結果 | 結論 |
+|---|---|---|
+| AnimateDiff／SDXL 關鍵格（12/7） | 演不出「喝水」 | 改用圖生影片（LTX） |
+| 分鏡寫「雙掌抓住鉛筆、筆尖在紙上」 | SDXL 還是畫成站在東西旁邊 | 起始圖模型畫不出抓握，分鏡不要用抓握 |
+| 起始圖直接畫「動作進行中」（第二次試做） | 5 字 2 個變好 | 有幫助但不夠，要配合「動物本來會做的動作」 |
+| 35B 檢查起始圖 | 15 張 0 張通過 | 擋不了什麼，改成只挑 3 張裡最好的 |
+| 只用「影片提示詞」寫物理規則 | LTX 照樣讓杯子浮起來變大 | 物理要靠起始圖本來就正確，加上 35B 檢查 |
+| 一個 prompt 放兩個 sampler | RAM 不夠時每段 250～380 秒 | 一段影片一個 prompt（約 45 秒） |
+| 35B 只看一格 | 中間變形（livre 第 5 格書頁變大）看不到 | Claude 抽看時要看 6 格縮圖，不能只信 35B |
+
+### 9.5 中斷和接著跑（resume）
+
+- 每一步都看「檔案在不在」決定要不要做：`start/<字>_s<0-2>.png`、`stillcheck.json`、`clip/<字>_<seed>.gif`、
+  `clipjudge35.json`、`finals.json`。中斷後**同一個指令再跑一次**就會接著做。
+- 要整批重做：把 `out2/ltx<set>_paw/` 整個搬到 `%TEMP%`（不要刪），再跑。
+- **坑 13：手動停掉正在換模型的程式**（TaskStop、殺 process），收尾不會執行：4B 停著、Grokbot／Qwen 暫停、guard 開著。
+  - 避免：停掉後一定要跑恢復（`pipeline.n.start_4b()`、`n.wait(8790)`、`n.guard(False)`、resume Qwen 和 Grokbot），
+    再用 `curl :8790/health` 確認。恢復 Grokbot 前先確認不是主人自己暫停的。
+- **坑 14：用 `&` 丟到背景的指令**不會通知跑完，而且收不到結束碼；一律用工具的背景執行，log 用 `>>` 接著寫。
+- **坑 15：ComfyUI 輸入檔名有法文重音會當掉**（12/7 année）。檔名只用 ASCII，再加字的 hash 避免兩個字撞名。
+
+### 9.6 檔案大小和牌組
+
+- 321 個 WebP 共 67.5 MB（平均約 210 KB）；含動畫的整副 apkg 約 228 MB。
+- 動畫欄位值：`<img src="frtop_anim_<sha1(字)前 12 碼>.webp"><span class="aib">AI</span>`，版型在 `<hr id=answer>` 後面加
+  `{{#Animation}}…{{/Animation}}`。
+- **坑 16：交付整副 apkg 會蓋掉主人 Anki 裡較新的欄位**（例如 Audio2、後補的例句只在主人的 Anki 裡）。
+  - 避免：交付「GUID → Animation 欄位值」清單（`guid_animation.json`）加 media 資料夾，只寫 Animation 欄。
+- **坑 17：不做動畫的名單漏了多字詞**（parce que、afin de、quant à），word_check 就把它們算成「缺動畫」。
+  名單在 `words200_selection.json`（skipped）和 `words_rest_skipped.json`。
+- `anim_registry.py`：後面的批次合格會蓋掉前面的；每批 Claude 推翻 35B 的結果記在 `REVIEW[批次]`（ok／no）。
+
+## 10. 其他不是動畫、但換主角時也會碰到的
+
+- 推廣網站的主角在 `docs/deck_landing/config/site.js`，換動物只改設定。動畫牆改完要重跑 `lexicon/tools/promo/build_landing_samples.py`。
+- 發音：第二段錄音不一定都是真人錄音（12/14：611 Wikimedia、339 其他、50 Piper 合成）。對外說明要照實寫。
+- 發音檢查（`pron_check.py`）：先用 small 模型聽全部，有疑問的再用 large-v3-turbo 複聽。很短的字（à、en、on、ce）辨識本來就不準，不算錯。

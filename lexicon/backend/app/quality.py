@@ -579,6 +579,31 @@ def translation_key(text: str | None) -> str:
     return " ".join(re.sub(r"[\W_]+", " ", (text or "").lower()).split())
 
 
+# Card #1671 (問題回報 #1974): an example sentence is flagged "vulgar" from its own words
+# and from the labels of the sense it illustrates, so nobody lists ids by hand any more.
+# Names (capitalised "Dick") and neutral verbs ("retard the growth") are not profanity.
+_VULGAR_WORDS = re.compile(
+    r"\b(fuck\w*|shit\w*|bitch\w*|cunt\w*|asshole\w*|bastard\w*|crap\w*|whore\w*|slut\w*|"
+    r"nigg(?:er|a)\w*|faggot\w*|retarded|dicks?)\b|"
+    r"\b(?:a|an|the|you|such|total|complete|stupid)\s+retards?\b",
+    re.I,
+)
+VULGAR_SENSE_FLAG_LABELS = {"vulgar", "offensive", "derogatory"}
+
+
+def example_is_vulgar(text: str, sense_labels=()) -> bool:
+    """True when the sentence has profane words (a capitalised name Dick does not count)
+    or illustrates a sense the dictionary labels vulgar / offensive / derogatory."""
+    if {str(x).lower() for x in sense_labels or []} & VULGAR_SENSE_FLAG_LABELS:
+        return True
+    text = text or ""
+    for m in _VULGAR_WORDS.finditer(text):
+        if m.group(0) in ("Dick", "Dicks"):  # the name
+            continue
+        return True
+    return False
+
+
 def rank_examples(examples: list[dict], lemma: str, pos: str, forms: list[str],
                   low_sense_ids: set) -> list[dict]:
     for e in examples:
@@ -614,6 +639,7 @@ def apply_pack(pack: dict, entry_flags: dict | None = None, overrides: dict | No
             continue
         lx["senses"] = rank_senses(lx.get("senses") or [], low_ids)
         low_sense = {s["id"] for s in lx["senses"] if s["priority"] == "low"}
+        sense_labels = {s["id"]: s.get("labels") or [] for s in lx["senses"]}
         exs = [dict(e) for e in added.get(key, [])] + list(lx.get("examples") or [])
         forms = [f.get("form") for f in lx.get("forms") or [] if f.get("form")]
         lx["examples"] = rank_examples(exs, lx["lemma"], lx["pos"], forms, low_sense)
@@ -621,7 +647,9 @@ def apply_pack(pack: dict, entry_flags: dict | None = None, overrides: dict | No
         for e in lx["examples"]:
             if e.get("id") in rejected_ex:
                 e["quality_flags"].append("rejected")
-            if e.get("id") in vulgar_ex and "vulgar" not in e["quality_flags"]:
+            if "vulgar" not in e["quality_flags"] and (
+                    e.get("id") in vulgar_ex
+                    or example_is_vulgar(e.get("text") or "", sense_labels.get(e.get("sense_id"), ()))):
                 e["quality_flags"].append("vulgar")
         lx["examples"].sort(key=lambda e: "rejected" in e["quality_flags"])
         lx["examples"] = drop_same_translation(lx["examples"], lx["lemma"])

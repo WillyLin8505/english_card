@@ -1,0 +1,26 @@
+{
+  "_說明": "宣傳連結（卡 #1656）。每個平台的貼文放 https://api.willylinai.com/go/<代碼>；落地頁按鈕走 /go/<代碼>/<target>。targets 的網址等主人註冊好再填（空的會顯示「即將開放」）。",
+  "base": "https://api.willylinai.com",
+  "targets": {
+    "vocus": "",
+    "patreon": "",
+    "sample": ""
+  },
+  "platforms": {
+    "rdanki":   {"name": "Reddit r/Anki",            "utm_source": "reddit",     "utm_medium": "community", "utm_campaign": "deck_launch", "lang": "en"},
+    "rfrench":  {"name": "Reddit r/French",          "utm_source": "reddit",     "utm_medium": "community", "utm_campaign": "deck_launch", "lang": "en"},
+    "rlearnfr": {"name": "Reddit r/learnfrench",     "utm_source": "reddit",     "utm_medium": "community", "utm_campaign": "deck_launch", "lang": "en"},
+    "rlang":    {"name": "Reddit r/languagelearning", "utm_source": "reddit",    "utm_medium": "community", "utm_campaign": "deck_launch", "lang": "en"},
+    "rtw":      {"name": "Reddit r/taiwan",           "utm_source": "reddit",    "utm_medium": "community", "utm_campaign": "deck_launch", "lang": "en"},
+    "ankiforum": {"name": "Anki 論壇 Shared Decks",   "utm_source": "ankiforum", "utm_medium": "community", "utm_campaign": "deck_launch", "lang": "en"},
+    "ankiweb":  {"name": "AnkiWeb 免費試用牌組說明",  "utm_source": "ankiweb",    "utm_medium": "referral",  "utm_campaign": "free_sample", "lang": "en"},
+    "threads":  {"name": "Threads",                  "utm_source": "threads",    "utm_medium": "social",    "utm_campaign": "deck_launch", "lang": "zh"},
+    "ig":       {"name": "Instagram（簡介連結／限動）", "utm_source": "instagram", "utm_medium": "social",    "utm_campaign": "deck_launch", "lang": "zh"},
+    "yt":       {"name": "YouTube Shorts",           "utm_source": "youtube",    "utm_medium": "video",     "utm_campaign": "deck_launch", "lang": "zh"},
+    "tiktok":   {"name": "TikTok",                   "utm_source": "tiktok",     "utm_medium": "video",     "utm_campaign": "deck_launch", "lang": "zh"},
+    "dcard":    {"name": "Dcard 語言／法文相關看板",   "utm_source": "dcard",      "utm_medium": "community", "utm_campaign": "deck_launch", "lang": "zh"},
+    "ptt":      {"name": "PTT French 板",             "utm_source": "ptt",        "utm_medium": "community", "utm_campaign": "deck_launch", "lang": "zh"},
+    "fb":       {"name": "Facebook 法語學習社團",       "utm_source": "facebook",   "utm_medium": "community", "utm_campaign": "deck_launch", "lang": "zh"},
+    "vocusfree": {"name": "方格子免費文章",            "utm_source": "vocus",      "utm_medium": "article",   "utm_campaign": "deck_launch", "lang": "zh"}
+  }
+}

@@ -1,0 +1,78 @@
+{
+ "écrire": {
+  "seed": 1,
+  "passed": true
+ },
+ "autour": {
+  "seed": 1,
+  "passed": true
+ },
+ "sentir": {
+  "seed": 1,
+  "passed": true
+ },
+ "argent": {
+  "seed": 1,
+  "passed": false
+ },
+ "aider": {
+  "seed": 1,
+  "passed": false
+ },
+ "montre": {
+  "seed": 1,
+  "passed": false
+ },
+ "short": {
+  "seed": 1,
+  "passed": true
+ },
+ "craie": {
+  "seed": 1,
+  "passed": false
+ },
+ "non": {
+  "seed": 1,
+  "passed": true
+ },
+ "livrer": {
+  "seed": 1,
+  "passed": false
+ },
+ "placer": {
+  "seed": 1,
+  "passed": false
+ },
+ "compter": {
+  "seed": 1,
+  "passed": false
+ },
+ "demande": {
+  "seed": 1,
+  "passed": true
+ },
+ "mal": {
+  "seed": 1,
+  "passed": false
+ },
+ "porter": {
+  "seed": 1,
+  "passed": false
+ },
+ "père": {
+  "seed": 1,
+  "passed": true
+ },
+ "pierre": {
+  "seed": 1,
+  "passed": true
+ },
+ "fourchette": {
+  "seed": 1,
+  "passed": true
+ },
+ "mort": {
+  "seed": 1,
+  "passed": false
+ }
+}

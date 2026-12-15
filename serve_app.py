@@ -419,6 +419,34 @@ class Handler(SimpleHTTPRequestHandler):
     STATIC_LONG = ('/fonts/', '/canvaskit/', '/icons/')
     _static_cache: dict = {}
 
+    def send_promo(self, url, head_only=False) -> None:
+        """Card #1656: /go/<platform>[/<target>] (counted redirect), /deck (landing page) and
+        /promo/reach (numbers; this PC only). The code lives in lexicon/tools/promo so an error
+        there answers 500 here and never touches the dictionary routes."""
+        try:
+            sys.path.insert(0, str(ROOT / 'lexicon' / 'tools' / 'promo'))
+            import golinks
+            if url.path == '/promo/reach':
+                if not self.key_ok():
+                    self.send_error(401, 'X-API-Key required from another device')
+                    return
+                import reach
+                days = parse_qs(url.query).get('days', [''])[0]
+                status, headers = 200, {'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'no-store'}
+                body = reach.render_html(int(days) if days.isdigit() else None).encode('utf-8')
+            else:
+                status, headers, body = golinks.route(url.path, self.headers, self.client_address[0])
+        except Exception as e:  # noqa: BLE001 - promotion pages must never take the server down
+            self.send_error(500, f'promo: {type(e).__name__}')
+            return
+        self.send_response(status)
+        for name, value in headers.items():
+            self.send_header(name, value)
+        self.send_header('Content-Length', str(len(body)))
+        self.end_headers()
+        if not head_only:
+            self.wfile.write(body)
+
     def send_static(self, url_path: str) -> bool:
         if self.command not in ('GET', 'HEAD'):
             return False
@@ -1196,6 +1224,9 @@ class Handler(SimpleHTTPRequestHandler):
             self.send_decks(url.path[len('/api/decks'):].strip('/'),
                             (parse_qs(url.query).get('target', [''])[0] or None),
                             (parse_qs(url.query).get('native', [''])[0] or None))
+            return
+        if url.path in ('/deck', '/promo/reach') or url.path.startswith(('/go/', '/deck/')):
+            self.send_promo(url, head_only)  # card #1656: tracked promotion links, deck landing page
             return
         if url.path in ('/privacy', '/privacy.html', '/support', '/support.html'):
             page = 'support.html' if 'support' in url.path else 'privacy.html'

@@ -1,0 +1,116 @@
+{
+ "écrire": {
+  "scene": "close-up, a hamster holding a big pencil, a sheet of paper in front of it covered with big handwritten letters ABC",
+  "action": "The hamster finishes writing the last letter with the pencil and holds up the paper.",
+  "check": "a hamster with a pencil and a paper with handwritten letters",
+  "by": "claude-1213"
+ },
+ "autour": {
+  "scene": "top view, five hamsters standing in a circle around a big round table, holding hands",
+  "action": "The hamsters walk slowly in a circle around the round table, holding hands.",
+  "check": "hamsters in a circle around a table",
+  "by": "claude-1213"
+ },
+ "sentir": {
+  "scene": "close-up, a hamster holding a big pink rose right under its nose, eyes closed, a happy face",
+  "action": "The hamster sniffs the rose deeply, its nose twitching, and sighs happily.",
+  "check": "a hamster smelling a rose under its nose",
+  "by": "claude-1213"
+ },
+ "argent": {
+  "scene": "close-up, a hamster holding a big fan of green banknotes in one paw and a stack of gold coins in the other",
+  "action": "The hamster fans the banknotes and the coins clink.",
+  "check": "a hamster holding banknotes and coins",
+  "by": "claude-1213"
+ },
+ "aider": {
+  "scene": "a hamster helping an old hamster with a cane cross the street at a zebra crossing, holding its arm",
+  "action": "The hamster walks the old hamster slowly across the zebra crossing, holding its arm.",
+  "check": "a hamster helping an old hamster cross the street",
+  "by": "claude-1213"
+ },
+ "montre": {
+  "scene": "extreme close-up of a big shiny silver wristwatch on a hamster's wrist, the clock face big",
+  "action": "The second hand of the watch ticks round and the hamster taps the watch face.",
+  "check": "a big wristwatch on a hamster's wrist",
+  "by": "claude-1213"
+ },
+ "short": {
+  "scene": "a hamster on a beach wearing only short red swim shorts, standing on the sand, no shirt",
+  "action": "The hamster in red shorts runs toward the water and splashes in.",
+  "check": "a hamster in short red shorts on a beach",
+  "by": "claude-1213"
+ },
+ "craie": {
+  "scene": "close-up, a big white piece of chalk in a hamster's paw, a green blackboard covered with white chalk drawings",
+  "action": "The hamster draws a big white star on the blackboard with the chalk.",
+  "check": "a hamster drawing with white chalk on a blackboard",
+  "by": "claude-1213"
+ },
+ "non": {
+  "scene": "close-up, a hamster facing the viewer, crossing both arms in a big X in front of its chest, frowning",
+  "action": "The hamster shakes its head no, keeping its arms crossed in an X.",
+  "check": "a hamster crossing its arms in an X, saying no",
+  "by": "claude-1213"
+ },
+ "livrer": {
+  "scene": "a delivery hamster on a small scooter with a big box on the back, in front of a house",
+  "action": "The hamster rides the scooter up to the house, stops and lifts the big box off.",
+  "check": "a delivery hamster on a scooter with a box",
+  "by": "claude-1213"
+ },
+ "placer": {
+  "scene": "close-up, a hamster putting a red ball into one of three empty round holes in a wooden board",
+  "action": "The hamster places the red ball into the hole, then puts a blue ball into the next hole.",
+  "check": "a hamster placing balls into holes",
+  "by": "claude-1213"
+ },
+ "compter": {
+  "scene": "close-up, a hamster holding up three fingers, a big number 3 floating next to it, three apples on the table",
+  "action": "The hamster counts the apples by touching each one, then holds up three fingers.",
+  "check": "a hamster counting three apples",
+  "by": "claude-1213"
+ },
+ "demande": {
+  "scene": "a hamster raising its paw high in a classroom, other hamsters sitting, the teacher looking at it",
+  "action": "The hamster waves its raised paw and the teacher points at it.",
+  "check": "a hamster raising its paw to ask",
+  "by": "claude-1213"
+ },
+ "mal": {
+  "scene": "a hamster sitting on the floor holding its knee with a big red bump, a crying face, a toy skateboard next to it",
+  "action": "The hamster rubs its hurt knee, winces and a tear rolls down.",
+  "check": "a hamster holding its hurt knee",
+  "by": "claude-1213"
+ },
+ "porter": {
+  "scene": "side view, a hamster walking while carrying a big brown box on its head with both paws",
+  "action": "The hamster carries the big box on its head and walks from left to right.",
+  "check": "a hamster carrying a box on its head",
+  "by": "claude-1213"
+ },
+ "père": {
+  "scene": "a big father hamster wearing glasses and a tie holding the hand of a small child hamster, walking in a park",
+  "action": "The father and the child walk together hand in hand and the father smiles down at the child.",
+  "check": "a big father hamster holding a small child hamster's hand",
+  "by": "claude-1213"
+ },
+ "pierre": {
+  "scene": "close-up, a hamster holding one big round grey stone in both paws on a riverbank",
+  "action": "The hamster puts the grey stone on top of a pile of stones.",
+  "check": "a hamster holding a big grey stone",
+  "by": "claude-1213"
+ },
+ "fourchette": {
+  "scene": "extreme close-up, a hamster holding a big silver fork upright with a meatball on it",
+  "action": "The hamster lifts the fork with the meatball to its mouth and eats it.",
+  "check": "a hamster holding a silver fork with food",
+  "by": "claude-1213"
+ },
+ "mort": {
+  "scene": "a sad hamster standing next to a brown wilted dead plant in a pot, brown dry leaves fallen on the floor",
+  "action": "The hamster looks at the dead plant and one more brown leaf falls.",
+  "check": "a sad hamster next to a brown dead plant",
+  "by": "claude-1213"
+ }
+}

@@ -1,0 +1,746 @@
+12-07 19:36:19 stopped 4B 394380
+12-07 19:37:24 key ce 0 26.7 s | GPU 6000 MiB, 67.44
+12-07 19:37:30 key ce 1 5.1 s | GPU 6000 MiB, 68.91
+12-07 19:37:36 key ne 0 6.1 s | GPU 6000 MiB, 69.59
+12-07 19:37:54 key ne 1 6.0 s | GPU 6000 MiB, 69.88
+12-07 19:38:00 key son 0 6.0 s | GPU 6000 MiB, 69.91
+12-07 19:38:07 key son 1 6.1 s | GPU 6000 MiB, 70.47
+12-07 19:38:14 key être 0 6.4 s | GPU 6000 MiB, 70.84
+12-07 19:38:20 key être 1 6.1 s | GPU 6000 MiB, 71.47
+12-07 19:38:28 key avoir 0 7.1 s | GPU 6000 MiB, 71.06
+12-07 19:38:36 key avoir 1 7.0 s | GPU 6000 MiB, 71.06
+12-07 19:38:44 key fait 0 7.1 s | GPU 6000 MiB, 71.50
+12-07 19:38:51 key fait 1 7.1 s | GPU 6000 MiB, 71.56
+12-07 19:38:59 key faire 0 7.0 s | GPU 6000 MiB, 71.94
+12-07 19:39:07 key faire 1 7.0 s | GPU 6000 MiB, 71.81
+12-07 19:39:14 key été 0 7.1 s | GPU 6000 MiB, 71.97
+12-07 19:39:21 key été 1 7.1 s | GPU 6000 MiB, 71.59
+12-07 19:39:29 key autre 0 7.1 s | GPU 6000 MiB, 71.59
+12-07 19:39:36 key autre 1 6.0 s | GPU 6000 MiB, 72.19
+12-07 19:39:45 key soit 0 7.0 s | GPU 6000 MiB, 71.25
+12-07 19:40:03 key soit 1 7.1 s | GPU 6000 MiB, 70.62
+12-07 19:40:10 key pendant 0 6.3 s | GPU 6000 MiB, 69.72
+12-07 19:40:16 key pendant 1 6.0 s | GPU 6000 MiB, 69.41
+12-07 19:40:24 key aller 0 7.1 s | GPU 6000 MiB, 69.06
+12-07 19:40:30 key aller 1 6.1 s | GPU 6000 MiB, 69.25
+12-07 19:40:37 key pouvoir 0 6.1 s | GPU 6000 MiB, 69.53
+12-07 19:40:53 key pouvoir 1 6.1 s | GPU 6000 MiB, 69.47
+12-07 19:41:12 key or 0 9.1 s | GPU 6000 MiB, 66.47
+12-07 19:41:21 key or 1 8.1 s | GPU 6000 MiB, 65.88
+12-07 19:41:27 key voilà 0 6.1 s | GPU 6000 MiB, 66.88
+12-07 19:41:34 key voilà 1 6.0 s | GPU 6000 MiB, 67.38
+12-07 19:41:40 key tel 0 6.1 s | GPU 6000 MiB, 67.94
+12-07 19:41:47 key tel 1 6.0 s | GPU 6000 MiB, 68.28
+12-07 19:41:53 key voici 0 6.1 s | GPU 6000 MiB, 69.00
+12-07 19:41:59 key voici 1 5.2 s | GPU 6000 MiB, 70.16
+12-07 19:42:07 key sauf 0 6.1 s | GPU 6000 MiB, 69.81
+12-07 19:42:12 key sauf 1 5.3 s | GPU 6000 MiB, 71.50
+12-07 19:42:20 key certain 0 6.0 s | GPU 6000 MiB, 71.16
+12-07 19:42:27 key certain 1 6.1 s | GPU 6000 MiB, 71.03
+12-07 19:42:34 key suivre 0 6.0 s | GPU 6000 MiB, 71.75
+12-07 19:42:40 key suivre 1 6.2 s | GPU 6000 MiB, 71.75
+12-07 19:42:53 pipeline restored: 4B healthy
+ce_0 {'what_it_shows': 'A cute hamster standing next to an apple in a kitchen.', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+ce_1 {'what_it_shows': 'A cute hamster holding an apple in a kitchen', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+ne_0 {'what_it_shows': 'A cute hamster happily holding a broccoli in a kitchen.', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+ne_1 {'what_it_shows': 'A cute hamster standing in a kitchen next to broccoli.', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+son_0 {'what_it_shows': 'A cute cartoon hamster standing in a bedroom.', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+son_1 {'what_it_shows': 'A cute cartoon hamster standing happily on a wooden floor.', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+être_0 {'what_it_shows': 'A cartoon hamster standing in a bathroom looking at a mirror.', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+être_1 {'what_it_shows': 'A cute cartoon hamster standing happily in a bathroom sink.', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+avoir_0 {'what_it_shows': 'A cute hamster holding a red apple in a kitchen.', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+avoir_1 {'what_it_shows': 'A cute hamster holding a red apple in a kitchen.', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+fait_0 {'what_it_shows': 'A cartoon hamster standing in front of a world map on a chalkboard.', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+fait_1 {'what_it_shows': 'A cartoon hamster teacher pointing at a world map.', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+faire_0 {'what_it_shows': 'A cute hamster wearing a pink hard hat and holding a hammer in a workshop.', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+faire_1 {'what_it_shows': 'A cute hamster in a pink hard hat at a wooden workbench', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+été_0 {'what_it_shows': 'A cute hamster in sunglasses on a sunny beach', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+été_1 {'what_it_shows': 'A cartoon hamster wearing sunglasses on a sunny beach.', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+autre_0 {'what_it_shows': 'A cute hamster in a kitchen with cookies.', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+autre_1 {'what_it_shows': 'A cute hamster standing on a kitchen counter with cookies.', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+soit_0 {'what_it_shows': 'A cute cartoon hamster standing in a living room', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+soit_1 {'what_it_shows': 'A cute cartoon hamster standing in a living room', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+pendant_0 {'what_it_shows': 'A cute cartoon hamster eating popcorn in a living room.', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+pendant_1 {'what_it_shows': 'A cute cartoon hamster eating popcorn in a cozy living room.', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+aller_0 {'what_it_shows': 'A cute hamster standing on a city street', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+aller_1 {'what_it_shows': 'A cute hamster standing on a city street', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+pouvoir_0 {'what_it_shows': 'A cute hamster standing next to a block of cheese in a kitchen.', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+pouvoir_1 {'what_it_shows': 'A cute hamster standing on a kitchen counter next to a block of cheese.', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+or_0 {'what_it_shows': 'A cute cartoon hamster holding a treasure chest full of gold.', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+or_1 {'what_it_shows': 'A cute cartoon hamster holding a small golden treasure chest.', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+voilà_0 {'what_it_shows': 'A cute hamster standing next to a red apple in a kitchen.', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+voilà_1 {'what_it_shows': 'A cute hamster excitedly holding an apple in a kitchen.', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+tel_0 {'what_it_shows': 'A cute hamster standing happily in a kitchen with cupcakes.', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+tel_1 {'what_it_shows': 'A cute hamster standing excitedly in a kitchen with cakes.', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+voici_0 {'what_it_shows': 'A cute cartoon hamster standing in a bedroom with a pink ball.', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+voici_1 {'what_it_shows': 'A cute cartoon hamster standing on a wooden floor in a sunlit room.', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+sauf_0 {'what_it_shows': 'A cute cartoon hamster happily eating cookies in a kitchen.', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+sauf_1 {'what_it_shows': 'A cartoon hamster standing next to a plate of cookies in a kitchen.', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+certain_0 {'what_it_shows': 'A cute hamster standing on a kitchen counter next to an apple.', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+certain_1 {'what_it_shows': 'A cute hamster holding an apple in a kitchen.', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+suivre_0 {'what_it_shows': 'A cute hamster standing on a park path', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+suivre_1 {'what_it_shows': 'A cute hamster standing on a park path', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+12-07 19:44:09 auto round 0 picked {'ce': 1, 'ne': 1, 'être': 1, 'avoir': 0, 'fait': 1, 'faire': 0, 'été': 1, 'autre': 1, 'soit': 1, 'pendant': 1, 'aller': 1, 'or': 0, 'voilà': 1, 'tel': 1, 'voici': 1, 'certain': 1} still failing ['son', 'pouvoir', 'sauf', 'suivre']
+12-07 19:44:16 stopped 4B 241972
+12-07 19:45:18 key son 0 26.3 s | GPU 5840 MiB, 65.97
+12-07 19:45:23 key son 1 5.0 s | GPU 5840 MiB, 67.81
+12-07 19:45:30 key pouvoir 0 6.1 s | GPU 6000 MiB, 67.75
+12-07 19:45:37 key pouvoir 1 5.1 s | GPU 6000 MiB, 69.34
+12-07 19:45:44 key sauf 0 6.1 s | GPU 6000 MiB, 68.88
+12-07 19:46:00 key sauf 1 6.1 s | GPU 6000 MiB, 69.03
+12-07 19:46:06 key suivre 0 6.3 s | GPU 6000 MiB, 69.59
+12-07 19:46:13 key suivre 1 6.1 s | GPU 6000 MiB, 70.16
+12-07 19:46:26 pipeline restored: 4B healthy
+son_0 {'what_it_shows': 'A cute hamster standing next to a pink alarm clock.', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+son_1 {'what_it_shows': 'A cute cartoon hamster standing next to an alarm clock.', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+pouvoir_0 {'what_it_shows': 'A cute hamster happily holding a piece of cheese in a kitchen.', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+pouvoir_1 {'what_it_shows': 'A cute hamster holding a large block of Swiss cheese in a kitchen.', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+sauf_0 {'what_it_shows': 'A cute cartoon hamster eating cookies in a cozy kitchen.', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+sauf_1 {'what_it_shows': 'A cute hamster standing on a kitchen counter with cookies.', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+suivre_0 {'what_it_shows': 'A cute hamster standing on a park path with trees and flowers in the background.', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+suivre_1 {'what_it_shows': 'A cute hamster walking on a park path', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+12-07 19:46:41 auto round 1 picked {'ce': 1, 'ne': 1, 'être': 1, 'avoir': 0, 'fait': 1, 'faire': 0, 'été': 1, 'autre': 1, 'soit': 1, 'pendant': 1, 'aller': 1, 'or': 0, 'voilà': 1, 'tel': 1, 'voici': 1, 'certain': 1, 'pouvoir': 1} still failing ['son', 'sauf', 'suivre']
+12-07 19:46:57 stopped 4B 397076
+12-07 19:47:34 key son 0 21.3 s | GPU 6000 MiB, 69.53
+12-07 19:47:41 key son 1 6.0 s | GPU 6000 MiB, 70.75
+12-07 19:48:06 key sauf 0 7.1 s | GPU 6000 MiB, 71.88
+12-07 19:48:14 key sauf 1 7.0 s | GPU 6000 MiB, 69.69
+12-07 19:48:23 key suivre 0 7.1 s | GPU 6000 MiB, 71.62
+12-07 19:48:30 key suivre 1 7.1 s | GPU 6000 MiB, 71.66
+12-07 19:48:43 pipeline restored: 4B healthy
+son_0 {'what_it_shows': 'A cute cartoon hamster standing next to an alarm clock.', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+son_1 {'what_it_shows': 'A cute cartoon hamster holding an alarm clock.', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+sauf_0 {'what_it_shows': 'A cute cartoon hamster holding a cookie in a kitchen.', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+sauf_1 {'what_it_shows': 'A cute hamster holding a cookie in a kitchen.', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+suivre_0 {'what_it_shows': 'A cute hamster standing on a park path', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+suivre_1 {'what_it_shows': 'A cute hamster standing on a park path', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+12-07 19:48:53 auto round 2 picked {'ce': 1, 'ne': 1, 'être': 1, 'avoir': 0, 'fait': 1, 'faire': 0, 'été': 1, 'autre': 1, 'soit': 1, 'pendant': 1, 'aller': 1, 'or': 0, 'voilà': 1, 'tel': 1, 'voici': 1, 'certain': 1, 'pouvoir': 1} still failing ['son', 'sauf', 'suivre']
+12-07 19:48:59 stopped 4B 388052
+12-07 19:49:33 anim aller 1 18.2 s
+12-07 19:49:43 anim autre 1 9.3 s
+12-07 19:49:54 anim avoir 0 10.1 s
+12-07 19:50:06 anim ce 1 10.1 s
+12-07 19:50:16 anim certain 1 10.1 s
+12-07 19:50:27 anim faire 0 10.2 s
+12-07 19:50:39 anim fait 1 11.1 s
+12-07 19:50:50 anim ne 1 10.1 s
+12-07 19:51:01 anim or 0 10.3 s
+12-07 19:51:13 anim pendant 1 11.1 s
+12-07 19:51:24 anim pouvoir 1 10.1 s
+12-07 19:51:37 anim soit 1 12.1 s
+12-07 19:51:46 anim tel 1 9.1 s
+12-07 19:51:57 anim voici 1 10.1 s
+12-07 19:52:08 anim voilà 1 10.1 s
+12-07 19:52:19 anim été 1 10.1 s
+12-07 19:52:31 anim être 1 10.5 s
+12-07 19:52:45 pipeline restored: 4B healthy
+({'ce': 1, 'ne': 1, 'être': 1, 'avoir': 0, 'fait': 1, 'faire': 0, 'été': 1, 'autre': 1, 'soit': 1, 'pendant': 1, 'aller': 1, 'or': 0, 'voilà': 1, 'tel': 1, 'voici': 1, 'certain': 1, 'pouvoir': 1}, ['son', 'sauf', 'suivre'])
+12-07 19:52:45 all: batch 0 done, 992 s so far
+12-07 19:52:52 stopped 4B 399944
+12-07 19:53:30 key temps 0 17.3 s | GPU 5769 MiB, 65.59
+12-07 19:53:36 key temps 1 5.1 s | GPU 5769 MiB, 67.06
+12-07 19:53:42 key an 0 5.2 s | GPU 5993 MiB, 68.47
+12-07 19:53:49 key an 1 6.1 s | GPU 5993 MiB, 68.53
+12-07 19:54:12 key dire 0 5.3 s | GPU 5993 MiB, 69.88
+12-07 19:54:17 key dire 1 5.1 s | GPU 5993 MiB, 68.78
+12-07 19:54:24 key monde 0 6.1 s | GPU 5993 MiB, 69.41
+12-07 19:54:30 key monde 1 6.0 s | GPU 5993 MiB, 69.81
+12-07 19:54:36 key voir 0 6.1 s | GPU 5993 MiB, 71.03
+12-07 19:55:05 key voir 1 6.1 s | GPU 5993 MiB, 71.41
+12-07 19:55:13 key bon 0 7.0 s | GPU 5993 MiB, 69.16
+12-07 19:55:19 key bon 1 6.0 s | GPU 5993 MiB, 71.44
+12-07 19:55:27 key vie 0 7.3 s | GPU 6001 MiB, 72.28
+12-07 19:55:34 key vie 1 7.0 s | GPU 5680 MiB, 72.25
+12-07 19:55:43 key gens 0 8.0 s | GPU 5976 MiB, 72.34
+12-07 19:55:51 key gens 1 7.0 s | GPU 5686 MiB, 72.75
+12-07 19:55:59 key juste 0 8.1 s | GPU 6038 MiB, 72.56
+12-07 19:56:07 key juste 1 7.1 s | GPU 6038 MiB, 73.03
+12-07 19:56:16 key grand 0 8.0 s | GPU 6038 MiB, 72.59
+12-07 19:56:23 key grand 1 7.0 s | GPU 6038 MiB, 72.62
+12-07 19:56:32 key pays 0 8.1 s | GPU 6038 MiB, 72.12
+12-07 19:56:40 key pays 1 7.1 s | GPU 6038 MiB, 71.72
+12-07 19:56:50 key français 0 10.1 s | GPU 6038 MiB, 71.16
+12-07 19:56:58 key français 1 7.1 s | GPU 6038 MiB, 70.91
+12-07 19:57:06 key jour 0 6.2 s | GPU 6038 MiB, 73.00
+12-07 19:57:14 key jour 1 7.0 s | GPU 6038 MiB, 70.75
+12-07 19:57:22 key premier 0 7.1 s | GPU 6038 MiB, 70.56
+12-07 19:57:30 key premier 1 7.1 s | GPU 6038 MiB, 70.28
+12-07 19:57:46 key homme 0 8.0 s | GPU 6038 MiB, 67.34
+12-07 19:57:53 key homme 1 7.1 s | GPU 6038 MiB, 68.62
+12-07 19:58:01 key cas 0 7.0 s | GPU 6038 MiB, 68.75
+12-07 19:58:10 key cas 1 7.1 s | GPU 6044 MiB, 67.91
+12-07 19:58:21 key chose 0 10.1 s | GPU 6044 MiB, 67.53
+12-07 19:58:28 key chose 1 6.0 s | GPU 6044 MiB, 68.69
+12-07 19:58:38 key devoir 0 9.0 s | GPU 6044 MiB, 68.38
+12-07 19:58:48 key devoir 1 6.0 s | GPU 6044 MiB, 69.62
+12-07 19:59:00 key parti 0 10.3 s | GPU 6044 MiB, 67.81
+12-07 19:59:08 key parti 1 7.1 s | GPU 6012 MiB, 68.50
+12-07 19:59:20 key partie 0 11.1 s | GPU 6044 MiB, 67.25
+12-07 19:59:38 key partie 1 17.3 s | GPU 6044 MiB, 65.50
+12-07 19:59:58 pipeline restored: 4B healthy
+temps_0 {'what_it_shows': 'A cute hamster holding a black umbrella in the rain on a city street.', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+temps_1 {'what_it_shows': 'A cute hamster holding an umbrella in the rain on a city street.', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+an_0 {'what_it_shows': 'A cute hamster celebrating a birthday with candles', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+an_1 {'what_it_shows': 'A happy hamster celebrating a birthday with candles and cupcakes.', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+dire_0 {'what_it_shows': 'Two cute cartoon hamsters hugging in a park', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+dire_1 {'what_it_shows': 'Two golden hamsters standing on a wooden deck in a park.', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+monde_0 {'what_it_shows': 'A cute cartoon hamster standing on a globe in a bedroom.', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+monde_1 {'what_it_shows': 'A cute hamster on a globe in a bedroom', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+voir_0 {'what_it_shows': 'A cute hamster holding binoculars in a park', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+voir_1 {'what_it_shows': 'A cute hamster holding binoculars in a park', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+bon_0 {'what_it_shows': 'A cute cartoon hamster holding a small cake in a kitchen.', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+bon_1 {'what_it_shows': 'A cute hamster holding a cupcake in a kitchen.', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+vie_0 {'what_it_shows': 'A cute hamster holding a small green plant in a pot.', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+vie_1 {'what_it_shows': 'A cute hamster standing next to a small potted plant.', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+gens_0 {'what_it_shows': 'Three cartoon hamsters standing in a park', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+gens_1 {'what_it_shows': 'A cute cartoon hamster standing on a sidewalk in a park.', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+juste_0 {'what_it_shows': 'A happy hamster on a platform in a classroom with a ruler and rattle.', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+juste_1 {'what_it_shows': 'A cute hamster teacher in a classroom holding a pointer.', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+grand_0 {'what_it_shows': 'A cute cartoon hamster standing in front of a stone archway.', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+grand_1 {'what_it_shows': 'A cute cartoon hamster standing in a forest.', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+pays_0 {'what_it_shows': 'A cartoon hamster standing on a green hill', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+pays_1 {'what_it_shows': 'A cute cartoon hamster standing on a grassy hill in a sunny landscape.', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+français_0 {'what_it_shows': 'A cute hamster wearing a pink beret and reading a book in a library.', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+français_1 {'what_it_shows': 'A cute hamster wearing a beret and reading a book in a library.', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+jour_0 {'what_it_shows': 'A cute hamster sitting on a bed in a sunlit room.', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+jour_1 {'what_it_shows': 'A cute hamster sitting on a windowsill in the morning light.', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+premier_0 {'what_it_shows': 'A cute cartoon hamster standing on a black pedestal', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+premier_1 {'what_it_shows': 'A cartoon hamster holding a gold medal on a podium.', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+homme_0 {'what_it_shows': 'A cartoon hamster in a suit and a smaller hamster on a city street.', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+homme_1 {'what_it_shows': 'Two anthropomorphic hamsters shaking hands on a city street.', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+cas_0 {'what_it_shows': 'A cute cartoon hamster standing in a cozy living room', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+cas_1 {'what_it_shows': 'A cute cartoon hamster standing on a rug in a living room.', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+chose_0 {'what_it_shows': 'A cute hamster holding a red apple in a kitchen.', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+chose_1 {'what_it_shows': 'A cute hamster holding a red apple in a kitchen.', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+devoir_0 {'what_it_shows': 'A cute hamster sitting at a desk with art supplies.', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+devoir_1 {'what_it_shows': 'A cute hamster sitting at a desk with stationery.', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+parti_0 {'what_it_shows': 'A cute cartoon hamster waving from a train window.', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+parti_1 {'what_it_shows': 'A cute cartoon hamster standing on a train platform.', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+partie_0 {'what_it_shows': 'A cartoon hamster holding a slice of pizza in a kitchen.', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+partie_1 {'what_it_shows': 'A cartoon hamster happily holding a slice of pepperoni pizza in a kitchen.', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+12-07 20:01:14 auto round 0 picked {'temps': 1, 'an': 1, 'dire': 1, 'monde': 1, 'voir': 1, 'vie': 1, 'juste': 0, 'grand': 0, 'pays': 1, 'français': 1, 'jour': 1, 'premier': 1, 'homme': 1, 'chose': 1, 'devoir': 1, 'parti': 1, 'partie': 1} still failing ['bon', 'gens', 'cas']
+12-07 20:01:21 stopped 4B 399344
+12-07 20:02:14 key bon 0 25.4 s | GPU 6063 MiB, 66.50
+12-07 20:02:21 key bon 1 6.1 s | GPU 6063 MiB, 67.16
+12-07 20:02:27 key gens 0 6.1 s | GPU 6063 MiB, 68.44
+12-07 20:02:33 key gens 1 5.0 s | GPU 6063 MiB, 70.22
+12-07 20:02:41 key cas 0 7.1 s | GPU 6063 MiB, 69.16
+12-07 20:02:47 key cas 1 6.0 s | GPU 6063 MiB, 70.12
+12-07 20:03:01 pipeline restored: 4B healthy
+bon_0 {'what_it_shows': 'A cute hamster happily eating cake in a cozy kitchen.', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+bon_1 {'what_it_shows': 'A cute hamster holding a small cake in a kitchen.', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+gens_0 {'what_it_shows': 'Three cartoon hamsters standing on a path in a park.', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+gens_1 {'what_it_shows': 'Three cute cartoon hamsters standing in a park', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+cas_0 {'what_it_shows': 'A cute hamster standing in a living room with a magnifying glass nearby.', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+cas_1 {'what_it_shows': 'A cute hamster detective with a magnifying glass in a living room.', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+12-07 20:03:12 auto round 1 picked {'temps': 1, 'an': 1, 'dire': 1, 'monde': 1, 'voir': 1, 'vie': 1, 'juste': 0, 'grand': 0, 'pays': 1, 'français': 1, 'jour': 1, 'premier': 1, 'homme': 1, 'chose': 1, 'devoir': 1, 'parti': 1, 'partie': 1, 'cas': 1} still failing ['bon', 'gens']
+12-07 20:03:20 stopped 4B 400628
+12-07 20:04:08 key bon 0 27.3 s | GPU 5872 MiB, 70.06
+12-07 20:04:15 key bon 1 6.1 s | GPU 5872 MiB, 71.69
+12-07 20:04:24 key gens 0 8.1 s | GPU 5872 MiB, 71.72
+12-07 20:04:31 key gens 1 7.0 s | GPU 5872 MiB, 72.34
+12-07 20:04:51 pipeline restored: 4B healthy
+bon_0 {'what_it_shows': 'A cute cartoon hamster holding a small cake in a kitchen.', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+bon_1 {'what_it_shows': 'A cute cartoon hamster happily presenting a cake in a kitchen.', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+gens_0 {'what_it_shows': 'Three cartoon hamsters in a park', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+gens_1 {'what_it_shows': 'Three cartoon hamsters standing in a park', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+12-07 20:04:59 auto round 2 picked {'temps': 1, 'an': 1, 'dire': 1, 'monde': 1, 'voir': 1, 'vie': 1, 'juste': 0, 'grand': 0, 'pays': 1, 'français': 1, 'jour': 1, 'premier': 1, 'homme': 1, 'chose': 1, 'devoir': 1, 'parti': 1, 'partie': 1, 'cas': 1, 'bon': 1} still failing ['gens']
+12-07 20:05:07 stopped 4B 404120
+12-07 20:05:57 anim an 1 22.3 s
+12-07 20:06:08 anim bon 1 9.4 s
+12-07 20:06:19 anim cas 1 10.1 s
+12-07 20:06:30 anim chose 1 10.5 s
+12-07 20:06:42 anim devoir 1 10.2 s
+12-07 20:06:54 anim dire 1 11.1 s
+12-07 20:07:07 anim français 1 11.2 s
+12-07 20:07:19 anim grand 0 11.1 s
+12-07 20:07:31 anim homme 1 11.3 s
+12-07 20:07:44 anim jour 1 11.1 s
+12-07 20:07:58 anim juste 0 12.1 s
+12-07 20:08:10 anim monde 1 11.3 s
+12-07 20:08:28 anim parti 1 16.1 s
+12-07 20:08:42 anim partie 1 13.1 s
+12-07 20:08:54 anim pays 1 11.1 s
+12-07 20:09:04 anim premier 1 9.4 s
+12-07 20:09:15 anim temps 1 10.1 s
+12-07 20:09:27 anim vie 1 11.1 s
+12-07 20:09:41 anim voir 1 12.1 s
+12-07 20:09:57 pipeline restored: 4B healthy
+({'temps': 1, 'an': 1, 'dire': 1, 'monde': 1, 'voir': 1, 'vie': 1, 'juste': 0, 'grand': 0, 'pays': 1, 'français': 1, 'jour': 1, 'premier': 1, 'homme': 1, 'chose': 1, 'devoir': 1, 'parti': 1, 'partie': 1, 'cas': 1, 'bon': 1}, ['gens'])
+12-07 20:09:57 all: batch 1 done, 2025 s so far
+12-07 20:10:05 stopped 4B 390644
+12-07 20:10:53 key mal 0 26.3 s | GPU 5922 MiB, 69.50
+12-07 20:11:00 key mal 1 6.0 s | GPU 5922 MiB, 70.72
+12-07 20:11:08 key bonne 0 7.1 s | GPU 5922 MiB, 71.38
+12-07 20:11:15 key bonne 1 7.0 s | GPU 5922 MiB, 71.69
+12-07 20:11:23 key fin 0 7.3 s | GPU 5922 MiB, 72.31
+12-07 20:11:31 key fin 1 7.1 s | GPU 5922 MiB, 72.59
+12-07 20:11:39 key petit 0 7.3 s | GPU 5922 MiB, 72.53
+12-07 20:11:47 key petit 1 7.1 s | GPU 5922 MiB, 72.69
+12-07 20:11:56 key année 0 8.6 s | GPU 5922 MiB, 72.19
+12-07 20:12:05 key année 1 7.1 s | GPU 5922 MiB, 72.50
+12-07 20:12:14 key moment 0 8.1 s | GPU 5922 MiB, 71.88
+12-07 20:12:21 key moment 1 7.0 s | GPU 5922 MiB, 71.84
+12-07 20:12:29 key place 0 7.2 s | GPU 5922 MiB, 71.84
+12-07 20:12:37 key place 1 7.1 s | GPU 5922 MiB, 71.53
+12-07 20:12:47 key placer 0 10.1 s | GPU 5922 MiB, 70.81
+12-07 20:12:56 key placer 1 7.1 s | GPU 5922 MiB, 70.84
+12-07 20:13:03 key plusieurs 0 7.0 s | GPU 5922 MiB, 72.09
+12-07 20:13:13 key plusieurs 1 6.0 s | GPU 5922 MiB, 71.19
+12-07 20:13:22 key ville 0 7.0 s | GPU 5922 MiB, 69.59
+12-07 20:13:32 key ville 1 6.1 s | GPU 5922 MiB, 69.44
+12-07 20:13:42 key mois 0 9.1 s | GPU 5923 MiB, 69.22
+12-07 20:13:50 key mois 1 7.0 s | GPU 5944 MiB, 68.62
+12-07 20:14:01 key histoire 0 10.1 s | GPU 5944 MiB, 68.28
+12-07 20:14:09 key histoire 1 7.0 s | GPU 5944 MiB, 68.44
+12-07 20:14:20 key mort 0 9.6 s | GPU 5944 MiB, 68.44
+12-07 20:14:28 key mort 1 8.1 s | GPU 5944 MiB, 68.41
+12-07 20:14:40 key mourir 0 10.1 s | GPU 5944 MiB, 68.75
+12-07 20:14:48 key mourir 1 7.0 s | GPU 5944 MiB, 68.75
+12-07 20:14:59 key savoir 0 8.6 s | GPU 5944 MiB, 67.59
+12-07 20:15:10 key savoir 1 7.9 s | GPU 5944 MiB, 67.81
+12-07 20:15:23 key nouveau 0 11.3 s | GPU 5944 MiB, 67.72
+12-07 20:15:31 key nouveau 1 7.1 s | GPU 5944 MiB, 68.47
+12-07 20:15:41 key part 0 9.1 s | GPU 5944 MiB, 68.12
+12-07 20:15:48 key part 1 6.1 s | GPU 5944 MiB, 69.25
+12-07 20:16:00 key partir 0 11.1 s | GPU 5944 MiB, 68.84
+12-07 20:16:08 key partir 1 7.1 s | GPU 5944 MiB, 69.03
+12-07 20:16:17 key travail 0 8.5 s | GPU 5944 MiB, 69.16
+12-07 20:16:24 key travail 1 6.0 s | GPU 5944 MiB, 70.09
+12-07 20:16:34 key compte 0 9.4 s | GPU 5944 MiB, 69.16
+12-07 20:16:46 key compte 1 10.1 s | GPU 5944 MiB, 67.81
+12-07 20:17:18 pipeline restored: 4B healthy
+mal_0 {'what_it_shows': 'A cute cartoon hamster holding a pink object in a bedroom.', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+mal_1 {'what_it_shows': 'A cute cartoon hamster eating a snack in a cozy room.', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+bonne_0 {'what_it_shows': 'A cute hamster in an apron holding a broom in a bedroom.', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+bonne_1 {'what_it_shows': 'A cute hamster in an apron holding a broom in a bedroom.', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+fin_0 {'what_it_shows': 'A cartoon hamster running on a track with a ribbon.', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+fin_1 {'what_it_shows': 'A cartoon hamster running on a track with a pink ribbon.', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+petit_0 {'what_it_shows': 'A cute, fluffy hamster standing in a hallway.', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+petit_1 {'what_it_shows': 'A cute cartoon hamster standing in a hallway', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+année_0 {'what_it_shows': 'A cartoon hamster in a party hat holding a sparkler at night.', 'q1': 'yes', 'q2': 'no', 'q3': 'yes', 'action': 10, 'background': 0}
+année_1 {'what_it_shows': "A cartoon hamster in a party hat celebrating New Year's Eve.", 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+moment_0 {'what_it_shows': 'A cute hamster holding a camera in a park', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+moment_1 {'what_it_shows': 'A cute hamster holding a camera in a park', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+place_0 {'what_it_shows': 'A cute hamster standing in a town square fountain', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+place_1 {'what_it_shows': 'A cute hamster jumping in a fountain in a town square.', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+placer_0 {'what_it_shows': 'A cute hamster standing on a bedroom floor next to a red ball.', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+placer_1 {'what_it_shows': 'A cute cartoon hamster playing with a red ball on a wooden floor.', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+plusieurs_0 {'what_it_shows': 'A cute hamster surrounded by nuts in a kitchen', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+plusieurs_1 {'what_it_shows': 'A cute hamster surrounded by a pile of nuts in a kitchen.', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+ville_0 {'what_it_shows': 'A cute hamster standing on a city street with tall buildings in the background.', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+ville_1 {'what_it_shows': 'A cute hamster standing on a city street with buildings in the background.', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+mois_0 {'what_it_shows': 'A cute cartoon hamster standing in front of a calendar.', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+mois_1 {'what_it_shows': 'A cartoon hamster standing on a white block next to a calendar.', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+histoire_0 {'what_it_shows': 'A cute hamster reading a book in a bedroom.', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+histoire_1 {'what_it_shows': 'A cute hamster reading a book on a bed', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+mort_0 {'what_it_shows': 'A cute cartoon hamster sitting between two potted flowers.', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+mort_1 {'what_it_shows': 'A cute hamster looking at a pink flower in a pot.', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+mourir_0 {'what_it_shows': 'A cute cartoon hamster sitting between two potted plants.', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+mourir_1 {'what_it_shows': 'A cute hamster sitting between two potted plants', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+savoir_0 {'what_it_shows': 'A cute cartoon hamster standing in a room', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+savoir_1 {'what_it_shows': 'A cartoon hamster standing on a desk in a classroom.', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+nouveau_0 {'what_it_shows': 'A cute hamster in a pink hat in a bedroom.', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+nouveau_1 {'what_it_shows': 'A cute hamster in a pink hat on a bed', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+part_0 {'what_it_shows': 'A cartoon hamster holding a whole pizza in a kitchen.', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+part_1 {'what_it_shows': 'A cartoon hamster happily holding two slices of pepperoni pizza in a kitchen.', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+partir_0 {'what_it_shows': 'A cartoon hamster carrying a suitcase and waving.', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+partir_1 {'what_it_shows': 'A cartoon hamster waving goodbye with a suitcase.', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+travail_0 {'what_it_shows': 'A cute hamster standing on a desk next to a keyboard.', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+travail_1 {'what_it_shows': 'A cute hamster sitting at a desk with a keyboard.', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+compte_0 {'what_it_shows': 'A cute hamster holding gold coins in a kitchen.', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+compte_1 {'what_it_shows': 'A happy hamster standing next to a stack of gold coins in a kitchen.', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+12-07 20:18:40 auto round 0 picked {'bonne': 1, 'fin': 1, 'année': 1, 'moment': 1, 'place': 1, 'plusieurs': 1, 'ville': 1, 'histoire': 1, 'savoir': 1, 'nouveau': 1, 'part': 1, 'partir': 1, 'travail': 0, 'compte': 1} still failing ['mal', 'petit', 'placer', 'mois', 'mort', 'mourir']
+12-07 20:18:57 stopped 4B 383584
+12-07 20:20:14 key mal 0 40.6 s | GPU 5969 MiB, 66.09
+12-07 20:20:21 key mal 1 6.1 s | GPU 5970 MiB, 67.69
+12-07 20:20:30 key petit 0 8.1 s | GPU 5970 MiB, 68.19
+12-07 20:20:37 key petit 1 6.0 s | GPU 5970 MiB, 69.59
+12-07 20:20:45 key placer 0 7.5 s | GPU 5970 MiB, 69.38
+12-07 20:20:53 key placer 1 7.0 s | GPU 5970 MiB, 70.19
+12-07 20:21:04 key mois 0 9.2 s | GPU 5970 MiB, 70.19
+12-07 20:21:10 key mois 1 6.0 s | GPU 5970 MiB, 71.84
+12-07 20:21:18 key mort 0 7.3 s | GPU 5970 MiB, 71.22
+12-07 20:21:26 key mort 1 7.0 s | GPU 5970 MiB, 70.72
+12-07 20:21:35 key mourir 0 8.1 s | GPU 5970 MiB, 70.84
+12-07 20:21:43 key mourir 1 7.0 s | GPU 5970 MiB, 70.41
+12-07 20:22:03 pipeline restored: 4B healthy
+mal_0 {'what_it_shows': 'A cute cartoon hamster holding an egg in a bedroom.', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+mal_1 {'what_it_shows': 'A cute cartoon hamster holding a pink heart in a cozy bedroom.', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+petit_0 {'what_it_shows': 'A cute, cartoon-style hamster standing on its hind legs in a hallway.', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+petit_1 {'what_it_shows': 'A cute cartoon hamster standing next to a pink shoe in a hallway.', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+placer_0 {'what_it_shows': 'A cute hamster standing on a wooden floor next to a pink ball.', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+placer_1 {'what_it_shows': 'A cute cartoon hamster holding a pink ball in a bedroom.', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+mois_0 {'what_it_shows': 'A cute cartoon hamster standing in front of a desk calendar.', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+mois_1 {'what_it_shows': 'A cute cartoon hamster standing next to a desk calendar.', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+mort_0 {'what_it_shows': 'A cartoon hamster interacting with a flower pot', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+mort_1 {'what_it_shows': 'A cute hamster looking at pink flowers in a pot', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+mourir_0 {'what_it_shows': 'A cute cartoon hamster standing between two potted plants.', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+mourir_1 {'what_it_shows': 'A cute cartoon hamster sitting in front of potted plants.', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+12-07 20:22:27 auto round 1 picked {'bonne': 1, 'fin': 1, 'année': 1, 'moment': 1, 'place': 1, 'plusieurs': 1, 'ville': 1, 'histoire': 1, 'savoir': 1, 'nouveau': 1, 'part': 1, 'partir': 1, 'travail': 0, 'compte': 1, 'petit': 1, 'placer': 1} still failing ['mal', 'mois', 'mort', 'mourir']
+12-07 20:22:42 stopped 4B 356652
+12-07 20:23:57 key mal 0 38.6 s | GPU 5970 MiB, 66.16
+12-07 20:24:04 key mal 1 6.0 s | GPU 5970 MiB, 68.03
+12-07 20:24:12 key mois 0 7.1 s | GPU 5970 MiB, 68.66
+12-07 20:24:19 key mois 1 6.1 s | GPU 5970 MiB, 69.38
+12-07 20:24:27 key mort 0 7.1 s | GPU 5971 MiB, 70.06
+12-07 20:24:34 key mort 1 7.0 s | GPU 5971 MiB, 69.56
+12-07 20:24:45 key mourir 0 10.1 s | GPU 6002 MiB, 69.97
+12-07 20:24:52 key mourir 1 6.0 s | GPU 6006 MiB, 71.19
+12-07 20:25:11 pipeline restored: 4B healthy
+mal_0 {'what_it_shows': 'A cute cartoon hamster holding a bandage in a bedroom.', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+mal_1 {'what_it_shows': 'A cute cartoon hamster holding a pink heart in a bedroom.', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+mois_0 {'what_it_shows': 'A cute cartoon hamster standing next to a wall calendar.', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+mois_1 {'what_it_shows': 'A cute cartoon hamster standing in front of a wall calendar.', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+mort_0 {'what_it_shows': 'A cute hamster surrounded by potted plants in a bright room.', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+mort_1 {'what_it_shows': 'A cute cartoon hamster eating a cracker between two potted flowers.', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+mourir_0 {'what_it_shows': 'A cute cartoon hamster sitting between two potted plants.', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+mourir_1 {'what_it_shows': 'A cute cartoon hamster sitting between two potted plants.', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+12-07 20:25:27 auto round 2 picked {'bonne': 1, 'fin': 1, 'année': 1, 'moment': 1, 'place': 1, 'plusieurs': 1, 'ville': 1, 'histoire': 1, 'savoir': 1, 'nouveau': 1, 'part': 1, 'partir': 1, 'travail': 0, 'compte': 1, 'petit': 1, 'placer': 1, 'mal': 0} still failing ['mois', 'mort', 'mourir']
+12-07 20:25:36 stopped 4B 372244
+12-07 20:26:32 anim année 1 24.2 s
+12-07 20:26:43 anim bonne 1 11.1 s
+12-07 20:26:55 anim compte 1 10.4 s
+12-07 20:27:08 anim fin 1 12.0 s
+12-07 20:27:18 anim histoire 1 9.4 s
+12-07 20:27:30 anim mal 0 11.4 s
+12-07 20:27:42 anim moment 1 10.1 s
+12-07 20:27:55 anim nouveau 1 11.2 s
+12-07 20:28:09 anim part 1 13.1 s
+12-07 20:28:22 anim partir 1 12.1 s
+12-07 20:28:36 anim petit 1 13.2 s
+12-07 20:28:59 anim place 1 18.5 s
+12-07 20:29:13 anim placer 1 12.4 s
+12-07 20:29:30 anim plusieurs 1 15.3 s
+12-07 20:29:47 anim savoir 1 15.6 s
+12-07 20:30:02 anim travail 0 13.5 s
+12-07 20:30:21 anim ville 1 15.5 s
+12-07 20:30:35 pipeline restored: 4B healthy
+({'bonne': 1, 'fin': 1, 'année': 1, 'moment': 1, 'place': 1, 'plusieurs': 1, 'ville': 1, 'histoire': 1, 'savoir': 1, 'nouveau': 1, 'part': 1, 'partir': 1, 'travail': 0, 'compte': 1, 'petit': 1, 'placer': 1, 'mal': 0}, ['mois', 'mort', 'mourir'])
+12-07 20:30:35 all: batch 2 done, 3262 s so far
+12-07 20:30:46 stopped 4B 405872
+12-07 20:31:54 key compter 0 44.0 s | GPU 6036 MiB, 70.16
+12-07 20:32:01 key compter 1 7.2 s | GPU 6036 MiB, 71.38
+12-07 20:32:11 key prendre 0 9.4 s | GPU 6036 MiB, 70.72
+12-07 20:32:19 key prendre 1 7.0 s | GPU 6036 MiB, 71.91
+12-07 20:32:29 key vouloir 0 9.1 s | GPU 6036 MiB, 72.12
+12-07 20:32:37 key vouloir 1 7.0 s | GPU 6036 MiB, 71.91
+12-07 20:32:48 key état 0 9.1 s | GPU 6036 MiB, 71.75
+12-07 20:32:56 key état 1 8.1 s | GPU 6036 MiB, 70.94
+12-07 20:33:06 key cour 0 9.2 s | GPU 6037 MiB, 71.78
+12-07 20:33:14 key cour 1 7.0 s | GPU 6037 MiB, 71.44
+12-07 20:33:22 key cours 0 7.3 s | GPU 6037 MiB, 71.97
+12-07 20:33:30 key cours 1 7.0 s | GPU 6037 MiB, 71.41
+12-07 20:33:43 key politique 0 13.1 s | GPU 6043 MiB, 71.25
+12-07 20:33:51 key politique 1 7.1 s | GPU 6043 MiB, 71.22
+12-07 20:33:59 key rester 0 7.5 s | GPU 6043 MiB, 70.75
+12-07 20:34:07 key rester 1 7.0 s | GPU 6043 MiB, 70.78
+12-07 20:34:17 key reste 0 7.1 s | GPU 6043 MiB, 70.44
+12-07 20:34:34 key reste 1 7.1 s | GPU 6043 MiB, 69.44
+12-07 20:34:48 key chaque 0 7.1 s | GPU 5979 MiB, 68.81
+12-07 20:34:56 key chaque 1 7.1 s | GPU 5979 MiB, 68.19
+12-07 20:35:05 key femme 0 8.4 s | GPU 6043 MiB, 68.31
+12-07 20:35:12 key femme 1 6.0 s | GPU 6043 MiB, 69.97
+12-07 20:35:22 key nom 0 8.5 s | GPU 6011 MiB, 68.50
+12-07 20:35:30 key nom 1 7.0 s | GPU 6011 MiB, 68.28
+12-07 20:35:37 key prix 0 7.1 s | GPU 6043 MiB, 68.62
+12-07 20:35:44 key prix 1 6.0 s | GPU 6043 MiB, 68.75
+12-07 20:35:58 key point 0 9.1 s | GPU 6043 MiB, 68.19
+12-07 20:36:06 key point 1 6.3 s | GPU 6043 MiB, 68.56
+12-07 20:36:16 key seul 0 8.4 s | GPU 6043 MiB, 68.81
+12-07 20:36:24 key seul 1 7.0 s | GPU 6046 MiB, 68.50
+12-07 20:36:47 key lieu 0 20.2 s | GPU 6046 MiB, 66.53
+12-07 20:36:54 key lieu 1 6.4 s | GPU 6046 MiB, 67.31
+12-07 20:37:03 key vrai 0 8.1 s | GPU 6046 MiB, 67.88
+12-07 20:37:10 key vrai 1 6.1 s | GPU 6046 MiB, 68.28
+12-07 20:37:17 key droit 0 7.0 s | GPU 6046 MiB, 69.62
+12-07 20:37:25 key droit 1 6.0 s | GPU 6046 MiB, 69.22
+12-07 20:37:33 key coup 0 6.1 s | GPU 6046 MiB, 70.50
+12-07 20:37:40 key coup 1 6.0 s | GPU 6047 MiB, 69.72
+12-07 20:37:49 key mettre 0 8.1 s | GPU 6047 MiB, 69.59
+12-07 20:38:07 key mettre 1 11.4 s | GPU 6047 MiB, 68.22
+12-07 20:38:26 pipeline restored: 4B healthy
+compter_0 {'what_it_shows': 'A cute hamster holding a red onion in a kitchen.', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+compter_1 {'what_it_shows': 'A cute hamster standing on a table with acorns in a kitchen.', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+prendre_0 {'what_it_shows': 'A cute cartoon hamster happily holding a chocolate chip cookie in a cozy kitchen.', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+prendre_1 {'what_it_shows': 'A cute cartoon hamster holding a cookie in a kitchen', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+vouloir_0 {'what_it_shows': 'A cute hamster standing next to a red apple on a kitchen counter.', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+vouloir_1 {'what_it_shows': 'A cute hamster standing on a kitchen counter next to an apple.', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+état_0 {'what_it_shows': 'A cute hamster standing in front of a world map.', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+état_1 {'what_it_shows': 'A cute hamster standing on a map in a classroom.', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+cour_0 {'what_it_shows': 'A cute hamster standing on a wooden deck in a garden.', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+cour_1 {'what_it_shows': 'A cute hamster standing on a wooden deck in a garden.', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+cours_0 {'what_it_shows': 'A cute hamster sitting at a school desk in a classroom', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+cours_1 {'what_it_shows': 'A cute hamster sitting at a school desk in a classroom.', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+politique_0 {'what_it_shows': 'A cartoon hamster in a tie holding a flag.', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+politique_1 {'what_it_shows': 'A cartoon hamster in a tie holding two flags on a podium.', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+rester_0 {'what_it_shows': 'A cute hamster sitting on a rug in a bedroom.', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+rester_1 {'what_it_shows': 'A cute cartoon hamster sitting on a blue rug in a bedroom.', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+reste_0 {'what_it_shows': 'A cute hamster on a plate in a kitchen', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+reste_1 {'what_it_shows': 'A cute hamster standing on a plate with a piece of bread.', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+chaque_0 {'what_it_shows': 'A cute hamster in a blue cap holding a bowl of snacks in a kitchen.', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+chaque_1 {'what_it_shows': "A hamster in a chef's hat with four bowls of food in a kitchen.", 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+femme_0 {'what_it_shows': 'A cute hamster in a pink dress standing in a living room.', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+femme_1 {'what_it_shows': 'A cute cartoon hamster standing in a living room', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+nom_0 {'what_it_shows': 'A cute cartoon hamster holding a heart in a classroom.', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+nom_1 {'what_it_shows': 'A cute cartoon hamster waving in a classroom', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+prix_0 {'what_it_shows': 'A cute cartoon hamster holding a gold trophy in a bedroom.', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+prix_1 {'what_it_shows': 'A cartoon hamster holding a gold trophy in a bedroom.', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+point_0 {'what_it_shows': 'A cartoon hamster standing in front of a world map.', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+point_1 {'what_it_shows': 'A cute hamster standing on a map in a classroom.', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+seul_0 {'what_it_shows': 'A cute hamster sitting on a park bench', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+seul_1 {'what_it_shows': 'A cute hamster sitting on a park bench', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+lieu_0 {'what_it_shows': 'A cute cartoon hamster standing in front of a tent in a forest.', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+lieu_1 {'what_it_shows': 'A cute cartoon hamster standing happily in a forest campsite with a tent.', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+vrai_0 {'what_it_shows': 'A cute cartoon hamster standing in a living room', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+vrai_1 {'what_it_shows': 'A cute cartoon hamster standing on its hind legs in a living room.', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+droit_0 {'what_it_shows': 'A cute cartoon hamster standing in a room.', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+droit_1 {'what_it_shows': 'A cute cartoon hamster standing on a desk in a classroom.', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+coup_0 {'what_it_shows': 'A cartoon hamster holding a hammer.', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+coup_1 {'what_it_shows': 'A cartoon hamster holding a hammer.', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+mettre_0 {'what_it_shows': 'A cute hamster wearing a pink cap in a bedroom.', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+mettre_1 {'what_it_shows': 'A cute cartoon hamster wearing a pink cap standing on a bed.', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+12-07 20:39:43 auto round 0 picked {'vouloir': 1, 'état': 1, 'cour': 1, 'cours': 1, 'rester': 1, 'reste': 1, 'chaque': 1, 'femme': 0, 'prix': 1, 'point': 1, 'seul': 1, 'lieu': 1, 'vrai': 1, 'droit': 1, 'mettre': 1} still failing ['compter', 'prendre', 'politique', 'nom', 'coup']
+12-07 20:39:56 stopped 4B 354976
+12-07 20:41:07 key compter 0 34.6 s | GPU 6047 MiB, 65.91
+12-07 20:41:14 key compter 1 7.1 s | GPU 6047 MiB, 67.22
+12-07 20:41:25 key prendre 0 10.3 s | GPU 6047 MiB, 68.56
+12-07 20:41:32 key prendre 1 6.0 s | GPU 6047 MiB, 68.97
+12-07 20:41:41 key politique 0 7.2 s | GPU 6047 MiB, 69.53
+12-07 20:41:49 key politique 1 6.1 s | GPU 6047 MiB, 70.19
+12-07 20:41:57 key nom 0 7.1 s | GPU 6047 MiB, 70.88
+12-07 20:42:04 key nom 1 6.2 s | GPU 6047 MiB, 71.50
+12-07 20:42:12 key coup 0 7.1 s | GPU 6047 MiB, 71.53
+12-07 20:42:20 key coup 1 7.0 s | GPU 6049 MiB, 71.66
+12-07 20:42:39 pipeline restored: 4B healthy
+compter_0 {'what_it_shows': 'A cute hamster standing on a table with acorns in a kitchen.', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+compter_1 {'what_it_shows': 'A cute hamster surrounded by acorns and onions in a kitchen.', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+prendre_0 {'what_it_shows': 'A cute hamster holding a chocolate chip cookie in a kitchen.', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+prendre_1 {'what_it_shows': 'A cute cartoon hamster holding a cookie in a kitchen.', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+politique_0 {'what_it_shows': 'A cartoon hamster in a red tie holding an American flag on a stand.', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+politique_1 {'what_it_shows': 'A cartoon hamster in a tie holding a US flag on a podium.', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+nom_0 {'what_it_shows': 'A cute cartoon hamster in a classroom waving hello.', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+nom_1 {'what_it_shows': 'A cute cartoon hamster waving in a classroom.', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+coup_0 {'what_it_shows': 'A cartoon hamster holding a hammer, not hitting a nail.', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+coup_1 {'what_it_shows': 'A cartoon hamster holding a hammer, smiling happily.', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+12-07 20:42:58 auto round 1 picked {'vouloir': 1, 'état': 1, 'cour': 1, 'cours': 1, 'rester': 1, 'reste': 1, 'chaque': 1, 'femme': 0, 'prix': 1, 'point': 1, 'seul': 1, 'lieu': 1, 'vrai': 1, 'droit': 1, 'mettre': 1, 'politique': 1, 'nom': 0} still failing ['compter', 'prendre', 'coup']
+12-07 20:43:07 stopped 4B 372672
+12-07 20:44:25 key compter 0 40.6 s | GPU 5825 MiB, 66.75
+12-07 20:44:32 key compter 1 6.1 s | GPU 5825 MiB, 68.88
+12-07 20:44:39 key prendre 0 6.3 s | GPU 6049 MiB, 70.81
+12-07 20:44:45 key prendre 1 6.1 s | GPU 6049 MiB, 70.94
+12-07 20:44:53 key coup 0 7.1 s | GPU 6049 MiB, 71.31
+12-07 20:45:01 key coup 1 7.0 s | GPU 6049 MiB, 71.47
+12-07 20:45:20 pipeline restored: 4B healthy
+compter_0 {'what_it_shows': 'A cute hamster standing on a table with acorns in a kitchen.', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+compter_1 {'what_it_shows': 'A cute cartoon hamster standing on a wooden table with acorns.', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+prendre_0 {'what_it_shows': 'A cute cartoon hamster happily holding a cookie in a kitchen.', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+prendre_1 {'what_it_shows': 'A cute hamster happily eating cookies in a kitchen', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+coup_0 {'what_it_shows': 'A cartoon hamster holding a hammer.', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+coup_1 {'what_it_shows': 'A cartoon hamster holding a hammer, smiling happily.', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+12-07 20:45:32 auto round 2 picked {'vouloir': 1, 'état': 1, 'cour': 1, 'cours': 1, 'rester': 1, 'reste': 1, 'chaque': 1, 'femme': 0, 'prix': 1, 'point': 1, 'seul': 1, 'lieu': 1, 'vrai': 1, 'droit': 1, 'mettre': 1, 'politique': 1, 'nom': 0, 'prendre': 1} still failing ['compter', 'coup']
+12-07 20:45:43 stopped 4B 395500
+12-07 20:46:30 anim chaque 1 21.3 s
+12-07 20:46:44 anim cour 1 12.2 s
+12-07 20:46:56 anim cours 1 10.5 s
+12-07 20:47:08 anim droit 1 11.4 s
+12-07 20:47:20 anim femme 0 11.1 s
+12-07 20:47:33 anim lieu 1 12.2 s
+12-07 20:47:45 anim mettre 1 11.2 s
+12-07 20:47:57 anim nom 0 10.3 s
+12-07 20:48:10 anim point 1 12.2 s
+12-07 20:48:23 anim politique 1 12.1 s
+12-07 20:48:35 anim prendre 1 10.3 s
+12-07 20:48:48 anim prix 1 11.1 s
+12-07 20:49:02 anim reste 1 13.1 s
+12-07 20:49:17 anim rester 1 12.6 s
+12-07 20:49:31 anim seul 1 12.1 s
+12-07 20:49:44 anim vouloir 1 11.1 s
+12-07 20:49:56 anim vrai 1 11.4 s
+12-07 20:50:08 anim état 1 11.1 s
+12-07 20:50:22 pipeline restored: 4B healthy
+({'vouloir': 1, 'état': 1, 'cour': 1, 'cours': 1, 'rester': 1, 'reste': 1, 'chaque': 1, 'femme': 0, 'prix': 1, 'point': 1, 'seul': 1, 'lieu': 1, 'vrai': 1, 'droit': 1, 'mettre': 1, 'politique': 1, 'nom': 0, 'prendre': 1}, ['compter', 'coup'])
+12-07 20:50:22 all: batch 3 done, 4449 s so far
+12-07 20:50:30 stopped 4B 406236
+12-07 20:51:33 key penser 0 31.6 s | GPU 6049 MiB, 67.62
+12-07 20:51:40 key penser 1 6.0 s | GPU 6049 MiB, 68.81
+12-07 20:51:48 key groupe 0 7.0 s | GPU 6049 MiB, 69.12
+12-07 20:51:57 key groupe 1 6.1 s | GPU 6049 MiB, 70.38
+12-07 20:52:04 key maintenir 0 6.1 s | GPU 6049 MiB, 71.34
+12-07 20:52:11 key maintenir 1 7.0 s | GPU 6050 MiB, 71.19
+12-07 20:52:21 key maison 0 9.3 s | GPU 6050 MiB, 71.78
+12-07 20:52:29 key maison 1 7.1 s | GPU 6050 MiB, 72.19
+12-07 20:52:37 key saint 0 8.1 s | GPU 6050 MiB, 72.09
+12-07 20:52:45 key saint 1 7.1 s | GPU 6050 MiB, 72.50
+12-07 20:52:53 key tête 0 8.1 s | GPU 6050 MiB, 72.19
+12-07 20:53:04 key tête 1 7.1 s | GPU 6050 MiB, 72.44
+12-07 20:53:16 key aimer 0 8.1 s | GPU 6050 MiB, 71.78
+12-07 20:53:26 key aimer 1 7.1 s | GPU 6051 MiB, 71.25
+12-07 20:53:38 key enfant 0 7.5 s | GPU 6051 MiB, 71.00
+12-07 20:53:44 key enfant 1 6.2 s | GPU 6051 MiB, 70.91
+12-07 20:53:52 key famille 0 7.1 s | GPU 6051 MiB, 71.34
+12-07 20:54:01 key famille 1 8.4 s | GPU 6051 MiB, 70.31
+12-07 20:54:09 key parler 0 7.0 s | GPU 6051 MiB, 70.12
+12-07 20:54:19 key parler 1 7.0 s | GPU 6051 MiB, 69.88
+12-07 20:54:30 key suite 0 9.5 s | GPU 6051 MiB, 69.12
+12-07 20:54:37 key suite 1 6.0 s | GPU 5965 MiB, 69.69
+12-07 20:54:47 key besoin 0 9.2 s | GPU 5991 MiB, 69.88
+12-07 20:55:07 key besoin 1 6.1 s | GPU 5997 MiB, 70.06
+12-07 20:55:22 key demander 0 14.4 s | GPU 5997 MiB, 66.75
+12-07 20:55:29 key demander 1 6.0 s | GPU 5997 MiB, 68.09
+12-07 20:55:36 key demande 0 7.1 s | GPU 5997 MiB, 68.91
+12-07 20:55:44 key demande 1 7.1 s | GPU 5997 MiB, 68.47
+12-07 20:55:54 key genre 0 9.1 s | GPU 5997 MiB, 68.97
+12-07 20:56:05 key genre 1 6.1 s | GPU 6012 MiB, 69.78
+12-07 20:56:14 key société 0 7.1 s | GPU 6110 MiB, 69.03
+12-07 20:56:26 key société 1 6.0 s | GPU 6110 MiB, 69.19
+12-07 20:56:36 key trouver 0 8.0 s | GPU 6078 MiB, 67.81
+12-07 20:56:43 key trouver 1 7.1 s | GPU 6078 MiB, 67.72
+12-07 20:56:52 key passer 0 8.1 s | GPU 6110 MiB, 67.91
+12-07 20:57:01 key passer 1 7.0 s | GPU 6110 MiB, 67.38
+12-07 20:57:11 key question 0 9.0 s | GPU 6110 MiB, 67.53
+12-07 20:57:19 key question 1 7.1 s | GPU 6132 MiB, 67.94
+12-07 20:57:30 key fils 0 9.1 s | GPU 6057 MiB, 67.75
+12-07 20:57:38 key fils 1 7.0 s | GPU 6057 MiB, 68.69
+12-07 20:57:59 pipeline restored: 4B healthy
+penser_0 {'what_it_shows': 'A cute, fluffy hamster sitting on a bed.', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+penser_1 {'what_it_shows': 'A cute hamster sitting on a bed in a bedroom.', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+groupe_0 {'what_it_shows': 'Five cartoon hamsters standing together in a park.', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+groupe_1 {'what_it_shows': 'Three cute hamsters standing on a path in a park.', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+maintenir_0 {'what_it_shows': 'A cute cartoon hamster standing in front of a wooden structure.', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+maintenir_1 {'what_it_shows': 'A cartoon hamster holding a small box in a warehouse.', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+maison_0 {'what_it_shows': 'A cute hamster standing in front of a small house with a red roof.', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+maison_1 {'what_it_shows': 'A cute hamster standing in front of a red house', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+saint_0 {'what_it_shows': 'A cute hamster with a golden halo in a church', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+saint_1 {'what_it_shows': 'A cute hamster with a golden halo in a church.', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+tête_0 {'what_it_shows': 'A cute cartoon hamster standing in a bedroom.', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+tête_1 {'what_it_shows': 'A cute cartoon hamster standing in a bedroom.', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+aimer_0 {'what_it_shows': 'A cute, fluffy hamster sitting on a bed in a cozy room.', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+aimer_1 {'what_it_shows': 'A cute hamster sitting on a bed in a cozy room.', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+enfant_0 {'what_it_shows': 'A cute cartoon hamster holding an acorn in a park', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+enfant_1 {'what_it_shows': 'A cute hamster sitting on a park path', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+famille_0 {'what_it_shows': 'A cartoon hamster family of four on a sofa', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+famille_1 {'what_it_shows': 'Three cute hamsters sitting on a teal sofa in a cozy living room.', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+parler_0 {'what_it_shows': 'A cartoon hamster holding a microphone in a classroom.', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+parler_1 {'what_it_shows': 'A cute cartoon hamster in a classroom setting', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+suite_0 {'what_it_shows': 'A cute hamster standing on a bed in a bedroom.', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+suite_1 {'what_it_shows': 'A cute hamster standing on its hind legs in a bedroom.', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+besoin_0 {'what_it_shows': 'A cartoon hamster drinking water in a desert.', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+besoin_1 {'what_it_shows': 'A cartoon hamster in a desert holding a bottle of pink liquid.', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+demander_0 {'what_it_shows': 'A cute cartoon hamster standing in a classroom.', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+demander_1 {'what_it_shows': 'A cute cartoon hamster standing on a desk in a classroom.', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+demande_0 {'what_it_shows': 'A cartoon hamster holding a bowl of food in a kitchen.', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+demande_1 {'what_it_shows': 'A cartoon hamster holding a small pink bowl in a kitchen.', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+genre_0 {'what_it_shows': 'A cute hamster wearing a pink hat in front of a shelf of hats.', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+genre_1 {'what_it_shows': 'A cute hamster wearing a pink hat standing on a shelf with other hamsters and teacups.', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+société_0 {'what_it_shows': 'A cartoon hamster in a suit sitting at an office desk', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+société_1 {'what_it_shows': 'A cartoon hamster in a suit sitting at a desk.', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+trouver_0 {'what_it_shows': 'A cute hamster standing in dirt with an acorn nearby.', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+trouver_1 {'what_it_shows': 'A cute hamster holding a nut in a park', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+passer_0 {'what_it_shows': 'A cute hamster standing on a wooden bridge in a park.', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+passer_1 {'what_it_shows': 'A cute hamster standing on a wooden bridge in a park.', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+question_0 {'what_it_shows': 'A cute cartoon hamster in a classroom', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+question_1 {'what_it_shows': 'A cute cartoon hamster standing on a desk in a classroom.', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+fils_0 {'what_it_shows': 'A cute cartoon hamster standing on a sidewalk', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+fils_1 {'what_it_shows': 'Two anthropomorphic hamsters standing on a sidewalk', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+12-07 20:59:18 auto round 0 picked {'groupe': 1, 'maison': 1, 'saint': 1, 'tête': 1, 'famille': 1, 'parler': 0, 'besoin': 1, 'demander': 1, 'demande': 1, 'genre': 0, 'trouver': 0, 'passer': 1, 'question': 1, 'fils': 1} still failing ['penser', 'maintenir', 'aimer', 'enfant', 'suite', 'société']
+12-07 20:59:32 stopped 4B 403620
+12-07 21:00:41 key penser 0 37.7 s | GPU 6140 MiB, 66.22
+12-07 21:00:47 key penser 1 5.0 s | GPU 6140 MiB, 69.06
+12-07 21:00:55 key maintenir 0 7.0 s | GPU 6172 MiB, 69.28
+12-07 21:01:02 key maintenir 1 6.0 s | GPU 6172 MiB, 69.97
+12-07 21:01:09 key aimer 0 7.1 s | GPU 6044 MiB, 69.69
+12-07 21:01:17 key aimer 1 7.0 s | GPU 6044 MiB, 70.56
+12-07 21:01:32 key enfant 0 14.1 s | GPU 6076 MiB, 70.56
+12-07 21:01:39 key enfant 1 7.0 s | GPU 6076 MiB, 70.78
+12-07 21:01:48 key suite 0 8.1 s | GPU 6204 MiB, 71.12
+12-07 21:01:57 key suite 1 8.1 s | GPU 5756 MiB, 70.38
+12-07 21:02:06 key société 0 8.1 s | GPU 6044 MiB, 70.62
+12-07 21:02:13 key société 1 7.1 s | GPU 6044 MiB, 70.69
+12-07 21:02:33 pipeline restored: 4B healthy
+penser_0 {'what_it_shows': 'A cute hamster sitting on a bed in a bedroom.', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+penser_1 {'what_it_shows': 'A cute hamster sitting on a bed in a cozy room', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+maintenir_0 {'what_it_shows': 'A cute cartoon hamster holding a cardboard box.', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+maintenir_1 {'what_it_shows': 'A cartoon hamster holding a small box in a warehouse.', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+aimer_0 {'what_it_shows': 'A cute cartoon hamster sitting happily in a cozy bedroom.', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+aimer_1 {'what_it_shows': 'A cute cartoon hamster sitting on a bed', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+enfant_0 {'what_it_shows': 'A cute cartoon hamster sitting on a park path', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+enfant_1 {'what_it_shows': "A large hamster holding a small hamster's paw in a park.", 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+suite_0 {'what_it_shows': 'A cute, fluffy hamster standing on its hind legs in a bedroom.', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+suite_1 {'what_it_shows': 'A cute hamster standing in a bedroom', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+société_0 {'what_it_shows': 'A cartoon hamster in a suit standing at a desk.', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+société_1 {'what_it_shows': 'A cartoon hamster in a suit standing on a desk in an office.', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+12-07 21:02:55 auto round 1 picked {'groupe': 1, 'maison': 1, 'saint': 1, 'tête': 1, 'famille': 1, 'parler': 0, 'besoin': 1, 'demander': 1, 'demande': 1, 'genre': 0, 'trouver': 0, 'passer': 1, 'question': 1, 'fils': 1, 'enfant': 1, 'société': 1} still failing ['penser', 'maintenir', 'aimer', 'suite']
+12-07 21:03:04 stopped 4B 400000
+12-07 21:04:04 key penser 0 34.4 s | GPU 6219 MiB, 65.78
+12-07 21:04:10 key penser 1 6.1 s | GPU 6187 MiB, 66.94
+12-07 21:04:17 key maintenir 0 6.1 s | GPU 6155 MiB, 68.53
+12-07 21:04:24 key maintenir 1 6.1 s | GPU 6123 MiB, 69.56
+12-07 21:04:30 key aimer 0 6.1 s | GPU 6091 MiB, 69.91
+12-07 21:04:36 key aimer 1 5.0 s | GPU 6091 MiB, 71.91
+12-07 21:04:43 key suite 0 6.1 s | GPU 6123 MiB, 70.62
+12-07 21:04:50 key suite 1 5.0 s | GPU 6123 MiB, 71.66
+12-07 21:05:08 pipeline restored: 4B healthy
+penser_0 {'what_it_shows': 'A cute hamster sitting on a bed in a bedroom.', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+penser_1 {'what_it_shows': 'A cute cartoon hamster sitting on a bed', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+maintenir_0 {'what_it_shows': 'A cute cartoon hamster holding a small cardboard box.', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+maintenir_1 {'what_it_shows': 'A cute cartoon hamster standing next to a cardboard box.', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+aimer_0 {'what_it_shows': 'A cute cartoon hamster hugging a teddy bear on a bed.', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+aimer_1 {'what_it_shows': 'A cute cartoon hamster sitting happily with yarn nearby in a bedroom.', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+suite_0 {'what_it_shows': 'A cute cartoon hamster sitting on a bed next to a laptop.', 'q1': 'no', 'q2': 'yes', 'q3': 'yes', 'action': 0, 'background': 10}
+suite_1 {'what_it_shows': 'A cute hamster reading a book on a bed', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+12-07 21:05:24 auto round 2 picked {'groupe': 1, 'maison': 1, 'saint': 1, 'tête': 1, 'famille': 1, 'parler': 0, 'besoin': 1, 'demander': 1, 'demande': 1, 'genre': 0, 'trouver': 0, 'passer': 1, 'question': 1, 'fils': 1, 'enfant': 1, 'société': 1, 'aimer': 0, 'suite': 1} still failing ['penser', 'maintenir']
+12-07 21:05:32 stopped 4B 399744
+12-07 21:06:15 anim aimer 0 21.5 s
+12-07 21:06:26 anim besoin 1 10.2 s
+12-07 21:06:38 anim demande 1 11.2 s
+12-07 21:06:50 anim demander 1 11.1 s
+12-07 21:07:04 anim enfant 1 13.1 s
+12-07 21:07:17 anim famille 1 12.1 s
+12-07 21:07:31 anim fils 1 13.1 s
+12-07 21:07:44 anim genre 0 11.4 s
+12-07 21:08:00 anim groupe 1 14.2 s
+12-07 21:08:15 anim maison 1 13.2 s
+12-07 21:08:28 anim parler 0 12.1 s
+12-07 21:08:40 anim passer 1 10.4 s
+12-07 21:08:52 anim question 1 11.1 s
+12-07 21:09:05 anim saint 1 11.3 s
+12-07 21:09:22 anim société 1 15.3 s
+12-07 21:09:37 anim suite 1 14.1 s
+12-07 21:09:52 anim trouver 0 12.3 s
+12-07 21:10:04 anim tête 1 11.1 s
+12-07 21:10:17 pipeline restored: 4B healthy
+({'groupe': 1, 'maison': 1, 'saint': 1, 'tête': 1, 'famille': 1, 'parler': 0, 'besoin': 1, 'demander': 1, 'demande': 1, 'genre': 0, 'trouver': 0, 'passer': 1, 'question': 1, 'fils': 1, 'enfant': 1, 'société': 1, 'aimer': 0, 'suite': 1}, ['penser', 'maintenir'])
+12-07 21:10:17 all: batch 4 done, 5644 s so far
+12-07 21:10:25 stopped 4B 402032
+12-07 21:11:27 key heure 0 34.5 s | GPU 6219 MiB, 66.84
+12-07 21:11:34 key heure 1 5.0 s | GPU 6187 MiB, 69.03
+12-07 21:11:41 key jouer 0 6.1 s | GPU 6059 MiB, 70.00
+12-07 21:11:49 key jouer 1 6.0 s | GPU 6059 MiB, 70.44
+12-07 21:11:57 key marcher 0 7.1 s | GPU 6219 MiB, 70.59
+12-07 21:12:05 key marcher 1 7.1 s | GPU 6123 MiB, 71.09
+12-07 21:12:12 key sept 0 7.0 s | GPU 6219 MiB, 71.47
+12-07 21:12:20 key sept 1 7.1 s | GPU 6123 MiB, 70.34
+12-07 21:12:29 key huit 0 8.1 s | GPU 6219 MiB, 70.81
+12-07 21:12:36 key huit 1 7.0 s | GPU 6123 MiB, 70.81
+12-07 21:12:55 pipeline restored: 4B healthy
+heure_0 {'what_it_shows': 'A cartoon hamster standing in front of a wall clock.', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+heure_1 {'what_it_shows': 'A cartoon hamster standing on a clock face.', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+jouer_0 {'what_it_shows': 'A cute hamster playing with a red ball in a living room.', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+jouer_1 {'what_it_shows': 'A cute hamster playing with a red ball in a living room.', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+marcher_0 {'what_it_shows': 'A cute hamster standing on a park path', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+marcher_1 {'what_it_shows': 'A cute hamster walking on a sidewalk in a park.', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+sept_0 {'what_it_shows': 'Seven cartoon hamsters in an office setting', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+sept_1 {'what_it_shows': 'A group of cartoon hamsters in a classroom', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+huit_0 {'what_it_shows': 'A cute cartoon hamster surrounded by apples in a kitchen.', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+huit_1 {'what_it_shows': 'A cute hamster surrounded by apples in a kitchen.', 'q1': 'yes', 'q2': 'yes', 'q3': 'yes', 'action': 10, 'background': 10}
+12-07 21:13:17 auto round 0 picked {'heure': 1, 'jouer': 1, 'marcher': 1, 'sept': 1, 'huit': 1} still failing []
+12-07 21:13:25 stopped 4B 409316
+12-07 21:14:05 anim heure 1 22.3 s
+12-07 21:14:18 anim huit 1 11.2 s
+12-07 21:14:32 anim jouer 1 12.2 s
+12-07 21:14:47 anim marcher 1 13.2 s
+12-07 21:15:01 anim sept 1 13.3 s
+12-07 21:15:14 pipeline restored: 4B healthy
+({'heure': 1, 'jouer': 1, 'marcher': 1, 'sept': 1, 'huit': 1}, [])
+12-07 21:15:14 all: batch 5 done, 5941 s so far

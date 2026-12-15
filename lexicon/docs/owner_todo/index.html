@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>主人待辦</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="claude:search" content="一張待辦清單：列出 AI 需要主人親手做或決定的事，每件寫清楚為什麼、怎麼做、做在哪裡。看完做完就按「完成」，卡片收進已完成區，也可以復原。白色紙卡排成一欄，依急迫程度排序，像工作交接單。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&display=swap">
+<style>
+/* VOICE: calm hand-over sheet, plain words, nothing decorative
+   IDEA: a stack of job tickets on a clipboard; each ticket says why, how, where
+   PICTURE: the ticket list itself, first thing under the title
+   COLOUR and TYPE: warm paper white, ink near-black, one signal orange for "急"; Noto Sans TC
+   LAYOUT: one column ≤ 760px, tickets full width, done ones folded at the bottom */
+:root{color-scheme:light dark;
+  --bg:light-dark(#f3f1ec,#15161a);--card:light-dark(#ffffff,#1f2126);--ink:light-dark(#1b1c1f,#ecebe7);
+  --soft:light-dark(#5f6168,#a3a5ad);--line:light-dark(#dedad1,#33363d);--hot:light-dark(#d9480f,#ff8a4c);
+  --chip:light-dark(#efece5,#2a2d33);--ok:light-dark(#2b8a3e,#69db7c);--btn:light-dark(#1b1c1f,#ecebe7);--btnink:light-dark(#ffffff,#15161a);--run:light-dark(#1c64d9,#74a9ff)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:760px;margin:0 auto;padding-block:clamp(24px,4vw,48px);padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1{font-size:clamp(28px,5vw,40px);line-height:1.1;margin:0 0 6px;text-wrap:balance}
+.lead{color:var(--soft);margin:0 0 22px}
+.count{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 20px}
+.count span{background:var(--chip);border-radius:999px;padding:4px 12px;font-size:14px}
+.count b{font-size:16px}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 16px}
+.filters button{font:inherit;font-size:14px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:6px 14px;min-height:36px;cursor:pointer}
+.filters button[aria-pressed=true]{background:var(--btn);color:var(--btnink);border-color:var(--btn)}
+.list{display:grid;gap:14px}
+.t{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 18px 16px;display:grid;gap:10px}
+.t.hot{border-left:5px solid var(--hot)}
+.top{display:flex;gap:8px;align-items:center;flex-wrap:wrap;font-size:13px;color:var(--soft)}
+.tag{background:var(--chip);border-radius:6px;padding:1px 8px;color:var(--ink)}
+.urgent{color:var(--hot);font-weight:700}
+.t h2{font-size:19px;line-height:1.35;margin:0}
+.why{margin:0;color:var(--soft)}
+.t ol{margin:0;padding-left:1.4em}.t li{margin:2px 0}
+.warn{background:light-dark(#fff4e6,#3a2a1c);border-radius:8px;padding:8px 12px;margin:0;font-size:15px}
+.where{font-size:14px;color:var(--soft);overflow-wrap:anywhere;margin:0}
+.where a{color:inherit}
+.row{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.done{font:inherit;font-weight:700;background:var(--btn);color:var(--btnink);border:0;border-radius:10px;padding:10px 22px;min-height:44px;cursor:pointer}
+.done:focus-visible,.filters button:focus-visible,.undo:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+.meta{font-size:13px;color:var(--soft)}
+.empty{text-align:center;color:var(--soft);padding:40px 10px;border:1px dashed var(--line);border-radius:14px}
+details{margin-top:26px}summary{cursor:pointer;color:var(--soft);padding:8px 0}
+.fin{display:flex;justify-content:space-between;gap:10px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line);font-size:15px}
+.fin s{color:var(--soft)}
+.undo{font:inherit;font-size:14px;background:none;border:1px solid var(--line);color:var(--ink);border-radius:8px;padding:6px 12px;min-height:36px;cursor:pointer}
+.status{font-size:14px;color:var(--soft);margin:0 0 14px}
+@media (prefers-reduced-motion:no-preference){.t{transition:opacity .25s}.t.going{opacity:0}}
+/* tabs + flows (owner 12/8 「做一個流程介面，我才知道現在在甚麼流程」) */
+.tabs{display:flex;gap:6px;margin:0 0 20px;border-bottom:1px solid var(--line)}
+.tabs button{font:inherit;font-weight:700;background:none;border:0;border-bottom:3px solid transparent;color:var(--soft);padding:8px 14px;min-height:44px;cursor:pointer}
+.tabs button[aria-selected=true]{color:var(--ink);border-bottom-color:var(--ink)}
+.tabs button:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+.tabs .n{background:var(--hot);color:#fff;border-radius:999px;font-size:12px;padding:0 7px;margin-left:6px}
+.f{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;display:grid;gap:12px}
+.f.wait{border-left:5px solid var(--hot)}
+.f h2{font-size:19px;line-height:1.35;margin:0}
+.now{margin:0;font-size:15px}
+.now b{color:var(--run)}
+.now .wt b{color:var(--hot)}
+.bar{height:6px;background:var(--chip);border-radius:99px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--ok);border-radius:99px}
+.steps{list-style:none;margin:0;padding:0;display:grid}
+.steps li{display:grid;grid-template-columns:26px 1fr;gap:10px;position:relative;padding-bottom:12px}
+.steps li:last-child{padding-bottom:0}
+.steps li:not(:last-child)::before{content:"";position:absolute;left:12px;top:24px;bottom:0;width:2px;background:var(--line)}
+.steps li.s-done:not(:last-child)::before{background:var(--ok)}
+.dot{width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font-size:13px;font-weight:700;border:2px solid var(--line);background:var(--card);color:var(--soft);position:relative;z-index:1}
+.s-done .dot{background:var(--ok);border-color:var(--ok);color:var(--btnink)}
+.s-doing .dot{border-color:var(--run);color:var(--run)}
+.s-wait .dot{border-color:var(--hot);color:var(--hot)}
+.steps .name{font-size:15px;line-height:26px}
+.s-done .name{color:var(--soft)}
+.s-doing .name{font-weight:700}
+.steps li.s-wait .name{font-weight:700;color:var(--hot)}
+.steps .note{display:block;font-size:13px;color:var(--soft);line-height:1.5}
+@media (prefers-reduced-motion:no-preference){.s-doing .dot::after{content:"";position:absolute;inset:-6px;border-radius:50%;border:2px solid var(--run);animation:p 1.6s ease-out infinite}@keyframes p{from{opacity:.8;transform:scale(.7)}to{opacity:0;transform:scale(1.2)}}}
+.legend{display:flex;gap:14px;flex-wrap:wrap;font-size:13px;color:var(--soft);margin:0 0 14px}
+.legend span::before{content:"";display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px;vertical-align:-1px}
+.legend .l1::before{background:var(--ok)}.legend .l2::before{border:2px solid var(--run)}.legend .l3::before{border:2px solid var(--hot)}.legend .l4::before{border:2px solid var(--line)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="tabs" role="tablist">
+    <button type="button" role="tab" id="tab-flow" data-tab="flow" aria-selected="true">流程進度</button>
+    <button type="button" role="tab" id="tab-todo" data-tab="todo" aria-selected="false">要你做的事<span class="n" id="tabn" hidden></span></button>
+  </div>
+  <p class="status" id="status">讀取中…</p>
+  <section id="v-flow">
+    <h1>現在做到哪裡</h1>
+    <p class="lead">每一條工作線一張卡，由上往下是步驟。藍色是正在做的，橘色是在等你，綠色是做完的。</p>
+    <p class="legend"><span class="l1">做完</span><span class="l2">正在做</span><span class="l3">等你</span><span class="l4">還沒開始</span></p>
+    <div class="list" id="flows"></div>
+  </section>
+  <section id="v-todo" hidden>
+    <h1>要你做的事</h1>
+    <p class="lead">AI 做不了、需要你本人動手或決定的事都在這裡。做完按「完成」，卡片會收到最下面，按錯可以復原。</p>
+    <div class="count" id="count"></div>
+    <div class="filters" id="filters"></div>
+    <div class="list" id="list"></div>
+    <details id="finbox" hidden><summary id="finsum">已完成</summary><div id="fin"></div></details>
+  </section>
+</div>
+<script>
+{
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const link = u => /^https:\/\//.test(u) || /^http:\/\/127\.0\.0\.1/.test(u) ? `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(u)}</a>` : esc(u);
+let items = [], flows = [], db = null, filter = '全部';
+const order = {high: 0, normal: 1, low: 2};
+
+function render() {
+  const open = items.filter(i => !i.done).sort((a, b) => (order[a.priority] ?? 1) - (order[b.priority] ?? 1) || String(a.added).localeCompare(String(b.added)));
+  const done = items.filter(i => i.done).sort((a, b) => String(b.doneAt).localeCompare(String(a.doneAt)));
+  const cats = ['全部', ...new Set(open.map(i => i.category || '其他'))];
+  if (!cats.includes(filter)) filter = '全部';
+  const hot = open.filter(i => i.priority === 'high').length;
+  $('count').innerHTML = `<span>待做 <b>${open.length}</b></span>` + (hot ? `<span class="urgent">急 ${hot}</span>` : '') + `<span>已完成 ${done.length}</span>`;
+  $('filters').innerHTML = cats.length > 2 ? cats.map(c => `<button type="button" data-f="${esc(c)}" aria-pressed="${c === filter}">${esc(c)}</button>`).join('') : '';
+  const shown = open.filter(i => filter === '全部' || (i.category || '其他') === filter);
+  $('list').innerHTML = shown.length ? shown.map(i => `
+    <article class="t${i.priority === 'high' ? ' hot' : ''}" id="t-${esc(i.id)}">
+      <div class="top">${i.priority === 'high' ? '<span class="urgent">急</span>' : ''}<span class="tag">${esc(i.category || '其他')}</span><span>${esc(i.added || '')}</span>${i.by ? `<span>· ${esc(i.by)}</span>` : ''}</div>
+      <h2>${esc(i.title)}</h2>
+      ${i.why ? `<p class="why">${esc(i.why)}</p>` : ''}
+      ${Array.isArray(i.steps) && i.steps.length ? `<ol>${i.steps.map(s => `<li>${esc(s)}</li>`).join('')}</ol>` : ''}
+      ${i.warn ? `<p class="warn">⚠ ${esc(i.warn)}</p>` : ''}
+      ${i.where ? `<p class="where">在哪裡：${link(i.where)}</p>` : ''}
+      <div class="row"><span class="meta">${i.time ? '大約 ' + esc(i.time) : ''}</span><button type="button" class="done" data-done="${esc(i.id)}">完成</button></div>
+    </article>`).join('') : `<div class="empty">${open.length ? '這個分類沒有待做的事' : '目前沒有要你做的事 🎉'}</div>`;
+  $('finbox').hidden = !done.length;
+  $('finsum').textContent = `已完成（${done.length}）`;
+  const tn = $('tabn'); tn.hidden = !open.length; tn.textContent = open.length;
+  $('fin').innerHTML = done.map(i => `<div class="fin"><s>${esc(i.title)}</s><button type="button" class="undo" data-undo="${esc(i.id)}">復原</button></div>`).join('');
+}
+
+async function setDone(id, val) {
+  const it = items.find(i => i.id === id);
+  if (!it || !db) return;
+  const card = $('t-' + id);
+  if (card && val) card.classList.add('going');
+  try {
+    await db.doc('todos/' + id).update({done: val, doneAt: val ? new Date().toLocaleString('zh-TW', {hour12: false}) : ''});
+  } catch (e) {
+    if (card) card.classList.remove('going');
+    $('status').textContent = '沒有存成功，請再按一次（' + (e && e.message ? e.message : e) + '）';
+  }
+}
+
+const MARK = {done: '✓', doing: '●', wait: '!', todo: ''};
+function renderFlows() {
+  const list = flows.filter(f => !f.hidden).sort((a, b) => (a.order ?? 99) - (b.order ?? 99));
+  $('flows').innerHTML = list.length ? list.map(f => {
+    const st = Array.isArray(f.steps) ? f.steps : [];
+    const n = st.filter(s => s.state === 'done').length;
+    const doing = st.filter(s => s.state === 'doing'), waits = st.filter(s => s.state === 'wait');
+    const waiting = waits.length > 0, next = st.find(s => s.state === 'todo');
+    const now = [doing.length ? `<b>正在做：</b>${doing.map(s => esc(s.name)).join('、')}` : '',
+      waits.length ? `<span class="wt"><b>等你：</b>${waits.map(s => esc(s.name)).join('、')}</span>` : '',
+      !doing.length && !waits.length ? (next ? `<b>下一步：</b>${esc(next.name)}` : '<b>全部做完了</b>') : ''].filter(Boolean).join('<br>');
+    return `<article class="f${waiting ? ' wait' : ''}">
+      <div class="top"><span class="tag">${esc(f.category || '其他')}</span>${f.updated ? `<span>更新 ${esc(f.updated)}</span>` : ''}${f.session ? `<span>· ${esc(f.session)}</span>` : ''}</div>
+      <h2>${esc(f.title)}</h2>
+      <p class="now">${now}</p>
+      <div class="bar" role="img" aria-label="完成 ${n} / ${st.length} 步"><i style="width:${st.length ? Math.round(n / st.length * 100) : 0}%"></i></div>
+      <ol class="steps">${st.map(s => `<li class="s-${esc(s.state || 'todo')}"><span class="dot" aria-hidden="true">${MARK[s.state] ?? ''}</span><span class="name">${esc(s.name)}${s.note ? `<span class="note">${esc(s.note)}</span>` : ''}</span></li>`).join('')}</ol>
+    </article>`;
+  }).join('') : '<div class="empty">目前沒有進行中的工作</div>';
+}
+function showTab(t) {
+  for (const k of ['flow', 'todo']) { $('v-' + k).hidden = k !== t; $('tab-' + k).setAttribute('aria-selected', k === t); }
+  try { localStorage.setItem('tab', t); } catch (e) {}
+}
+
+document.addEventListener('click', e => {
+  const tb = e.target.closest('[data-tab]'); if (tb) showTab(tb.dataset.tab);
+  const d = e.target.closest('[data-done]'), u = e.target.closest('[data-undo]'), f = e.target.closest('[data-f]');
+  if (d) setDone(d.dataset.done, true);
+  if (u) setDone(u.dataset.undo, false);
+  if (f) { filter = f.dataset.f; render(); }
+});
+
+try { if (localStorage.getItem('tab') === 'todo') showTab('todo'); } catch (e) {}
+(async () => {
+  const timer = setTimeout(() => { if (!items.length) $('status').textContent = '還在連線，請稍候；一直沒出現的話請重新整理頁面。'; }, 10000);
+  db = await claude.use('db');
+  if (!db) { clearTimeout(timer); $('status').textContent = '請先登入 claude.ai 才看得到清單。'; return; }
+  db.collection('todos').onSnapshot(snap => {
+    clearTimeout(timer);
+    items = snap.docs.map(d => ({id: d.id, ...d.data()}));
+    $('status').textContent = '';
+    render();
+  }, err => { clearTimeout(timer); $('status').textContent = '讀不到清單：' + (err && err.message ? err.message : err); });
+  db.collection('flows').onSnapshot(snap => {
+    flows = snap.docs.map(d => ({id: d.id, ...d.data()}));
+    $('status').textContent = '';
+    renderFlows();
+  }, err => { $('status').textContent = '讀不到流程：' + (err && err.message ? err.message : err); });
+})();
+}
+</script>
+</body>
+</html>

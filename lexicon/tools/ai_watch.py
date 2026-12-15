@@ -397,7 +397,8 @@ def load_handled() -> set[int]:
 
 
 def gpu_users(top: int = 4) -> str:
-    """Which processes use the GPU now (Windows GPU Engine counters), e.g. 'llama-server 88% dwm 12%'."""
+    """GPU users with PID/birth time; peak engine %, not a sum of engines."""
+    sampled_at = time.time()
     try:
         out = subprocess.run(["powershell", "-NoProfile", "-Command",
                               "(Get-Counter '\\GPU Engine(*)\\Utilization Percentage' -ErrorAction SilentlyContinue).CounterSamples"
@@ -405,18 +406,45 @@ def gpu_users(top: int = 4) -> str:
                              capture_output=True, text=True, timeout=20, creationflags=NO_WINDOW).stdout
     except (OSError, subprocess.SubprocessError):
         return "?"
-    by_pid: dict[int, int] = {}
+    return format_gpu_users(out, sampled_at, top)
+
+
+def format_gpu_users(out: str, sampled_at: float, top: int = 4) -> str:
+    """Keep identity and busiest engine; engine counters can overlap (>100% summed).
+
+    A PID born after sampling started may have been reused: never attribute the
+    old counter to that process. Only a script basename is logged, never args.
+    """
+    by_pid: dict[int, tuple[int, str]] = {}
     for row in out.split():
-        pid, _, pct = row.partition("=")
-        if "pid_" in pid and pct.isdigit():
-            n = int(pid.split("pid_")[1].split("_")[0])
-            by_pid[n] = by_pid.get(n, 0) + int(pct)
-    names = []
-    for pid, pct in sorted(by_pid.items(), key=lambda kv: -kv[1])[:top]:
+        instance, sep, pct = row.partition("=")
+        if not sep or not instance.startswith("pid_") or not pct.isdigit():
+            continue
         try:
-            names.append(f"{psutil.Process(pid).name().removesuffix('.exe')} {pct}%")
+            pid = int(instance.split("_")[1])
+        except (ValueError, IndexError):
+            continue
+        value = int(pct)
+        engine = instance.rsplit("engtype_", 1)[-1] if "engtype_" in instance else "unknown"
+        if value > by_pid.get(pid, (0, ""))[0]:
+            by_pid[pid] = (value, engine)
+    names = []
+    for pid, (pct, engine) in sorted(by_pid.items(), key=lambda kv: -kv[1][0])[:top]:
+        identity = f"pid{pid} identity-unavailable"
+        try:
+            proc = psutil.Process(pid)
+            born = proc.create_time()
+            if born <= sampled_at:
+                identity = f"{proc.name().removesuffix('.exe')} pid{pid} born={born:.3f}"
+                try:
+                    script = next((Path(arg).name for arg in proc.cmdline()[1:] if arg.endswith('.py')), None)
+                    if script:
+                        identity += f" script={script}"
+                except psutil.Error:
+                    pass
         except psutil.Error:
-            names.append(f"pid{pid} {pct}%")
+            pass
+        names.append(f"{identity} peak-engine={pct}%/{engine}")
     return " ".join(names) or "-"
 
 

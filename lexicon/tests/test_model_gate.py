@@ -47,3 +47,17 @@ def test_one_slot_is_one_call_at_a_time(monkeypatch, tmp_path):
 
 def test_three_slots_run_together(monkeypatch, tmp_path):
     assert _run(monkeypatch, tmp_path, 3) == 3
+
+
+
+def test_rest_written_by_model_gate_keeps_a_later_tagger_rest(monkeypatch, tmp_path):
+    # Card #1684 / issue #1976: model_gate must not shorten a rest the tagger wrote to the same file.
+    import json
+    _run(monkeypatch, tmp_path, 1)  # points LOCK/STATE/LOG at tmp_path
+    monkeypatch.setenv("TAGGER_GPU_DUTY", "0.5")
+    later = time.time() + 3600
+    seen = iter([0.0])  # first read: the pre-call wait loop sees no rest; later reads: the tagger's longer rest
+    monkeypatch.setattr(model_gate, "_quiet_until", lambda: next(seen, later))
+    monkeypatch.setattr(model_gate.urllib.request, "urlopen", lambda req, timeout=None: io.BytesIO(b"{}"))
+    model_gate.urlopen("x")
+    assert json.loads((tmp_path / "model_gate.json").read_text())["quiet_until"] == later

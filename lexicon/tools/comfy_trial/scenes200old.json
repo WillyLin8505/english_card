@@ -1,0 +1,62 @@
+{
+ "porter": {
+  "scene": "a hamster standing in a living room next to a big cardboard box on the floor",
+  "action": "The hamster bends down, lifts the big box with both arms, and carries it across the room, walking step by step.",
+  "check": "a hamster carrying a big box",
+  "meaning": "to carry",
+  "gloss": "to carry; to support, to bear",
+  "pos": "verb",
+  "rank": 241,
+  "by": "claude"
+ },
+ "eau": {
+  "scene": "a hamster standing at a kitchen sink under a tap, holding an empty glass",
+  "action": "The hamster turns on the tap, clear water pours into the glass and fills it up, splashing a little.",
+  "check": "a hamster filling a glass with water",
+  "meaning": "water",
+  "gloss": "water, a liquid that is transparent, colorless, odorless, and tasteless in its pure form, ",
+  "pos": "noun",
+  "rank": 245,
+  "by": "claude"
+ },
+ "livre": {
+  "scene": "a hamster sitting in an armchair holding a big closed red book",
+  "action": "The hamster opens the big red book, turns a page, and reads it with a happy, curious face.",
+  "check": "a hamster reading a book",
+  "meaning": "book",
+  "gloss": "book; metrical pound, half a kilogramme, 500 g",
+  "pos": "noun",
+  "rank": 357,
+  "by": "claude"
+ },
+ "écrire": {
+  "scene": "a hamster sitting at a desk with a pencil and a sheet of paper",
+  "action": "The hamster picks up the pencil and writes on the paper, its paw moving across the page, and lines of writing appear.",
+  "check": "a hamster writing with a pencil",
+  "meaning": "to write",
+  "gloss": "to write",
+  "pos": "verb",
+  "rank": 397,
+  "by": "claude"
+ },
+ "banane": {
+  "scene": "a hamster sitting on a table holding a big yellow banana",
+  "action": "The hamster peels the big yellow banana strip by strip and takes a big bite.",
+  "check": "a hamster eating a banana",
+  "meaning": "banana",
+  "gloss": "banana (the fruit); chopper, copter, whirlybird (a two-rotor helicopter)",
+  "pos": "noun",
+  "rank": 447,
+  "by": "claude"
+ },
+ "lampe": {
+  "scene": "a hamster sitting at a desk in a dark room next to a desk lamp that is off",
+  "action": "The hamster pulls the switch, the desk lamp turns on, and warm light fills the room.",
+  "check": "a hamster turning on a lamp",
+  "meaning": "lamp",
+  "gloss": "lamp, light; bulb",
+  "pos": "noun",
+  "rank": 466,
+  "by": "claude"
+ }
+}

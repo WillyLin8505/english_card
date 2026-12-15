@@ -29,7 +29,7 @@ sys.path.insert(0, str(ROOT))
 
 from app import qc as pack_qc  # noqa: E402
 from app.text import native_latin_issue  # noqa: E402
-from app.quality import example_flags, example_words  # noqa: E402
+from app.quality import example_flags, example_is_vulgar, example_words  # noqa: E402
 
 OUT = ROOT / "lexicon" / "exports" / "quality" / "scan"
 SAMPLE_MAX = 30
@@ -348,6 +348,20 @@ def scan_pack(pack: dict) -> dict:
         f"{lx.get('lemma')}:{_example_text(ex)[:50]}"
         for lx, ex in examples if VULGAR.search(_example_text(ex))
     ]
+    # Card #1671: split the literal hits into 漏標 (profane but no "vulgar" flag) and
+    # neutral ones (a name, "retard" = delay); the pack rule is quality.example_is_vulgar.
+    vulgar_unmarked, vulgar_neutral = [], []
+    for lx in full:
+        labels = {s.get("id"): s.get("labels") or [] for s in lx.get("senses") or []}
+        for ex in lx.get("examples") or []:
+            text = _example_text(ex)
+            flagged = "vulgar" in (ex.get("quality_flags") or [])
+            is_v = example_is_vulgar(text, labels.get(ex.get("sense_id"), ()))
+            row = f"{lx.get('lemma')}:{text[:50]}"
+            if is_v and not flagged:
+                vulgar_unmarked.append(row)
+            elif VULGAR.search(text) and not is_v and not flagged:
+                vulgar_neutral.append(row)
     vulgar_relations = []
     for lx in full:
         rel = lx.get("relations") or []
@@ -470,6 +484,8 @@ def scan_pack(pack: dict) -> dict:
             "examples_missing_lemma": _example_check(missing_lemma),
             "full_without_examples": _check(len(no_examples), no_examples),
             "examples_profanity": _check(len(vulgar_examples), vulgar_examples),
+            "examples_vulgar_unmarked": _check(len(vulgar_unmarked), vulgar_unmarked),
+            "examples_profanity_neutral": _check(len(vulgar_neutral), vulgar_neutral),
             "relations_profanity": _check(len(vulgar_relations), vulgar_relations),
         }},
         "F": {"title": GROUPS["F"], "checks": {

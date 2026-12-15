@@ -1253,6 +1253,8 @@ class LocalCalc(SourceAdapter):
                     continue  # do not bind a compound fragment or suspected name (#1621)
                 if ctx.target == "fr" and fr_noun_verb_use(item.get("text", ""), forms, set(by_pos)):
                     continue  # another verb or unresolved homograph: never force the noun
+                if ctx.target == "fr" and fr_participle_use(item.get("text", ""), forms, set(by_pos)):
+                    continue  # «a décliné»: the verb's participle, never the adjective (#1970)
                 if item.get("sense_key") and any(s.get("sense_key") == item["sense_key"]
                                                  for s in senses):
                     C.append(Candidate(f, ctx.target, {"example_key": k,
@@ -1275,6 +1277,12 @@ class LocalCalc(SourceAdapter):
                 words = (set(tokens(item.get("text", "")))
                          - ENGLISH_STOPWORDS - SENSE_COUNT_WORDS - forms) \
                     if ctx.target == "en" else set()
+                # Card #1665: an English learner's French example carries its
+                # English translation, which shares words with the gloss
+                # (creuset «melting pot», crevé «exhausted»).
+                tr_words = _fr_translation_words(ctx, k) if ctx.target == "fr" else set()
+                if tr_words:
+                    words = tr_words
                 ranked = []
                 for s in senses:
                     if use and s.get("pos") and s.get("pos") != use and any(
@@ -1282,6 +1290,8 @@ class LocalCalc(SourceAdapter):
                         continue  # mugged is the verb, the mug the noun
                     gloss = (set(tokens(s.get("gloss", "")))
                              - ENGLISH_STOPWORDS - SENSE_COUNT_WORDS - forms)
+                    if tr_words:
+                        gloss = _stems(re.sub(r"\([^)]*\)", " ", s.get("gloss", "")))
                     ranked.append((len(words & gloss), s))
                 ranked.sort(key=lambda pair: pair[0], reverse=True)
                 score, best = ranked[0] if ranked else (0, None)
@@ -1310,13 +1320,22 @@ class LocalCalc(SourceAdapter):
                 pool = by_pos.get(usage) or []
                 first = common[0] if common else next(
                     (x for x in pool if not _other_etymology(x)), (pool or [None])[0])
+                if first is not None and tr_words and FR_SKIP_UNHIT_GUESS and len(by_pos.get(usage) or []) > 1:
+                    # Card #1666: the English translation was read and shares no
+                    # word with any sense — daube 「低品質」 is not the stew,
+                    # débiter 「胡說」 not 「sell」. A guess among several senses
+                    # is worse than no binding; the example stays on the word.
+                    continue
                 if first is not None:
                     value = {"example_key": k, "sense_key": first.get("sense_key")}
                     # Kaikki order is not frequency order (spell 「使著魔」
                     # before 「拼字」): a guess among several senses says so,
                     # and Qwen picks the sense later (card #528,
                     # tools/card528_pick.py).
-                    if len(by_pos.get(usage) or []) > 1:
+                    # French: a part of speech the sentence does not show is a guess too
+                    # (croate «Croatian» adjective or the language, card #1665).
+                    if len(by_pos.get(usage) or []) > 1 or (
+                            ctx.target == "fr" and use not in by_pos and len(by_pos) > 1):
                         value["evidence"] = "fallback"
                     C.append(Candidate(f, ctx.target, value, k, slot=k, confidence=0.4))
         elif f == "stress":
@@ -1343,6 +1362,36 @@ PHRASE_END = {"is", "was", "are", "were", "be", "been", "of", "in", "on", "at", 
               "have", "will", "can", "could", "would", "should", "must", "may", "might", "did",
               "does", "do", "into", "onto", "under", "over", "behind", "near", "as", "so",
               "than", "then", "there", "here", "too", "again", "now", "yet", "still", "s"}
+
+
+
+# Card #1666: False brings back the first-sense guess for a French example whose
+# translation shares no word with the glosses (measurement switch).
+FR_SKIP_UNHIT_GUESS = True
+
+
+def _stems(text: str) -> set[str]:
+    """English words of a gloss or translation, -s/-ed/-ing/-e cut, no stopwords."""
+    out = set()
+    for w in tokens(text or ""):
+        if w in ENGLISH_STOPWORDS or w in SENSE_COUNT_WORDS or len(w) < 3:
+            continue
+        for suf in ("ing", "ed", "es", "s"):
+            if w.endswith(suf) and len(w) - len(suf) >= 4:
+                w = w[:-len(suf)]
+                break
+        out.add(w.rstrip("e") if len(w) > 4 else w)
+    return out
+
+
+def _fr_translation_words(ctx: Context, key: str) -> set[str]:
+    """Stems of the example's English translation (native English only)."""
+    if ctx.native != "en":
+        return set()
+    for t in ctx.items("example_translation"):
+        if t.get("example_key") == key:
+            return _stems(t.get("text", ""))
+    return set()
 
 
 def _bare_ipa(ipa: str | None) -> str:
@@ -1716,6 +1765,57 @@ def fr_adverbial_phrase(text: str, forms, own_pos) -> bool:
         (i > 0 and toks[i - 1] == "tant")
         or (i > 2 and toks[i - 3] == "de" and toks[i - 1] == "en" and toks[i - 2] in ("mal", "pire", "bien"))
         for i in idx)
+
+
+# Auxiliary avoir (any form) and the adverbs that may sit between it and the
+# participle: «il a poliment décliné», «je ne l'ai pas déduit».
+_FR_AVOIR = {"ai", "as", "a", "avons", "avez", "ont", "avais", "avait", "avions", "aviez",
+             "avaient", "aurai", "auras", "aura", "aurons", "aurez", "auront", "aurais",
+             "aurait", "aurions", "auriez", "auraient", "aie", "aies", "ait", "ayons",
+             "ayez", "aient", "eu", "eut", "avoir", "ayant"}
+# Reflexive passé composé: «il s'est écarté», «elles se sont écartées» (#1972).
+_FR_ETRE_REFLEXIVE = {"est", "es", "suis", "sommes", "êtes", "sont", "était", "étaient", "été",
+                      "sera", "seront", "serait", "seraient", "soit", "soient", "fut", "étions", "étiez"}
+_FR_REFLEXIVE_PRON = {"se", "s", "me", "m", "te", "t", "nous", "vous"}
+_FR_PARTICIPLE_ADVERBS = {"pas", "jamais", "déjà", "bien", "plus", "encore", "trop", "aussi",
+                          "pu", "ne", "n", "non", "même", "toujours", "souvent", "vite"}
+
+
+def _fr_past_participle(form: str) -> bool:
+    """Whether French Wiktionary has ``form`` as a past participle of a verb
+    (décliné, été). envie / hâte are the verbs' present forms, not participles."""
+    from .. import kaikki_index
+    return any(e.get("pos") == "verb" and any({"participle", "past"} <= set(s.get("tags") or [])
+                                              for s in e.get("senses") or [])
+               for e in kaikki_index.lookup("fr", form) or []
+               if str(e.get("word", "")).lower() == form)
+
+
+def fr_participle_use(text: str, forms, own_pos) -> bool:
+    """A past participle after avoir is the verb, not this word's adjective or
+    noun (問題回報 #1970: «Il a poliment décliné l'offre» bound to adj declined;
+    «J'ai déduit de cette lettre» to adj deducted). True only when the entry
+    has no verb reading and every occurrence of the headword is such a
+    participle. Needs the Kaikki index to know the word is a verb form."""
+    if "verb" in own_pos or not forms:
+        return False
+    toks, _ = _fr_tokens(text)
+    idx = [i for i, t in enumerate(toks) if t in forms]
+    if not idx:
+        return False
+    for i in idx:
+        j = i - 1
+        while j >= 0 and (toks[j] in _FR_PARTICIPLE_ADVERBS or toks[j].endswith("ment")):
+            j -= 1
+        if j < 0 or not _fr_past_participle(toks[i]):
+            return False
+        if toks[j] in _FR_AVOIR:
+            continue
+        # s'est / se sont / nous sommes + participle: a reflexive verb (#1972)
+        if toks[j] in _FR_ETRE_REFLEXIVE and j > 0 and toks[j - 1] in _FR_REFLEXIVE_PRON:
+            continue
+        return False
+    return True
 
 
 def _usage_pos_fr(text: str, forms, verb_only) -> str | None:

@@ -1,0 +1,6 @@
+{
+ "_doc": "Playbook 通則 8: the same 10 words for every new animal (python ltx100.py fast --set paw --paw --mascot <name> --benchmark).",
+ "words": ["boire", "manger", "prendre", "crayon", "livre", "tasse", "ouvrir", "courir", "lampe", "donner"],
+ "why": {"boire": "液體、低頭", "manger": "嘴、拿食物", "prendre": "抓取", "crayon": "細長物（最難的抓握）", "livre": "大物件、翻頁",
+         "tasse": "小物件、捧", "ouvrir": "推、拉", "courir": "全身動作", "lampe": "光線、小動作", "donner": "兩隻主角"}
+}

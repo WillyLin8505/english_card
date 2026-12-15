@@ -1,0 +1,83 @@
+{
+ "banane_1": {
+  "what_it_shows": "A fluffy hamster eating a banana surrounded by bananas",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10,
+  "sec": 34.5
+ },
+ "eau_1": {
+  "what_it_shows": "A hamster fills a glass with water at a kitchen sink.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10,
+  "sec": 15.8
+ },
+ "lampe_1": {
+  "what_it_shows": "A cute cartoon hamster standing on a desk with lamps and office items.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10,
+  "sec": 12.2
+ },
+ "livre_1": {
+  "what_it_shows": "A cartoon hamster reading a red book in a pink armchair.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10,
+  "sec": 8.8
+ },
+ "porter_1": {
+  "what_it_shows": "A cute cartoon hamster standing with arms outstretched indoors.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10,
+  "sec": 7.7
+ },
+ "écrire_1": {
+  "what_it_shows": "A cartoon hamster sitting at a desk with pencils and paper.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10,
+  "sec": 8.1
+ },
+ "lampe_2": {
+  "what_it_shows": "A cute hamster standing on a desk with lamps and stationery.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10,
+  "sec": 14.9
+ },
+ "porter_2": {
+  "what_it_shows": "A cute cartoon hamster standing on its hind legs indoors.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10,
+  "sec": 8.0
+ },
+ "écrire_2": {
+  "what_it_shows": "A cartoon hamster sitting at a desk with pencils and paper.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10,
+  "sec": 7.3
+ }
+}

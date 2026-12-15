@@ -1,0 +1,2 @@
+﻿date,platform,post_url,views,likes,comments,note
+2026-12-08,example,https://example.com/post/1,0,0,0,範例列：platform 填 links.json 的代碼；同一篇貼文填新的一列，取最後一列；方格子訂閱數用 platform=vocus_subs，數字填在 views

@@ -1,0 +1,2114 @@
+{
+ "aimer_0": {
+  "what_it_shows": "Cute cartoon hamster hugging a teddy bear in a bedroom",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "aimer_1": {
+  "what_it_shows": "Cute cartoon hamster sitting with yarn ball in bedroom",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10
+ },
+ "aller_0": {
+  "what_it_shows": "A cute cartoon hamster standing on a street.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10
+ },
+ "aller_1": {
+  "what_it_shows": "A cartoon hamster standing on a street.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10
+ },
+ "an_0": {
+  "what_it_shows": "Cute hamster with birthday cake in living room",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "an_1": {
+  "what_it_shows": "A cartoon hamster celebrating a birthday with cake and cupcakes.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10
+ },
+ "année_0": {
+  "what_it_shows": "Cartoon hamster in party hat holding sparkler with fireworks outside window",
+  "q1": "yes",
+  "q2": "no",
+  "q3": "yes",
+  "action": 10,
+  "background": 0
+ },
+ "année_1": {
+  "what_it_shows": "A cartoon hamster in a party hat celebrating with fireworks outside a window.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "autre_0": {
+  "what_it_shows": "Cartoon hamster in kitchen with cookies",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10
+ },
+ "autre_1": {
+  "what_it_shows": "Cartoon hamster in kitchen with cookies on plate",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10
+ },
+ "avoir_0": {
+  "what_it_shows": "Cute hamster holding a red apple in a kitchen",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10
+ },
+ "avoir_1": {
+  "what_it_shows": "Cartoon hamster holding red apple in kitchen",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10
+ },
+ "besoin_0": {
+  "what_it_shows": "Cartoon hamster holding water bottle in desert",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "besoin_1": {
+  "what_it_shows": "Cartoon hamster in desert holding pink water bottle",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "boire_0": {
+  "what_it_shows": "Cartoon hamster drinking juice in kitchen",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "boire_1": {
+  "what_it_shows": "Cartoon hamster drinking water from a glass in a kitchen.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "boire~p_0": {
+  "what_it_shows": "Cartoon hamster drinking water from a glass in a kitchen.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "boire~p_1": {
+  "what_it_shows": "A cartoon hamster drinking water from a glass in a kitchen.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "boire~p_2": {
+  "what_it_shows": "Cute hamster pouring water into glass in kitchen",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10
+ },
+ "boire~p_3": {
+  "what_it_shows": "Cartoon hamster drinking water from a glass in a kitchen.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10
+ },
+ "boire~v1_0": {
+  "what_it_shows": "Cartoon hamster drinking water from a glass in a kitchen.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10
+ },
+ "boire~v1_1": {
+  "what_it_shows": "Cute cartoon hamster pouring water into glasses in a kitchen.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10
+ },
+ "boire~v1_2": {
+  "what_it_shows": "Cartoon hamster drinking pink liquid in kitchen",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "boire~v1_3": {
+  "what_it_shows": "Cute cartoon hamster splashing water in a glass in a kitchen.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10
+ },
+ "boire~v2_0": {
+  "what_it_shows": "Cute cartoon hamster drinking from a glass of water",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "boire~v2_1": {
+  "what_it_shows": "Cute cartoon hamster drinking from a small cup next to a glass of water.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "boire~v2_2": {
+  "what_it_shows": "Cute cartoon hamster holding a glass of water with a splash.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10
+ },
+ "boire~v2_3": {
+  "what_it_shows": "Cute cartoon hamster holding a glass of water with a splash.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10
+ },
+ "boire~v3_0": {
+  "what_it_shows": "Cute cartoon hamster pouring water in kitchen",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "boire~v3_1": {
+  "what_it_shows": "A cartoon hamster stands next to a glass of water with a splash.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10
+ },
+ "boire~v3_2": {
+  "what_it_shows": "Cartoon hamster drinking water from a glass in a kitchen",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10
+ },
+ "boire~v3_3": {
+  "what_it_shows": "Cute hamster standing next to a glass of water in a kitchen.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10
+ },
+ "boire~v4_0": {
+  "what_it_shows": "Cute cartoon hamster sitting in a glass bowl of water.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10
+ },
+ "boire~v4_1": {
+  "what_it_shows": "Cartoon hamster holding a glass of water with splashes",
+  "q1": "yes",
+  "q2": "no",
+  "q3": "yes",
+  "action": 10,
+  "background": 0
+ },
+ "boire~v4_2": {
+  "what_it_shows": "Cute cartoon hamster splashing water from a glass",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10
+ },
+ "boire~v4_3": {
+  "what_it_shows": "Cute cartoon hamster holding a glass of water with splashes.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "boire~v5_0": {
+  "what_it_shows": "Cute cartoon hamster eating in a kitchen with water splashing above.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10
+ },
+ "boire~v5_1": {
+  "what_it_shows": "A cartoon hamster splashing water from a glass in a kitchen.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10
+ },
+ "boire~v5_2": {
+  "what_it_shows": "Cartoon hamster pouring water into glass in kitchen",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10
+ },
+ "boire~v5_3": {
+  "what_it_shows": "Cute cartoon hamster holding a glass of water in a kitchen.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10
+ },
+ "bon_0": {
+  "what_it_shows": "Cartoon hamster holding cake in kitchen",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10
+ },
+ "bon_1": {
+  "what_it_shows": "Cartoon hamster in kitchen with cake",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10
+ },
+ "bonne_0": {
+  "what_it_shows": "Cute hamster in apron holding broom in bedroom",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "bonne_1": {
+  "what_it_shows": "A cute hamster in an apron holding a broom in a bedroom.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "cas_0": {
+  "what_it_shows": "Cute cartoon hamster standing in a living room near a magnifying glass",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10
+ },
+ "cas_1": {
+  "what_it_shows": "A cute cartoon hamster holding a magnifying glass in a living room.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10
+ },
+ "ce_0": {
+  "what_it_shows": "A cute cartoon hamster standing next to a red apple in a kitchen.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10
+ },
+ "ce_1": {
+  "what_it_shows": "A cartoon hamster holding an apple in a kitchen.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10
+ },
+ "certain_0": {
+  "what_it_shows": "Cute cartoon hamster in kitchen with apple",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10
+ },
+ "certain_1": {
+  "what_it_shows": "Cartoon hamster holding an apple in a kitchen.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "chaque_0": {
+  "what_it_shows": "A cute hamster in a blue hat with bowls of food in a kitchen.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10
+ },
+ "chaque_1": {
+  "what_it_shows": "A hamster in a blue hat stands by four bowls of food in a kitchen.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "chose_0": {
+  "what_it_shows": "Cute hamster holding a red apple in a kitchen",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "chose_1": {
+  "what_it_shows": "Cute hamster holding apple in kitchen",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "compte_0": {
+  "what_it_shows": "Cute cartoon hamster holding gold coins in a kitchen.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "compte_1": {
+  "what_it_shows": "Cartoon hamster in kitchen with coins",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10
+ },
+ "compter_0": {
+  "what_it_shows": "Cute hamster with acorns in kitchen",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10
+ },
+ "compter_1": {
+  "what_it_shows": "Cute cartoon hamster with acorns on a wooden table.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10
+ },
+ "coup_0": {
+  "what_it_shows": "Cute cartoon hamster holding a hammer",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10
+ },
+ "coup_1": {
+  "what_it_shows": "Cartoon hamster holding a hammer, smiling.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10
+ },
+ "cour_0": {
+  "what_it_shows": "Cute hamster on wooden deck in backyard with fence and grass.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "cour_1": {
+  "what_it_shows": "A cute hamster standing on a wooden deck in a backyard.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "courir_0": {
+  "what_it_shows": "A cartoon hamster running on a city street.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "courir_1": {
+  "what_it_shows": "A cartoon hamster running on a city street.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "courir~p_0": {
+  "what_it_shows": "A cartoon hamster running on a city street.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "courir~p_1": {
+  "what_it_shows": "A cartoon hamster running on a city street.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "courir~p_2": {
+  "what_it_shows": "A cartoon hamster running on a street",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "courir~p_3": {
+  "what_it_shows": "A cartoon hamster running on a city street",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "courir~v1_0": {
+  "what_it_shows": "A cartoon hamster running on a city street.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "courir~v1_1": {
+  "what_it_shows": "A cartoon hamster running on a city street.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "courir~v1_2": {
+  "what_it_shows": "Cartoon hamster running on city street",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "courir~v1_3": {
+  "what_it_shows": "Cartoon hamster running on city street",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "courir~v2_0": {
+  "what_it_shows": "A cartoon hamster running on a city street",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "courir~v2_1": {
+  "what_it_shows": "A cartoon hamster running on a city street.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "courir~v2_2": {
+  "what_it_shows": "Cartoon hamster running on city street",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "courir~v2_3": {
+  "what_it_shows": "A cartoon hamster running on a city street",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "courir~v3_0": {
+  "what_it_shows": "Cartoon hamster running happily with big eyes and fluffy tail",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "courir~v3_1": {
+  "what_it_shows": "Cartoon hamster running happily with big eyes and fluffy tail",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "courir~v3_2": {
+  "what_it_shows": "A cartoon hamster running with a happy expression",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "courir~v3_3": {
+  "what_it_shows": "A cartoon hamster running happily with a big smile.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "courir~v4_0": {
+  "what_it_shows": "Cartoon hamster running on city street",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "courir~v4_1": {
+  "what_it_shows": "A cartoon hamster running on a city street.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "courir~v4_2": {
+  "what_it_shows": "A cartoon hamster running on a city street.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "courir~v4_3": {
+  "what_it_shows": "Cartoon hamster running on street with glasses",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "courir~v5_0": {
+  "what_it_shows": "Cartoon hamster running with a cucumber on its back",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "courir~v5_1": {
+  "what_it_shows": "Cartoon hamster running with a watermelon",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "courir~v5_2": {
+  "what_it_shows": "Cartoon hamster running with watermelon on back",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "courir~v5_3": {
+  "what_it_shows": "Cartoon hamster running with a cucumber",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "cours_0": {
+  "what_it_shows": "Cute cartoon hamster sitting at a school desk in a classroom.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "cours_1": {
+  "what_it_shows": "A cartoon hamster sitting at a school desk in a classroom.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "demande_0": {
+  "what_it_shows": "Cartoon hamster holding a bowl of food in a kitchen",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10
+ },
+ "demande_1": {
+  "what_it_shows": "Cartoon hamster in kitchen holding pink bowl with food",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10
+ },
+ "demander_0": {
+  "what_it_shows": "Cartoon hamster in a classroom raising paw",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "demander_1": {
+  "what_it_shows": "Cartoon hamster in classroom raising paw",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "devoir_0": {
+  "what_it_shows": "Cute cartoon hamster sitting at a desk with pencils and books.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "devoir_1": {
+  "what_it_shows": "Cute cartoon hamster sitting at a desk with pencils and paper.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "dire_0": {
+  "what_it_shows": "Two cute cartoon hamsters holding hands in a park",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10
+ },
+ "dire_1": {
+  "what_it_shows": "Two cute hamsters touching noses in a park",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10
+ },
+ "droit_0": {
+  "what_it_shows": "Cute cartoon hamster standing in a classroom",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10
+ },
+ "droit_1": {
+  "what_it_shows": "Cartoon hamster standing on desk in classroom",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10
+ },
+ "enfant_0": {
+  "what_it_shows": "Cute cartoon hamster in a sunny park",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10
+ },
+ "enfant_1": {
+  "what_it_shows": "Two hamsters in a park, one holding the other's paw.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "faire_0": {
+  "what_it_shows": "Cute hamster in pink hard hat holding a hammer in workshop",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10
+ },
+ "faire_1": {
+  "what_it_shows": "Cute hamster in pink hard hat on wooden workbench with tools",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10
+ },
+ "fait_0": {
+  "what_it_shows": "Cartoon hamster in front of world map",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10
+ },
+ "fait_1": {
+  "what_it_shows": "Cartoon hamster teacher pointing at world map in classroom",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "famille_0": {
+  "what_it_shows": "Three cartoon hamsters sitting on a sofa in a cozy living room.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "famille_1": {
+  "what_it_shows": "Three cartoon hamsters sitting on a teal sofa in a cozy living room.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10
+ },
+ "femme_0": {
+  "what_it_shows": "A cute cartoon hamster wearing a pink dress in a cozy room.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "femme_1": {
+  "what_it_shows": "A cute cartoon hamster standing in a cozy living room.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10
+ },
+ "fils_0": {
+  "what_it_shows": "A cute cartoon hamster standing on a sidewalk.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10
+ },
+ "fils_1": {
+  "what_it_shows": "Two cartoon hamsters on a city sidewalk",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "fin_0": {
+  "what_it_shows": "Cartoon hamster running on track with pink ribbon",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "fin_1": {
+  "what_it_shows": "Cartoon hamster running on track with pink ribbon",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "français_0": {
+  "what_it_shows": "Cartoon hamster in pink beret reading a book in a library.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "français_1": {
+  "what_it_shows": "A cute hamster in a beret reading a book in a library.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "genre_0": {
+  "what_it_shows": "Cute hamster wearing a pink cap in a hat shop",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10
+ },
+ "genre_1": {
+  "what_it_shows": "Cute hamsters wearing pink caps on a wooden shelf with teacups.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10
+ },
+ "gens_0": {
+  "what_it_shows": "Three cartoon hamsters in a sunny park",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10
+ },
+ "gens_1": {
+  "what_it_shows": "Three cartoon hamsters standing in a park with cherry blossoms.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10
+ },
+ "grand_0": {
+  "what_it_shows": "Cute cartoon hamster in front of stone archway with elephants in background",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10
+ },
+ "grand_1": {
+  "what_it_shows": "A cute cartoon hamster standing in a sunny forest clearing.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10
+ },
+ "groupe_0": {
+  "what_it_shows": "Five cute cartoon hamsters in a park",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "groupe_1": {
+  "what_it_shows": "Three cute hamsters standing together in a park.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10
+ },
+ "heure_0": {
+  "what_it_shows": "Cartoon hamster in front of a wall clock",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10
+ },
+ "heure_1": {
+  "what_it_shows": "Cartoon hamster inside a wall clock",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10
+ },
+ "histoire_0": {
+  "what_it_shows": "Cute hamster reading a book in a cozy bedroom",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "histoire_1": {
+  "what_it_shows": "Cute hamster reading a book on a bed in a bedroom",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "homme_0": {
+  "what_it_shows": "Cartoon hamster in suit with smaller hamster on street",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10
+ },
+ "homme_1": {
+  "what_it_shows": "Two cartoon hamsters shaking hands on a city street",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10
+ },
+ "huit_0": {
+  "what_it_shows": "Cute cartoon hamster surrounded by apples in a kitchen.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "huit_1": {
+  "what_it_shows": "Cartoon hamster surrounded by apples in a kitchen.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "jouer_0": {
+  "what_it_shows": "Cute cartoon hamster playing with a red ball indoors",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10
+ },
+ "jouer_1": {
+  "what_it_shows": "Cartoon hamster playing with a red ball in a cozy living room.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "jour_0": {
+  "what_it_shows": "A cute cartoon hamster standing in a sunlit bedroom.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10
+ },
+ "jour_1": {
+  "what_it_shows": "A cute cartoon hamster sitting on a windowsill in sunlight.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10
+ },
+ "juste_0": {
+  "what_it_shows": "A cartoon hamster on a wooden platform in a classroom.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10
+ },
+ "juste_1": {
+  "what_it_shows": "Cartoon hamster teacher in classroom holding pointer",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10
+ },
+ "lieu_0": {
+  "what_it_shows": "Cartoon hamster camping in forest with tent",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "lieu_1": {
+  "what_it_shows": "Cartoon hamster camping in forest with tent",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "maintenir_0": {
+  "what_it_shows": "Cute cartoon hamster holding a small box in a warehouse.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10
+ },
+ "maintenir_1": {
+  "what_it_shows": "Cute cartoon hamster standing next to a cardboard box",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10
+ },
+ "maison_0": {
+  "what_it_shows": "A cute cartoon hamster standing in front of a small house with a red roof.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "maison_1": {
+  "what_it_shows": "A cute cartoon hamster standing in front of a small red house.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "mal_0": {
+  "what_it_shows": "A cute cartoon hamster holding a bandage in a bedroom.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10
+ },
+ "mal_1": {
+  "what_it_shows": "Cute cartoon hamster holding a heart in a bedroom",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10
+ },
+ "marcher_0": {
+  "what_it_shows": "A cute cartoon hamster standing on a park path.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10
+ },
+ "marcher_1": {
+  "what_it_shows": "A cartoon hamster walking on a sidewalk outdoors.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "mettre_0": {
+  "what_it_shows": "Cute cartoon hamster wearing a pink cap in a bedroom",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "mettre_1": {
+  "what_it_shows": "Cartoon hamster wearing pink cap on bed in bedroom",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "mois_0": {
+  "what_it_shows": "Cute cartoon hamster standing next to a wall calendar.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10
+ },
+ "mois_1": {
+  "what_it_shows": "Cartoon hamster standing beside a wall calendar with distorted text.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10
+ },
+ "moment_0": {
+  "what_it_shows": "Cute hamster holding a camera in a park with cherry blossoms.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "moment_1": {
+  "what_it_shows": "Cute hamster holding camera in park",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "monde_0": {
+  "what_it_shows": "Cartoon hamster standing in front of a globe in a bedroom",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10
+ },
+ "monde_1": {
+  "what_it_shows": "Cartoon hamster on globe in bedroom",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "mort_0": {
+  "what_it_shows": "Cute cartoon hamster surrounded by potted plants and flowers",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10
+ },
+ "mort_1": {
+  "what_it_shows": "A cute cartoon hamster holding a snack near potted flowers by a window.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10
+ },
+ "mourir_0": {
+  "what_it_shows": "A cute cartoon hamster standing between two potted plants near a window.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10
+ },
+ "mourir_1": {
+  "what_it_shows": "A cute cartoon hamster sitting between two potted plants near a window.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10
+ },
+ "ne_0": {
+  "what_it_shows": "Cute hamster holding broccoli in kitchen",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10
+ },
+ "ne_1": {
+  "what_it_shows": "Cartoon hamster in kitchen with broccoli plate",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10
+ },
+ "nom_0": {
+  "what_it_shows": "Cartoon hamster in classroom waving hello",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "nom_1": {
+  "what_it_shows": "A cartoon hamster in a classroom setting.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10
+ },
+ "nouveau_0": {
+  "what_it_shows": "Cute cartoon hamster wearing a pink cap in a cozy bedroom.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10
+ },
+ "nouveau_1": {
+  "what_it_shows": "A cute hamster wearing a pink cap on a bed in a cozy bedroom.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10
+ },
+ "or_0": {
+  "what_it_shows": "Cute cartoon hamster holding a treasure chest full of gold bars.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "or_1": {
+  "what_it_shows": "Cute cartoon hamster holding a golden treasure chest",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10
+ },
+ "ouvrir_0": {
+  "what_it_shows": "A cartoon hamster holding an umbrella in the rain.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "ouvrir_1": {
+  "what_it_shows": "Cute hamster holding an umbrella in the rain",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "parler_0": {
+  "what_it_shows": "Cartoon hamster with microphone in classroom",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "parler_1": {
+  "what_it_shows": "Cartoon hamster in a classroom setting",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10
+ },
+ "part_0": {
+  "what_it_shows": "Cartoon hamster holding pizza in kitchen",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "part_1": {
+  "what_it_shows": "Cartoon hamster holding two pizza slices in a kitchen",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "parti_0": {
+  "what_it_shows": "Cute hamster standing in train doorway, smiling.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10
+ },
+ "parti_1": {
+  "what_it_shows": "A cartoon hamster standing on a train platform.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10
+ },
+ "partie_0": {
+  "what_it_shows": "Cartoon hamster holding pizza slice in kitchen",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "partie_1": {
+  "what_it_shows": "Cartoon hamster holding pizza slice in kitchen",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "partir_0": {
+  "what_it_shows": "Cartoon hamster with suitcase, waving happily",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10
+ },
+ "partir_1": {
+  "what_it_shows": "Cartoon hamster with suitcase waving by door",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "passer_0": {
+  "what_it_shows": "Cute cartoon hamster on wooden bridge in park",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "passer_1": {
+  "what_it_shows": "A cartoon hamster standing on a wooden bridge in a park.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "pays_0": {
+  "what_it_shows": "Cartoon hamster standing on a green hill with blue sky and distant trees.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "pays_1": {
+  "what_it_shows": "Cartoon hamster on green hill with blue sky and trees",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "pendant_0": {
+  "what_it_shows": "Cartoon hamster eating popcorn in a living room.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "pendant_1": {
+  "what_it_shows": "Cartoon hamster eating popcorn in a cozy living room.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "penser_0": {
+  "what_it_shows": "Cute cartoon hamster sitting on a bed in a bedroom",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10
+ },
+ "penser_1": {
+  "what_it_shows": "Cute cartoon hamster sitting on a bed in a cozy bedroom.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10
+ },
+ "petit_0": {
+  "what_it_shows": "A cute cartoon hamster standing on its hind legs in a hallway.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10
+ },
+ "petit_1": {
+  "what_it_shows": "A cartoon hamster standing next to a pink shoe in a hallway.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "place_0": {
+  "what_it_shows": "A cartoon hamster standing in a town square with a fountain.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "place_1": {
+  "what_it_shows": "Cartoon hamster jumping in fountain in town square",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "placer_0": {
+  "what_it_shows": "Cute cartoon hamster standing next to a pink ball in a bedroom.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10
+ },
+ "placer_1": {
+  "what_it_shows": "Cute cartoon hamster playing with a pink ball on a bedroom floor.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10
+ },
+ "plusieurs_0": {
+  "what_it_shows": "A cute hamster surrounded by nuts in a kitchen.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "plusieurs_1": {
+  "what_it_shows": "A hamster surrounded by nuts in a kitchen.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "point_0": {
+  "what_it_shows": "Cartoon hamster in front of a world map.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10
+ },
+ "point_1": {
+  "what_it_shows": "Cute hamster on a map in a classroom setting",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10
+ },
+ "politique_0": {
+  "what_it_shows": "Cartoon hamster in tie holding US flag on podium",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "politique_1": {
+  "what_it_shows": "Cartoon hamster in tie holding US flag on podium",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "pouvoir_0": {
+  "what_it_shows": "Cartoon hamster lifting cheese in kitchen",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "pouvoir_1": {
+  "what_it_shows": "A hamster holding a block of cheese in a kitchen.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "premier_0": {
+  "what_it_shows": "Cute cartoon hamster standing on a black base",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10
+ },
+ "premier_1": {
+  "what_it_shows": "Cartoon hamster on podium holding gold medal",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "prendre_0": {
+  "what_it_shows": "Cartoon hamster holding a cookie in a kitchen",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10
+ },
+ "prendre_1": {
+  "what_it_shows": "Cartoon hamster eating cookies in a kitchen",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "prix_0": {
+  "what_it_shows": "Cute cartoon hamster holding a gold trophy in a bedroom.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "prix_1": {
+  "what_it_shows": "Cartoon hamster holding gold trophy on bed in bedroom",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "question_0": {
+  "what_it_shows": "Cute cartoon hamster in a classroom setting",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10
+ },
+ "question_1": {
+  "what_it_shows": "A cartoon hamster standing on a desk in a classroom.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10
+ },
+ "reste_0": {
+  "what_it_shows": "Cute cartoon hamster on plate with food in kitchen",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "reste_1": {
+  "what_it_shows": "Cute hamster on plate with cheese in kitchen",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "rester_0": {
+  "what_it_shows": "Cute cartoon hamster sitting on a rug in a bedroom.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "rester_1": {
+  "what_it_shows": "Cute cartoon hamster sitting on a blue rug in a bedroom.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "saint_0": {
+  "what_it_shows": "Cute hamster with halo in church",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "saint_1": {
+  "what_it_shows": "Cute cartoon hamster with halo in church",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "sauf_0": {
+  "what_it_shows": "Cartoon hamster holding a cookie in a kitchen.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10
+ },
+ "sauf_1": {
+  "what_it_shows": "Cute hamster holding a cookie in a kitchen with stacks of cookies.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10
+ },
+ "savoir_0": {
+  "what_it_shows": "Cute cartoon hamster standing in a classroom",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10
+ },
+ "savoir_1": {
+  "what_it_shows": "Cartoon hamster raising paw in classroom setting",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "sept_0": {
+  "what_it_shows": "Seven cartoon hamsters in an office setting",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "sept_1": {
+  "what_it_shows": "Cartoon hamsters in a classroom setting",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "seul_0": {
+  "what_it_shows": "Cute hamster on wooden bench in park",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "seul_1": {
+  "what_it_shows": "A cute hamster sitting on a wooden bench in a park.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "société_0": {
+  "what_it_shows": "Cartoon hamster in a suit at an office desk",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10
+ },
+ "société_1": {
+  "what_it_shows": "Cartoon hamster in a suit at an office desk",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10
+ },
+ "soit_0": {
+  "what_it_shows": "Cute cartoon hamster standing in a cozy living room",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "soit_1": {
+  "what_it_shows": "A cute cartoon hamster standing in a living room.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "son_0": {
+  "what_it_shows": "Cute cartoon hamster next to an alarm clock",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10
+ },
+ "son_1": {
+  "what_it_shows": "Cute cartoon hamster holding an alarm clock",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10
+ },
+ "suite_0": {
+  "what_it_shows": "Cute cartoon hamster sitting on bed near laptop",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10
+ },
+ "suite_1": {
+  "what_it_shows": "A cartoon hamster reading a book on a bed.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10
+ },
+ "suivre_0": {
+  "what_it_shows": "A cute cartoon hamster standing on a park path.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10
+ },
+ "suivre_1": {
+  "what_it_shows": "A cute cartoon hamster standing on a park path.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10
+ },
+ "tel_0": {
+  "what_it_shows": "Cute hamster in kitchen with cupcakes",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10
+ },
+ "tel_1": {
+  "what_it_shows": "Cartoon hamster amazed by cake in kitchen",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "temps_0": {
+  "what_it_shows": "Cute hamster holding umbrella in rain on city street",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "temps_1": {
+  "what_it_shows": "Cute hamster holding umbrella in rain on street",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "travail_0": {
+  "what_it_shows": "Cute hamster at desk with keyboard and mouse",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "travail_1": {
+  "what_it_shows": "Cute cartoon hamster at a desk with keyboard and mouse.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10
+ },
+ "trouver_0": {
+  "what_it_shows": "Cute cartoon hamster standing on dirt with acorn nearby in park",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10
+ },
+ "trouver_1": {
+  "what_it_shows": "Cute hamster holding a nut in a sunny park",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10
+ },
+ "tête_0": {
+  "what_it_shows": "Cute cartoon hamster standing in a bedroom",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10
+ },
+ "tête_1": {
+  "what_it_shows": "A cute cartoon hamster standing in a bedroom.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10
+ },
+ "vie_0": {
+  "what_it_shows": "Cute hamster holding a small green sprout in a pot",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "vie_1": {
+  "what_it_shows": "A cute hamster standing next to a small potted plant.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10
+ },
+ "ville_0": {
+  "what_it_shows": "A cartoon hamster on a city street with tall buildings in the background.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "ville_1": {
+  "what_it_shows": "Cartoon hamster on city street with tall buildings",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "voici_0": {
+  "what_it_shows": "Cartoon hamster in bedroom with pink ball",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10
+ },
+ "voici_1": {
+  "what_it_shows": "Cartoon hamster standing on wooden floor near red ball in bedroom",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10
+ },
+ "voilà_0": {
+  "what_it_shows": "Cute hamster excitedly pointing at a red apple on a kitchen table.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "voilà_1": {
+  "what_it_shows": "Cartoon hamster excitedly pointing at a red apple in a kitchen.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "voir_0": {
+  "what_it_shows": "Cute cartoon hamster with binoculars in park",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "voir_1": {
+  "what_it_shows": "A cute hamster with binoculars in a park.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "vouloir_0": {
+  "what_it_shows": "Cute hamster on kitchen counter with red apple",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "vouloir_1": {
+  "what_it_shows": "Cute hamster on kitchen counter near apple",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "vrai_0": {
+  "what_it_shows": "Cute cartoon hamster smiling in a cozy living room",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10
+ },
+ "vrai_1": {
+  "what_it_shows": "A cartoon hamster standing in a living room.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10
+ },
+ "état_0": {
+  "what_it_shows": "Cartoon hamster standing on a map in a classroom.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10
+ },
+ "état_1": {
+  "what_it_shows": "Cute hamster on a map in a classroom setting.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10
+ },
+ "été_0": {
+  "what_it_shows": "Cartoon hamster with sunglasses on a sunny beach",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "été_1": {
+  "what_it_shows": "Cartoon hamster with glasses on beach towel",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "être_0": {
+  "what_it_shows": "Cartoon hamster smiling in bathroom mirror",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ },
+ "être_1": {
+  "what_it_shows": "Cartoon hamster standing on bathroom sink, smiling.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10
+ }
+}

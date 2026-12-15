@@ -1,0 +1,623 @@
+{
+ "aider_1": {
+  "what_it_shows": "A cartoon hamster in a kitchen with baked goods.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10,
+  "sec": 11.7
+ },
+ "ami_1": {
+  "what_it_shows": "Two cute hamsters standing together in a park.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10,
+  "sec": 6.2
+ },
+ "argent_1": {
+  "what_it_shows": "A hamster surrounded by coins and piggy banks.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10,
+  "sec": 6.0
+ },
+ "armoire_1": {
+  "what_it_shows": "Cartoon hamster holding red shirt near wooden wardrobe.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10,
+  "sec": 6.1
+ },
+ "autour_1": {
+  "what_it_shows": "A cartoon hamster inside a red ball on grass with flowers and polka-dot balls.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10,
+  "sec": 6.3
+ },
+ "bus_1": {
+  "what_it_shows": "A cartoon hamster entering a yellow school bus.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10,
+  "sec": 5.4
+ },
+ "canapé_1": {
+  "what_it_shows": "Cartoon hamster rolling on pink cushion in cozy room",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10,
+  "sec": 5.9
+ },
+ "compter_1": {
+  "what_it_shows": "Cute cartoon hamster with pink paws surrounded by acorns and pumpkins",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10,
+  "sec": 6.1
+ },
+ "coup_1": {
+  "what_it_shows": "Cartoon hamster holding a hammer, surrounded by wood pieces.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10,
+  "sec": 5.8
+ },
+ "craie_1": {
+  "what_it_shows": "A cartoon hamster standing in front of a chalkboard.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10,
+  "sec": 5.9
+ },
+ "crayon_1": {
+  "what_it_shows": "A cute cartoon hamster standing near a yellow pencil.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10,
+  "sec": 5.4
+ },
+ "cuillère_1": {
+  "what_it_shows": "A cute hamster eating soup with a spoon at a table.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10,
+  "sec": 5.6
+ },
+ "dans_1": {
+  "what_it_shows": "A cute cartoon hamster in a cardboard box.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10,
+  "sec": 5.4
+ },
+ "demande_1": {
+  "what_it_shows": "A cartoon hamster sitting in a bowl of cereal.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10,
+  "sec": 6.4
+ },
+ "derrière_1": {
+  "what_it_shows": "A cartoon hamster peeking from behind a bush in a sunny park.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10,
+  "sec": 5.7
+ },
+ "fil_1": {
+  "what_it_shows": "A fluffy hamster holding a red yarn ball indoors.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10,
+  "sec": 5.4
+ },
+ "fourchette_1": {
+  "what_it_shows": "A cartoon hamster eating spaghetti with a fork at a table.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10,
+  "sec": 6.2
+ },
+ "frigo_1": {
+  "what_it_shows": "Cartoon hamster standing before open fridge full of food.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10,
+  "sec": 5.6
+ },
+ "gomme_1": {
+  "what_it_shows": "A cute cartoon hamster holding pink erasers on a desk.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10,
+  "sec": 5.7
+ },
+ "haut_1": {
+  "what_it_shows": "A cartoon hamster waving near a wooden ladder indoors.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10,
+  "sec": 5.4
+ },
+ "lampe_1": {
+  "what_it_shows": "A cute cartoon hamster standing on a desk with lamps.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10,
+  "sec": 5.9
+ },
+ "livrer_1": {
+  "what_it_shows": "Two cartoon hamsters standing outside a door.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10,
+  "sec": 5.3
+ },
+ "mal_1": {
+  "what_it_shows": "A cute cartoon hamster holding a pink note.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10,
+  "sec": 5.2
+ },
+ "merci_1": {
+  "what_it_shows": "Two cute hamsters holding a pink gift box with a red bow.",
+  "q1": "no",
+  "q2": "no",
+  "q3": "yes",
+  "action": 0,
+  "background": 0,
+  "sec": 6.0
+ },
+ "miel_1": {
+  "what_it_shows": "Cute hamster with honey dipper and jar of honey",
+  "q1": "yes",
+  "q2": "no",
+  "q3": "yes",
+  "action": 10,
+  "background": 0,
+  "sec": 5.6
+ },
+ "montre_1": {
+  "what_it_shows": "Cartoon hamster with big eyes and pink hands, standing near a clock.",
+  "q1": "no",
+  "q2": "no",
+  "q3": "yes",
+  "action": 0,
+  "background": 0,
+  "sec": 5.9
+ },
+ "mort_1": {
+  "what_it_shows": "A fluffy hamster surrounded by flowers and leaves.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10,
+  "sec": 5.2
+ },
+ "mouton_1": {
+  "what_it_shows": "A fluffy white sheep and a small hamster in a sunny field.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10,
+  "sec": 6.1
+ },
+ "non_1": {
+  "what_it_shows": "A hamster eating broccoli at a kitchen table.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10,
+  "sec": 6.1
+ },
+ "peur_1": {
+  "what_it_shows": "A scared cartoon hamster covering its eyes in a room.",
+  "q1": "yes",
+  "q2": "no",
+  "q3": "yes",
+  "action": 10,
+  "background": 0,
+  "sec": 6.0
+ },
+ "pharmacie_1": {
+  "what_it_shows": "Cartoon hamster in pharmacy with medicine box",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10,
+  "sec": 6.1
+ },
+ "pierre_1": {
+  "what_it_shows": "Cartoon hamster holding a large grey stone by a river.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10,
+  "sec": 12.4
+ },
+ "placer_1": {
+  "what_it_shows": "Cartoon hamster holding a red book in front of a bookshelf.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10,
+  "sec": 6.8
+ },
+ "porte_1": {
+  "what_it_shows": "Cartoon hamster at open blue door",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10,
+  "sec": 6.1
+ },
+ "porter_1": {
+  "what_it_shows": "A cartoon hamster standing in a cozy living room.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10,
+  "sec": 6.2
+ },
+ "prendre_1": {
+  "what_it_shows": "A cartoon hamster eating a cookie near a jar of cookies.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10,
+  "sec": 6.2
+ },
+ "père_1": {
+  "what_it_shows": "A hamster in a tie standing on grass in a park.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10,
+  "sec": 6.3
+ },
+ "question_1": {
+  "what_it_shows": "A cartoon hamster with a question mark above its head.",
+  "q1": "yes",
+  "q2": "no",
+  "q3": "yes",
+  "action": 10,
+  "background": 0,
+  "sec": 6.8
+ },
+ "sentir_1": {
+  "what_it_shows": "A cute cartoon hamster surrounded by pink flowers in a garden.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10,
+  "sec": 6.1
+ },
+ "short_1": {
+  "what_it_shows": "Cartoon hamster in yellow hoodie and pink shorts on a sunny beach.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10,
+  "sec": 6.6
+ },
+ "sur_1": {
+  "what_it_shows": "Cartoon hamster standing on wooden box indoors",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10,
+  "sec": 6.2
+ },
+ "tasse_1": {
+  "what_it_shows": "A cute hamster holding a pink cup in a cozy setting.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10,
+  "sec": 5.5
+ },
+ "tour_1": {
+  "what_it_shows": "A cartoon hamster playing with colorful toy blocks.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10,
+  "sec": 6.0
+ },
+ "trousse_1": {
+  "what_it_shows": "Cartoon hamster holding pencils above a blue pencil case",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10,
+  "sec": 6.3
+ },
+ "écrire_1": {
+  "what_it_shows": "A cartoon hamster at a desk with pencils and paper.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10,
+  "sec": 5.5
+ },
+ "aider_2": {
+  "what_it_shows": "A cute hamster in a kitchen with baked goods.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10,
+  "sec": 11.8
+ },
+ "argent_2": {
+  "what_it_shows": "A hamster holding coins near piggy banks",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10,
+  "sec": 6.4
+ },
+ "autour_2": {
+  "what_it_shows": "Cartoon hamster on red ball in grassy field with flowers",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10,
+  "sec": 5.8
+ },
+ "canapé_2": {
+  "what_it_shows": "Cartoon hamster grooming itself on pink cushion",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10,
+  "sec": 5.5
+ },
+ "compter_2": {
+  "what_it_shows": "Cute cartoon hamster with raised paws surrounded by acorns and pumpkins",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10,
+  "sec": 6.2
+ },
+ "coup_2": {
+  "what_it_shows": "A cartoon hamster holding a hammer near a nail on wood.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10,
+  "sec": 5.6
+ },
+ "craie_2": {
+  "what_it_shows": "A cartoon hamster standing in front of a chalkboard.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10,
+  "sec": 6.1
+ },
+ "crayon_2": {
+  "what_it_shows": "Cartoon hamster holding a yellow pencil in a cozy room",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10,
+  "sec": 5.9
+ },
+ "demande_2": {
+  "what_it_shows": "A cartoon hamster standing in a bowl of cereal.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10,
+  "sec": 5.4
+ },
+ "haut_2": {
+  "what_it_shows": "A cartoon hamster sitting on a wooden ladder indoors.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10,
+  "sec": 5.9
+ },
+ "livrer_2": {
+  "what_it_shows": "A cute hamster wearing a pink cap waving at the door.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10,
+  "sec": 5.9
+ },
+ "mal_2": {
+  "what_it_shows": "Cute cartoon hamster holding a bandage, sitting on a soft surface.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10,
+  "sec": 6.1
+ },
+ "merci_2": {
+  "what_it_shows": "Two cute hamsters standing together with a gift box nearby.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10,
+  "sec": 5.5
+ },
+ "montre_2": {
+  "what_it_shows": "Cute cartoon hamster with big eyes and raised paws.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10,
+  "sec": 5.5
+ },
+ "mort_2": {
+  "what_it_shows": "A fluffy hamster sitting among flowers and leaves indoors.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10,
+  "sec": 5.6
+ },
+ "non_2": {
+  "what_it_shows": "A cartoon hamster in a kitchen with broccoli.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10,
+  "sec": 5.3
+ },
+ "placer_2": {
+  "what_it_shows": "A cartoon hamster standing on a wooden surface with books in the background.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10,
+  "sec": 5.9
+ },
+ "porter_2": {
+  "what_it_shows": "A cartoon hamster holding a cardboard box in its arms.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10,
+  "sec": 5.5
+ },
+ "prendre_2": {
+  "what_it_shows": "A cartoon hamster eating a cookie near a jar of cookies.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10,
+  "sec": 5.7
+ },
+ "père_2": {
+  "what_it_shows": "A hamster in a tie carrying another hamster on its shoulders in a park.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10,
+  "sec": 5.6
+ },
+ "sentir_2": {
+  "what_it_shows": "A cartoon hamster standing among pink flowers.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10,
+  "sec": 5.1
+ },
+ "short_2": {
+  "what_it_shows": "Cartoon hamster in yellow hoodie on beach",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10,
+  "sec": 5.2
+ },
+ "trousse_2": {
+  "what_it_shows": "Cartoon hamster holding pencils in a classroom setting.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10,
+  "sec": 5.5
+ },
+ "écrire_2": {
+  "what_it_shows": "A cute hamster sitting at a desk with pencils and paper.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10,
+  "sec": 5.3
+ }
+}

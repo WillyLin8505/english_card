@@ -53,11 +53,12 @@ def require_key(x_api_key: str | None = Header(default=None)):
 
 Auth = Depends(require_key)
 DB = Depends(db.get_session)
-from . import console, flow, images, issues, tasks
+from . import console, flow, images, issues, qwen_proxy, tasks
 images.register(app, Auth)
 issues.register(app, Auth)
 tasks.register(app, Auth)
 flow.register(app, Auth)
+qwen_proxy.register(app, Auth)
 console.register(app, Auth)
 from . import accounts, app_events, app_photos, card_templates, connect_qr, decks
 card_templates.register(app, Auth)

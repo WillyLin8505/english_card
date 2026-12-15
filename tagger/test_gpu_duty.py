@@ -123,3 +123,54 @@ class ConcurrentDutyTest(unittest.TestCase):
                 raise ValueError('model failed')
         with g.run():
             self.assertEqual(c.t, 2)
+
+def _json_until(path):
+    import json
+    return json.loads(path.read_text(encoding="utf-8"))["quiet_until"]
+
+
+class SharedRestTest(unittest.TestCase):
+    """Card #1684 / issue #1976: model_gate's rest time (other processes) is shared with the tagger."""
+
+    def setUp(self):
+        import tempfile, pathlib
+        self.path = pathlib.Path(tempfile.mkdtemp()) / "model_gate.json"
+        self.wall = FakeClock()
+        self.wall.t = 1000.0  # wall-clock seconds, shared between processes
+
+    def make(self, duty=0.5):
+        c = FakeClock()
+
+        def sleep(s):  # one sleep moves both the local clock and the shared wall clock
+            c.sleep(s)
+            self.wall.t += s
+        g = GpuDuty(duty, clock=c, sleep=sleep, shared_rest=self.path, wall=lambda: self.wall.t)
+        g.foreground_file = None
+        return g, c
+
+    def test_tagger_rests_for_a_rest_written_by_model_gate(self):
+        g, c = self.make()
+        self.path.write_text('{"quiet_until": 1010.0}')  # model_gate just ran 5 s at duty 0.5
+        self.assertAlmostEqual(g.wait_s(), 10.0)
+        with g.run(wait=True):
+            pass
+        self.assertGreaterEqual(c.slept, 10.0)
+
+    def test_model_gate_rest_is_not_shortened_by_a_tagger_call(self):
+        g, c = self.make()
+        self.path.write_text('{"quiet_until": 1100.0}')  # model_gate's longer rest
+        with g.run(wait=False):  # interactive call: no wait, so the 2 s rest (ends 1002) is the only write
+            c.t += 2.0
+        self.assertAlmostEqual(_json_until(self.path), 1100.0)
+
+    def test_tagger_writes_its_rest_for_model_gate(self):
+        g, c = self.make()
+        with g.run(wait=True):
+            c.t += 6.0  # duty 0.5 -> 6 s rest
+        self.assertAlmostEqual(_json_until(self.path), 1006.0)
+
+    def test_no_shared_file_means_local_only(self):
+        c = FakeClock()
+        g = GpuDuty(0.5, clock=c, sleep=c.sleep)
+        g.foreground_file = None
+        self.assertEqual(g.wait_s(), 0.0)

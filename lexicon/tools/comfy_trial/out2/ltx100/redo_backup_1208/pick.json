@@ -1,0 +1,1046 @@
+{
+ "ce": {
+  "still": 0,
+  "judge": {
+   "0": {
+    "what_it_shows": "A cute hamster standing on a kitchen counter surrounded by apples.",
+    "q1": "yes",
+    "q2": "yes",
+    "q3": "yes",
+    "action": 10,
+    "background": 10
+   },
+   "1": {
+    "what_it_shows": "A cute hamster standing next to a red apple in a kitchen.",
+    "q1": "yes",
+    "q2": "yes",
+    "q3": "yes",
+    "action": 10,
+    "background": 10
+   }
+  },
+  "passed": true
+ },
+ "ne": {
+  "still": 1,
+  "judge": {
+   "0": {
+    "what_it_shows": "A cute hamster standing on a plate of broccoli in a kitchen.",
+    "q1": "no",
+    "q2": "yes",
+    "q3": "yes",
+    "action": 0,
+    "background": 10
+   },
+   "1": {
+    "what_it_shows": "A hamster standing on a kitchen counter with food plates.",
+    "q1": "yes",
+    "q2": "yes",
+    "q3": "yes",
+    "action": 10,
+    "background": 10
+   }
+  },
+  "passed": true
+ },
+ "son": {
+  "still": 0,
+  "judge": {
+   "0": {
+    "what_it_shows": "A fluffy hamster holding a small alarm clock in a bedroom.",
+    "q1": "yes",
+    "q2": "yes",
+    "q3": "yes",
+    "action": 10,
+    "background": 10
+   },
+   "1": {
+    "what_it_shows": "A fluffy hamster standing on a carpet in a bedroom.",
+    "q1": "no",
+    "q2": "yes",
+    "q3": "yes",
+    "action": 0,
+    "background": 10
+   }
+  },
+  "passed": true
+ },
+ "être": {
+  "still": 0,
+  "judge": {
+   "0": {
+    "what_it_shows": "A cute hamster standing on a pink rug in a bathroom.",
+    "q1": "yes",
+    "q2": "yes",
+    "q3": "yes",
+    "action": 10,
+    "background": 10
+   },
+   "1": {
+    "what_it_shows": "A cute hamster standing on a pink rug in a bathroom.",
+    "q1": "yes",
+    "q2": "yes",
+    "q3": "yes",
+    "action": 10,
+    "background": 10
+   }
+  },
+  "passed": true
+ },
+ "avoir": {
+  "still": 0,
+  "judge": {
+   "0": {
+    "what_it_shows": "A fluffy hamster standing on a kitchen counter surrounded by apples.",
+    "q1": "yes",
+    "q2": "yes",
+    "q3": "yes",
+    "action": 10,
+    "background": 10
+   },
+   "1": {
+    "what_it_shows": "A cute hamster holding a red apple in a kitchen",
+    "q1": "yes",
+    "q2": "yes",
+    "q3": "yes",
+    "action": 10,
+    "background": 10
+   }
+  },
+  "passed": true
+ },
+ "fait": {
+  "still": 0,
+  "judge": {
+   "0": {
+    "what_it_shows": "A cute hamster standing in front of a world map",
+    "q1": "yes",
+    "q2": "yes",
+    "q3": "yes",
+    "action": 10,
+    "background": 10
+   },
+   "1": {
+    "what_it_shows": "A cute hamster standing in front of a world map with a globe nearby.",
+    "q1": "yes",
+    "q2": "yes",
+    "q3": "yes",
+    "action": 10,
+    "background": 10
+   }
+  },
+  "passed": true
+ },
+ "faire": {
+  "still": 0,
+  "judge": {
+   "0": {
+    "what_it_shows": "A hamster in a pink hard hat holding a tool in a workshop.",
+    "q1": "yes",
+    "q2": "yes",
+    "q3": "yes",
+    "action": 10,
+    "background": 10
+   },
+   "1": {
+    "what_it_shows": "A cute hamster wearing a pink hard hat holding a small tool in a workshop.",
+    "q1": "yes",
+    "q2": "yes",
+    "q3": "yes",
+    "action": 10,
+    "background": 10
+   }
+  },
+  "passed": true
+ },
+ "été": {
+  "still": 0,
+  "judge": {
+   "0": {
+    "what_it_shows": "A hamster in sunglasses on a sunny beach",
+    "q1": "yes",
+    "q2": "yes",
+    "q3": "yes",
+    "action": 10,
+    "background": 10
+   },
+   "1": {
+    "what_it_shows": "A hamster wearing pink sunglasses on a sunny beach.",
+    "q1": "yes",
+    "q2": "yes",
+    "q3": "yes",
+    "action": 10,
+    "background": 10
+   }
+  },
+  "passed": true
+ },
+ "autre": {
+  "still": 0,
+  "judge": {
+   "0": {
+    "what_it_shows": "A fluffy hamster standing on hind legs in a kitchen.",
+    "q1": "yes",
+    "q2": "yes",
+    "q3": "yes",
+    "action": 10,
+    "background": 10
+   },
+   "1": {
+    "what_it_shows": "A hamster standing on hind legs in a kitchen with cookies.",
+    "q1": "yes",
+    "q2": "yes",
+    "q3": "yes",
+    "action": 10,
+    "background": 10
+   }
+  },
+  "passed": true
+ },
+ "soit": {
+  "still": 0,
+  "judge": {
+   "0": {
+    "what_it_shows": "A cute hamster standing on its hind legs in a cozy living room.",
+    "q1": "yes",
+    "q2": "yes",
+    "q3": "yes",
+    "action": 10,
+    "background": 10
+   },
+   "1": {
+    "what_it_shows": "A cute hamster standing on its hind legs in a living room.",
+    "q1": "yes",
+    "q2": "yes",
+    "q3": "yes",
+    "action": 10,
+    "background": 10
+   }
+  },
+  "passed": true
+ },
+ "pendant": {
+  "still": 1,
+  "judge": {
+   "0": {
+    "what_it_shows": "A fluffy hamster sitting on a carpet with popcorn.",
+    "q1": "no",
+    "q2": "yes",
+    "q3": "yes",
+    "action": 0,
+    "background": 10
+   },
+   "1": {
+    "what_it_shows": "A cute hamster standing next to a bowl of popcorn in a living room.",
+    "q1": "yes",
+    "q2": "yes",
+    "q3": "yes",
+    "action": 10,
+    "background": 10
+   }
+  },
+  "passed": true
+ },
+ "aller": {
+  "still": 0,
+  "judge": {
+   "0": {
+    "what_it_shows": "A fluffy hamster standing on a cobblestone street.",
+    "q1": "no",
+    "q2": "yes",
+    "q3": "yes",
+    "action": 0,
+    "background": 10
+   },
+   "1": {
+    "what_it_shows": "A golden hamster standing on a cobblestone street.",
+    "q1": "no",
+    "q2": "yes",
+    "q3": "yes",
+    "action": 0,
+    "background": 10
+   }
+  },
+  "passed": false
+ },
+ "pouvoir": {
+  "still": 1,
+  "judge": {
+   "0": {
+    "what_it_shows": "A hamster standing on a kitchen counter with cheese.",
+    "q1": "no",
+    "q2": "yes",
+    "q3": "yes",
+    "action": 0,
+    "background": 10
+   },
+   "1": {
+    "what_it_shows": "A hamster holding a block of cheese in a kitchen.",
+    "q1": "yes",
+    "q2": "yes",
+    "q3": "yes",
+    "action": 10,
+    "background": 10
+   }
+  },
+  "passed": true
+ },
+ "or": {
+  "still": 0,
+  "judge": {
+   "0": {
+    "what_it_shows": "A fluffy hamster holding a gold bar surrounded by treasure.",
+    "q1": "yes",
+    "q2": "no",
+    "q3": "yes",
+    "action": 10,
+    "background": 0
+   },
+   "1": {
+    "what_it_shows": "A cute hamster holding a gold bar with treasure nearby",
+    "q1": "yes",
+    "q2": "no",
+    "q3": "yes",
+    "action": 10,
+    "background": 0
+   }
+  },
+  "passed": true
+ },
+ "voilà": {
+  "still": 0,
+  "judge": {
+   "0": {
+    "what_it_shows": "A cute hamster standing on a wooden table with apples in a kitchen.",
+    "q1": "yes",
+    "q2": "yes",
+    "q3": "yes",
+    "action": 10,
+    "background": 10
+   },
+   "1": {
+    "what_it_shows": "A hamster standing next to an apple in a kitchen.",
+    "q1": "yes",
+    "q2": "yes",
+    "q3": "yes",
+    "action": 10,
+    "background": 10
+   }
+  },
+  "passed": true
+ },
+ "tel": {
+  "still": 0,
+  "judge": {
+   "0": {
+    "what_it_shows": "A hamster celebrating a birthday in a kitchen",
+    "q1": "yes",
+    "q2": "yes",
+    "q3": "yes",
+    "action": 10,
+    "background": 10
+   },
+   "1": {
+    "what_it_shows": "A fluffy hamster standing next to a pink birthday cake in a kitchen.",
+    "q1": "yes",
+    "q2": "yes",
+    "q3": "yes",
+    "action": 10,
+    "background": 10
+   }
+  },
+  "passed": true
+ },
+ "voici": {
+  "still": 0,
+  "judge": {
+   "0": {
+    "what_it_shows": "A cute hamster standing on its hind legs in a sunlit bedroom.",
+    "q1": "yes",
+    "q2": "yes",
+    "q3": "yes",
+    "action": 10,
+    "background": 10
+   },
+   "1": {
+    "what_it_shows": "A fluffy hamster standing next to a red ball in a bedroom.",
+    "q1": "yes",
+    "q2": "yes",
+    "q3": "yes",
+    "action": 10,
+    "background": 10
+   }
+  },
+  "passed": true
+ },
+ "sauf": {
+  "still": 0,
+  "judge": {
+   "0": {
+    "what_it_shows": "A golden hamster standing on a plate of cookies in a kitchen.",
+    "q1": "no",
+    "q2": "yes",
+    "q3": "yes",
+    "action": 0,
+    "background": 10
+   },
+   "1": {
+    "what_it_shows": "A fluffy hamster standing on a pink surface surrounded by cookies in a kitchen.",
+    "q1": "no",
+    "q2": "yes",
+    "q3": "yes",
+    "action": 0,
+    "background": 10
+   }
+  },
+  "passed": false
+ },
+ "certain": {
+  "still": 0,
+  "judge": {
+   "0": {
+    "what_it_shows": "A golden hamster standing between two apples in a kitchen.",
+    "q1": "yes",
+    "q2": "yes",
+    "q3": "yes",
+    "action": 10,
+    "background": 10
+   },
+   "1": {
+    "what_it_shows": "A fluffy hamster standing on a kitchen counter next to an apple.",
+    "q1": "yes",
+    "q2": "yes",
+    "q3": "yes",
+    "action": 10,
+    "background": 10
+   }
+  },
+  "passed": true
+ },
+ "suivre": {
+  "still": 1,
+  "judge": {
+   "0": {
+    "what_it_shows": "A large hamster and a small chick on a park path",
+    "q1": "no",
+    "q2": "yes",
+    "q3": "yes",
+    "action": 0,
+    "background": 10
+   },
+   "1": {
+    "what_it_shows": "A fluffy hamster and a duckling on a sunny park path",
+    "q1": "yes",
+    "q2": "yes",
+    "q3": "yes",
+    "action": 10,
+    "background": 10
+   }
+  },
+  "passed": true
+ },
+ "temps": {
+  "still": 0,
+  "judge": {
+   "0": {
+    "what_it_shows": "A cute hamster holding a pink umbrella in the rain on a city street.",
+    "q1": "yes",
+    "q2": "yes",
+    "q3": "yes",
+    "action": 10,
+    "background": 10
+   },
+   "1": {
+    "what_it_shows": "A cute hamster holding a pink umbrella in the rain on a city street.",
+    "q1": "yes",
+    "q2": "yes",
+    "q3": "yes",
+    "action": 10,
+    "background": 10
+   }
+  },
+  "passed": true
+ },
+ "an": {
+  "still": 0,
+  "judge": {
+   "0": {
+    "what_it_shows": "A cute hamster celebrating a birthday with a cake.",
+    "q1": "yes",
+    "q2": "yes",
+    "q3": "yes",
+    "action": 10,
+    "background": 10
+   },
+   "1": {
+    "what_it_shows": "A cute hamster celebrating a birthday with a cake and candles.",
+    "q1": "yes",
+    "q2": "yes",
+    "q3": "yes",
+    "action": 10,
+    "background": 10
+   }
+  },
+  "passed": true
+ },
+ "dire": {
+  "still": 0,
+  "judge": {
+   "0": {
+    "what_it_shows": "Two golden hamsters kissing in a park",
+    "q1": "yes",
+    "q2": "yes",
+    "q3": "yes",
+    "action": 10,
+    "background": 10
+   },
+   "1": {
+    "what_it_shows": "Two fluffy hamsters nuzzling in a sunlit park",
+    "q1": "yes",
+    "q2": "yes",
+    "q3": "yes",
+    "action": 10,
+    "background": 10
+   }
+  },
+  "passed": true
+ },
+ "monde": {
+  "still": 0,
+  "judge": {
+   "0": {
+    "what_it_shows": "A cute hamster standing next to a globe in a bedroom.",
+    "q1": "yes",
+    "q2": "yes",
+    "q3": "yes",
+    "action": 10,
+    "background": 10
+   },
+   "1": {
+    "what_it_shows": "A cute hamster standing on a pink rug in a sunlit room.",
+    "q1": "no",
+    "q2": "yes",
+    "q3": "yes",
+    "action": 0,
+    "background": 10
+   }
+  },
+  "passed": true
+ },
+ "voir": {
+  "still": 0,
+  "judge": {
+   "0": {
+    "what_it_shows": "A fluffy hamster holding binoculars in a park.",
+    "q1": "yes",
+    "q2": "yes",
+    "q3": "yes",
+    "action": 10,
+    "background": 10
+   },
+   "1": {
+    "what_it_shows": "A hamster holding a camera in an autumn park",
+    "q1": "no",
+    "q2": "yes",
+    "q3": "yes",
+    "action": 0,
+    "background": 10
+   }
+  },
+  "passed": true
+ },
+ "bon": {
+  "still": 0,
+  "judge": {
+   "0": {
+    "what_it_shows": "A happy hamster standing next to a cake in a kitchen.",
+    "q1": "yes",
+    "q2": "yes",
+    "q3": "yes",
+    "action": 10,
+    "background": 10
+   },
+   "1": {
+    "what_it_shows": "A cute hamster standing on a kitchen counter with cake and toast.",
+    "q1": "yes",
+    "q2": "yes",
+    "q3": "yes",
+    "action": 10,
+    "background": 10
+   }
+  },
+  "passed": true
+ },
+ "vie": {
+  "still": 1,
+  "judge": {
+   "0": {
+    "what_it_shows": "A cute hamster standing on grass with flowers in the background.",
+    "q1": "no",
+    "q2": "yes",
+    "q3": "yes",
+    "action": 0,
+    "background": 10
+   },
+   "1": {
+    "what_it_shows": "A cute hamster watering a small plant in a garden.",
+    "q1": "yes",
+    "q2": "yes",
+    "q3": "yes",
+    "action": 10,
+    "background": 10
+   }
+  },
+  "passed": true
+ },
+ "gens": {
+  "still": 0,
+  "judge": {
+   "0": {
+    "what_it_shows": "Three cute hamsters standing in a park",
+    "q1": "no",
+    "q2": "yes",
+    "q3": "yes",
+    "action": 0,
+    "background": 10
+   },
+   "1": {
+    "what_it_shows": "Three cute cartoon hamsters standing in a park",
+    "q1": "no",
+    "q2": "yes",
+    "q3": "yes",
+    "action": 0,
+    "background": 10
+   }
+  },
+  "passed": false
+ },
+ "juste": {
+  "still": 0,
+  "passed": null
+ },
+ "grand": {
+  "still": 0,
+  "passed": null
+ },
+ "pays": {
+  "still": 0,
+  "passed": null
+ },
+ "français": {
+  "still": 0,
+  "passed": null
+ },
+ "jour": {
+  "still": 0,
+  "passed": null
+ },
+ "premier": {
+  "still": 0,
+  "passed": null
+ },
+ "homme": {
+  "still": 0,
+  "passed": null
+ },
+ "cas": {
+  "still": 0,
+  "passed": null
+ },
+ "chose": {
+  "still": 0,
+  "passed": null
+ },
+ "devoir": {
+  "still": 0,
+  "passed": null
+ },
+ "parti": {
+  "still": 0,
+  "passed": null
+ },
+ "partie": {
+  "still": 0,
+  "passed": null
+ },
+ "mal": {
+  "still": 0,
+  "passed": null
+ },
+ "bonne": {
+  "still": 0,
+  "passed": null
+ },
+ "fin": {
+  "still": 0,
+  "passed": null
+ },
+ "petit": {
+  "still": 0,
+  "passed": null
+ },
+ "année": {
+  "still": 0,
+  "passed": null
+ },
+ "moment": {
+  "still": 0,
+  "passed": null
+ },
+ "place": {
+  "still": 0,
+  "passed": null
+ },
+ "placer": {
+  "still": 0,
+  "passed": null
+ },
+ "plusieurs": {
+  "still": 0,
+  "passed": null
+ },
+ "ville": {
+  "still": 0,
+  "passed": null
+ },
+ "mois": {
+  "still": 0,
+  "passed": null
+ },
+ "histoire": {
+  "still": 0,
+  "passed": null
+ },
+ "mort": {
+  "still": 0,
+  "passed": null
+ },
+ "mourir": {
+  "still": 0,
+  "passed": null
+ },
+ "savoir": {
+  "still": 0,
+  "passed": null
+ },
+ "nouveau": {
+  "still": 0,
+  "passed": null
+ },
+ "part": {
+  "still": 0,
+  "passed": null
+ },
+ "partir": {
+  "still": 0,
+  "passed": null
+ },
+ "travail": {
+  "still": 0,
+  "passed": null
+ },
+ "compte": {
+  "still": 0,
+  "passed": null
+ },
+ "compter": {
+  "still": 0,
+  "passed": null
+ },
+ "prendre": {
+  "still": 0,
+  "judge": {
+   "0": {
+    "what_it_shows": "A hamster standing on a kitchen counter with apples.",
+    "q1": "no",
+    "q2": "yes",
+    "q3": "yes",
+    "action": 0,
+    "background": 10
+   },
+   "1": {
+    "what_it_shows": "A golden hamster standing next to a red apple in a kitchen.",
+    "q1": "no",
+    "q2": "yes",
+    "q3": "yes",
+    "action": 0,
+    "background": 10
+   }
+  },
+  "passed": false
+ },
+ "vouloir": {
+  "still": 0,
+  "passed": null
+ },
+ "état": {
+  "still": 0,
+  "passed": null
+ },
+ "courir": {
+  "still": 0,
+  "passed": null
+ },
+ "cour": {
+  "still": 0,
+  "passed": null
+ },
+ "cours": {
+  "still": 0,
+  "passed": null
+ },
+ "politique": {
+  "still": 0,
+  "passed": null
+ },
+ "rester": {
+  "still": 0,
+  "passed": null
+ },
+ "reste": {
+  "still": 0,
+  "passed": null
+ },
+ "chaque": {
+  "still": 0,
+  "passed": null
+ },
+ "femme": {
+  "still": 0,
+  "passed": null
+ },
+ "nom": {
+  "still": 0,
+  "passed": null
+ },
+ "prix": {
+  "still": 0,
+  "passed": null
+ },
+ "point": {
+  "still": 0,
+  "passed": null
+ },
+ "seul": {
+  "still": 0,
+  "passed": null
+ },
+ "lieu": {
+  "still": 0,
+  "passed": null
+ },
+ "vrai": {
+  "still": 0,
+  "passed": null
+ },
+ "droit": {
+  "still": 0,
+  "passed": null
+ },
+ "coup": {
+  "still": 0,
+  "passed": null
+ },
+ "mettre": {
+  "still": 0,
+  "passed": null
+ },
+ "penser": {
+  "still": 0,
+  "judge": {
+   "0": {
+    "what_it_shows": "A fluffy golden hamster sitting on a pink bed.",
+    "q1": "no",
+    "q2": "yes",
+    "q3": "yes",
+    "action": 0,
+    "background": 10
+   },
+   "1": {
+    "what_it_shows": "A fluffy golden hamster sitting on a pink bedspread in a bedroom.",
+    "q1": "no",
+    "q2": "yes",
+    "q3": "yes",
+    "action": 0,
+    "background": 10
+   }
+  },
+  "passed": false
+ },
+ "groupe": {
+  "still": 0,
+  "passed": null
+ },
+ "maintenir": {
+  "still": 0,
+  "passed": null
+ },
+ "maison": {
+  "still": 0,
+  "judge": {
+   "0": {
+    "what_it_shows": "A cute hamster standing in front of a small house with a red roof.",
+    "q1": "yes",
+    "q2": "yes",
+    "q3": "yes",
+    "action": 10,
+    "background": 10
+   },
+   "1": {
+    "what_it_shows": "A cute hamster standing in front of a pink house",
+    "q1": "yes",
+    "q2": "yes",
+    "q3": "yes",
+    "action": 10,
+    "background": 10
+   }
+  },
+  "passed": true
+ },
+ "saint": {
+  "still": 0,
+  "passed": null
+ },
+ "tête": {
+  "still": 0,
+  "passed": null
+ },
+ "aimer": {
+  "still": 0,
+  "passed": null
+ },
+ "enfant": {
+  "still": 0,
+  "passed": null
+ },
+ "famille": {
+  "still": 0,
+  "passed": null
+ },
+ "parler": {
+  "still": 0,
+  "passed": null
+ },
+ "suite": {
+  "still": 0,
+  "passed": null
+ },
+ "besoin": {
+  "still": 0,
+  "passed": null
+ },
+ "demander": {
+  "still": 0,
+  "passed": null
+ },
+ "demande": {
+  "still": 0,
+  "passed": null
+ },
+ "genre": {
+  "still": 0,
+  "passed": null
+ },
+ "société": {
+  "still": 0,
+  "passed": null
+ },
+ "trouver": {
+  "still": 0,
+  "judge": {
+   "0": {
+    "what_it_shows": "A cute hamster standing in dirt with shiny objects nearby.",
+    "q1": "yes",
+    "q2": "yes",
+    "q3": "yes",
+    "action": 10,
+    "background": 10
+   },
+   "1": {
+    "what_it_shows": "A cute hamster standing in dirt with a pink acorn.",
+    "q1": "no",
+    "q2": "yes",
+    "q3": "yes",
+    "action": 0,
+    "background": 10
+   }
+  },
+  "passed": true
+ },
+ "passer": {
+  "still": 0,
+  "passed": null
+ },
+ "question": {
+  "still": 0,
+  "passed": null
+ },
+ "fils": {
+  "still": 0,
+  "passed": null
+ },
+ "heure": {
+  "still": 0,
+  "passed": null
+ },
+ "boire": {
+  "still": 0,
+  "judge": {
+   "0": {
+    "what_it_shows": "A cute hamster standing next to a glass of water.",
+    "q1": "no",
+    "q2": "yes",
+    "q3": "yes",
+    "action": 0,
+    "background": 10
+   },
+   "1": {
+    "what_it_shows": "A golden hamster standing next to a glass of water in a kitchen.",
+    "q1": "no",
+    "q2": "yes",
+    "q3": "yes",
+    "action": 0,
+    "background": 10
+   }
+  },
+  "passed": false
+ },
+ "jouer": {
+  "still": 0,
+  "passed": null
+ },
+ "marcher": {
+  "still": 0,
+  "passed": null
+ },
+ "sept": {
+  "still": 0,
+  "passed": null
+ },
+ "huit": {
+  "still": 0,
+  "passed": null
+ },
+ "ouvrir": {
+  "still": 0,
+  "judge": {
+   "0": {
+    "what_it_shows": "A cute hamster standing on a wooden floor",
+    "q1": "no",
+    "q2": "yes",
+    "q3": "yes",
+    "action": 0,
+    "background": 10
+   },
+   "1": {
+    "what_it_shows": "A cute hamster standing on its hind legs near a wooden door.",
+    "q1": "no",
+    "q2": "yes",
+    "q3": "yes",
+    "action": 0,
+    "background": 10
+   }
+  },
+  "passed": false
+ }
+}

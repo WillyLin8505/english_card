@@ -1,0 +1,2831 @@
+{
+ "plusieurs": {
+  "still": 0,
+  "ok": true,
+  "tries": [
+   {
+    "what_it_shows": "A guinea pig surrounded by other animals and objects.",
+    "s1": "yes",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 6,
+    "ok": true
+   }
+  ]
+ },
+ "pays": {
+  "still": 0,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "A guinea pig sitting on a wooden table.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A guinea pig sitting in front of globes",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A guinea pig sitting on a table with a globe in the background.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   }
+  ]
+ },
+ "partir": {
+  "still": 0,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "A cute hamster with a backpack standing on a path.",
+    "s1": "no",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 4,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A cute hamster standing on a road with a small purple backpack.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 2,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A cute hamster wearing a pink backpack on a road.",
+    "s1": "no",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 4,
+    "ok": false
+   }
+  ]
+ },
+ "donner": {
+  "still": 0,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "A guinea pig surrounded by strawberries",
+    "s1": "no",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 5,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A guinea pig sitting next to a strawberry on a wooden floor.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 4,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A cute hamster standing next to a strawberry.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   }
+  ]
+ },
+ "marché": {
+  "still": 0,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "A fluffy hamster standing in front of fruit baskets.",
+    "s1": "yes",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 4,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A hamster sitting in front of a fruit stall.",
+    "s1": "yes",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A hamster standing in front of a fruit stall.",
+    "s1": "yes",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   }
+  ]
+ },
+ "bonnet": {
+  "still": 0,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "A guinea pig in a pink hat in the snow",
+    "s1": "yes",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A hamster in a winter hat standing in snow",
+    "s1": "yes",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A hamster in a winter hat standing in snow",
+    "s1": "yes",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   }
+  ]
+ },
+ "jupe": {
+  "still": 0,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "A guinea pig in a pink ruffled collar.",
+    "s1": "yes",
+    "s2": "no",
+    "s3": "no",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 4,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A cute hamster in a pink frilly skirt standing on carpet.",
+    "s1": "yes",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A cute hamster standing next to a pink yarn ball.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   }
+  ]
+ },
+ "pull": {
+  "still": 0,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "A guinea pig sitting on a green knitted blanket.",
+    "s1": "no",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 5,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A hamster in a pink sweater on a green blanket.",
+    "s1": "yes",
+    "s2": "yes",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 4,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A guinea pig on a green blanket with yarn.",
+    "s1": "yes",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 5,
+    "ok": false
+   }
+  ]
+ },
+ "cravate": {
+  "still": 0,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "A guinea pig wearing a red tie on a desk.",
+    "s1": "yes",
+    "s2": "no",
+    "s3": "no",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 4,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A guinea pig sitting on a wooden floor.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A fluffy guinea pig sitting on a wooden table.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   }
+  ]
+ },
+ "sur": {
+  "still": 1,
+  "ok": true,
+  "tries": [
+   {
+    "what_it_shows": "A fluffy guinea pig standing on a wooden box",
+    "s1": "yes",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 5,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A cute hamster standing on a wooden platform",
+    "s1": "yes",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 6,
+    "ok": true
+   }
+  ]
+ },
+ "gomme": {
+  "still": 1,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "A cute hamster surrounded by pink toys.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A cute hamster standing on a pink surface.",
+    "s1": "yes",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 4,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A guinea pig standing next to a pink ball.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   }
+  ]
+ },
+ "tasse": {
+  "still": 0,
+  "ok": true,
+  "tries": [
+   {
+    "what_it_shows": "A hamster sitting inside a pink teacup.",
+    "s1": "yes",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 6,
+    "ok": true
+   }
+  ]
+ },
+ "soupe": {
+  "still": 0,
+  "ok": true,
+  "tries": [
+   {
+    "what_it_shows": "A guinea pig holding a small bowl of soup.",
+    "s1": "yes",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 6,
+    "ok": true
+   }
+  ]
+ },
+ "pantalon": {
+  "still": 0,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "A fluffy guinea pig sitting on a carpet",
+    "s1": "no",
+    "s2": "yes",
+    "s3": "no",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 4,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A guinea pig standing on a rug in a bedroom.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A guinea pig sitting on a carpet",
+    "s1": "no",
+    "s2": "yes",
+    "s3": "no",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 4,
+    "ok": false
+   }
+  ]
+ },
+ "chemise": {
+  "still": 0,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "A fluffy guinea pig sitting on a pink blanket.",
+    "s1": "no",
+    "s2": "yes",
+    "s3": "no",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 4,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A cute hamster sitting on a bed",
+    "s1": "no",
+    "s2": "yes",
+    "s3": "no",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 4,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A guinea pig sitting on a beige blanket",
+    "s1": "no",
+    "s2": "yes",
+    "s3": "no",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 4,
+    "ok": false
+   }
+  ]
+ },
+ "île": {
+  "still": 1,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "A cute guinea pig sitting on a sandy beach",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A guinea pig sitting on a sandy beach with palm trees and ocean in the background.",
+    "s1": "yes",
+    "s2": "yes",
+    "s3": "no",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 5,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A cute hamster on a sunny beach",
+    "s1": "yes",
+    "s2": "yes",
+    "s3": "no",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 5,
+    "ok": false
+   }
+  ]
+ },
+ "port": {
+  "still": 2,
+  "ok": true,
+  "tries": [
+   {
+    "what_it_shows": "A guinea pig in a wooden bowl at a harbor.",
+    "s1": "yes",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 5,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A hamster sitting in a wooden boat at a harbor.",
+    "s1": "yes",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 5,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A guinea pig in a wooden boat at a harbor.",
+    "s1": "yes",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 6,
+    "ok": true
+   }
+  ]
+ },
+ "hiver": {
+  "still": 1,
+  "ok": true,
+  "tries": [
+   {
+    "what_it_shows": "A cute hamster wearing a pink scarf in the snow.",
+    "s1": "yes",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A hamster in a pink scarf in the snow",
+    "s1": "yes",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 6,
+    "ok": true
+   }
+  ]
+ },
+ "auteur": {
+  "still": 0,
+  "ok": true,
+  "tries": [
+   {
+    "what_it_shows": "A fluffy guinea pig standing on an open notebook.",
+    "s1": "yes",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 6,
+    "ok": true
+   }
+  ]
+ },
+ "dehors": {
+  "still": 0,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "A fluffy guinea pig standing on grass near a bread roll.",
+    "s1": "yes",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 4,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A fluffy hamster standing on grass",
+    "s1": "yes",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A cute hamster standing on a patio",
+    "s1": "yes",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   }
+  ]
+ },
+ "construction": {
+  "still": 0,
+  "ok": true,
+  "tries": [
+   {
+    "what_it_shows": "Hamster wearing a yellow hard hat on a construction site.",
+    "s1": "yes",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 6,
+    "ok": true
+   }
+  ]
+ },
+ "couleur": {
+  "still": 0,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "A guinea pig surrounded by colorful paint pots and puddles.",
+    "s1": "yes",
+    "s2": "no",
+    "s3": "no",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 4,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A guinea pig surrounded by colorful paint buckets.",
+    "s1": "yes",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A guinea pig standing in colorful paint puddles.",
+    "s1": "yes",
+    "s2": "yes",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 4,
+    "ok": false
+   }
+  ]
+ },
+ "noir": {
+  "still": 0,
+  "ok": true,
+  "tries": [
+   {
+    "what_it_shows": "A cute hamster sitting on a black cushion.",
+    "s1": "yes",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 6,
+    "ok": true
+   }
+  ]
+ },
+ "fourchette": {
+  "still": 0,
+  "ok": true,
+  "tries": [
+   {
+    "what_it_shows": "A hamster standing on a plate with cupcakes.",
+    "s1": "yes",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 6,
+    "ok": true
+   }
+  ]
+ },
+ "mort": {
+  "still": 0,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "A fluffy guinea pig surrounded by potted flowers",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A fluffy hamster standing on a table with flowers.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A fluffy guinea pig surrounded by pink flowers",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   }
+  ]
+ },
+ "temps": {
+  "still": 0,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "A hamster standing in the rain",
+    "s1": "yes",
+    "s2": "no",
+    "s3": "no",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 4,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A hamster standing on a patio in the rain.",
+    "s1": "yes",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "yes",
+    "points": 2,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A hamster standing in the rain",
+    "s1": "yes",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   }
+  ]
+ },
+ "fort": {
+  "still": 0,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "A cute guinea pig standing on a rock",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 2,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A cute hamster standing on a rock",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 2,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A cute hamster standing on a rock",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 2,
+    "ok": false
+   }
+  ]
+ },
+ "expérience": {
+  "still": 0,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "A guinea pig standing on a table next to test tubes.",
+    "s1": "yes",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 4,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A hamster standing between two test tubes of green liquid.",
+    "s1": "yes",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 4,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A hamster standing next to a test tube in a lab.",
+    "s1": "yes",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 4,
+    "ok": false
+   }
+  ]
+ },
+ "besoin": {
+  "still": 0,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "A cute hamster sitting in the desert next to a water bottle.",
+    "s1": "yes",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 5,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A cute hamster in the desert next to a water bottle.",
+    "s1": "yes",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 4,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A cute hamster sitting in the desert next to a water bottle.",
+    "s1": "yes",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 5,
+    "ok": false
+   }
+  ]
+ },
+ "appeler": {
+  "still": 0,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "A guinea pig sitting between two telephones.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 4,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A guinea pig sitting next to a red rotary phone.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 4,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A fluffy guinea pig sitting next to a red rotary phone.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 4,
+    "ok": false
+   }
+  ]
+ },
+ "argent": {
+  "still": 0,
+  "ok": true,
+  "tries": [
+   {
+    "what_it_shows": "A guinea pig surrounded by gold coins",
+    "s1": "yes",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 6,
+    "ok": true
+   }
+  ]
+ },
+ "blanc": {
+  "still": 1,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "A white guinea pig in the snow",
+    "s1": "yes",
+    "s2": "no",
+    "s3": "no",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 4,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A white hamster sitting in the snow",
+    "s1": "yes",
+    "s2": "yes",
+    "s3": "no",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 5,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A fluffy hamster sitting in the snow",
+    "s1": "yes",
+    "s2": "yes",
+    "s3": "no",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 5,
+    "ok": false
+   }
+  ]
+ },
+ "bois": {
+  "still": 1,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "A fluffy guinea pig standing in a forest.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A cute guinea pig sitting on a log in a forest.",
+    "s1": "no",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 5,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A cute hamster standing on a log in a forest.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 2,
+    "ok": false
+   }
+  ]
+ },
+ "boulangerie": {
+  "still": 0,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "A hamster standing among croissants.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A hamster surrounded by croissants in a bakery.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A hamster standing among croissants in a bakery.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   }
+  ]
+ },
+ "carotte": {
+  "still": 1,
+  "ok": true,
+  "tries": [
+   {
+    "what_it_shows": "A guinea pig standing on a table surrounded by vegetables.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A hamster holding a carrot in its paws.",
+    "s1": "yes",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 6,
+    "ok": true
+   }
+  ]
+ },
+ "chanson": {
+  "still": 0,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "A cute hamster standing on a table with flowers and musical notes.",
+    "s1": "yes",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "yes",
+    "points": 2,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A cute hamster standing on its hind legs",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 2,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A cute hamster standing on its hind legs surrounded by flowers.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 2,
+    "ok": false
+   }
+  ]
+ },
+ "couper": {
+  "still": 0,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "A guinea pig sitting on a table with vegetables.",
+    "s1": "no",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 5,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A fluffy hamster standing on a kitchen counter surrounded by carrots.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A guinea pig sitting on a kitchen counter near a whole carrot.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 4,
+    "ok": false
+   }
+  ]
+ },
+ "crayon": {
+  "still": 0,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "A hamster standing on paper with a yellow crayon nearby.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A cute hamster standing on paper with pencils nearby",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A cute hamster standing on a table with toys nearby",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 2,
+    "ok": false
+   }
+  ]
+ },
+ "cuillère": {
+  "still": 1,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "A guinea pig standing on a table with food items.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A guinea pig eating a piece of honeycomb.",
+    "s1": "no",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 5,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A hamster standing next to a bowl of honey.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   }
+  ]
+ },
+ "cœur": {
+  "still": 1,
+  "ok": true,
+  "tries": [
+   {
+    "what_it_shows": "A guinea pig holding a red heart in a red blanket.",
+    "s1": "no",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 5,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A cute hamster sitting in a red heart-shaped pillow.",
+    "s1": "yes",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 6,
+    "ok": true
+   }
+  ]
+ },
+ "derrière": {
+  "still": 1,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "A cute guinea pig standing between flower pots",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 2,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A cute hamster sitting between two flower pots",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A cute hamster standing in front of flower pots",
+    "s1": "yes",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   }
+  ]
+ },
+ "enquête": {
+  "still": 1,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "A golden hamster standing on a carpet.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A hamster holding a magnifying glass on carpet",
+    "s1": "no",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 5,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A cute hamster standing next to a pink ball.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   }
+  ]
+ },
+ "envoyer": {
+  "still": 2,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "A hamster standing in front of a mailbox.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 2,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A hamster standing in front of a mailbox",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 2,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A hamster standing next to a pink mailbox.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   }
+  ]
+ },
+ "film": {
+  "still": 2,
+  "ok": true,
+  "tries": [
+   {
+    "what_it_shows": "A hamster surrounded by popcorn in a cinema setting.",
+    "s1": "yes",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 5,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A hamster surrounded by popcorn in a movie setting.",
+    "s1": "yes",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 5,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A hamster sitting in a bowl of popcorn.",
+    "s1": "yes",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 6,
+    "ok": true
+   }
+  ]
+ },
+ "fin": {
+  "still": 0,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "A guinea pig standing on a running track in a stadium.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A cute hamster standing on a running track",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 2,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A hamster running on a track at night.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   }
+  ]
+ },
+ "fraise": {
+  "still": 0,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "A guinea pig surrounded by strawberries.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 4,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A guinea pig standing next to a strawberry.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 4,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A guinea pig sitting next to strawberries.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 4,
+    "ok": false
+   }
+  ]
+ },
+ "français": {
+  "still": 0,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "A guinea pig surrounded by bread rolls and a flag.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A guinea pig with a French flag and bread.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A guinea pig standing on a table with bread and a flag.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   }
+  ]
+ },
+ "fête": {
+  "still": 0,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "A hamster in a party hat surrounded by candles and balloons.",
+    "s1": "yes",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 5,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A hamster in a party hat surrounded by balloons and candles.",
+    "s1": "yes",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A hamster in a party hat surrounded by cakes and balloons.",
+    "s1": "yes",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 5,
+    "ok": false
+   }
+  ]
+ },
+ "gant": {
+  "still": 2,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "A fluffy guinea pig sitting on a pink mat",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 2,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A fluffy hamster sitting on a carpet in a cozy room.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 2,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A guinea pig standing next to a pink yarn ball.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   }
+  ]
+ },
+ "gaz": {
+  "still": 0,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "A fluffy guinea pig sitting on a kitchen counter.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A hamster standing on a kitchen floor",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A guinea pig sitting on a kitchen counter.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   }
+  ]
+ },
+ "heureux": {
+  "still": 0,
+  "ok": true,
+  "tries": [
+   {
+    "what_it_shows": "A cute guinea pig sitting on a green cushion.",
+    "s1": "yes",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 6,
+    "ok": true
+   }
+  ]
+ },
+ "huit": {
+  "still": 0,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "A guinea pig sitting on a table with seeds and flowers.",
+    "s1": "no",
+    "s2": "yes",
+    "s3": "no",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 4,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A cute hamster sitting on a table with seeds.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A cute hamster standing on a table with seeds.",
+    "s1": "no",
+    "s2": "yes",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   }
+  ]
+ },
+ "hôtel": {
+  "still": 2,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "A cute hamster standing on carpet in a room",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 2,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A cute hamster standing on a floor in a room",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 2,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A cute hamster holding a golden bell in a hallway.",
+    "s1": "no",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 5,
+    "ok": false
+   }
+  ]
+ },
+ "joueur": {
+  "still": 2,
+  "ok": true,
+  "tries": [
+   {
+    "what_it_shows": "A guinea pig standing on grass surrounded by soccer balls.",
+    "s1": "yes",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 4,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A cute hamster sitting on grass with a soccer ball nearby",
+    "s1": "yes",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 4,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A guinea pig holding a miniature soccer ball.",
+    "s1": "yes",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 6,
+    "ok": true
+   }
+  ]
+ },
+ "juge": {
+  "still": 1,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "A hamster in a judge's robe with a gavel.",
+    "s1": "yes",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "yes",
+    "s6": "no",
+    "points": 4,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A hamster wearing a black robe standing in front of a wooden bench.",
+    "s1": "yes",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 5,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A hamster wearing a judge's robe standing on a table.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 2,
+    "ok": false
+   }
+  ]
+ },
+ "lampe": {
+  "still": 0,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "A fluffy guinea pig standing on a desk",
+    "s1": "yes",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A guinea pig standing on a carpet",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 2,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A cute hamster standing on its hind legs",
+    "s1": "yes",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   }
+  ]
+ },
+ "lit": {
+  "still": 0,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "A fluffy guinea pig sitting on a pink blanket.",
+    "s1": "no",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 5,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A guinea pig sitting on a pink blanket",
+    "s1": "no",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 5,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A guinea pig sitting in a pink knitted nest",
+    "s1": "no",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 5,
+    "ok": false
+   }
+  ]
+ },
+ "livre": {
+  "still": 0,
+  "ok": true,
+  "tries": [
+   {
+    "what_it_shows": "A guinea pig sitting on an open book.",
+    "s1": "yes",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 6,
+    "ok": true
+   }
+  ]
+ },
+ "manger": {
+  "still": 0,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "A guinea pig sitting among apples",
+    "s1": "no",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 4,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A guinea pig standing next to an apple",
+    "s1": "no",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 4,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A guinea pig sitting next to an apple.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 4,
+    "ok": false
+   }
+  ]
+ },
+ "montre": {
+  "still": 2,
+  "ok": true,
+  "tries": [
+   {
+    "what_it_shows": "A hamster standing on a table next to clocks.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A hamster standing on a table next to a clock.",
+    "s1": "yes",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 4,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A hamster holding a small clock",
+    "s1": "yes",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 6,
+    "ok": true
+   }
+  ]
+ },
+ "musique": {
+  "still": 0,
+  "ok": true,
+  "tries": [
+   {
+    "what_it_shows": "A guinea pig on a record player",
+    "s1": "yes",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 6,
+    "ok": true
+   }
+  ]
+ },
+ "parc": {
+  "still": 1,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "A cute guinea pig standing on grass in a park",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A cute hamster standing on a wooden surface in a park.",
+    "s1": "no",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 4,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A fluffy guinea pig standing on a park path",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 2,
+    "ok": false
+   }
+  ]
+ },
+ "partie": {
+  "still": 0,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "A hamster standing on a table surrounded by pizzas.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A hamster standing on a floor surrounded by pizzas.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A hamster standing next to a pizza.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   }
+  ]
+ },
+ "passer": {
+  "still": 2,
+  "ok": true,
+  "tries": [
+   {
+    "what_it_shows": "A cute hamster standing on a wooden bridge",
+    "s1": "yes",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 5,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A fluffy hamster standing on a wooden beam in a forest.",
+    "s1": "no",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 4,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A cute hamster standing on a small wooden bridge in a forest.",
+    "s1": "yes",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 6,
+    "ok": true
+   }
+  ]
+ },
+ "petit": {
+  "still": 0,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "A guinea pig sitting on a rug",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A guinea pig sitting on a carpet",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A guinea pig standing next to a pink object",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   }
+  ]
+ },
+ "place": {
+  "still": 0,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "A hamster standing on cobblestones in a town square.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A hamster standing on cobblestones in a town square.",
+    "s1": "yes",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A fluffy guinea pig standing on cobblestones in a European town square.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 2,
+    "ok": false
+   }
+  ]
+ },
+ "placer": {
+  "still": 1,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "A guinea pig sitting on a carpet with toys.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A guinea pig standing next to a pink toy.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 4,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A guinea pig standing next to a pink toy.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 4,
+    "ok": false
+   }
+  ]
+ },
+ "poster": {
+  "still": 0,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "A guinea pig standing next to a mailbox.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 4,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A guinea pig standing next to a pink house.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A hamster standing next to a miniature mailbox.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   }
+  ]
+ },
+ "presser": {
+  "still": 1,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "A guinea pig sitting on a kitchen counter surrounded by oranges.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A guinea pig holding an orange slice",
+    "s1": "no",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 5,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A guinea pig standing next to oranges on a kitchen counter.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   }
+  ]
+ },
+ "prison": {
+  "still": 0,
+  "ok": true,
+  "tries": [
+   {
+    "what_it_shows": "A guinea pig in a cage",
+    "s1": "yes",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 6,
+    "ok": true
+   }
+  ]
+ },
+ "radio": {
+  "still": 2,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "A hamster standing in front of a vintage radio.",
+    "s1": "yes",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 4,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A hamster standing on a wooden surface with vintage electronics in the background.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 2,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A hamster sitting in front of a radio.",
+    "s1": "yes",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 5,
+    "ok": false
+   }
+  ]
+ },
+ "singe": {
+  "still": 0,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "A cute hamster holding a golden object in a sunny forest.",
+    "s1": "no",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 5,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A fluffy hamster standing next to a yellow apple.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A guinea pig sitting on the ground near fruit.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   }
+  ]
+ },
+ "sport": {
+  "still": 2,
+  "ok": true,
+  "tries": [
+   {
+    "what_it_shows": "A cute guinea pig on a running track",
+    "s1": "yes",
+    "s2": "yes",
+    "s3": "no",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 5,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A hamster standing on a track",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 2,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A hamster running on a stadium track at night.",
+    "s1": "yes",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 6,
+    "ok": true
+   }
+  ]
+ },
+ "tenir": {
+  "still": 0,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "A cute hamster holding a seed ball in its paws.",
+    "s1": "no",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 5,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A hamster wearing a sunflower headpiece",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 2,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A cute hamster standing on a table with sunflowers.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 2,
+    "ok": false
+   }
+  ]
+ },
+ "terre": {
+  "still": 1,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "A guinea pig sitting in dirt with another animal nearby.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A guinea pig sitting on dirt",
+    "s1": "no",
+    "s2": "yes",
+    "s3": "no",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 4,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A guinea pig sitting next to a donut.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 4,
+    "ok": false
+   }
+  ]
+ },
+ "théâtre": {
+  "still": 0,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "A cute hamster standing on a stage",
+    "s1": "yes",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A hamster standing on a stage with arms crossed.",
+    "s1": "yes",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A cute hamster standing on a stage",
+    "s1": "yes",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   }
+  ]
+ },
+ "tomate": {
+  "still": 0,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "A guinea pig surrounded by tomatoes",
+    "s1": "no",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 4,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A guinea pig sitting next to a tomato.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 4,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A guinea pig standing next to a tomato.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   }
+  ]
+ },
+ "travailler": {
+  "still": 1,
+  "ok": true,
+  "tries": [
+   {
+    "what_it_shows": "A hamster standing inside a wheel",
+    "s1": "no",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 4,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A hamster inside a pink wheel",
+    "s1": "yes",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 6,
+    "ok": true
+   }
+  ]
+ },
+ "trouver": {
+  "still": 0,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "A cute hamster holding an acorn in its paws.",
+    "s1": "no",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 5,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A cute hamster standing in dirt near a pink mushroom.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A cute hamster standing next to a pink acorn",
+    "s1": "no",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   }
+  ]
+ },
+ "ville": {
+  "still": 1,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "A fluffy guinea pig sitting on a ledge with a city skyline in the background.",
+    "s1": "yes",
+    "s2": "yes",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 4,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A fluffy guinea pig sitting on a ledge with a city skyline in the background.",
+    "s1": "yes",
+    "s2": "yes",
+    "s3": "no",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 5,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A fluffy hamster sitting on a windowsill with a city view.",
+    "s1": "yes",
+    "s2": "yes",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 4,
+    "ok": false
+   }
+  ]
+ },
+ "écharpe": {
+  "still": 1,
+  "ok": true,
+  "tries": [
+   {
+    "what_it_shows": "A cute guinea pig sitting on a carpet.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A guinea pig wearing a pink scarf on a bed.",
+    "s1": "yes",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 6,
+    "ok": true
+   }
+  ]
+ }
+}

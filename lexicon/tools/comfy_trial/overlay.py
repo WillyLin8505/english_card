@@ -18,7 +18,11 @@ def text(d, xy, s, size, fill, anchor):
            stroke_width=max(2, size // 9), stroke_fill=(40, 25, 50))
 
 
-def make(src, word, big=None, out=None, punch=True):
+def make(src, word, big=None, out=None, punch=True, fmt='gif', duration=120, size=SIZE, frames_only=False):
+    """fmt='webp' (12/8 「size 的问题」): full-colour animated WebP fitted to shrink.BUDGET (~190 KB vs 0.5–0.9 MB GIF)."""
+    # size (card #1647): deck GIFs are 320x240; text and offsets scale with the width, 240x180 output is unchanged.
+    # frames_only: return the RGB frames so deck_gif.py can quantise them with one palette.
+    SIZE, s = size, size[0] / 240
     frames = [f.convert('RGB').resize(SIZE, Image.LANCZOS) for f in ImageSequence.Iterator(Image.open(src))]
     n, res = len(frames), []
     for i, f in enumerate(frames):
@@ -33,15 +37,21 @@ def make(src, word, big=None, out=None, punch=True):
         d = ImageDraw.Draw(f)
         if big:  # giant number, pulsing and wobbling in the upper right (long text: smaller, centred at the top)
             short = len(big) <= 2
-            size = int((54 if short else 40) * (1 + 0.22 * abs(math.sin(2 * t))))
-            xy = (SIZE[0] - 38, 40 + 6 * math.sin(2 * t)) if short else (SIZE[0] // 2, 30 + 5 * math.sin(2 * t))
-            text(d, xy, big, size, COLORS[(i // 4) % len(COLORS)], 'mm')
+            fs = int((54 if short else 40) * s * (1 + 0.22 * abs(math.sin(2 * t))))
+            xy = (SIZE[0] - 38 * s, (40 + 6 * math.sin(2 * t)) * s) if short else (SIZE[0] // 2, (30 + 5 * math.sin(2 * t)) * s)
+            text(d, xy, big, fs, COLORS[(i // 4) % len(COLORS)], 'mm')
         # the French word, bouncing at the bottom
-        text(d, (SIZE[0] // 2, SIZE[1] - 24 - 10 * abs(math.sin(2 * t))), word, 30, (255, 255, 255), 'mm')
-        res.append(f.quantize(64, method=Image.Quantize.MEDIANCUT))
-    out = Path(out or Path(src).parent / 'final' / f'{word}.gif')
+        text(d, (SIZE[0] // 2, SIZE[1] - (24 + (10 * abs(math.sin(2 * t)) if punch else 0)) * s), word, int(30 * s), (255, 255, 255), 'mm')  # owner 12/7: still word when the picture itself moves
+        res.append(f if fmt == 'webp' or frames_only else f.quantize(64, method=Image.Quantize.MEDIANCUT))
+    if frames_only:
+        return res
+    out = Path(out or Path(src).parent / 'final' / f'{word}.{fmt}')
     out.parent.mkdir(exist_ok=True)
-    res[0].save(out, save_all=True, append_images=res[1:], duration=120, loop=0, optimize=True)
+    if fmt == 'webp':
+        import shrink
+        out.write_bytes(shrink.shrink(res, duration, 'webp'))
+        return out
+    res[0].save(out, save_all=True, append_images=res[1:], duration=duration, loop=0, optimize=True)
     return out
 
 

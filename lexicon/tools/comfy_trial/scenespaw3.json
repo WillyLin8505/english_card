@@ -1,0 +1,488 @@
+{
+ "plusieurs": {
+  "scene": "several hamsters curled up asleep together in one pile on soft wood shavings",
+  "action": "The hamsters breathe slowly and one wiggles its nose. The front paws stay tucked under its body.",
+  "check": "several hamsters together",
+  "by": "Claude (AI), #1679 round 3"
+ },
+ "pays": {
+  "scene": "a hamster lying on its belly on top of a big round globe of the world on a desk",
+  "action": "The globe turns slowly under the hamster as it looks around. The front paws stay tucked under its body.",
+  "check": "a hamster on a world globe",
+  "by": "Claude (AI), #1679 round 3"
+ },
+ "partir": {
+  "scene": "a hamster with a small backpack walking away along a long country road, seen from behind",
+  "action": "The hamster walks away down the road, getting smaller. The front paws stay tucked under its body.",
+  "check": "a hamster walking away on a road",
+  "by": "Claude (AI), #1679 round 3"
+ },
+ "donner": {
+  "scene": "two hamsters on a table, one carrying a big red strawberry in its mouth toward the other",
+  "action": "The hamster sets the strawberry down in front of the other hamster, who sniffs it happily. The front paws stay tucked under its body.",
+  "check": "one hamster giving a strawberry to another",
+  "by": "Claude (AI), #1679 round 3"
+ },
+ "marché": {
+  "scene": "a hamster sitting in a small wicker basket full of apples on a market stall under a striped awning",
+  "action": "The hamster sniffs the apples and looks around the market. The front paws stay tucked under its body.",
+  "check": "a hamster at a fruit market stall",
+  "by": "Claude (AI), #1679 round 3"
+ },
+ "bonnet": {
+  "scene": "a hamster wearing a blue knitted wool hat with a pompom, lying on its belly in the snow",
+  "action": "The hamster wiggles its nose and the pompom bobs. The front paws stay tucked under its body.",
+  "check": "a hamster wearing a wool hat",
+  "by": "Claude (AI), #1679 round 3"
+ },
+ "jupe": {
+  "scene": "side view, a hamster wearing a pink frilly skirt walking on a bedroom floor",
+  "action": "The hamster walks slowly and the pink skirt sways. The front paws stay tucked under its body.",
+  "check": "a hamster wearing a pink skirt",
+  "by": "Claude (AI), #1679 round 3"
+ },
+ "pull": {
+  "scene": "a hamster curled up asleep on a folded green knitted sweater on a bed",
+  "action": "The hamster snuggles deeper into the soft sweater. The front paws stay tucked under its body.",
+  "check": "a hamster on a green sweater",
+  "by": "Claude (AI), #1679 round 3"
+ },
+ "cravate": {
+  "scene": "a hamster lying on its belly on a desk, a big red necktie tied around its neck",
+  "action": "The hamster lifts its head proudly and the tie swings. The front paws stay tucked under its body.",
+  "check": "a hamster wearing a red necktie",
+  "by": "Claude (AI), #1679 round 3"
+ },
+ "sur": {
+  "scene": "a hamster sitting on top of a big wooden box",
+  "action": "The hamster settles down on top of the box and looks around. The front paws stay tucked under its body.",
+  "check": "a hamster on top of a box",
+  "by": "Claude (AI), #1679 round 3"
+ },
+ "gomme": {
+  "scene": "close-up, a hamster nibbling the corner of a big pink eraser lying on a sheet of paper",
+  "action": "The hamster keeps nibbling the eraser and tiny pink crumbs fall. The front paws stay tucked under its body.",
+  "check": "a hamster with a pink eraser",
+  "by": "Claude (AI), #1679 round 3"
+ },
+ "tasse": {
+  "scene": "a hamster sitting inside a big white teacup on a cafe table, only its head and shoulders above the rim",
+  "action": "The hamster peeks over the rim of the cup and wiggles its nose. The front paws stay tucked under its body.",
+  "check": "a hamster in a teacup",
+  "by": "Claude (AI), #1679 round 3"
+ },
+ "soupe": {
+  "scene": "side view, a hamster leaning down to sip from a shallow bowl of orange soup on a kitchen table",
+  "action": "The hamster keeps sipping as steam rises from the soup. The front paws stay tucked under its body.",
+  "check": "a hamster eating soup from a bowl",
+  "by": "Claude (AI), #1679 round 3"
+ },
+ "pantalon": {
+  "scene": "a pair of blue jeans folded on a bed, a hamster poking its head out of one trouser leg",
+  "action": "The hamster wriggles a little further out of the trouser leg. The front paws stay tucked under its body.",
+  "check": "a hamster peeking out of trousers",
+  "by": "Claude (AI), #1679 round 3"
+ },
+ "chemise": {
+  "scene": "a hamster curled up asleep on a white shirt laid flat on a bed",
+  "action": "The hamster breathes slowly and the shirt wrinkles under it. The front paws stay tucked under its body.",
+  "check": "a hamster on a white shirt",
+  "by": "Claude (AI), #1679 round 3"
+ },
+ "île": {
+  "scene": "a hamster lying on its belly on the sand of a tiny island with one palm tree in a blue sea",
+  "action": "Small waves wash onto the sand around the island. The front paws stay tucked under its body.",
+  "check": "a hamster on a small island",
+  "by": "Claude (AI), #1679 round 3"
+ },
+ "port": {
+  "scene": "a hamster sitting in a small wooden boat tied to a dock in a harbor with other boats",
+  "action": "The boat bobs gently on the water. The front paws stay tucked under its body.",
+  "check": "a hamster in a boat at a harbor",
+  "by": "Claude (AI), #1679 round 3"
+ },
+ "hiver": {
+  "scene": "a hamster with a pink scarf lying on its belly in deep snow, snowflakes falling",
+  "action": "Snowflakes land on its fur and the hamster blinks. The front paws stay tucked under its body.",
+  "check": "a hamster in the snow in winter",
+  "by": "Claude (AI), #1679 round 3"
+ },
+ "auteur": {
+  "scene": "a hamster sitting next to an open notebook full of handwriting and a feather quill on a desk",
+  "action": "The hamster nudges the quill with its nose and looks at its writing. The front paws stay tucked under its body.",
+  "check": "a hamster with a notebook and a quill",
+  "by": "Claude (AI), #1679 round 3"
+ },
+ "dehors": {
+  "scene": "side view, a hamster walking out of an open front door onto green grass in the sunshine",
+  "action": "The hamster steps outside onto the grass. The front paws stay tucked under its body.",
+  "check": "a hamster going outside",
+  "by": "Claude (AI), #1679 round 3"
+ },
+ "construction": {
+  "scene": "a hamster wearing a yellow hard hat pushing a toy brick with its head on a building site of stacked bricks",
+  "action": "The hamster pushes the brick forward with its head. The front paws stay tucked under its body.",
+  "check": "a hamster on a building site",
+  "by": "Claude (AI), #1679 round 3"
+ },
+ "couleur": {
+  "scene": "a hamster lying on its belly between open pots of bright red, yellow and blue paint",
+  "action": "The hamster sniffs the red paint and a colorful drip runs down the pot. The front paws stay tucked under its body.",
+  "check": "a hamster with bright paint colors",
+  "by": "Claude (AI), #1679 round 3"
+ },
+ "noir": {
+  "scene": "a golden hamster sitting on a big black velvet cushion in front of a black wall",
+  "action": "The hamster sinks into the soft black cushion. The front paws stay tucked under its body.",
+  "check": "a hamster on a black cushion",
+  "by": "Claude (AI), #1679 round 3"
+ },
+ "fourchette": {
+  "scene": "a hamster sniffing a big silver fork lying next to a slice of cake on a plate",
+  "action": "The hamster sniffs along the fork toward the cake. The front paws stay tucked under its body.",
+  "check": "a hamster and a fork",
+  "by": "Claude (AI), #1679 round 3"
+ },
+ "mort": {
+  "scene": "a hamster looking sadly at a brown wilted flower drooping in a pot, dry petals on the table",
+  "action": "One more dry petal falls and the hamster lowers its head. The front paws stay tucked under its body.",
+  "check": "a dead flower",
+  "by": "Claude (AI), #1679 round 3"
+ },
+ "temps": {
+  "scene": "a hamster sitting in a doorway watching heavy rain fall outside",
+  "action": "The rain keeps falling and the hamster blinks at the gray sky. The front paws stay tucked under its body.",
+  "check": "a hamster watching rainy weather",
+  "by": "Claude (AI), #1679 round 3"
+ },
+ "fort": {
+  "scene": "a hamster pushing a big heavy rock with its head and shoulders",
+  "action": "The hamster pushes hard and the rock rolls forward a little. The front paws stay tucked under its body.",
+  "check": "a strong hamster pushing a big rock",
+  "by": "Claude (AI), #1679 round 3"
+ },
+ "expérience": {
+  "scene": "a hamster sniffing a test tube of green liquid in a rack on a science lab table",
+  "action": "The green liquid bubbles and the hamster leans closer. The front paws stay tucked under its body.",
+  "check": "a hamster in a science lab",
+  "by": "Claude (AI), #1679 round 3"
+ },
+ "besoin": {
+  "scene": "a thirsty hamster lying in the desert sand next to a bottle of water",
+  "action": "The hamster licks a drop of water from the bottle. The front paws stay tucked under its body.",
+  "check": "a thirsty hamster needing water",
+  "by": "Claude (AI), #1679 round 3"
+ },
+ "appeler": {
+  "scene": "a hamster lying on its belly on a desk, its cheek against a big red telephone receiver lying on the desk",
+  "action": "The hamster squeaks into the receiver, its mouth opening and closing. The front paws stay tucked under its body.",
+  "check": "a hamster talking into a telephone",
+  "by": "Claude (AI), #1679 round 3"
+ },
+ "argent": {
+  "scene": "a hamster lying on its belly on top of a pile of shiny gold coins on a wooden table",
+  "action": "The hamster wiggles its nose and a few coins slide down the pile. The front paws stay tucked under its body.",
+  "check": "a hamster on a pile of gold coins",
+  "by": "Claude (AI), #1679 round 3"
+ },
+ "blanc": {
+  "scene": "a white hamster lying on its belly in white snow next to a white snowball",
+  "action": "The white hamster sniffs the white snowball. The front paws stay tucked under its body.",
+  "check": "a white hamster in white snow",
+  "by": "Claude (AI), #1679 round 3"
+ },
+ "bois": {
+  "scene": "a hamster lying on its belly on a big brown log in a forest, gnawing the bark",
+  "action": "The hamster gnaws the wood and small wood chips fall. The front paws stay tucked under its body.",
+  "check": "a hamster gnawing a wooden log",
+  "by": "Claude (AI), #1679 round 3"
+ },
+ "boulangerie": {
+  "scene": "a hamster lying on its belly on a bakery counter next to fresh baguettes and croissants, nibbling the tip of a croissant",
+  "action": "The hamster keeps nibbling the croissant, crumbs falling. The front paws stay tucked under its body.",
+  "check": "a hamster in a bakery eating a croissant",
+  "by": "Claude (AI), #1679 round 3"
+ },
+ "carotte": {
+  "scene": "a hamster lying on its belly on a table, nibbling the tip of a big orange carrot lying in front of it",
+  "action": "The hamster nibbles the carrot and orange crumbs fall. The front paws stay tucked under its body.",
+  "check": "a hamster eating a carrot",
+  "by": "Claude (AI), #1679 round 3"
+ },
+ "chanson": {
+  "scene": "a hamster sitting inside a small flower pot on a stage, mouth open singing, music notes in the air",
+  "action": "The hamster sings, its mouth opening and closing. The front paws stay tucked under its body.",
+  "check": "a hamster singing",
+  "by": "Claude (AI), #1679 round 3"
+ },
+ "couper": {
+  "scene": "a hamster lying on its belly on a kitchen table next to a carrot cut into slices, biting through the carrot",
+  "action": "The hamster bites another slice off the carrot. The front paws stay tucked under its body.",
+  "check": "a hamster biting a carrot into pieces",
+  "by": "Claude (AI), #1679 round 3"
+ },
+ "crayon": {
+  "scene": "a hamster lying on its belly on a sheet of white paper, its nose against a big yellow crayon lying on the paper, a short yellow line on the paper",
+  "action": "The hamster pushes the crayon forward with its nose and the yellow line grows longer. The front paws stay tucked under its body.",
+  "check": "a hamster pushing a yellow crayon across paper",
+  "by": "Claude (AI), #1679 round 3"
+ },
+ "cuillère": {
+  "scene": "a hamster lying on its belly on a table, licking a big silver spoon full of honey lying in front of it",
+  "action": "The hamster licks the honey from the spoon. The front paws stay tucked under its body.",
+  "check": "a hamster licking a spoon",
+  "by": "Claude (AI), #1679 round 3"
+ },
+ "cœur": {
+  "scene": "a hamster curled up asleep on a big red heart-shaped pillow",
+  "action": "The hamster snuggles its cheek into the heart pillow. The front paws stay tucked under its body.",
+  "check": "a hamster on a red heart pillow",
+  "by": "Claude (AI), #1679 round 3"
+ },
+ "derrière": {
+  "scene": "a hamster hiding behind a big flower pot, only its head peeking out from behind the pot",
+  "action": "The hamster peeks out a little more from behind the pot. The front paws stay tucked under its body.",
+  "check": "a hamster behind a flower pot",
+  "by": "Claude (AI), #1679 round 3"
+ },
+ "enquête": {
+  "scene": "side view, a hamster walking along the floor sniffing a trail of small footprints, a big magnifying glass lying on the floor",
+  "action": "The hamster follows the footprints, sniffing each one. The front paws stay tucked under its body.",
+  "check": "a hamster following footprints",
+  "by": "Claude (AI), #1679 round 3"
+ },
+ "envoyer": {
+  "scene": "a hamster lying on its belly on a table, pushing a small brown parcel with its nose toward the open slot of a red mailbox",
+  "action": "The hamster pushes the parcel into the mailbox slot with its nose. The front paws stay tucked under its body.",
+  "check": "a hamster pushing a parcel into a mailbox",
+  "by": "Claude (AI), #1679 round 3"
+ },
+ "film": {
+  "scene": "a hamster sitting inside a big bucket of popcorn in a cinema, only its head above the popcorn, a bright movie screen in front",
+  "action": "The hamster watches the screen and nibbles a popcorn. The front paws stay tucked under its body.",
+  "check": "a hamster watching a film in a cinema",
+  "by": "Claude (AI), #1679 round 3"
+ },
+ "fin": {
+  "scene": "side view, a hamster running through a finish line ribbon on a race track",
+  "action": "The hamster runs through the ribbon and it breaks and falls to the ground. The front paws stay tucked under its body.",
+  "check": "a hamster breaking a finish line ribbon",
+  "by": "Claude (AI), #1679 round 3"
+ },
+ "fraise": {
+  "scene": "a hamster lying on its belly on a table, nibbling a big red strawberry lying in front of it",
+  "action": "The hamster nibbles the strawberry and red juice drips onto the table. The front paws stay tucked under its body.",
+  "check": "a hamster eating a strawberry",
+  "by": "Claude (AI), #1679 round 3"
+ },
+ "français": {
+  "scene": "a hamster lying on its belly on a table next to a small French flag, nibbling the end of a baguette",
+  "action": "The hamster keeps nibbling the baguette, crumbs falling. The front paws stay tucked under its body.",
+  "check": "a hamster eating a baguette next to a French flag",
+  "by": "Claude (AI), #1679 round 3"
+ },
+ "fête": {
+  "scene": "a hamster wearing a small party hat lying on its belly on a table in front of a birthday cake with lit candles, confetti around",
+  "action": "The hamster leans toward the cake and blows, the candle flames flickering. The front paws stay tucked under its body.",
+  "check": "a hamster at a birthday party with a cake",
+  "by": "Claude (AI), #1679 round 3"
+ },
+ "gant": {
+  "scene": "a hamster poking its head out of a big red woolen glove lying on a table",
+  "action": "The hamster wriggles a little further out of the glove. The front paws stay tucked under its body.",
+  "check": "a hamster peeking out of a red glove",
+  "by": "Claude (AI), #1679 round 3"
+ },
+ "gaz": {
+  "scene": "a hamster lying on its belly on a kitchen counter, looking at a gas stove with a blue flame under a pot",
+  "action": "The hamster watches the blue flame flicker. The front paws stay tucked under its body.",
+  "check": "a hamster next to a blue gas flame",
+  "by": "Claude (AI), #1679 round 3"
+ },
+ "heureux": {
+  "scene": "a hamster lying on its belly on a soft green cushion, eyes closed and smiling, little hearts in the air",
+  "action": "The hamster wiggles happily and its cheeks puff out. The front paws stay tucked under its body.",
+  "check": "a happy hamster",
+  "by": "Claude (AI), #1679 round 3"
+ },
+ "huit": {
+  "scene": "a hamster lying on its belly on a table behind a row of eight sunflower seeds, the number 8 written on a card",
+  "action": "The hamster sniffs along the row of eight seeds. The front paws stay tucked under its body.",
+  "check": "a hamster with eight seeds and the number 8",
+  "by": "Claude (AI), #1679 round 3"
+ },
+ "hôtel": {
+  "scene": "a hamster sitting on a tiny suitcase in front of a hotel reception desk with a bell on it",
+  "action": "The hamster looks up at the reception desk and wiggles its nose. The front paws stay tucked under its body.",
+  "check": "a hamster at a hotel reception desk",
+  "by": "Claude (AI), #1679 round 3"
+ },
+ "joueur": {
+  "scene": "side view, a hamster in a football shirt pushing a soccer ball with its head on green grass",
+  "action": "The hamster pushes the ball forward across the grass. The front paws stay tucked under its body.",
+  "check": "a hamster playing football",
+  "by": "Claude (AI), #1679 round 3"
+ },
+ "juge": {
+  "scene": "a hamster in a black judge robe peeking over a big wooden judge bench, only its head and shoulders visible, a gavel on the bench",
+  "action": "The hamster nods seriously behind the bench. The front paws stay tucked under its body.",
+  "check": "a hamster judge behind a bench",
+  "by": "Claude (AI), #1679 round 3"
+ },
+ "lampe": {
+  "scene": "a hamster lying on its belly on a desk at night right under a big glowing desk lamp, its nose lifted toward the light",
+  "action": "The hamster sniffs up toward the glowing lamp, its fur lit by the warm light. The front paws stay tucked under its body.",
+  "check": "a hamster under a glowing desk lamp",
+  "by": "Claude (AI), #1679 round 3"
+ },
+ "lit": {
+  "scene": "a hamster asleep in a tiny bed, tucked under a blanket up to its chin, only its head showing",
+  "action": "The hamster breathes softly, the blanket rising and falling. The front paws stay tucked under its body.",
+  "check": "a hamster sleeping in a bed",
+  "by": "Claude (AI), #1679 round 3"
+ },
+ "livre": {
+  "scene": "a hamster lying on its belly on top of a big open book, looking at the pages",
+  "action": "The hamster nudges a page with its nose and the page turns. The front paws stay tucked under its body.",
+  "check": "a hamster reading an open book",
+  "by": "Claude (AI), #1679 round 3"
+ },
+ "manger": {
+  "scene": "a hamster lying on its belly on a table, taking a bite of a big red apple lying in front of it",
+  "action": "The hamster takes another bite of the apple, its cheeks puffing out. The front paws stay tucked under its body.",
+  "check": "a hamster eating an apple",
+  "by": "Claude (AI), #1679 round 3"
+ },
+ "montre": {
+  "scene": "a hamster lying on its belly on a table next to a big silver wristwatch lying face up, its nose near the watch face",
+  "action": "The watch hand ticks forward and the hamster sniffs it. The front paws stay tucked under its body.",
+  "check": "a hamster next to a wristwatch",
+  "by": "Claude (AI), #1679 round 3"
+ },
+ "musique": {
+  "scene": "a hamster lying on its belly on top of an old record player with a spinning record, music notes in the air",
+  "action": "The hamster sways its head to the music as the record turns. The front paws stay tucked under its body.",
+  "check": "a hamster listening to music on a record player",
+  "by": "Claude (AI), #1679 round 3"
+ },
+ "parc": {
+  "scene": "side view, a hamster running on the green grass of a sunny park, trees and a park bench behind it",
+  "action": "The hamster runs across the grass and sniffs a flower. The front paws stay tucked under its body.",
+  "check": "a hamster running in a park",
+  "by": "Claude (AI), #1679 round 3"
+ },
+ "partie": {
+  "scene": "a hamster lying on its belly on a table next to a round pizza with one slice missing, nibbling the edge of the pizza",
+  "action": "The hamster nibbles the pizza, crumbs falling onto the table. The front paws stay tucked under its body.",
+  "check": "a hamster eating a piece of pizza",
+  "by": "Claude (AI), #1679 round 3"
+ },
+ "passer": {
+  "scene": "side view, a hamster walking across a small wooden bridge over a stream",
+  "action": "The hamster walks from one end of the bridge to the other. The front paws stay tucked under its body.",
+  "check": "a hamster crossing a small bridge",
+  "by": "Claude (AI), #1679 round 3"
+ },
+ "petit": {
+  "scene": "a hamster lying on its belly on a tiny wooden box next to a much larger wooden box, both on a table",
+  "action": "The hamster looks up at the big box from its tiny box. The front paws stay tucked under its body.",
+  "check": "a hamster on a small box next to a large box",
+  "by": "Claude (AI), #1679 round 3"
+ },
+ "place": {
+  "scene": "side view, a hamster walking on the cobblestones of a big town square with a fountain behind it",
+  "action": "The hamster sniffs the cobblestones and looks at the fountain. The front paws stay tucked under its body.",
+  "check": "a hamster in a town square with a fountain",
+  "by": "Claude (AI), #1679 round 3"
+ },
+ "placer": {
+  "scene": "a hamster lying on its belly, pushing a small red block with its nose into a matching hole in a toy board",
+  "action": "The hamster pushes the block into the hole. The front paws stay tucked under its body.",
+  "check": "a hamster putting a block into place",
+  "by": "Claude (AI), #1679 round 3"
+ },
+ "poster": {
+  "scene": "a hamster lying on its belly on a table, pushing a white envelope with its nose into the slot of a red mailbox",
+  "action": "The hamster pushes the envelope all the way into the slot. The front paws stay tucked under its body.",
+  "check": "a hamster posting a letter",
+  "by": "Claude (AI), #1679 round 3"
+ },
+ "presser": {
+  "scene": "a hamster lying on its belly on top of half an orange on a juicer, juice dripping into the glass below",
+  "action": "The hamster wiggles and orange juice drips into the glass. The front paws stay tucked under its body.",
+  "check": "a hamster squeezing an orange",
+  "by": "Claude (AI), #1679 round 3"
+ },
+ "prison": {
+  "scene": "a hamster lying on its belly behind the metal bars of a small cage, its nose between the bars",
+  "action": "The hamster presses its nose between the bars and looks out sadly. The front paws stay tucked under its body.",
+  "check": "a hamster behind bars",
+  "by": "Claude (AI), #1679 round 3"
+ },
+ "radio": {
+  "scene": "a hamster lying on its belly on a shelf next to a big old wooden radio, its ear turned toward the speaker, music notes in the air",
+  "action": "The hamster sways its head gently to the music from the radio. The front paws stay tucked under its body.",
+  "check": "a hamster listening to a radio",
+  "by": "Claude (AI), #1679 round 3"
+ },
+ "singe": {
+  "scene": "a hamster lying on its belly on a tree branch next to a big brown monkey eating a banana",
+  "action": "The monkey eats the banana while the hamster watches. The front paws stay tucked under its body.",
+  "check": "a hamster next to a monkey",
+  "by": "Claude (AI), #1679 round 3"
+ },
+ "sport": {
+  "scene": "side view, a hamster running on a red running track in a stadium",
+  "action": "The hamster runs fast along the track. The front paws stay tucked under its body.",
+  "check": "a hamster running on a track",
+  "by": "Claude (AI), #1679 round 3"
+ },
+ "tenir": {
+  "scene": "a hamster carrying a big sunflower seed in its mouth, walking on a table",
+  "action": "The hamster walks forward with the seed held tightly in its mouth. The front paws stay tucked under its body.",
+  "check": "a hamster holding a seed in its mouth",
+  "by": "Claude (AI), #1679 round 3"
+ },
+ "terre": {
+  "scene": "close up, a hamster lying on its belly on a large mound of brown soil with its nose buried in it",
+  "action": "The hamster pushes the soft earth away with its nose. The front paws stay tucked under its body.",
+  "check": "a hamster pushing brown soil with its nose",
+  "by": "Claude (AI), #1679 round 3"
+ },
+ "théâtre": {
+  "scene": "a hamster on a theater stage under a spotlight, red curtains open, rows of seats in front",
+  "action": "The hamster lowers its head in a deep bow to the audience. The front paws stay tucked under its body.",
+  "check": "a hamster bowing on a theater stage",
+  "by": "Claude (AI), #1679 round 3"
+ },
+ "tomate": {
+  "scene": "a hamster lying on its belly on a table, nibbling a big red tomato lying in front of it",
+  "action": "The hamster nibbles the tomato and a drop of juice runs down. The front paws stay tucked under its body.",
+  "check": "a hamster eating a tomato",
+  "by": "Claude (AI), #1679 round 3"
+ },
+ "travailler": {
+  "scene": "side view, a hamster running fast in a hamster wheel",
+  "action": "The hamster keeps running and the wheel spins. The front paws stay tucked under its body.",
+  "check": "a hamster running in its wheel",
+  "by": "Claude (AI), #1679 round 3"
+ },
+ "trouver": {
+  "scene": "a hamster with its head in a small hole in brown dirt in a park, pulling out a big acorn with its mouth",
+  "action": "The hamster pulls the acorn out of the dirt with its mouth. The front paws stay tucked under its body.",
+  "check": "a hamster digging up an acorn",
+  "by": "Claude (AI), #1679 round 3"
+ },
+ "ville": {
+  "scene": "a hamster lying on its belly on a windowsill high above a city with tall buildings and streets below",
+  "action": "The hamster looks down at the busy city streets. The front paws stay tucked under its body.",
+  "check": "a hamster looking at a city from a window",
+  "by": "Claude (AI), #1679 round 3"
+ },
+ "écharpe": {
+  "scene": "a hamster with a red scarf wrapped around its neck, lying on its belly on a bed",
+  "action": "The hamster snuggles its chin into the soft red scarf. The front paws stay tucked under its body.",
+  "check": "a hamster wearing a red scarf",
+  "by": "Claude (AI), #1679 round 3"
+ }
+}

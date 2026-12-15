@@ -1,0 +1,42 @@
+{
+ "boire": {
+  "seed": 1,
+  "passed": true
+ },
+ "manger": {
+  "seed": 1,
+  "passed": true
+ },
+ "prendre": {
+  "seed": 1,
+  "passed": true
+ },
+ "crayon": {
+  "seed": 1,
+  "passed": false
+ },
+ "livre": {
+  "seed": 1,
+  "passed": true
+ },
+ "tasse": {
+  "seed": 1,
+  "passed": false
+ },
+ "ouvrir": {
+  "seed": 1,
+  "passed": false
+ },
+ "courir": {
+  "seed": 1,
+  "passed": false
+ },
+ "lampe": {
+  "seed": 1,
+  "passed": true
+ },
+ "donner": {
+  "seed": 1,
+  "passed": false
+ }
+}

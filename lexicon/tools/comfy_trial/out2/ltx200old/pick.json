@@ -1,0 +1,26 @@
+{
+ "porter": {
+  "still": 0,
+  "passed": null
+ },
+ "eau": {
+  "still": 0,
+  "passed": null
+ },
+ "livre": {
+  "still": 0,
+  "passed": null
+ },
+ "écrire": {
+  "still": 0,
+  "passed": null
+ },
+ "banane": {
+  "still": 0,
+  "passed": null
+ },
+ "lampe": {
+  "still": 0,
+  "passed": null
+ }
+}

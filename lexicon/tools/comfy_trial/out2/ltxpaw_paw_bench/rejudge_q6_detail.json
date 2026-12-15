@@ -1,0 +1,342 @@
+{
+ "boire_1": {
+  "what_it_shows": "A cute cartoon hamster drinking water from a glass in a kitchen.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "yes",
+  "q5": "yes",
+  "q6": "yes",
+  "q7": "yes",
+  "q8": "no",
+  "action": 10,
+  "background": 10,
+  "hands_25_50": [
+   true,
+   true
+  ],
+  "pos": "verb",
+  "sec": 16.2,
+  "hands_fixed": true
+ },
+ "courir_1": {
+  "what_it_shows": "A fluffy golden hamster sniffing a wooden floor indoors.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "yes",
+  "q5": "yes",
+  "q6": "no",
+  "q7": "yes",
+  "q8": "no",
+  "action": 0,
+  "background": 10,
+  "hands_25_50": [
+   false,
+   false
+  ],
+  "pos": "verb",
+  "sec": 16.8,
+  "hands_fixed": true
+ },
+ "courir_2": {
+  "what_it_shows": "A cute fluffy hamster standing on a wooden floor indoors.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "yes",
+  "q5": "yes",
+  "q6": "no",
+  "q7": "yes",
+  "q8": "no",
+  "action": 0,
+  "background": 10,
+  "hands_25_50": [
+   false,
+   false
+  ],
+  "pos": "verb",
+  "sec": 17.0,
+  "hands_fixed": true
+ },
+ "crayon_1": {
+  "what_it_shows": "Cute hamster with yellow crayons on a table",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "yes",
+  "q5": "yes",
+  "q6": "no",
+  "q7": "yes",
+  "q8": "no",
+  "action": 0,
+  "background": 10,
+  "hands_25_50": [
+   true,
+   false
+  ],
+  "pos": "noun",
+  "sec": 15.5,
+  "hands_fixed": true
+ },
+ "crayon_2": {
+  "what_it_shows": "A cute hamster standing near yellow pencils on a desk.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "yes",
+  "q5": "yes",
+  "q6": "no",
+  "q7": "yes",
+  "q8": "no",
+  "action": 0,
+  "background": 10,
+  "hands_25_50": [
+   false,
+   false
+  ],
+  "pos": "noun",
+  "sec": 15.7,
+  "hands_fixed": true
+ },
+ "donner_1": {
+  "what_it_shows": "Two cute cartoon hamsters standing on a table with sunflowers.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "yes",
+  "q5": "yes",
+  "q6": "no",
+  "q7": "yes",
+  "q8": "no",
+  "action": 0,
+  "background": 10,
+  "hands_25_50": [
+   false,
+   true
+  ],
+  "pos": "verb",
+  "sec": 15.3,
+  "hands_fixed": true
+ },
+ "donner_2": {
+  "what_it_shows": "Two fluffy hamsters sitting together with sunflowers.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "yes",
+  "q5": "yes",
+  "q6": "no",
+  "q7": "yes",
+  "q8": "no",
+  "action": 0,
+  "background": 10,
+  "hands_25_50": [
+   true,
+   true
+  ],
+  "pos": "verb",
+  "sec": 16.2,
+  "hands_fixed": true
+ },
+ "lampe_1": {
+  "what_it_shows": "Cute cartoon hamster standing on a desk under a lamp",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "yes",
+  "q5": "yes",
+  "q6": "yes",
+  "q7": "yes",
+  "q8": "no",
+  "action": 10,
+  "background": 10,
+  "hands_25_50": [
+   true,
+   true
+  ],
+  "pos": "noun",
+  "sec": 17.3,
+  "hands_fixed": true
+ },
+ "lampe_2": {
+  "what_it_shows": "A cute hamster standing on a desk under a lamp.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "no",
+  "q5": "no",
+  "q6": "yes",
+  "q7": "yes",
+  "q8": "yes",
+  "action": 0,
+  "background": 10,
+  "hands_25_50": [
+   true,
+   true
+  ],
+  "pos": "noun",
+  "sec": 20.5,
+  "hands_fixed": true
+ },
+ "livre_1": {
+  "what_it_shows": "A cute hamster reading an open book on a table.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "yes",
+  "q5": "yes",
+  "q6": "yes",
+  "q7": "yes",
+  "q8": "no",
+  "action": 10,
+  "background": 10,
+  "hands_25_50": [
+   true,
+   true
+  ],
+  "pos": "noun",
+  "sec": 21.1,
+  "hands_fixed": true
+ },
+ "manger_1": {
+  "what_it_shows": "Cute hamster holding apple near mouth on wooden table",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "yes",
+  "q5": "yes",
+  "q6": "yes",
+  "q7": "yes",
+  "q8": "no",
+  "action": 10,
+  "background": 10,
+  "hands_25_50": [
+   true,
+   true
+  ],
+  "pos": "verb",
+  "sec": 17.1,
+  "hands_fixed": true
+ },
+ "manger_2": {
+  "what_it_shows": "Cute cartoon hamster standing on wooden table with apples",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "no",
+  "q5": "yes",
+  "q6": "no",
+  "q7": "yes",
+  "q8": "yes",
+  "action": 0,
+  "background": 10,
+  "hands_25_50": [
+   false,
+   true
+  ],
+  "pos": "verb",
+  "sec": 16.6,
+  "hands_fixed": true
+ },
+ "ouvrir_1": {
+  "what_it_shows": "A cute cartoon hamster standing near a wooden door frame.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "yes",
+  "q5": "yes",
+  "q6": "no",
+  "q7": "yes",
+  "q8": "no",
+  "action": 0,
+  "background": 10,
+  "hands_25_50": [
+   true,
+   true
+  ],
+  "pos": "verb",
+  "sec": 17.7,
+  "hands_fixed": true
+ },
+ "ouvrir_2": {
+  "what_it_shows": "A cute cartoon hamster standing in a doorway with open mouth.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "yes",
+  "q5": "yes",
+  "q6": "no",
+  "q7": "yes",
+  "q8": "yes",
+  "action": 0,
+  "background": 10,
+  "hands_25_50": [
+   true,
+   true
+  ],
+  "pos": "verb",
+  "sec": 15.7,
+  "hands_fixed": true
+ },
+ "prendre_1": {
+  "what_it_shows": "A cute hamster eating seeds near sunflowers.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "yes",
+  "q5": "yes",
+  "q6": "yes",
+  "q7": "yes",
+  "q8": "no",
+  "action": 10,
+  "background": 10,
+  "hands_25_50": [
+   true,
+   false
+  ],
+  "pos": "verb",
+  "sec": 16.1,
+  "hands_fixed": true
+ },
+ "tasse_1": {
+  "what_it_shows": "A cute cartoon hamster sitting at a cafe table with a cup of hot chocolate.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "yes",
+  "q5": "yes",
+  "q6": "yes",
+  "q7": "yes",
+  "q8": "no",
+  "action": 10,
+  "background": 10,
+  "hands_25_50": [
+   true,
+   true
+  ],
+  "pos": "noun",
+  "sec": 16.6,
+  "hands_fixed": true
+ },
+ "tasse_2": {
+  "what_it_shows": "A cute hamster sitting at a cafe table with coffee cups.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "q4": "yes",
+  "q5": "yes",
+  "q6": "no",
+  "q7": "yes",
+  "q8": "no",
+  "action": 0,
+  "background": 10,
+  "hands_25_50": [
+   false,
+   true
+  ],
+  "pos": "noun",
+  "sec": 16.7,
+  "hands_fixed": true
+ }
+}

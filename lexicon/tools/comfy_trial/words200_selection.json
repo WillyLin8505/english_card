@@ -1,0 +1,1674 @@
+{
+ "note": "owner 12/8 #1653 「剩下再繼續做動畫 做100個」: next 100 drawable words by deck frequency; skipped words get no animation",
+ "picked": [
+  "dans",
+  "sur",
+  "sous",
+  "devant",
+  "derrière",
+  "entre",
+  "autour",
+  "merci",
+  "oui",
+  "non",
+  "sentir",
+  "jeu",
+  "soir",
+  "jean",
+  "équipe",
+  "porter",
+  "porte",
+  "eau",
+  "mère",
+  "père",
+  "fille",
+  "gros",
+  "donner",
+  "venir",
+  "fil",
+  "jeune",
+  "nuit",
+  "argent",
+  "tour",
+  "film",
+  "haut",
+  "arriver",
+  "fort",
+  "main",
+  "terre",
+  "matin",
+  "aider",
+  "beau",
+  "long",
+  "œil",
+  "école",
+  "pierre",
+  "rue",
+  "ami",
+  "livre",
+  "livrer",
+  "musique",
+  "match",
+  "chambre",
+  "peur",
+  "police",
+  "lire",
+  "marché",
+  "train",
+  "écrire",
+  "fondre",
+  "montre",
+  "bus",
+  "colle",
+  "cahier",
+  "short",
+  "yaourt",
+  "poivre",
+  "gomme",
+  "boulangerie",
+  "casserole",
+  "écharpe",
+  "tortue",
+  "cartable",
+  "craie",
+  "fourchette",
+  "carotte",
+  "cuillère",
+  "confiture",
+  "poire",
+  "bonnet",
+  "trousse",
+  "jambon",
+  "armoire",
+  "pharmacie",
+  "crayon",
+  "banane",
+  "fraise",
+  "baignoire",
+  "jupe",
+  "biscuit",
+  "pull",
+  "mouton",
+  "chaussette",
+  "miel",
+  "cravate",
+  "stylo",
+  "canapé",
+  "frigo",
+  "tomate",
+  "assiette",
+  "tasse",
+  "salade",
+  "gant",
+  "lampe"
+ ],
+ "max_rank": 466,
+ "skipped": [
+  {
+   "word": "de",
+   "rank": 1,
+   "pos": "prep",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "la",
+   "rank": 2,
+   "pos": "pron",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "le",
+   "rank": 3,
+   "pos": "pron",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "et",
+   "rank": 4,
+   "pos": "conj",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "à",
+   "rank": 5,
+   "pos": "prep",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "en",
+   "rank": 6,
+   "pos": "prep",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "un",
+   "rank": 7,
+   "pos": "num",
+   "reason": "數字（另做）"
+  },
+  {
+   "word": "que",
+   "rank": 8,
+   "pos": "conj",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "du",
+   "rank": 9,
+   "pos": "det",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "il",
+   "rank": 10,
+   "pos": "pron",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "pour",
+   "rank": 11,
+   "pos": "prep",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "je",
+   "rank": 13,
+   "pos": "pron",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "qui",
+   "rank": 14,
+   "pos": "pron",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "par",
+   "rank": 17,
+   "pos": "prep",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "on",
+   "rank": 18,
+   "pos": "pron",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "avec",
+   "rank": 20,
+   "pos": "prep",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "mais",
+   "rank": 21,
+   "pos": "conj",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "se",
+   "rank": 22,
+   "pos": "pron",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "vous",
+   "rank": 23,
+   "pos": "pron",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "ça",
+   "rank": 24,
+   "pos": "pron",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "tu",
+   "rank": 25,
+   "pos": "pron",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "elle",
+   "rank": 26,
+   "pos": "pron",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "y",
+   "rank": 28,
+   "pos": "pron",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "ou",
+   "rank": 29,
+   "pos": "conj",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "si",
+   "rank": 30,
+   "pos": "conj",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "tout",
+   "rank": 31,
+   "pos": "adv",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "nous",
+   "rank": 32,
+   "pos": "pron",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "comme",
+   "rank": 33,
+   "pos": "conj",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "pas",
+   "rank": 35,
+   "pos": "adv",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "plus",
+   "rank": 36,
+   "pos": "adv",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "ils",
+   "rank": 37,
+   "pos": "pron",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "sa",
+   "rank": 38,
+   "pos": "det",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "me",
+   "rank": 39,
+   "pos": "pron",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "mon",
+   "rank": 40,
+   "pos": "det",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "ses",
+   "rank": 41,
+   "pos": "det",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "lui",
+   "rank": 42,
+   "pos": "pron",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "aussi",
+   "rank": 43,
+   "pos": "adv",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "leur",
+   "rank": 44,
+   "pos": "pron",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "moi",
+   "rank": 45,
+   "pos": "pron",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "quand",
+   "rank": 46,
+   "pos": "adv",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "après",
+   "rank": 47,
+   "pos": "prep",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "sans",
+   "rank": 48,
+   "pos": "prep",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "bien",
+   "rank": 52,
+   "pos": "adv",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "même",
+   "rank": 53,
+   "pos": "adv",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "rien",
+   "rank": 58,
+   "pos": "pron",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "te",
+   "rank": 59,
+   "pos": "pron",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "contre",
+   "rank": 60,
+   "pos": "prep",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "votre",
+   "rank": 61,
+   "pos": "det",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "avant",
+   "rank": 62,
+   "pos": "adv",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "depuis",
+   "rank": 63,
+   "pos": "prep",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "notre",
+   "rank": 64,
+   "pos": "det",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "moins",
+   "rank": 66,
+   "pos": "adv",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "dont",
+   "rank": 67,
+   "pos": "pron",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "toi",
+   "rank": 68,
+   "pos": "pron",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "quoi",
+   "rank": 69,
+   "pos": "pron",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "ton",
+   "rank": 71,
+   "pos": "det",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "chez",
+   "rank": 72,
+   "pos": "prep",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "mes",
+   "rank": 73,
+   "pos": "det",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "parce",
+   "rank": 74,
+   "pos": "prep",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "cela",
+   "rank": 75,
+   "pos": "pron",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "car",
+   "rank": 76,
+   "pos": "conj",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "puis",
+   "rank": 78,
+   "pos": "adv",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "cet",
+   "rank": 79,
+   "pos": "det",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "elles",
+   "rank": 80,
+   "pos": "pron",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "ta",
+   "rank": 81,
+   "pos": "det",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "vers",
+   "rank": 82,
+   "pos": "prep",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "celui",
+   "rank": 84,
+   "pos": "pron",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "selon",
+   "rank": 85,
+   "pos": "prep",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "quelque",
+   "rank": 86,
+   "pos": "det",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "deux",
+   "rank": 88,
+   "pos": "num",
+   "reason": "數字（另做）"
+  },
+  {
+   "word": "ni",
+   "rank": 90,
+   "pos": "conj",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "près",
+   "rank": 91,
+   "pos": "adv",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "quel",
+   "rank": 92,
+   "pos": "det",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "tes",
+   "rank": 93,
+   "pos": "det",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "aucun",
+   "rank": 94,
+   "pos": "det",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "dès",
+   "rank": 95,
+   "pos": "prep",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "afin",
+   "rank": 97,
+   "pos": "conj",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "lorsque",
+   "rank": 99,
+   "pos": "conj",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "parmi",
+   "rank": 100,
+   "pos": "prep",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "malgré",
+   "rank": 102,
+   "pos": "prep",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "sinon",
+   "rank": 105,
+   "pos": "conj",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "durant",
+   "rank": 108,
+   "pos": "prep",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "chacun",
+   "rank": 109,
+   "pos": "pron",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "hors",
+   "rank": 110,
+   "pos": "prep",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "lequel",
+   "rank": 111,
+   "pos": "pron",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "puisque",
+   "rank": 113,
+   "pos": "conj",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "très",
+   "rank": 115,
+   "pos": "adv",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "où",
+   "rank": 116,
+   "pos": "adv",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "encore",
+   "rank": 117,
+   "pos": "adv",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "alors",
+   "rank": 118,
+   "pos": "adv",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "là",
+   "rank": 122,
+   "pos": "adv",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "peu",
+   "rank": 123,
+   "pos": "adv",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "toujours",
+   "rank": 125,
+   "pos": "adv",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "donc",
+   "rank": 128,
+   "pos": "adv",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "jamais",
+   "rank": 129,
+   "pos": "adv",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "déjà",
+   "rank": 131,
+   "pos": "adv",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "trop",
+   "rank": 132,
+   "pos": "adv",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "vraiment",
+   "rank": 136,
+   "pos": "adv",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "ainsi",
+   "rank": 137,
+   "pos": "adv",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "beaucoup",
+   "rank": 141,
+   "pos": "adv",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "comment",
+   "rank": 143,
+   "pos": "adv",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "trois",
+   "rank": 145,
+   "pos": "num",
+   "reason": "數字（另做）"
+  },
+  {
+   "word": "ici",
+   "rank": 147,
+   "pos": "adv",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "mieux",
+   "rank": 156,
+   "pos": "adv",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "tandis",
+   "rank": 161,
+   "pos": "prep",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "ceci",
+   "rank": 162,
+   "pos": "pron",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "lesquels",
+   "rank": 163,
+   "pos": "pron",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "auquel",
+   "rank": 164,
+   "pos": "pron",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "jusque",
+   "rank": 165,
+   "pos": "prep",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "pourquoi",
+   "rank": 168,
+   "pos": "adv",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "également",
+   "rank": 195,
+   "pos": "adv",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "lors",
+   "rank": 199,
+   "pos": "adv",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "tant",
+   "rank": 205,
+   "pos": "adv",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "assez",
+   "rank": 216,
+   "pos": "adv",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "raison",
+   "rank": 225,
+   "pos": "noun",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "sens",
+   "rank": 226,
+   "pos": "noun",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "ailleurs",
+   "rank": 228,
+   "pos": "adv",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "ci",
+   "rank": 229,
+   "pos": "adv",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "souvent",
+   "rank": 232,
+   "pos": "adv",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "effet",
+   "rank": 233,
+   "pos": "noun",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "général",
+   "rank": 234,
+   "pos": "noun",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "surtout",
+   "rank": 236,
+   "pos": "adv",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "dernier",
+   "rank": 238,
+   "pos": "adj",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "enfin",
+   "rank": 239,
+   "pos": "adv",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "nombre",
+   "rank": 240,
+   "pos": "noun",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "seulement",
+   "rank": 243,
+   "pos": "adv",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "site",
+   "rank": 244,
+   "pos": "noun",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "ensemble",
+   "rank": 246,
+   "pos": "adv",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "loi",
+   "rank": 248,
+   "pos": "noun",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "rapport",
+   "rank": 250,
+   "pos": "noun",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "autant",
+   "rank": 251,
+   "pos": "adv",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "face",
+   "rank": 252,
+   "pos": "noun",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "gouvernement",
+   "rank": 254,
+   "pos": "noun",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "guerre",
+   "rank": 256,
+   "pos": "noun",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "niveau",
+   "rank": 257,
+   "pos": "noun",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "passé",
+   "rank": 258,
+   "pos": "noun",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "quatre",
+   "rank": 259,
+   "pos": "num",
+   "reason": "數字（另做）"
+  },
+  {
+   "word": "semaine",
+   "rank": 260,
+   "pos": "noun",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "service",
+   "rank": 261,
+   "pos": "noun",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "accord",
+   "rank": 262,
+   "pos": "noun",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "article",
+   "rank": 263,
+   "pos": "noun",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "ligne",
+   "rank": 265,
+   "pos": "noun",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "problème",
+   "rank": 266,
+   "pos": "noun",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "président",
+   "rank": 267,
+   "pos": "noun",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "cause",
+   "rank": 269,
+   "pos": "noun",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "causer",
+   "rank": 270,
+   "pos": "verb",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "croire",
+   "rank": 271,
+   "pos": "verb",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "dieu",
+   "rank": 272,
+   "pos": "noun",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "début",
+   "rank": 273,
+   "pos": "noun",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "exemple",
+   "rank": 274,
+   "pos": "noun",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "mi",
+   "rank": 278,
+   "pos": "noun",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "système",
+   "rank": 279,
+   "pos": "noun",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "air",
+   "rank": 280,
+   "pos": "noun",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "bas",
+   "rank": 281,
+   "pos": "adj",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "centre",
+   "rank": 282,
+   "pos": "noun",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "façon",
+   "rank": 283,
+   "pos": "noun",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "loin",
+   "rank": 285,
+   "pos": "adv",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "possible",
+   "rank": 286,
+   "pos": "adj",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "projet",
+   "rank": 287,
+   "pos": "noun",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "conseil",
+   "rank": 288,
+   "pos": "noun",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "idée",
+   "rank": 289,
+   "pos": "noun",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "notamment",
+   "rank": 290,
+   "pos": "adv",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "nuire",
+   "rank": 292,
+   "pos": "verb",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "dessus",
+   "rank": 295,
+   "pos": "adv",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "meilleur",
+   "rank": 297,
+   "pos": "noun",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "corps",
+   "rank": 298,
+   "pos": "noun",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "ensuite",
+   "rank": 299,
+   "pos": "adv",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "former",
+   "rank": 300,
+   "pos": "verb",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "forme",
+   "rank": 301,
+   "pos": "noun",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "plutôt",
+   "rank": 303,
+   "pos": "adv",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "chef",
+   "rank": 305,
+   "pos": "noun",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "public",
+   "rank": 307,
+   "pos": "adj",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "tard",
+   "rank": 308,
+   "pos": "adv",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "titre",
+   "rank": 311,
+   "pos": "noun",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "mise",
+   "rank": 313,
+   "pos": "noun",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "plan",
+   "rank": 314,
+   "pos": "noun",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "saison",
+   "rank": 315,
+   "pos": "noun",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "type",
+   "rank": 316,
+   "pos": "noun",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "ah",
+   "rank": 317,
+   "pos": "intj",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "aide",
+   "rank": 319,
+   "pos": "noun",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "choix",
+   "rank": 321,
+   "pos": "noun",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "minute",
+   "rank": 323,
+   "pos": "noun",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "retour",
+   "rank": 324,
+   "pos": "noun",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "situation",
+   "rank": 325,
+   "pos": "noun",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "somme",
+   "rank": 326,
+   "pos": "noun",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "amour",
+   "rank": 328,
+   "pos": "noun",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "base",
+   "rank": 329,
+   "pos": "noun",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "journée",
+   "rank": 330,
+   "pos": "noun",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "nord",
+   "rank": 331,
+   "pos": "noun",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "grâce",
+   "rank": 332,
+   "pos": "noun",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "moyen",
+   "rank": 333,
+   "pos": "noun",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "ordre",
+   "rank": 334,
+   "pos": "noun",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "but",
+   "rank": 337,
+   "pos": "noun",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "cinq",
+   "rank": 338,
+   "pos": "num",
+   "reason": "數字（另做）"
+  },
+  {
+   "word": "manière",
+   "rank": 339,
+   "pos": "noun",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "mars",
+   "rank": 340,
+   "pos": "noun",
+   "reason": "月份"
+  },
+  {
+   "word": "sujet",
+   "rank": 342,
+   "pos": "noun",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "truc",
+   "rank": 343,
+   "pos": "noun",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "agir",
+   "rank": 344,
+   "pos": "verb",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "ministre",
+   "rank": 345,
+   "pos": "noun",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "nouvelle",
+   "rank": 346,
+   "pos": "noun",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "parfois",
+   "rank": 347,
+   "pos": "adv",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "sud",
+   "rank": 349,
+   "pos": "noun",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "super",
+   "rank": 350,
+   "pos": "adj",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "sûr",
+   "rank": 351,
+   "pos": "adj",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "vidéo",
+   "rank": 352,
+   "pos": "adj",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "art",
+   "rank": 354,
+   "pos": "noun",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "comprendre",
+   "rank": 355,
+   "pos": "verb",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "gauche",
+   "rank": 356,
+   "pos": "adj",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "région",
+   "rank": 360,
+   "pos": "noun",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "entreprise",
+   "rank": 361,
+   "pos": "noun",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "longtemps",
+   "rank": 362,
+   "pos": "adv",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "permettre",
+   "rank": 364,
+   "pos": "verb",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "simple",
+   "rank": 365,
+   "pos": "adj",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "deuxième",
+   "rank": 367,
+   "pos": "adj",
+   "reason": "數字（另做）"
+  },
+  {
+   "word": "juin",
+   "rank": 368,
+   "pos": "noun",
+   "reason": "月份"
+  },
+  {
+   "word": "mai",
+   "rank": 369,
+   "pos": "noun",
+   "reason": "月份"
+  },
+  {
+   "word": "septembre",
+   "rank": 372,
+   "pos": "noun",
+   "reason": "月份"
+  },
+  {
+   "word": "sécurité",
+   "rank": 373,
+   "pos": "noun",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "série",
+   "rank": 374,
+   "pos": "noun",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "ancien",
+   "rank": 375,
+   "pos": "adj",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "anglais",
+   "rank": 376,
+   "pos": "adj",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "membre",
+   "rank": 378,
+   "pos": "noun",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "merde",
+   "rank": 379,
+   "pos": "intj",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "peine",
+   "rank": 380,
+   "pos": "noun",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "presque",
+   "rank": 381,
+   "pos": "adv",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "tellement",
+   "rank": 382,
+   "pos": "adv",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "époque",
+   "rank": 383,
+   "pos": "noun",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "doute",
+   "rank": 384,
+   "pos": "noun",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "douter",
+   "rank": 385,
+   "pos": "verb",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "forcer",
+   "rank": 386,
+   "pos": "verb",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "force",
+   "rank": 387,
+   "pos": "noun",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "mot",
+   "rank": 391,
+   "pos": "noun",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "rechercher",
+   "rank": 392,
+   "pos": "verb",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "recherche",
+   "rank": 393,
+   "pos": "noun",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "santé",
+   "rank": 394,
+   "pos": "noun",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "voix",
+   "rank": 396,
+   "pos": "noun",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "affaires",
+   "rank": 398,
+   "pos": "noun",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "avis",
+   "rank": 399,
+   "pos": "noun",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "cependant",
+   "rank": 400,
+   "pos": "adv",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "développement",
+   "rank": 401,
+   "pos": "noun",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "hier",
+   "rank": 402,
+   "pos": "adv",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "juillet",
+   "rank": 403,
+   "pos": "noun",
+   "reason": "月份"
+  },
+  {
+   "word": "million",
+   "rank": 404,
+   "pos": "num",
+   "reason": "數字（另做）"
+  },
+  {
+   "word": "national",
+   "rank": 405,
+   "pos": "adj",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "nombreux",
+   "rank": 406,
+   "pos": "adj",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "parent",
+   "rank": 407,
+   "pos": "noun",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "propre",
+   "rank": 408,
+   "pos": "adj",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "rendre",
+   "rank": 409,
+   "pos": "verb",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "vivre",
+   "rank": 410,
+   "pos": "verb",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "droite",
+   "rank": 411,
+   "pos": "noun",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "environ",
+   "rank": 412,
+   "pos": "adv",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "fond",
+   "rank": 414,
+   "pos": "noun",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "mec",
+   "rank": 415,
+   "pos": "noun",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "mesure",
+   "rank": 416,
+   "pos": "noun",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "mesurer",
+   "rank": 417,
+   "pos": "verb",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "ouais",
+   "rank": 418,
+   "pos": "intj",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "pourtant",
+   "rank": 419,
+   "pos": "adv",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "souris",
+   "rank": 422,
+   "pos": "noun",
+   "reason": "與倉鼠角色衝突"
+  },
+  {
+   "word": "agenda",
+   "rank": 424,
+   "pos": "noun",
+   "reason": "抽象／功能字"
+  },
+  {
+   "word": "serviette",
+   "rank": 465,
+   "pos": "noun",
+   "reason": "抽象／功能字"
+  }
+ ]
+}

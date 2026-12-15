@@ -1,0 +1,1002 @@
+{
+ "dans": {
+  "scene": "a hamster standing next to a big open cardboard box on a bedroom floor",
+  "action": "The hamster climbs into the big cardboard box, sits down inside it and pokes its head out over the edge, smiling.",
+  "check": "a hamster sitting inside a cardboard box",
+  "meaning": "in, inside",
+  "gloss": "in, inside (enclosed in a physical space, a group, a state); to (indicates direction towar",
+  "pos": "prep",
+  "rank": 12,
+  "by": "claude"
+ },
+ "sur": {
+  "scene": "a hamster standing on the floor next to a big wooden box in a living room",
+  "action": "The hamster jumps up onto the top of the big wooden box, stands on it and raises both paws proudly.",
+  "check": "a hamster standing on top of a box",
+  "meaning": "on, on top of",
+  "gloss": "on, upon; on top of",
+  "pos": "prep",
+  "rank": 16,
+  "by": "claude"
+ },
+ "sous": {
+  "scene": "a hamster standing next to a wooden table in a kitchen",
+  "action": "The hamster crawls under the wooden table, sits down underneath it and peeks out from below.",
+  "check": "a hamster sitting under a table",
+  "meaning": "under",
+  "gloss": "below, under; money",
+  "pos": "prep",
+  "rank": 65,
+  "by": "claude"
+ },
+ "devant": {
+  "scene": "a hamster standing beside a big red door of a house, on a sunny street",
+  "action": "The hamster walks over and stands right in front of the big red door, facing the viewer and waving.",
+  "check": "a hamster standing in front of a door",
+  "meaning": "in front of",
+  "gloss": "confronted with, faced with; in front of, before",
+  "pos": "prep",
+  "rank": 89,
+  "by": "claude"
+ },
+ "derrière": {
+  "scene": "a hamster standing next to a big green bush in a park",
+  "action": "The hamster runs behind the big green bush and hides, then peeks out from behind it with only its head showing.",
+  "check": "a hamster hiding behind a bush",
+  "meaning": "behind",
+  "gloss": "behind; at the bottom of, behind (covertly responsible for)",
+  "pos": "prep",
+  "rank": 103,
+  "by": "claude"
+ },
+ "entre": {
+  "scene": "a hamster standing in a kitchen near two big flower pots that stand apart on the floor",
+  "action": "The hamster walks into the gap between the two big flower pots and stands right between them, looking left and right.",
+  "check": "a hamster standing between two flower pots",
+  "meaning": "between",
+  "gloss": "between; among",
+  "pos": "prep",
+  "rank": 56,
+  "by": "claude"
+ },
+ "autour": {
+  "scene": "a hamster standing next to a big round tree trunk in a park",
+  "action": "The hamster runs around the big tree trunk in a circle, disappearing behind it and coming back out on the other side.",
+  "check": "a hamster running around a tree",
+  "meaning": "around",
+  "gloss": "around; around, about",
+  "pos": "adv",
+  "rank": 101,
+  "by": "claude"
+ },
+ "merci": {
+  "scene": "two hamsters standing face to face in a living room, one holding a small wrapped gift",
+  "action": "One hamster hands the gift to the other, who takes it, bows deeply and smiles gratefully.",
+  "check": "a hamster bowing while holding a gift",
+  "meaning": "thank you",
+  "gloss": "thank you; mercy",
+  "pos": "intj",
+  "rank": 181,
+  "by": "claude"
+ },
+ "oui": {
+  "scene": "a hamster sitting at a kitchen table facing the viewer, smiling",
+  "action": "The hamster nods its head up and down several times, smiling happily and giving a thumbs up with one paw.",
+  "check": "a hamster nodding and smiling with a thumbs up",
+  "meaning": "yes",
+  "gloss": "yes; yes",
+  "pos": "adv",
+  "rank": 135,
+  "by": "claude"
+ },
+ "non": {
+  "scene": "a hamster sitting at a kitchen table facing the viewer, a plate of broccoli in front of it",
+  "action": "The hamster shakes its head from side to side, frowns and waves one paw to refuse the broccoli.",
+  "check": "a hamster shaking its head and refusing",
+  "meaning": "no",
+  "gloss": "no; not",
+  "pos": "adv",
+  "rank": 55,
+  "by": "claude"
+ },
+ "sentir": {
+  "scene": "a hamster standing in a garden next to a big pink flower",
+  "action": "The hamster leans toward the big pink flower, sniffs it with its nose twitching, closes its eyes and smiles.",
+  "check": "a hamster smelling a flower",
+  "meaning": "to smell",
+  "gloss": "to smell (to have a certain odor); to taste",
+  "pos": "verb",
+  "rank": 227,
+  "by": "claude"
+ },
+ "jeu": {
+  "scene": "a hamster sitting at a table in front of a board game with colorful pieces and a big die",
+  "action": "The hamster picks up the big die, rolls it on the board, then moves a colorful game piece forward and cheers.",
+  "check": "a hamster playing a board game",
+  "meaning": "game",
+  "gloss": "game (activity performed for amusement); play (in a theatre/theater)",
+  "pos": "noun",
+  "rank": 230,
+  "by": "claude"
+ },
+ "soir": {
+  "scene": "a hamster sitting on a balcony at sunset, the sky orange and the sun low",
+  "action": "The sun sinks slowly behind the hills, the sky turns from orange to purple, and the hamster yawns and stretches.",
+  "check": "a hamster on a balcony at sunset",
+  "meaning": "evening",
+  "gloss": "evening",
+  "pos": "noun",
+  "rank": 231,
+  "by": "claude"
+ },
+ "jean": {
+  "scene": "a hamster standing in a bedroom holding a pair of blue jeans in front of it",
+  "action": "The hamster steps into the blue jeans one leg at a time, pulls them up and does up the button, then poses proudly.",
+  "check": "a hamster wearing blue jeans",
+  "meaning": "jeans",
+  "gloss": "a pair of jeans",
+  "pos": "noun",
+  "rank": 235,
+  "by": "claude"
+ },
+ "équipe": {
+  "scene": "four hamsters in matching red shirts standing in a row on a green sports field",
+  "action": "The four hamsters put their paws together in the middle, raise them high together and cheer as a team.",
+  "check": "a team of hamsters cheering together",
+  "meaning": "team",
+  "gloss": "team",
+  "pos": "noun",
+  "rank": 237,
+  "by": "claude"
+ },
+ "porter": {
+  "scene": "a hamster standing in a living room next to a big cardboard box on the floor",
+  "action": "The hamster bends down, lifts the big box with both arms, and carries it across the room, walking step by step.",
+  "check": "a hamster carrying a big box",
+  "meaning": "to carry",
+  "gloss": "to carry; to support, to bear",
+  "pos": "verb",
+  "rank": 241,
+  "by": "claude"
+ },
+ "porte": {
+  "scene": "a hamster standing in front of a closed blue wooden door in a hallway",
+  "action": "The hamster knocks on the blue door, then turns the knob and the door swings open.",
+  "check": "a hamster opening a door",
+  "meaning": "door",
+  "gloss": "door; gate (to a city, at airport)",
+  "pos": "noun",
+  "rank": 242,
+  "by": "claude"
+ },
+ "eau": {
+  "scene": "a hamster standing at a kitchen sink under a tap, holding an empty glass",
+  "action": "The hamster turns on the tap, clear water pours into the glass and fills it up, splashing a little.",
+  "check": "a hamster filling a glass with water",
+  "meaning": "water",
+  "gloss": "water, a liquid that is transparent, colorless, odorless, and tasteless in its pure form, ",
+  "pos": "noun",
+  "rank": 245,
+  "by": "claude"
+ },
+ "mère": {
+  "scene": "a big mother hamster sitting on a sofa next to a tiny baby hamster",
+  "action": "The mother hamster picks up the baby hamster, cuddles it gently in her arms and rocks it, smiling lovingly.",
+  "check": "a mother hamster holding a baby hamster",
+  "meaning": "mother",
+  "gloss": "mother",
+  "pos": "noun",
+  "rank": 247,
+  "by": "claude"
+ },
+ "père": {
+  "scene": "a big father hamster wearing a tie standing in a park next to a small child hamster",
+  "action": "The father hamster lifts the small child hamster high up onto his shoulders, and both of them laugh.",
+  "check": "a father hamster carrying a child on his shoulders",
+  "meaning": "father",
+  "gloss": "father (parent); father (clergyman)",
+  "pos": "noun",
+  "rank": 249,
+  "by": "claude"
+ },
+ "fille": {
+  "scene": "a little girl hamster with a pink bow on her head standing in a garden",
+  "action": "The little girl hamster with the pink bow twirls around in her dress, then curtsies and waves.",
+  "check": "a girl hamster with a pink bow",
+  "meaning": "girl, daughter",
+  "gloss": "girl; daughter",
+  "pos": "noun",
+  "rank": 253,
+  "by": "claude"
+ },
+ "gros": {
+  "scene": "a very round fat hamster sitting at a kitchen table in front of a big cake",
+  "action": "The very round fat hamster eats the cake in big bites, its belly getting even rounder, and it pats its big tummy.",
+  "check": "a very fat round hamster",
+  "meaning": "big, fat",
+  "gloss": "big, thick, fat; coarse, rough",
+  "pos": "adj",
+  "rank": 255,
+  "by": "claude"
+ },
+ "donner": {
+  "scene": "two hamsters standing face to face in a park, one holding a big red apple",
+  "action": "The first hamster holds out the big red apple and gives it to the other hamster, who takes it and smiles.",
+  "check": "a hamster handing an apple to another hamster",
+  "meaning": "to give",
+  "gloss": "to give, to transfer the possession/holding of something to someone else; to donate",
+  "pos": "verb",
+  "rank": 264,
+  "by": "claude"
+ },
+ "venir": {
+  "scene": "a hamster standing far away at the end of a long garden path, facing the viewer",
+  "action": "The hamster walks along the path toward the viewer, getting bigger and closer with each step, and waves.",
+  "check": "a hamster walking toward the viewer",
+  "meaning": "to come",
+  "gloss": "to come (to move from one place to another that is nearer the speaker); used in venir de w",
+  "pos": "verb",
+  "rank": 268,
+  "by": "claude"
+ },
+ "fil": {
+  "scene": "a hamster sitting on a table next to a big ball of red yarn",
+  "action": "The hamster pulls the end of the red yarn, the ball rolls and unwinds, and a long red thread stretches across the table.",
+  "check": "a hamster pulling a long red thread from a ball of yarn",
+  "meaning": "thread, wire",
+  "gloss": "yarn, thread, wire; grain (of wood etc.)",
+  "pos": "noun",
+  "rank": 275,
+  "by": "claude"
+ },
+ "jeune": {
+  "scene": "a tiny baby hamster sitting in a nursery next to a stack of toy blocks",
+  "action": "The tiny baby hamster stacks a toy block, giggles, falls on its bottom and claps its little paws.",
+  "check": "a tiny baby hamster playing with toy blocks",
+  "meaning": "young",
+  "gloss": "young; who has recently acquired a new status, who has newly become something (without bei",
+  "pos": "adj",
+  "rank": 277,
+  "by": "claude"
+ },
+ "nuit": {
+  "scene": "a hamster in pajamas sitting in bed at night, the moon and stars outside the window",
+  "action": "The hamster yawns, lies down, pulls the blanket up, and the bedside lamp turns off as the moon shines in.",
+  "check": "a hamster going to sleep in bed at night",
+  "meaning": "night",
+  "gloss": "night",
+  "pos": "noun",
+  "rank": 291,
+  "by": "claude"
+ },
+ "argent": {
+  "scene": "a hamster standing at a table next to a pile of gold coins and a pink piggy bank",
+  "action": "The hamster picks up gold coins one by one and drops them into the pink piggy bank, smiling.",
+  "check": "a hamster putting coins into a piggy bank",
+  "meaning": "money",
+  "gloss": "silver; money, cash",
+  "pos": "noun",
+  "rank": 293,
+  "by": "claude"
+ },
+ "tour": {
+  "scene": "a hamster standing on a table next to a few wooden toy blocks",
+  "action": "The hamster stacks the wooden blocks one on top of another until they form a tall tower, then looks up at it.",
+  "check": "a hamster next to a tall tower of blocks",
+  "meaning": "tower",
+  "gloss": "tower; rook",
+  "pos": "noun",
+  "rank": 294,
+  "by": "claude"
+ },
+ "film": {
+  "scene": "a hamster sitting in a red cinema seat holding a bucket of popcorn, a big bright screen in front",
+  "action": "The hamster watches the bright cinema screen, eats popcorn, and its eyes go wide with excitement.",
+  "check": "a hamster watching a movie in a cinema",
+  "meaning": "movie",
+  "gloss": "movie, film",
+  "pos": "noun",
+  "rank": 296,
+  "by": "claude"
+ },
+ "haut": {
+  "scene": "a hamster standing at the bottom of a tall ladder leaning against a high shelf in a library",
+  "action": "The hamster climbs up the tall ladder, rung by rung, all the way to the top, and looks down from high up.",
+  "check": "a hamster high up on a ladder",
+  "meaning": "high, tall",
+  "gloss": "high; tall",
+  "pos": "adj",
+  "rank": 302,
+  "by": "claude"
+ },
+ "arriver": {
+  "scene": "a hamster pulling a small suitcase on a train platform, a train behind it",
+  "action": "The hamster walks up with its suitcase, stops at the station door, drops the suitcase and waves hello.",
+  "check": "a hamster arriving with a suitcase",
+  "meaning": "to arrive",
+  "gloss": "to arrive (often followed by a location); to happen (unlike other translations of happen, ",
+  "pos": "verb",
+  "rank": 304,
+  "by": "claude"
+ },
+ "fort": {
+  "scene": "a muscular hamster in a gym standing next to a barbell on the floor",
+  "action": "The strong hamster grabs the barbell and lifts it high over its head, flexing its muscles, then grins.",
+  "check": "a strong hamster lifting a barbell over its head",
+  "meaning": "strong",
+  "gloss": "strong; powerful; (informal) skilled, proficient, successful, sometimes translated \"good\" ",
+  "pos": "adj",
+  "rank": 306,
+  "by": "claude"
+ },
+ "main": {
+  "scene": "a hamster sitting at a kitchen table with one paw lying flat on the table",
+  "action": "The hamster lifts its paw, opens it wide to show the palm, wiggles its fingers and waves.",
+  "check": "a hamster showing its open paw",
+  "meaning": "hand",
+  "gloss": "hand; handball",
+  "pos": "noun",
+  "rank": 309,
+  "by": "claude"
+ },
+ "terre": {
+  "scene": "a hamster kneeling in a garden with a small shovel next to a pile of brown soil and a small plant",
+  "action": "The hamster digs a hole in the brown soil with the shovel, puts the small plant in, and pats the soil down.",
+  "check": "a hamster planting in brown soil",
+  "meaning": "earth, soil",
+  "gloss": "earth; soil; land, property (delimited area)",
+  "pos": "noun",
+  "rank": 310,
+  "by": "claude"
+ },
+ "matin": {
+  "scene": "a hamster sleeping in bed in the early morning, the sun just rising outside the window",
+  "action": "The sun rises, bright light fills the bedroom, the hamster wakes up, sits up and stretches its arms with a big yawn.",
+  "check": "a hamster waking up in the morning sun",
+  "meaning": "morning",
+  "gloss": "morning",
+  "pos": "noun",
+  "rank": 312,
+  "by": "claude"
+ },
+ "aider": {
+  "scene": "a small hamster struggling to reach a high shelf in a kitchen, a bigger hamster standing nearby",
+  "action": "The bigger hamster comes over, lifts the small hamster up so it can reach the jar on the shelf, and they smile.",
+  "check": "a hamster helping another hamster reach a shelf",
+  "meaning": "to help",
+  "gloss": "to help; to aid; to use",
+  "pos": "verb",
+  "rank": 318,
+  "by": "claude"
+ },
+ "beau": {
+  "scene": "a hamster in a smart suit standing in front of a mirror in a bedroom",
+  "action": "The hamster combs its fur, straightens its bow tie, and smiles at its handsome reflection in the mirror.",
+  "check": "a handsome hamster in front of a mirror",
+  "meaning": "beautiful",
+  "gloss": "handsome, fine, attractive; nice",
+  "pos": "adj",
+  "rank": 320,
+  "by": "claude"
+ },
+ "long": {
+  "scene": "a hamster sitting at a table holding one end of a very long green scarf",
+  "action": "The hamster pulls the scarf and it gets longer and longer, stretching all the way across the room.",
+  "check": "a hamster with a very long scarf",
+  "meaning": "long",
+  "gloss": "long; length",
+  "pos": "adj",
+  "rank": 322,
+  "by": "claude"
+ },
+ "œil": {
+  "scene": "a close-up of a hamster's face with big closed eyes, in a bedroom",
+  "action": "The hamster slowly opens its big shiny eyes, blinks twice, and looks around, its eyes sparkling.",
+  "check": "a close-up of a hamster's big eye opening",
+  "meaning": "eye",
+  "gloss": "eye, organ that is sensitive to light, helping organisms to see; glyph, rendering of a sin",
+  "pos": "noun",
+  "rank": 327,
+  "by": "claude"
+ },
+ "école": {
+  "scene": "a hamster with a red backpack standing at the gate of a school building",
+  "action": "The hamster walks through the school gate with its backpack, waves goodbye, and goes into the school.",
+  "check": "a hamster with a backpack going into a school",
+  "meaning": "school",
+  "gloss": "school",
+  "pos": "noun",
+  "rank": 335,
+  "by": "claude"
+ },
+ "pierre": {
+  "scene": "a hamster standing on a riverbank next to a pile of smooth grey stones",
+  "action": "The hamster picks up a smooth grey stone and throws it, and it skips across the water.",
+  "check": "a hamster throwing a stone",
+  "meaning": "stone",
+  "gloss": "stone (substance); stone (rock, a pebble)",
+  "pos": "noun",
+  "rank": 341,
+  "by": "claude"
+ },
+ "rue": {
+  "scene": "a hamster standing on the sidewalk at the edge of a city street with a zebra crossing",
+  "action": "The hamster looks left and right, then walks across the zebra crossing to the other side of the street.",
+  "check": "a hamster crossing a street",
+  "meaning": "street",
+  "gloss": "street, road; rue (the plant)",
+  "pos": "noun",
+  "rank": 348,
+  "by": "claude"
+ },
+ "ami": {
+  "scene": "two hamsters standing a little apart in a park, waving at each other",
+  "action": "The two hamsters run to each other, give each other a high five, and walk off side by side, laughing.",
+  "check": "two hamster friends giving a high five",
+  "meaning": "friend",
+  "gloss": "friend (one who is affectionately attached to another); Citroën Ami",
+  "pos": "noun",
+  "rank": 353,
+  "by": "claude"
+ },
+ "livre": {
+  "scene": "a hamster sitting in an armchair holding a big closed red book",
+  "action": "The hamster opens the big red book, turns a page, and reads it with a happy, curious face.",
+  "check": "a hamster reading a book",
+  "meaning": "book",
+  "gloss": "book; metrical pound, half a kilogramme, 500 g",
+  "pos": "noun",
+  "rank": 357,
+  "by": "claude"
+ },
+ "livrer": {
+  "scene": "a hamster delivery driver in a cap holding a parcel at the front door of a house",
+  "action": "The delivery hamster rings the doorbell, the door opens and it hands the parcel over with a smile.",
+  "check": "a hamster delivering a parcel",
+  "meaning": "to deliver",
+  "gloss": "to deliver (a package, merchandise etc.); to hand over, deliver (someone to an enemy, poli",
+  "pos": "verb",
+  "rank": 358,
+  "by": "claude"
+ },
+ "musique": {
+  "scene": "a hamster sitting on a stool in a living room holding a small guitar",
+  "action": "The hamster strums the guitar, sways to the music, and little music notes float up into the air.",
+  "check": "a hamster playing guitar",
+  "meaning": "music",
+  "gloss": "music",
+  "pos": "noun",
+  "rank": 359,
+  "by": "claude"
+ },
+ "match": {
+  "scene": "two hamsters in sports shirts on a soccer field, a ball between them",
+  "action": "The hamsters run after the ball, one kicks it into the goal, and it jumps up and cheers.",
+  "check": "hamsters playing a soccer match",
+  "meaning": "match, game",
+  "gloss": "match, game",
+  "pos": "noun",
+  "rank": 363,
+  "by": "claude"
+ },
+ "chambre": {
+  "scene": "a hamster standing in the doorway of a cozy bedroom with a bed",
+  "action": "The hamster walks into the bedroom, jumps onto the bed and bounces on it happily.",
+  "check": "a hamster in a bedroom on a bed",
+  "meaning": "bedroom",
+  "gloss": "a room.; a hotel room.",
+  "pos": "noun",
+  "rank": 366,
+  "by": "claude"
+ },
+ "peur": {
+  "scene": "a hamster walking in a dark room holding a flashlight",
+  "action": "A big shadow appears on the wall, the hamster jumps in fright, its fur stands up and it covers its eyes, shaking.",
+  "check": "a scared hamster covering its eyes",
+  "meaning": "fear",
+  "gloss": "fear",
+  "pos": "noun",
+  "rank": 370,
+  "by": "claude"
+ },
+ "police": {
+  "scene": "a hamster police officer in a blue uniform and cap standing at a street crossing",
+  "action": "The police hamster blows a whistle and raises one paw to stop the cars, then waves them on.",
+  "check": "a hamster police officer directing traffic",
+  "meaning": "police",
+  "gloss": "police; cop (police officer)",
+  "pos": "noun",
+  "rank": 371,
+  "by": "claude"
+ },
+ "lire": {
+  "scene": "a hamster sitting in bed holding a closed storybook",
+  "action": "The hamster opens the storybook and reads it, its eyes moving along the lines, turning the page with one paw.",
+  "check": "a hamster reading a book in bed",
+  "meaning": "to read",
+  "gloss": "to read; lira (unit of currency)",
+  "pos": "verb",
+  "rank": 388,
+  "by": "claude"
+ },
+ "marché": {
+  "scene": "a hamster standing at an outdoor market stall full of fruit and vegetables",
+  "action": "The hamster picks up a red apple from the stall, puts it in its basket, and pays the seller with a coin.",
+  "check": "a hamster shopping at a market stall",
+  "meaning": "market",
+  "gloss": "market; deal, contract",
+  "pos": "noun",
+  "rank": 389,
+  "by": "claude"
+ },
+ "train": {
+  "scene": "a hamster standing on a station platform, a red train stopped at the platform",
+  "action": "The red train starts to move and pulls away along the tracks, puffing, and the hamster waves goodbye.",
+  "check": "a red train and a hamster on a platform",
+  "meaning": "train",
+  "gloss": "train (rail mounted vehicle); pace",
+  "pos": "noun",
+  "rank": 395,
+  "by": "claude"
+ },
+ "écrire": {
+  "scene": "a hamster sitting at a desk with a pencil and a sheet of paper",
+  "action": "The hamster picks up the pencil and writes on the paper, its paw moving across the page, and lines of writing appear.",
+  "check": "a hamster writing with a pencil",
+  "meaning": "to write",
+  "gloss": "to write",
+  "pos": "verb",
+  "rank": 397,
+  "by": "claude"
+ },
+ "fondre": {
+  "scene": "a hamster sitting outside on a hot sunny day holding a big ice cream cone",
+  "action": "The ice cream melts in the sun, dripping down the cone onto its paws, and the hamster licks it quickly.",
+  "check": "a hamster with a melting ice cream",
+  "meaning": "to melt",
+  "gloss": "to melt, melt down, smelt; to melt",
+  "pos": "verb",
+  "rank": 413,
+  "by": "claude"
+ },
+ "montre": {
+  "scene": "a hamster sitting at a table with a shiny wristwatch lying in front of it",
+  "action": "The hamster puts the shiny watch on its wrist, does up the strap and looks at the time.",
+  "check": "a hamster wearing a wristwatch",
+  "meaning": "watch",
+  "gloss": "watch, wristwatch; display, showcase",
+  "pos": "noun",
+  "rank": 420,
+  "by": "claude"
+ },
+ "bus": {
+  "scene": "a hamster waiting at a bus stop on a city street",
+  "action": "A big yellow bus pulls up at the stop, the doors open, and the hamster climbs aboard.",
+  "check": "a hamster getting on a bus",
+  "meaning": "bus",
+  "gloss": "bus",
+  "pos": "noun",
+  "rank": 421,
+  "by": "claude"
+ },
+ "colle": {
+  "scene": "a hamster sitting at a craft table with a glue bottle and two pieces of colored paper",
+  "action": "The hamster squeezes the glue onto one paper, presses the other paper on top, and they stick together.",
+  "check": "a hamster using glue on paper",
+  "meaning": "glue",
+  "gloss": "glue; oral examination at a prépa or during the PASS",
+  "pos": "noun",
+  "rank": 423,
+  "by": "claude"
+ },
+ "cahier": {
+  "scene": "a hamster sitting at a school desk with a closed blue notebook",
+  "action": "The hamster opens the blue notebook, flips the pages, and starts drawing in it with a pencil.",
+  "check": "a hamster with an open notebook",
+  "meaning": "notebook",
+  "gloss": "notebook, exercise book; quire",
+  "pos": "noun",
+  "rank": 425,
+  "by": "claude"
+ },
+ "short": {
+  "scene": "a hamster on a sunny beach holding a pair of yellow shorts",
+  "action": "The hamster steps into the yellow shorts, pulls them up and does a happy little dance on the sand.",
+  "check": "a hamster wearing yellow shorts",
+  "meaning": "shorts",
+  "gloss": "shorts, short trousers (UK)",
+  "pos": "noun",
+  "rank": 426,
+  "by": "claude"
+ },
+ "yaourt": {
+  "scene": "a hamster sitting at a breakfast table with a closed pot of yogurt and a spoon",
+  "action": "The hamster peels the lid off the yogurt pot, dips the spoon in and eats a big spoonful, smiling.",
+  "check": "a hamster eating yogurt with a spoon",
+  "meaning": "yogurt",
+  "gloss": "yoghurt; a song where the singer makes up the words as they're singing, either as dummy ly",
+  "pos": "noun",
+  "rank": 427,
+  "by": "claude"
+ },
+ "poivre": {
+  "scene": "a hamster cook in a kitchen holding a pepper grinder over a plate of food",
+  "action": "The hamster twists the pepper grinder, black pepper falls on the food, and the hamster sneezes loudly.",
+  "check": "a hamster using a pepper grinder",
+  "meaning": "pepper",
+  "gloss": "pepper (spice)",
+  "pos": "noun",
+  "rank": 428,
+  "by": "claude"
+ },
+ "gomme": {
+  "scene": "a hamster at a desk looking at a pencil drawing with a mistake, holding a pink eraser",
+  "action": "The hamster rubs the pink eraser over the paper, the pencil line disappears, and it blows the crumbs away.",
+  "check": "a hamster erasing with a pink eraser",
+  "meaning": "eraser",
+  "gloss": "gum (adhesive on an envelope); natural rubber",
+  "pos": "noun",
+  "rank": 429,
+  "by": "claude"
+ },
+ "boulangerie": {
+  "scene": "a hamster standing outside a bakery shop window full of bread and croissants",
+  "action": "The hamster walks into the bakery, points at a golden croissant, and comes out holding a long baguette.",
+  "check": "a hamster at a bakery with bread",
+  "meaning": "bakery",
+  "gloss": "bread shop; bakery, baker's",
+  "pos": "noun",
+  "rank": 430,
+  "by": "claude"
+ },
+ "casserole": {
+  "scene": "a hamster cook standing at a stove next to a big steel saucepan",
+  "action": "The hamster puts the saucepan on the stove, stirs the soup inside with a spoon, and steam rises.",
+  "check": "a hamster cooking with a saucepan",
+  "meaning": "saucepan",
+  "gloss": "saucepan (utensil); saucepan (contents of a saucepan)",
+  "pos": "noun",
+  "rank": 431,
+  "by": "claude"
+ },
+ "écharpe": {
+  "scene": "a hamster standing outside in the snow holding a red scarf",
+  "action": "The hamster wraps the red scarf around its neck twice, tucks it in and smiles, cozy and warm.",
+  "check": "a hamster wearing a red scarf in the snow",
+  "meaning": "scarf",
+  "gloss": "scarf; sash",
+  "pos": "noun",
+  "rank": 432,
+  "by": "claude"
+ },
+ "tortue": {
+  "scene": "a hamster sitting on the grass in a garden next to a green turtle",
+  "action": "The turtle slowly walks forward on the grass, and the hamster walks along beside it, patting its shell.",
+  "check": "a hamster with a turtle",
+  "meaning": "turtle",
+  "gloss": "turtle or tortoise",
+  "pos": "noun",
+  "rank": 433,
+  "by": "claude"
+ },
+ "cartable": {
+  "scene": "a hamster in a bedroom next to an open schoolbag and a pile of books",
+  "action": "The hamster puts the books into the schoolbag, closes it, and swings it onto its back.",
+  "check": "a hamster putting on a schoolbag",
+  "meaning": "schoolbag",
+  "gloss": "satchel; schoolbag; ring binder",
+  "pos": "noun",
+  "rank": 434,
+  "by": "claude"
+ },
+ "craie": {
+  "scene": "a hamster standing at a blackboard holding a piece of white chalk",
+  "action": "The hamster draws a big circle and a smiling face on the blackboard with the chalk.",
+  "check": "a hamster drawing on a blackboard with chalk",
+  "meaning": "chalk",
+  "gloss": "chalk",
+  "pos": "noun",
+  "rank": 435,
+  "by": "claude"
+ },
+ "fourchette": {
+  "scene": "a hamster at a dining table with a plate of pasta and a fork",
+  "action": "The hamster picks up the fork, twirls the pasta around it, and puts it in its mouth.",
+  "check": "a hamster eating pasta with a fork",
+  "meaning": "fork",
+  "gloss": "fork (for eating); diner, eater",
+  "pos": "noun",
+  "rank": 436,
+  "by": "claude"
+ },
+ "carotte": {
+  "scene": "a hamster in a vegetable garden, the green top of a big orange carrot sticking out of the soil",
+  "action": "The hamster pulls on the green leaves and a big orange carrot pops out of the ground, and it bites it.",
+  "check": "a hamster holding a big orange carrot",
+  "meaning": "carrot",
+  "gloss": "carrot (vegetable); carotte (cylindrical roll of tobacco)",
+  "pos": "noun",
+  "rank": 437,
+  "by": "claude"
+ },
+ "cuillère": {
+  "scene": "a hamster at a table with a bowl of soup and a spoon",
+  "action": "The hamster dips the spoon into the soup, blows on it, and drinks the soup from the spoon.",
+  "check": "a hamster eating soup with a spoon",
+  "meaning": "spoon",
+  "gloss": "spoon",
+  "pos": "noun",
+  "rank": 438,
+  "by": "claude"
+ },
+ "confiture": {
+  "scene": "a hamster at a breakfast table with a slice of bread and an open jar of red jam",
+  "action": "The hamster scoops red jam with a knife, spreads it on the bread, and takes a big bite.",
+  "check": "a hamster spreading jam on bread",
+  "meaning": "jam",
+  "gloss": "jam (UK), jelly (US); preserve",
+  "pos": "noun",
+  "rank": 439,
+  "by": "claude"
+ },
+ "poire": {
+  "scene": "a hamster sitting on a table next to a big green pear",
+  "action": "The hamster picks up the big green pear with both paws and takes a juicy bite out of it.",
+  "check": "a hamster eating a pear",
+  "meaning": "pear",
+  "gloss": "pear; mug, sucker, soft touch",
+  "pos": "noun",
+  "rank": 440,
+  "by": "claude"
+ },
+ "bonnet": {
+  "scene": "a hamster outside in the snow holding a knitted blue beanie",
+  "action": "The hamster pulls the blue beanie onto its head, down over its ears, and smiles.",
+  "check": "a hamster wearing a blue beanie",
+  "meaning": "beanie",
+  "gloss": "beanie; hat, cap",
+  "pos": "noun",
+  "rank": 441,
+  "by": "claude"
+ },
+ "trousse": {
+  "scene": "a hamster at a school desk with a closed pencil case",
+  "action": "The hamster unzips the pencil case and takes out colorful pencils one by one.",
+  "check": "a hamster opening a pencil case",
+  "meaning": "pencil case",
+  "gloss": "kit (small handheld package containing a set of tools for a particular purpose); pencil ca",
+  "pos": "noun",
+  "rank": 442,
+  "by": "claude"
+ },
+ "jambon": {
+  "scene": "a hamster in a kitchen next to a sandwich and a slice of pink ham",
+  "action": "The hamster puts the slice of pink ham on the bread, closes the sandwich and takes a bite.",
+  "check": "a hamster making a ham sandwich",
+  "meaning": "ham",
+  "gloss": "ham",
+  "pos": "noun",
+  "rank": 443,
+  "by": "claude"
+ },
+ "armoire": {
+  "scene": "a hamster standing in front of a big closed wooden wardrobe in a bedroom",
+  "action": "The hamster opens the wardrobe doors wide, clothes are hanging inside, and it takes out a shirt.",
+  "check": "a hamster opening a wardrobe",
+  "meaning": "wardrobe",
+  "gloss": "wardrobe (British), closet (US), a cabinet, taller than it is wide, for storing things.; a",
+  "pos": "noun",
+  "rank": 444,
+  "by": "claude"
+ },
+ "pharmacie": {
+  "scene": "a hamster standing at the counter of a pharmacy with a green cross sign",
+  "action": "The pharmacist hamster hands over a small box of medicine, and the customer hamster takes it and nods.",
+  "check": "a hamster buying medicine at a pharmacy",
+  "meaning": "pharmacy",
+  "gloss": "pharmacy, drugstore; pharmacy (science of medicinal substances)",
+  "pos": "noun",
+  "rank": 445,
+  "by": "claude"
+ },
+ "crayon": {
+  "scene": "a hamster at a desk holding a yellow pencil over a blank sheet of paper",
+  "action": "The hamster draws a house with the yellow pencil, the lines appearing on the paper.",
+  "check": "a hamster drawing with a pencil",
+  "meaning": "pencil",
+  "gloss": "pencil; pen (writing utensil)",
+  "pos": "noun",
+  "rank": 446,
+  "by": "claude"
+ },
+ "banane": {
+  "scene": "a hamster sitting on a table holding a big yellow banana",
+  "action": "The hamster peels the big yellow banana strip by strip and takes a big bite.",
+  "check": "a hamster eating a banana",
+  "meaning": "banana",
+  "gloss": "banana (the fruit); chopper, copter, whirlybird (a two-rotor helicopter)",
+  "pos": "noun",
+  "rank": 447,
+  "by": "claude"
+ },
+ "fraise": {
+  "scene": "a hamster in a garden next to a bowl of big red strawberries",
+  "action": "The hamster picks up a big red strawberry, bites it, and juice drips while it smiles.",
+  "check": "a hamster eating a strawberry",
+  "meaning": "strawberry",
+  "gloss": "strawberry; nipple",
+  "pos": "noun",
+  "rank": 448,
+  "by": "claude"
+ },
+ "baignoire": {
+  "scene": "a hamster standing next to a white bathtub full of bubbles in a bathroom",
+  "action": "The hamster climbs into the bathtub, sits in the bubbles and splashes happily.",
+  "check": "a hamster in a bathtub full of bubbles",
+  "meaning": "bathtub",
+  "gloss": "bath (British), bathtub, tub (especially US)",
+  "pos": "noun",
+  "rank": 449,
+  "by": "claude"
+ },
+ "jupe": {
+  "scene": "a girl hamster standing in a bedroom holding a pink skirt",
+  "action": "The hamster puts on the pink skirt and spins around, the skirt flaring out.",
+  "check": "a hamster wearing a pink skirt",
+  "meaning": "skirt",
+  "gloss": "skirt",
+  "pos": "noun",
+  "rank": 450,
+  "by": "claude"
+ },
+ "biscuit": {
+  "scene": "a hamster at a table next to a plate of round cookies and a glass of milk",
+  "action": "The hamster picks up a cookie, dips it in the milk, and eats it in one big bite.",
+  "check": "a hamster eating a cookie",
+  "meaning": "cookie",
+  "gloss": "biscuit (cookie)",
+  "pos": "noun",
+  "rank": 451,
+  "by": "claude"
+ },
+ "pull": {
+  "scene": "a hamster in a bedroom holding a cozy green sweater",
+  "action": "The hamster pulls the green sweater over its head, puts its arms through the sleeves and hugs itself warmly.",
+  "check": "a hamster wearing a green sweater",
+  "meaning": "sweater",
+  "gloss": "pullover",
+  "pos": "noun",
+  "rank": 452,
+  "by": "claude"
+ },
+ "mouton": {
+  "scene": "a hamster standing in a green meadow next to a fluffy white sheep",
+  "action": "The sheep walks up and the hamster pats its fluffy wool, and the sheep nuzzles the hamster.",
+  "check": "a hamster with a white sheep",
+  "meaning": "sheep",
+  "gloss": "sheep (animal); mutton (meat)",
+  "pos": "noun",
+  "rank": 453,
+  "by": "claude"
+ },
+ "chaussette": {
+  "scene": "a hamster sitting on a bed holding a striped sock",
+  "action": "The hamster pulls the striped sock onto its foot and wiggles its toes.",
+  "check": "a hamster putting on a sock",
+  "meaning": "sock",
+  "gloss": "sock; woman's or child's sock",
+  "pos": "noun",
+  "rank": 454,
+  "by": "claude"
+ },
+ "miel": {
+  "scene": "a hamster at a table with an open jar of golden honey and a wooden honey dipper",
+  "action": "The hamster lifts the honey dipper, golden honey drips slowly, and it licks the honey happily.",
+  "check": "a hamster with a jar of honey",
+  "meaning": "honey",
+  "gloss": "honey (sticky sweet substance)",
+  "pos": "noun",
+  "rank": 455,
+  "by": "claude"
+ },
+ "cravate": {
+  "scene": "a hamster in a white shirt standing in front of a mirror holding a red necktie",
+  "action": "The hamster puts the red necktie around its collar, ties the knot and tightens it.",
+  "check": "a hamster tying a red necktie",
+  "meaning": "necktie",
+  "gloss": "necktie; headlock (wrestling move)",
+  "pos": "noun",
+  "rank": 456,
+  "by": "claude"
+ },
+ "stylo": {
+  "scene": "a hamster at a desk with a blue pen and a letter",
+  "action": "The hamster clicks the blue pen, signs the letter with a flourish, and smiles.",
+  "check": "a hamster writing with a pen",
+  "meaning": "pen",
+  "gloss": "pen (for writing)",
+  "pos": "noun",
+  "rank": 457,
+  "by": "claude"
+ },
+ "canapé": {
+  "scene": "a hamster standing in a living room next to a big soft red sofa",
+  "action": "The hamster flops down onto the soft red sofa, sinks into the cushions and relaxes with a sigh.",
+  "check": "a hamster relaxing on a sofa",
+  "meaning": "sofa",
+  "gloss": "sofa; piece of bread covered with some savory (finger) food",
+  "pos": "noun",
+  "rank": 458,
+  "by": "claude"
+ },
+ "frigo": {
+  "scene": "a hamster standing in front of a closed white fridge in a kitchen",
+  "action": "The hamster opens the fridge door, cold light shines out, and it takes out a bottle of milk.",
+  "check": "a hamster opening a fridge",
+  "meaning": "fridge",
+  "gloss": "fridge; refrigerator",
+  "pos": "noun",
+  "rank": 459,
+  "by": "claude"
+ },
+ "tomate": {
+  "scene": "a hamster in a vegetable garden next to a plant with big red tomatoes",
+  "action": "The hamster picks a big red tomato from the plant and holds it up proudly.",
+  "check": "a hamster holding a red tomato",
+  "meaning": "tomato",
+  "gloss": "tomato (plant); tomato (fruit)",
+  "pos": "noun",
+  "rank": 460,
+  "by": "claude"
+ },
+ "assiette": {
+  "scene": "a hamster in a kitchen holding a stack of white plates",
+  "action": "The hamster puts the white plates on the table one by one, setting the table neatly.",
+  "check": "a hamster setting plates on a table",
+  "meaning": "plate",
+  "gloss": "dish (the food); plate, dish (the crockery)",
+  "pos": "noun",
+  "rank": 461,
+  "by": "claude"
+ },
+ "tasse": {
+  "scene": "a hamster at a table with a steaming cup of hot chocolate",
+  "action": "The hamster picks up the cup with both paws, blows on it and takes a sip, smiling.",
+  "check": "a hamster drinking from a cup",
+  "meaning": "cup",
+  "gloss": "cup; cupful",
+  "pos": "noun",
+  "rank": 462,
+  "by": "claude"
+ },
+ "salade": {
+  "scene": "a hamster in a kitchen with a big bowl of green salad and two wooden spoons",
+  "action": "The hamster tosses the green salad with the two wooden spoons, the leaves flying up and falling back into the bowl.",
+  "check": "a hamster tossing a salad",
+  "meaning": "salad",
+  "gloss": "salad (raw vegetables in general); salad (a serving of raw vegetables)",
+  "pos": "noun",
+  "rank": 463,
+  "by": "claude"
+ },
+ "gant": {
+  "scene": "a hamster outside in the snow holding a pair of red gloves",
+  "action": "The hamster pulls the red gloves onto its paws, claps them together and makes a snowball.",
+  "check": "a hamster wearing red gloves",
+  "meaning": "glove",
+  "gloss": "glove",
+  "pos": "noun",
+  "rank": 464,
+  "by": "claude"
+ },
+ "lampe": {
+  "scene": "a hamster sitting at a desk in a dark room next to a desk lamp that is off",
+  "action": "The hamster pulls the switch, the desk lamp turns on, and warm light fills the room.",
+  "check": "a hamster turning on a lamp",
+  "meaning": "lamp",
+  "gloss": "lamp, light; bulb",
+  "pos": "noun",
+  "rank": 466,
+  "by": "claude"
+ }
+}

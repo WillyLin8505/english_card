@@ -1,0 +1,3444 @@
+{
+ "gant": {
+  "still": 0,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "Cute hamster holding a red knitted heart",
+    "s1": "no",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 5,
+    "ok": false
+   },
+   {
+    "what_it_shows": "Fluffy hamster holding a small red knitted object",
+    "s1": "yes",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "yes",
+    "s6": "no",
+    "points": 5,
+    "ok": false
+   },
+   {
+    "what_it_shows": "Cute hamster holding a red knitted heart",
+    "s1": "no",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "yes",
+    "s6": "no",
+    "points": 4,
+    "ok": false
+   }
+  ]
+ },
+ "heureux": {
+  "still": 0,
+  "ok": true,
+  "tries": [
+   {
+    "what_it_shows": "Cute hamster holding red heart plush toy",
+    "s1": "yes",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 6,
+    "ok": true
+   }
+  ]
+ },
+ "plusieurs": {
+  "still": 0,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "Fluffy hamster surrounded by sunflowers and seeds",
+    "s1": "yes",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 4,
+    "ok": false
+   },
+   {
+    "what_it_shows": "Cute hamster surrounded by sunflowers and seeds",
+    "s1": "yes",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 4,
+    "ok": false
+   },
+   {
+    "what_it_shows": "Cute hamster surrounded by sunflowers and seeds",
+    "s1": "yes",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 4,
+    "ok": false
+   }
+  ]
+ },
+ "part": {
+  "still": 0,
+  "ok": true,
+  "tries": [
+   {
+    "what_it_shows": "Cute hamster holding cheese on wooden table",
+    "s1": "yes",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 6,
+    "ok": true
+   }
+  ]
+ },
+ "tomate": {
+  "still": 0,
+  "ok": true,
+  "tries": [
+   {
+    "what_it_shows": "Cute hamster holding a large red tomato on a wooden table.",
+    "s1": "yes",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 6,
+    "ok": true
+   }
+  ]
+ },
+ "téléphone": {
+  "still": 1,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "A hamster standing next to a red rotary phone on a desk.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   },
+   {
+    "what_it_shows": "Pink rotary phone on wooden desk",
+    "s1": "no",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 4,
+    "ok": false
+   },
+   {
+    "what_it_shows": "Fluffy hamster sitting beside a red telephone on a wooden desk.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   }
+  ]
+ },
+ "appeler": {
+  "still": 1,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "A hamster standing next to a red rotary phone.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   },
+   {
+    "what_it_shows": "Cute hamster standing behind a pink rotary phone on a desk.",
+    "s1": "no",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 5,
+    "ok": false
+   },
+   {
+    "what_it_shows": "Cute hamster standing on desk near red phone",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 2,
+    "ok": false
+   }
+  ]
+ },
+ "radio": {
+  "still": 0,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "A fluffy hamster standing next to a vintage radio.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   },
+   {
+    "what_it_shows": "Cute hamster standing in front of vintage radio",
+    "s1": "no",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A fluffy hamster standing next to a vintage radio.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   }
+  ]
+ },
+ "journal": {
+  "still": 1,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "A hamster standing on an open newspaper.",
+    "s1": "yes",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "yes",
+    "s6": "no",
+    "points": 4,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A hamster standing on an open newspaper.",
+    "s1": "yes",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 5,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A hamster standing on an open book in a cozy room.",
+    "s1": "yes",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 5,
+    "ok": false
+   }
+  ]
+ },
+ "parc": {
+  "still": 0,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "A fluffy hamster standing on grass in a park.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 2,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A fluffy hamster standing on grass in a park.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "yes",
+    "s6": "no",
+    "points": 1,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A fluffy hamster standing on a path in a park.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "yes",
+    "s6": "yes",
+    "points": 0,
+    "ok": false
+   }
+  ]
+ },
+ "envoyer": {
+  "still": 0,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "Cute hamster standing next to a red mailbox",
+    "s1": "no",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   },
+   {
+    "what_it_shows": "Cute hamster standing next to a red mailbox on pavement",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 2,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A hamster standing next to a red mailbox.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   }
+  ]
+ },
+ "fête": {
+  "still": 0,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "Cute hamster wearing party hat at birthday celebration",
+    "s1": "yes",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 4,
+    "ok": false
+   },
+   {
+    "what_it_shows": "Cute hamster wearing party hat at birthday celebration",
+    "s1": "yes",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 4,
+    "ok": false
+   },
+   {
+    "what_it_shows": "Cute hamster wearing party hat at birthday celebration",
+    "s1": "yes",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 4,
+    "ok": false
+   }
+  ]
+ },
+ "écrire": {
+  "still": 1,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "Cute hamster standing on open notebook with pen nearby",
+    "s1": "no",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A fluffy hamster standing on a notebook at a desk.",
+    "s1": "no",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 5,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A fluffy hamster standing on an open notebook.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   }
+  ]
+ },
+ "bon": {
+  "still": 1,
+  "ok": true,
+  "tries": [
+   {
+    "what_it_shows": "Cute hamster holding a cookie on a table.",
+    "s1": "yes",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "yes",
+    "s6": "no",
+    "points": 5,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A fluffy hamster holding and eating a cookie.",
+    "s1": "yes",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 6,
+    "ok": true
+   }
+  ]
+ },
+ "pays": {
+  "still": 0,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "Cute hamster standing between globes on a table",
+    "s1": "no",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   },
+   {
+    "what_it_shows": "Fluffy hamster standing between two globes and a clock.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 2,
+    "ok": false
+   },
+   {
+    "what_it_shows": "Cute hamster standing next to a globe on a table",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 2,
+    "ok": false
+   }
+  ]
+ },
+ "français": {
+  "still": 0,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "Hamster with baguettes and Russian flag",
+    "s1": "no",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A hamster standing between bread and flags.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   },
+   {
+    "what_it_shows": "Cute hamster holding a French flag with bread nearby",
+    "s1": "no",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   }
+  ]
+ },
+ "partie": {
+  "still": 0,
+  "ok": true,
+  "tries": [
+   {
+    "what_it_shows": "A fluffy hamster holding and eating a slice of pepperoni pizza.",
+    "s1": "yes",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 6,
+    "ok": true
+   }
+  ]
+ },
+ "fin": {
+  "still": 2,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "Cute hamster standing on a running track in a stadium",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 2,
+    "ok": false
+   },
+   {
+    "what_it_shows": "Cute hamster standing on a running track in a stadium",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 2,
+    "ok": false
+   },
+   {
+    "what_it_shows": "Cute hamster on track holding pink ribbon",
+    "s1": "no",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 5,
+    "ok": false
+   }
+  ]
+ },
+ "petit": {
+  "still": 1,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "Fluffy hamster standing on wooden floor near boxes",
+    "s1": "yes",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 4,
+    "ok": false
+   },
+   {
+    "what_it_shows": "Fluffy hamster standing on wooden box",
+    "s1": "yes",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 5,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A fluffy hamster standing next to a small wooden box.",
+    "s1": "no",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 5,
+    "ok": false
+   }
+  ]
+ },
+ "place": {
+  "still": 2,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "A fluffy hamster standing on a cobblestone street.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "yes",
+    "s6": "no",
+    "points": 1,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A hamster standing on cobblestones in a town square.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 2,
+    "ok": false
+   },
+   {
+    "what_it_shows": "Cute hamster in town square with fountain",
+    "s1": "yes",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 4,
+    "ok": false
+   }
+  ]
+ },
+ "ville": {
+  "still": 2,
+  "ok": true,
+  "tries": [
+   {
+    "what_it_shows": "Fluffy hamster on ledge overlooking city skyline",
+    "s1": "yes",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "yes",
+    "s6": "no",
+    "points": 2,
+    "ok": false
+   },
+   {
+    "what_it_shows": "Fluffy hamster on windowsill overlooking city skyline",
+    "s1": "yes",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "yes",
+    "s6": "no",
+    "points": 2,
+    "ok": false
+   },
+   {
+    "what_it_shows": "Cute hamster on a ledge overlooking a city skyline.",
+    "s1": "yes",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 6,
+    "ok": true
+   }
+  ]
+ },
+ "partir": {
+  "still": 0,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "Cute hamster in pink vest on road",
+    "s1": "no",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 5,
+    "ok": false
+   },
+   {
+    "what_it_shows": "Cute hamster with backpack standing on path",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 2,
+    "ok": false
+   },
+   {
+    "what_it_shows": "Cute hamster with pink backpack on road",
+    "s1": "no",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 5,
+    "ok": false
+   }
+  ]
+ },
+ "courir": {
+  "still": 0,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "A fluffy golden hamster standing on a wooden floor.",
+    "s1": "no",
+    "s2": "yes",
+    "s3": "no",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 4,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A fluffy golden hamster standing on a wooden floor.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 2,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A fluffy hamster standing on a wooden floor indoors.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 2,
+    "ok": false
+   }
+  ]
+ },
+ "seul": {
+  "still": 1,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "Fluffy hamster sitting on rug with pink yarn balls",
+    "s1": "no",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 4,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A fluffy hamster sitting on a pink rug.",
+    "s1": "no",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 5,
+    "ok": false
+   },
+   {
+    "what_it_shows": "Fluffy golden hamster sitting on carpet",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   }
+  ]
+ },
+ "trouver": {
+  "still": 1,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "A fluffy hamster standing on dirt with pink objects nearby",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 2,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A cute hamster standing on dirt with a pink egg nearby.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   },
+   {
+    "what_it_shows": "Cute hamster standing on dirt with pink objects around",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 2,
+    "ok": false
+   }
+  ]
+ },
+ "passer": {
+  "still": 1,
+  "ok": true,
+  "tries": [
+   {
+    "what_it_shows": "A fluffy hamster standing on a wooden plank outdoors.",
+    "s1": "no",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 5,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A hamster with pink fur on a wooden bridge",
+    "s1": "yes",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 6,
+    "ok": true
+   }
+  ]
+ },
+ "fils": {
+  "still": 1,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "Two fluffy hamsters standing on sand with soft lighting",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 2,
+    "ok": false
+   },
+   {
+    "what_it_shows": "Two fluffy hamsters standing on dirt",
+    "s1": "yes",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   },
+   {
+    "what_it_shows": "Two fluffy hamsters touching noses outdoors.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 2,
+    "ok": false
+   }
+  ]
+ },
+ "huit": {
+  "still": 2,
+  "ok": true,
+  "tries": [
+   {
+    "what_it_shows": "Fluffy hamster holding seeds with sunflowers",
+    "s1": "no",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 5,
+    "ok": false
+   },
+   {
+    "what_it_shows": "Cute hamster surrounded by sunflowers and seeds",
+    "s1": "no",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   },
+   {
+    "what_it_shows": "Cute hamster holding seeds near number 8 block",
+    "s1": "yes",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 6,
+    "ok": true
+   }
+  ]
+ },
+ "ouvrir": {
+  "still": 1,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "A hamster standing near a wooden door frame",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "yes",
+    "s6": "no",
+    "points": 1,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A fluffy hamster standing near a wooden door frame",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 2,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A cute hamster standing near a wooden door frame.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 2,
+    "ok": false
+   }
+  ]
+ },
+ "livre": {
+  "still": 1,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "Cute hamster standing on open book",
+    "s1": "no",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   },
+   {
+    "what_it_shows": "Cute hamster sitting on open book in cozy room",
+    "s1": "no",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 5,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A hamster standing on an open book in a cozy room.",
+    "s1": "no",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 5,
+    "ok": false
+   }
+  ]
+ },
+ "jeu": {
+  "still": 1,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "Cute hamster posing on a board game with colorful pieces",
+    "s1": "no",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "yes",
+    "s6": "no",
+    "points": 2,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A hamster sitting on a board game with colorful pieces.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A hamster standing on a board with colorful dice.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   }
+  ]
+ },
+ "donner": {
+  "still": 0,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "Two fluffy hamsters standing together with sunflowers",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 2,
+    "ok": false
+   },
+   {
+    "what_it_shows": "Two fluffy hamsters standing on a table with seeds and flowers",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 2,
+    "ok": false
+   },
+   {
+    "what_it_shows": "Two fluffy hamsters on a wooden surface with seeds and flowers.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 2,
+    "ok": false
+   }
+  ]
+ },
+ "jeune": {
+  "still": 0,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "Two fluffy hamsters in hay with a pink yarn ball",
+    "s1": "yes",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 5,
+    "ok": false
+   },
+   {
+    "what_it_shows": "Two fluffy hamsters sitting on hay with a pink object behind them.",
+    "s1": "yes",
+    "s2": "yes",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 4,
+    "ok": false
+   },
+   {
+    "what_it_shows": "Two fluffy hamsters sitting on straw with a pink object.",
+    "s1": "yes",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   }
+  ]
+ },
+ "nuit": {
+  "still": 0,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "Fluffy hamster wrapped in pink towel looking at camera",
+    "s1": "no",
+    "s2": "yes",
+    "s3": "no",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 4,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A fluffy hamster resting on a pink blanket.",
+    "s1": "no",
+    "s2": "yes",
+    "s3": "no",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 4,
+    "ok": false
+   },
+   {
+    "what_it_shows": "Fluffy orange hamster resting on folded towels",
+    "s1": "no",
+    "s2": "yes",
+    "s3": "no",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 4,
+    "ok": false
+   }
+  ]
+ },
+ "film": {
+  "still": 0,
+  "ok": true,
+  "tries": [
+   {
+    "what_it_shows": "Fluffy hamster holding popcorn in a cinema seat",
+    "s1": "yes",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 6,
+    "ok": true
+   }
+  ]
+ },
+ "terre": {
+  "still": 0,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "Fluffy hamster standing on dirt with pink objects nearby",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 2,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A fluffy hamster standing on dirt with paws up",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 2,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A fluffy hamster standing on dirt with paws raised.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 2,
+    "ok": false
+   }
+  ]
+ },
+ "matin": {
+  "still": 1,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "Fluffy hamster standing on a blanket near a sunny window",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 2,
+    "ok": false
+   },
+   {
+    "what_it_shows": "Fluffy hamster sitting on pink blanket in sunlight",
+    "s1": "no",
+    "s2": "yes",
+    "s3": "no",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 4,
+    "ok": false
+   },
+   {
+    "what_it_shows": "Fluffy orange hamster sitting on pink cushion near window",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "yes",
+    "s6": "no",
+    "points": 1,
+    "ok": false
+   }
+  ]
+ },
+ "rue": {
+  "still": 2,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "Cute hamster standing on a street",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "yes",
+    "s6": "no",
+    "points": 1,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A fluffy hamster standing on a street.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "yes",
+    "s6": "no",
+    "points": 1,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A large hamster standing on a paved street.",
+    "s1": "no",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 5,
+    "ok": false
+   }
+  ]
+ },
+ "musique": {
+  "still": 0,
+  "ok": true,
+  "tries": [
+   {
+    "what_it_shows": "A hamster standing on a record player with a vinyl record.",
+    "s1": "yes",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 6,
+    "ok": true
+   }
+  ]
+ },
+ "lire": {
+  "still": 0,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "A hamster sitting on an open book in a room with other books.",
+    "s1": "no",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 5,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A hamster sitting on an open book in a cozy room.",
+    "s1": "no",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 5,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A hamster sitting on an open book in warm light",
+    "s1": "no",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 5,
+    "ok": false
+   }
+  ]
+ },
+ "marché": {
+  "still": 0,
+  "ok": true,
+  "tries": [
+   {
+    "what_it_shows": "Fluffy hamster holding a red apple at a market stall",
+    "s1": "yes",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 6,
+    "ok": true
+   }
+  ]
+ },
+ "boulangerie": {
+  "still": 0,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "A fluffy hamster surrounded by croissants in a bakery setting.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   },
+   {
+    "what_it_shows": "Cute hamster surrounded by croissants in a bakery",
+    "s1": "no",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   },
+   {
+    "what_it_shows": "Cute hamster standing between croissants in a bakery",
+    "s1": "no",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   }
+  ]
+ },
+ "casserole": {
+  "still": 0,
+  "ok": true,
+  "tries": [
+   {
+    "what_it_shows": "A hamster sitting inside a steaming saucepan on a stove.",
+    "s1": "yes",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 6,
+    "ok": true
+   }
+  ]
+ },
+ "écharpe": {
+  "still": 1,
+  "ok": true,
+  "tries": [
+   {
+    "what_it_shows": "Cute hamster wearing a pink scarf on sand",
+    "s1": "no",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   },
+   {
+    "what_it_shows": "Cute hamster wearing a red scarf outdoors",
+    "s1": "yes",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 6,
+    "ok": true
+   }
+  ]
+ },
+ "carotte": {
+  "still": 0,
+  "ok": true,
+  "tries": [
+   {
+    "what_it_shows": "Cute hamster holding a carrot surrounded by oranges",
+    "s1": "yes",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 6,
+    "ok": true
+   }
+  ]
+ },
+ "bonnet": {
+  "still": 0,
+  "ok": true,
+  "tries": [
+   {
+    "what_it_shows": "Cute hamster in pink knit hat and scarf on sandy ground",
+    "s1": "yes",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 6,
+    "ok": true
+   }
+  ]
+ },
+ "fraise": {
+  "still": 0,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "Cute hamster holding a strawberry",
+    "s1": "no",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 5,
+    "ok": false
+   },
+   {
+    "what_it_shows": "Cute hamster holding a large strawberry",
+    "s1": "no",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 5,
+    "ok": false
+   },
+   {
+    "what_it_shows": "Cute hamster holding a strawberry with paws",
+    "s1": "no",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 5,
+    "ok": false
+   }
+  ]
+ },
+ "jupe": {
+  "still": 1,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "A hamster wearing a pink skirt standing on a rug",
+    "s1": "yes",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "yes",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A hamster wearing a pink skirt standing on a rug.",
+    "s1": "yes",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 4,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A cute hamster wearing a pink skirt standing indoors.",
+    "s1": "yes",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 4,
+    "ok": false
+   }
+  ]
+ },
+ "pull": {
+  "still": 1,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "A hamster in a pink sweater on a couch",
+    "s1": "yes",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "yes",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   },
+   {
+    "what_it_shows": "Cute hamster in pink sweater on couch",
+    "s1": "yes",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 4,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A hamster in a pink sweater indoors",
+    "s1": "yes",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 4,
+    "ok": false
+   }
+  ]
+ },
+ "cravate": {
+  "still": 0,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "A hamster in a tie sitting at a desk",
+    "s1": "yes",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 4,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A hamster wearing a red necktie on a desk.",
+    "s1": "yes",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 4,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A hamster in a tie standing at a desk.",
+    "s1": "yes",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 4,
+    "ok": false
+   }
+  ]
+ },
+ "lampe": {
+  "still": 1,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "Cute hamster standing on a desk near a lamp",
+    "s1": "yes",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "yes",
+    "s6": "no",
+    "points": 2,
+    "ok": false
+   },
+   {
+    "what_it_shows": "Fluffy hamster standing on a desk under warm lamp light",
+    "s1": "yes",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 4,
+    "ok": false
+   },
+   {
+    "what_it_shows": "Cute hamster standing on desk under lamp",
+    "s1": "yes",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 4,
+    "ok": false
+   }
+  ]
+ },
+ "sur": {
+  "still": 0,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "Cute hamster with apples and wooden crate",
+    "s1": "no",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   },
+   {
+    "what_it_shows": "Cute hamster sitting between two red apples on wood",
+    "s1": "no",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   },
+   {
+    "what_it_shows": "Cute hamster sitting on wooden floor near apples and crate",
+    "s1": "no",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   }
+  ]
+ },
+ "derrière": {
+  "still": 0,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "Fluffy hamster standing among pink flowers and pots",
+    "s1": "no",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   },
+   {
+    "what_it_shows": "Fluffy hamster standing next to pink flower pot",
+    "s1": "no",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   },
+   {
+    "what_it_shows": "Cute fluffy hamster standing between flower pots",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 2,
+    "ok": false
+   }
+  ]
+ },
+ "peur": {
+  "still": 2,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "A cute hamster standing on a carpet indoors",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 2,
+    "ok": false
+   },
+   {
+    "what_it_shows": "Cute fluffy hamster standing on carpet in pink room",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 2,
+    "ok": false
+   },
+   {
+    "what_it_shows": "Fluffy hamster sitting on pink carpet near toys",
+    "s1": "no",
+    "s2": "yes",
+    "s3": "no",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 4,
+    "ok": false
+   }
+  ]
+ },
+ "gomme": {
+  "still": 0,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "Cute hamster standing on pink paper near a pencil",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 2,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A fluffy hamster sitting on pink paper near a pencil",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 2,
+    "ok": false
+   },
+   {
+    "what_it_shows": "Cute hamster standing on a desk with a pink ball nearby",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 2,
+    "ok": false
+   }
+  ]
+ },
+ "crayon": {
+  "still": 1,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "Cute hamster standing near colored pencils on paper",
+    "s1": "no",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   },
+   {
+    "what_it_shows": "Cute hamster sitting next to yellow crayons on a table",
+    "s1": "no",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 4,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A fluffy hamster sitting on paper near a crayon",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 2,
+    "ok": false
+   }
+  ]
+ },
+ "tasse": {
+  "still": 1,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "A fluffy hamster sitting at a cafe table with a cup of pink dessert.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "yes",
+    "s6": "no",
+    "points": 2,
+    "ok": false
+   },
+   {
+    "what_it_shows": "Fluffy hamster standing on table with coffee cups",
+    "s1": "no",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   },
+   {
+    "what_it_shows": "Cute hamster standing on table near pink drink",
+    "s1": "no",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   }
+  ]
+ },
+ "cuillère": {
+  "still": 0,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "Cute hamster holding a honeycomb piece near honey jars",
+    "s1": "no",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 5,
+    "ok": false
+   },
+   {
+    "what_it_shows": "Cute hamster eating honey on wooden table",
+    "s1": "no",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 5,
+    "ok": false
+   },
+   {
+    "what_it_shows": "Cute hamster with honey jar and spoon",
+    "s1": "no",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "yes",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   }
+  ]
+ },
+ "singe": {
+  "still": 2,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "Two fluffy hamsters on a branch with pink flowers",
+    "s1": "no",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "yes",
+    "s6": "no",
+    "points": 4,
+    "ok": false
+   },
+   {
+    "what_it_shows": "Two hamsters on a branch, one eating a banana",
+    "s1": "no",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "yes",
+    "s6": "no",
+    "points": 4,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A hamster and a monkey sharing a banana on a tree branch.",
+    "s1": "yes",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 5,
+    "ok": false
+   }
+  ]
+ },
+ "cochon": {
+  "still": 2,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "A hamster standing on dirt near a pink pig toy.",
+    "s1": "yes",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 4,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A hamster with pink markings standing on dirt near a barn.",
+    "s1": "no",
+    "s2": "yes",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A hamster and a pink pig toy on dirt near farm equipment",
+    "s1": "yes",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 5,
+    "ok": false
+   }
+  ]
+ },
+ "soupe": {
+  "still": 1,
+  "ok": true,
+  "tries": [
+   {
+    "what_it_shows": "A hamster with human-like hands in a bowl of soup.",
+    "s1": "yes",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "yes",
+    "s6": "yes",
+    "points": 4,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A hamster sitting in a bowl of orange liquid.",
+    "s1": "yes",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 6,
+    "ok": true
+   }
+  ]
+ },
+ "manger": {
+  "still": 0,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "A fluffy hamster standing next to a red apple on a wooden table.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   },
+   {
+    "what_it_shows": "Cute hamster standing next to a red apple on a wooden table",
+    "s1": "no",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A fluffy hamster standing on a wooden floor near apples.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   }
+  ]
+ },
+ "presser": {
+  "still": 0,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "A fluffy hamster standing on a kitchen counter next to orange juice and fruit.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A fluffy hamster standing on a kitchen counter with oranges.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   },
+   {
+    "what_it_shows": "Cute hamster standing on a kitchen counter near oranges.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   }
+  ]
+ },
+ "pantalon": {
+  "still": 1,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "A fluffy hamster standing on a carpet with toys nearby",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 2,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A fluffy hamster standing on a carpet near a small ball.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A fluffy hamster standing on a carpeted floor indoors.",
+    "s1": "no",
+    "s2": "yes",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   }
+  ]
+ },
+ "chemise": {
+  "still": 0,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "Cute hamster standing on bed",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 2,
+    "ok": false
+   },
+   {
+    "what_it_shows": "Cute hamster standing on hind legs indoors",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 2,
+    "ok": false
+   },
+   {
+    "what_it_shows": "Cute hamster wearing a shirt indoors",
+    "s1": "no",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "yes",
+    "s6": "no",
+    "points": 2,
+    "ok": false
+   }
+  ]
+ },
+ "valise": {
+  "still": 0,
+  "ok": true,
+  "tries": [
+   {
+    "what_it_shows": "A fluffy hamster sitting inside an open black suitcase.",
+    "s1": "yes",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 6,
+    "ok": true
+   }
+  ]
+ },
+ "cœur": {
+  "still": 0,
+  "ok": true,
+  "tries": [
+   {
+    "what_it_shows": "Fluffy hamster hugging a red heart pillow indoors",
+    "s1": "yes",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 6,
+    "ok": true
+   }
+  ]
+ },
+ "bois": {
+  "still": 2,
+  "ok": true,
+  "tries": [
+   {
+    "what_it_shows": "A fluffy hamster standing on a log in a forest.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 2,
+    "ok": false
+   },
+   {
+    "what_it_shows": "Cute hamster standing on a log in a forest",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 2,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A hamster holding a piece of wood on a tree stump.",
+    "s1": "yes",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 6,
+    "ok": true
+   }
+  ]
+ },
+ "lit": {
+  "still": 0,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "Fluffy orange and white guinea pig on pink blanket",
+    "s1": "no",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 5,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A fluffy hamster sitting on a pink blanket.",
+    "s1": "no",
+    "s2": "yes",
+    "s3": "no",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 4,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A fluffy orange hamster resting on a soft surface.",
+    "s1": "no",
+    "s2": "yes",
+    "s3": "no",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 4,
+    "ok": false
+   }
+  ]
+ },
+ "poster": {
+  "still": 0,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "Cute hamster holding a letter next to a red mailbox",
+    "s1": "no",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 5,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A hamster standing on a letter next to a mailbox.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   },
+   {
+    "what_it_shows": "Cute hamster holding a letter near a red mailbox",
+    "s1": "no",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 5,
+    "ok": false
+   }
+  ]
+ },
+ "gaz": {
+  "still": 1,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "A hamster standing on a stove next to a blue pot with flames.",
+    "s1": "yes",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "yes",
+    "points": 3,
+    "ok": false
+   },
+   {
+    "what_it_shows": "Fluffy hamster standing in a blue pan on a kitchen counter.",
+    "s1": "no",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 4,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A hamster standing next to a blue portable stove with smoke rising.",
+    "s1": "yes",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "yes",
+    "points": 3,
+    "ok": false
+   }
+  ]
+ },
+ "île": {
+  "still": 0,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "Cute hamster on a sunny beach with palm tree",
+    "s1": "yes",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 4,
+    "ok": false
+   },
+   {
+    "what_it_shows": "Cute hamster on a tropical beach with palm trees",
+    "s1": "yes",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   },
+   {
+    "what_it_shows": "Cute hamster sitting on a tropical beach",
+    "s1": "yes",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   }
+  ]
+ },
+ "port": {
+  "still": 0,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "Cute hamster on a wooden dock in a harbor with boats.",
+    "s1": "yes",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 4,
+    "ok": false
+   },
+   {
+    "what_it_shows": "Hamster on dock with boats in harbor",
+    "s1": "yes",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 4,
+    "ok": false
+   },
+   {
+    "what_it_shows": "Fluffy hamster standing on wooden dock with boats in harbor background",
+    "s1": "yes",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "yes",
+    "s6": "no",
+    "points": 2,
+    "ok": false
+   }
+  ]
+ },
+ "hôtel": {
+  "still": 0,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "Cute hamster with suitcase in hotel lobby",
+    "s1": "yes",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 4,
+    "ok": false
+   },
+   {
+    "what_it_shows": "Fluffy hamster with pink suitcase at hotel reception",
+    "s1": "yes",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 4,
+    "ok": false
+   },
+   {
+    "what_it_shows": "Cute hamster with pink suitcase at hotel reception",
+    "s1": "yes",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 4,
+    "ok": false
+   }
+  ]
+ },
+ "prison": {
+  "still": 1,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "A fluffy hamster behind bars with another hamster in the background.",
+    "s1": "yes",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "yes",
+    "s6": "yes",
+    "points": 1,
+    "ok": false
+   },
+   {
+    "what_it_shows": "Cute hamster behind metal bars, paws raised",
+    "s1": "yes",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 4,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A fluffy hamster standing between metal bars.",
+    "s1": "yes",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "yes",
+    "s6": "no",
+    "points": 2,
+    "ok": false
+   }
+  ]
+ },
+ "théâtre": {
+  "still": 0,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "A hamster standing on a stage with an audience of hamsters.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 2,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A hamster standing on a stage with an audience.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 2,
+    "ok": false
+   },
+   {
+    "what_it_shows": "Cute hamster standing on stage under spotlight",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 2,
+    "ok": false
+   }
+  ]
+ },
+ "hiver": {
+  "still": 0,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "Fluffy hamster standing in hay under wooden box",
+    "s1": "no",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   },
+   {
+    "what_it_shows": "Fluffy hamster standing on hay with pink objects",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 2,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A fluffy hamster standing in a wooden house on straw.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   }
+  ]
+ },
+ "juge": {
+  "still": 0,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "Hamster judge holding gavel on bench",
+    "s1": "no",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 5,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A hamster in a judge's robe sitting at a bench with a gavel.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 4,
+    "ok": false
+   },
+   {
+    "what_it_shows": "Hamster in judge robe holding gavel in courtroom",
+    "s1": "no",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 5,
+    "ok": false
+   }
+  ]
+ },
+ "joueur": {
+  "still": 0,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "Cute hamster posing with a soccer ball on a field",
+    "s1": "no",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 5,
+    "ok": false
+   },
+   {
+    "what_it_shows": "Cute hamster standing next to a soccer ball on a field",
+    "s1": "no",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   },
+   {
+    "what_it_shows": "Cute hamster standing on grass near soccer ball",
+    "s1": "no",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   }
+  ]
+ },
+ "auteur": {
+  "still": 1,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "Fluffy hamster standing among stacks of books",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 2,
+    "ok": false
+   },
+   {
+    "what_it_shows": "Fluffy hamster standing on a book surrounded by stacks of books",
+    "s1": "no",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 4,
+    "ok": false
+   },
+   {
+    "what_it_shows": "Cute hamster standing on a book surrounded by stacks of books",
+    "s1": "no",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 4,
+    "ok": false
+   }
+  ]
+ },
+ "dehors": {
+  "still": 0,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "A hamster standing near a wooden door frame.",
+    "s1": "no",
+    "s2": "yes",
+    "s3": "no",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 4,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A hamster standing on a wooden floor near a door.",
+    "s1": "no",
+    "s2": "yes",
+    "s3": "no",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 4,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A cute hamster standing near a wooden door frame.",
+    "s1": "no",
+    "s2": "yes",
+    "s3": "no",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 4,
+    "ok": false
+   }
+  ]
+ },
+ "enquête": {
+  "still": 0,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "A hamster holding a magnifying glass near pink objects",
+    "s1": "no",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 4,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A hamster with a magnifying glass on the floor.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 4,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A fluffy hamster sitting on a carpet near a small pan.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 4,
+    "ok": false
+   }
+  ]
+ },
+ "couper": {
+  "still": 0,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "A fluffy hamster standing on a kitchen counter surrounded by vegetables.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A fluffy hamster standing on a kitchen counter surrounded by carrots.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A fluffy hamster sitting among sliced carrots on a kitchen counter.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   }
+  ]
+ },
+ "travailler": {
+  "still": 1,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "Cute hamster posing inside pink wheel",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "yes",
+    "s6": "yes",
+    "points": 0,
+    "ok": false
+   },
+   {
+    "what_it_shows": "Cute hamster posing inside a pink exercise wheel",
+    "s1": "no",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   },
+   {
+    "what_it_shows": "Cute hamster posing in pink wheel",
+    "s1": "no",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   }
+  ]
+ },
+ "construction": {
+  "still": 0,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "Cute hamster wearing a yellow hard hat near bricks",
+    "s1": "no",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   },
+   {
+    "what_it_shows": "Hamster in yellow hard hat near bricks",
+    "s1": "no",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   },
+   {
+    "what_it_shows": "Cute hamster wearing a yellow hard hat near bricks",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 2,
+    "ok": false
+   }
+  ]
+ },
+ "tenir": {
+  "still": 0,
+  "ok": true,
+  "tries": [
+   {
+    "what_it_shows": "Fluffy hamster holding a heart-shaped seed cluster",
+    "s1": "yes",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 6,
+    "ok": true
+   }
+  ]
+ },
+ "fêter": {
+  "still": 1,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "Three hamsters in party hats on a cake with balloons",
+    "s1": "yes",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "yes",
+    "points": 3,
+    "ok": false
+   },
+   {
+    "what_it_shows": "Three hamsters in party hats with a birthday cake",
+    "s1": "yes",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 4,
+    "ok": false
+   },
+   {
+    "what_it_shows": "Three hamsters in party hats with a birthday cake",
+    "s1": "yes",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 4,
+    "ok": false
+   }
+  ]
+ },
+ "chanson": {
+  "still": 2,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "Cute hamster singing into a microphone with confetti",
+    "s1": "yes",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "yes",
+    "points": 4,
+    "ok": false
+   },
+   {
+    "what_it_shows": "Cute hamster standing near a vintage microphone",
+    "s1": "no",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   },
+   {
+    "what_it_shows": "Cute hamster singing into microphones on stage",
+    "s1": "yes",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 5,
+    "ok": false
+   }
+  ]
+ },
+ "sport": {
+  "still": 0,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "A fluffy hamster standing on a running track in a stadium.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 2,
+    "ok": false
+   },
+   {
+    "what_it_shows": "Cute hamster standing on a running track in a stadium",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 2,
+    "ok": false
+   },
+   {
+    "what_it_shows": "Cute hamster standing on a running track in a stadium",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 2,
+    "ok": false
+   }
+  ]
+ },
+ "couleur": {
+  "still": 0,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "Fluffy hamster surrounded by colorful paint pots and spilled paint.",
+    "s1": "yes",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 4,
+    "ok": false
+   },
+   {
+    "what_it_shows": "Cute hamster surrounded by colorful paint pots and spilled paint.",
+    "s1": "yes",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 4,
+    "ok": false
+   },
+   {
+    "what_it_shows": "Cute hamster surrounded by colorful paint pots and piles of paint.",
+    "s1": "yes",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 4,
+    "ok": false
+   }
+  ]
+ },
+ "blanc": {
+  "still": 2,
+  "ok": true,
+  "tries": [
+   {
+    "what_it_shows": "A fluffy white hamster standing in snow.",
+    "s1": "yes",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "yes",
+    "s6": "yes",
+    "points": 1,
+    "ok": false
+   },
+   {
+    "what_it_shows": "Fluffy white hamster in snowy winter scene",
+    "s1": "yes",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "yes",
+    "s6": "yes",
+    "points": 1,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A fluffy white hamster holding a snowball in a snowy Christmas scene.",
+    "s1": "yes",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 6,
+    "ok": true
+   }
+  ]
+ },
+ "noir": {
+  "still": 2,
+  "ok": true,
+  "tries": [
+   {
+    "what_it_shows": "Fluffy hamster standing on rock outdoors",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 2,
+    "ok": false
+   },
+   {
+    "what_it_shows": "Fluffy hamster standing on rock outdoors",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 2,
+    "ok": false
+   },
+   {
+    "what_it_shows": "Fluffy hamster standing on a rock outdoors",
+    "s1": "yes",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 6,
+    "ok": true
+   }
+  ]
+ },
+ "argent": {
+  "still": 1,
+  "ok": true,
+  "tries": [
+   {
+    "what_it_shows": "Fluffy hamster holding gold coins on wooden table",
+    "s1": "yes",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "yes",
+    "s6": "no",
+    "points": 5,
+    "ok": false
+   },
+   {
+    "what_it_shows": "Cute hamster holding a gold coin surrounded by coins",
+    "s1": "yes",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 6,
+    "ok": true
+   }
+  ]
+ },
+ "montre": {
+  "still": 0,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "Cute hamster holding a small alarm clock on sandy ground",
+    "s1": "no",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 5,
+    "ok": false
+   },
+   {
+    "what_it_shows": "Cute hamster holding a pocket watch",
+    "s1": "no",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 5,
+    "ok": false
+   },
+   {
+    "what_it_shows": "Cute hamster holding a pocket watch",
+    "s1": "no",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 5,
+    "ok": false
+   }
+  ]
+ },
+ "placer": {
+  "still": 0,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "Cute hamster holding red block on carpet",
+    "s1": "no",
+    "s2": "yes",
+    "s3": "yes",
+    "s4": "no",
+    "s5": "no",
+    "s6": "no",
+    "points": 5,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A fluffy hamster standing next to a pink block",
+    "s1": "no",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A fluffy hamster sitting near pink blocks",
+    "s1": "no",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   }
+  ]
+ },
+ "fourchette": {
+  "still": 2,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "A fluffy hamster surrounded by cheese blocks on a table.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 2,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A hamster holding a piece of cheese on a table.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "no",
+    "s5": "yes",
+    "s6": "yes",
+    "points": 1,
+    "ok": false
+   },
+   {
+    "what_it_shows": "A hamster standing at a table with cheese and a fork.",
+    "s1": "no",
+    "s2": "no",
+    "s3": "yes",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 3,
+    "ok": false
+   }
+  ]
+ },
+ "mort": {
+  "still": 0,
+  "ok": false,
+  "tries": [
+   {
+    "what_it_shows": "Fluffy hamster standing between potted pink flowers",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 2,
+    "ok": false
+   },
+   {
+    "what_it_shows": "Fluffy hamster standing near pink flowers",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 2,
+    "ok": false
+   },
+   {
+    "what_it_shows": "Fluffy hamster standing between two potted pink flowers",
+    "s1": "no",
+    "s2": "no",
+    "s3": "no",
+    "s4": "yes",
+    "s5": "no",
+    "s6": "no",
+    "points": 2,
+    "ok": false
+   }
+  ]
+ }
+}

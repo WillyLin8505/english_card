@@ -1,0 +1,263 @@
+{
+ "aider_1": {
+  "what_it_shows": "Two hamsters crossing a street, one holding a stick.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10,
+  "sec": 15.4
+ },
+ "argent_1": {
+  "what_it_shows": "A cute cartoon hamster surrounded by gold coins and colorful objects.",
+  "q1": "no",
+  "q2": "no",
+  "q3": "yes",
+  "action": 0,
+  "background": 0,
+  "sec": 7.6
+ },
+ "autour_1": {
+  "what_it_shows": "Five cute hamsters gathered around a wooden table.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10,
+  "sec": 7.5
+ },
+ "compter_1": {
+  "what_it_shows": "A cartoon hamster with arms raised, surrounded by apples.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10,
+  "sec": 7.5
+ },
+ "craie_1": {
+  "what_it_shows": "A cartoon hamster standing in a classroom setting.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10,
+  "sec": 7.6
+ },
+ "demande_1": {
+  "what_it_shows": "Cartoon hamsters in a classroom setting",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10,
+  "sec": 6.9
+ },
+ "fourchette_1": {
+  "what_it_shows": "A cute hamster holding a fork with food, surrounded by sweets.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10,
+  "sec": 7.3
+ },
+ "livrer_1": {
+  "what_it_shows": "Cartoon hamster riding pink scooter in front of house",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10,
+  "sec": 7.5
+ },
+ "mal_1": {
+  "what_it_shows": "Cute cartoon hamster sitting on floor with toys around",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10,
+  "sec": 8.1
+ },
+ "montre_1": {
+  "what_it_shows": "Cartoon hamster holding a wristwatch with expressive eyes.",
+  "q1": "no",
+  "q2": "no",
+  "q3": "yes",
+  "action": 0,
+  "background": 0,
+  "sec": 7.7
+ },
+ "mort_1": {
+  "what_it_shows": "A cute hamster standing on its hind legs surrounded by autumn leaves.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10,
+  "sec": 7.9
+ },
+ "non_1": {
+  "what_it_shows": "Cute hamster with crossed arms, surrounded by pink eggs",
+  "q1": "yes",
+  "q2": "no",
+  "q3": "yes",
+  "action": 10,
+  "background": 0,
+  "sec": 7.9
+ },
+ "pierre_1": {
+  "what_it_shows": "A cartoon hamster holding a grey stone by a river.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10,
+  "sec": 7.5
+ },
+ "placer_1": {
+  "what_it_shows": "A cartoon hamster with two colorful balls on a wooden surface.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10,
+  "sec": 7.5
+ },
+ "porter_1": {
+  "what_it_shows": "A cute hamster holding a pink gift box outdoors.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10,
+  "sec": 7.3
+ },
+ "père_1": {
+  "what_it_shows": "A father hamster in a suit holding hands with a small hamster child in a park.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10,
+  "sec": 7.6
+ },
+ "sentir_1": {
+  "what_it_shows": "A cute hamster holding a rose in a pink floral setting",
+  "q1": "yes",
+  "q2": "no",
+  "q3": "yes",
+  "action": 10,
+  "background": 0,
+  "sec": 8.3
+ },
+ "short_1": {
+  "what_it_shows": "Cartoon hamster in red shorts on a beach with water spray.",
+  "q1": "yes",
+  "q2": "no",
+  "q3": "yes",
+  "action": 10,
+  "background": 0,
+  "sec": 8.0
+ },
+ "écrire_1": {
+  "what_it_shows": "A cartoon hamster holding a pencil, standing on paper with writing.",
+  "q1": "yes",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 10,
+  "background": 10,
+  "sec": 8.0
+ },
+ "aider_2": {
+  "what_it_shows": "Two hamsters on a city street, one holding a stick.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10,
+  "sec": 16.1
+ },
+ "argent_2": {
+  "what_it_shows": "A cartoon hamster holding gold coins and surrounded by money.",
+  "q1": "no",
+  "q2": "no",
+  "q3": "yes",
+  "action": 0,
+  "background": 0,
+  "sec": 8.0
+ },
+ "compter_2": {
+  "what_it_shows": "A cartoon hamster with long arms making peace signs, surrounded by apples.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10,
+  "sec": 7.5
+ },
+ "craie_2": {
+  "what_it_shows": "A cartoon hamster standing on hind legs in a classroom.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10,
+  "sec": 7.3
+ },
+ "livrer_2": {
+  "what_it_shows": "Cartoon hamster riding pink scooter in front of house",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10,
+  "sec": 7.4
+ },
+ "mal_2": {
+  "what_it_shows": "A cute cartoon hamster sitting on the floor with toys around.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10,
+  "sec": 7.8
+ },
+ "montre_2": {
+  "what_it_shows": "A hamster holding a wristwatch with a whimsical background.",
+  "q1": "no",
+  "q2": "no",
+  "q3": "yes",
+  "action": 0,
+  "background": 0,
+  "sec": 7.5
+ },
+ "mort_2": {
+  "what_it_shows": "A cute cartoon hamster sitting among autumn leaves.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10,
+  "sec": 6.9
+ },
+ "placer_2": {
+  "what_it_shows": "A cartoon hamster near a blue ball on wood.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10,
+  "sec": 7.5
+ },
+ "porter_2": {
+  "what_it_shows": "A cute cartoon hamster holding a pink gift box outdoors.",
+  "q1": "no",
+  "q2": "yes",
+  "q3": "yes",
+  "action": 0,
+  "background": 10,
+  "sec": 7.6
+ }
+}

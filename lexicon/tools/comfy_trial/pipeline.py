@@ -25,7 +25,8 @@ W, H, FRAMES = 512, 384, 16  # SD1.5 draws far better at its native 512 (12/7); 
 # Owner 12/7 「仓鼠的风格一致化…可爱一点」: one fixed character, described the same way in every prompt.
 # 12/7 SDXL test: a long hero description made every picture a front-facing standing mascot. Action first + side view
 # + a short hero text gave real running/drinking poses (posetest.py), so prompts now lead with the action.
-HERO = 'cute cartoon golden hamster with white belly and pink cheeks, '
+import mascot
+HERO = mascot.M['hero']  # #1679 mascots/<name>.json
 STYLE = 'side view, dynamic action pose, full body, cute cartoon illustration, clean outlines, simple background, '
 NEG = ('front view, standing still, looking at viewer, mascot pose, cat, dog, rat, mouse, long tail, realistic fur, scary, abstract, psychedelic, swirls, busy background, confetti, sparkles, bubbles, rainbow, text, letters, watermark, '
        'deformed, extra limbs, extra fingers, blurry, photo, realistic')
@@ -46,6 +47,11 @@ SCENES = {  # owner 12/7 picked v1 平實: the word's everyday action, action fi
 # the body part that does the action is blown up.
 EXAGG = {}  # owner 12/7 chose 平實 (v1); the exaggerated/contrast versions were not drawn by SDXL anyway
 BIG = {'huit': '8', 'sept': '7', 'heure': '12:00'}
+# Owner 12/7 「先做100個」: Qwen drafted a scene per word, Claude read all 108 and rewrote 72 (scenes100.json, `by`).
+# The hand-tuned trial scenes above win.
+ALL = json.loads((HERE / 'scenes100.json').read_text(encoding='utf-8'))
+for _w, _v in ALL.items():
+    SCENES.setdefault(_w, _v['scene'])
 
 
 # Owner 12/7 「Try SDXL」: SD1.5 could not draw actions/objects on request. Stills now come from DreamShaper XL
@@ -102,6 +108,11 @@ def anim_graph(image_name, prompt, seed, denoise=0.55, scale=1.0):
     }
 
 
+# Owner 12/7 「把 GPU 使用率定义在八十趴」 (PC lagged at GPU 99 %): after a T-second job the GPU rests T*(1-d)/d s,
+# so it averages d. Never suspend the process (0x116, AGENTS.md GPU_SUSPEND); just wait before the next job.
+GPU_DUTY = 0.8
+
+
 def run(graph, kind):
     pid = rt.post('/prompt', {'prompt': graph})['prompt_id']
     t0 = time.time()
@@ -115,7 +126,38 @@ def run(graph, kind):
         if time.time() - t0 > 600:
             raise TimeoutError(kind)
     o = [x for v in h[pid]['outputs'].values() for x in v.get(kind, [])][0]
+    time.sleep((time.time() - t0) * (1 - GPU_DUTY) / GPU_DUTY)
     return rt.COMFY / 'ComfyUI' / 'output' / o.get('subfolder', '') / o['filename'], round(time.time() - t0, 1)
+
+
+PROC = {}
+
+
+def start_comfy(mode='w'):
+    proc = subprocess.Popen([str(rt.COMFY / 'python_embeded' / 'python.exe'), '-s', 'ComfyUI/main.py', '--port', '8188',
+                             '--disable-auto-launch', '--preview-method', 'none'], cwd=rt.COMFY,
+                            stdout=open(n.ROOT / 'lexicon' / 'logs' / 'comfy.log', mode), stderr=subprocess.STDOUT,
+                            creationflags=0x08000000)
+    PROC['comfy'] = proc
+    for _ in range(120):
+        try:
+            rt.post('/system_stats')
+            break
+        except Exception:
+            time.sleep(3)
+    return proc
+
+
+def restart_comfy():
+    """12/8: after 'hostbuf_file_reader_read failed' every later prompt in the same ComfyUI failed too (18 words x 3
+    retries lost 26 min); a fresh ComfyUI loads the model files again cleanly. Only inside with_comfy."""
+    proc = PROC.get('comfy')
+    if proc:
+        proc.kill()
+        proc.wait()
+    time.sleep(3)
+    n.log('comfy restarted after an error')
+    return start_comfy('a')
 
 
 def with_comfy(work):
@@ -127,21 +169,14 @@ def with_comfy(work):
         n.guard(True)
         n.stop_4b()
         time.sleep(5)
-        proc = subprocess.Popen([str(rt.COMFY / 'python_embeded' / 'python.exe'), '-s', 'ComfyUI\\main.py', '--port', '8188',
-                                 '--disable-auto-launch', '--preview-method', 'none'], cwd=rt.COMFY,
-                                stdout=open(n.ROOT / 'lexicon' / 'logs' / 'comfy.log', 'w'), stderr=subprocess.STDOUT,
-                                creationflags=0x08000000)
-        for _ in range(120):
-            try:
-                rt.post('/system_stats')
-                break
-            except Exception:
-                time.sleep(3)
+        proc = start_comfy()
         work()
     finally:
+        proc = PROC.get('comfy') or proc
         if proc:
             proc.kill()
             proc.wait()
+        PROC.pop('comfy', None)
         time.sleep(3)
         if not n.healthy(8790):
             n.start_4b()
@@ -177,8 +212,13 @@ def anim(picks, denoise=0.38):  # 0.55 let the scene drift (courir grew flying j
     inp = rt.COMFY / 'ComfyUI' / 'input'
 
     def work():
+        try:
+            rt.post('/free', {'unload_models': True, 'free_memory': True})  # 12/7: SDXL stayed loaded, 7.3 of 8 GB used
+        except Exception:
+            pass
         for w, i in picks:
-            name = f'key_{w}_{i}.png'
+            import unicodedata  # ComfyUI input names stay ASCII (être, société...)
+            name = 'key_' + unicodedata.normalize('NFKD', w).encode('ascii', 'ignore').decode() + f'_{i}.png'
             from PIL import Image  # SDXL stills are 1024x768; AnimateDiff (SD1.5) works at 512x384
             Image.open(OUT / 'keys' / f'{w}_{i}.png').convert('RGB').resize((W, H), Image.LANCZOS).save(inp / name)
             sc = SCENES[w] if isinstance(SCENES[w], str) else SCENES[w][i % len(SCENES[w])]
@@ -218,5 +258,11 @@ if __name__ == '__main__':
         keys(args)
     elif cmd == 'auto':
         print(auto(args))
+    elif cmd == 'all':  # every word in scenes100.json, in batches so a crash loses little
+        t0, words = time.time(), [w for w in ALL if not (OUT / 'final' / f'{w}.gif').exists()]
+        size = int(args[0]) if args else 20
+        for b in range(0, len(words), size):
+            print(auto(words[b:b + size]), flush=True)
+            n.log('all: batch', b // size, 'done,', round(time.time() - t0), 's so far')
     else:
         anim([(a.split(':')[0], int(a.split(':')[1])) for a in args])

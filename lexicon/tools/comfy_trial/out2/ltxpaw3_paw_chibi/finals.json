@@ -1,0 +1,327 @@
+{
+ "plusieurs": {
+  "seed": 1,
+  "passed": true
+ },
+ "pays": {
+  "seed": 1,
+  "passed": false
+ },
+ "partir": {
+  "seed": 1,
+  "passed": false
+ },
+ "donner": {
+  "seed": 1,
+  "passed": false
+ },
+ "marché": {
+  "seed": 1,
+  "passed": false
+ },
+ "bonnet": {
+  "seed": 1,
+  "passed": false
+ },
+ "jupe": {
+  "seed": 1,
+  "passed": true
+ },
+ "pull": {
+  "seed": 1,
+  "passed": true
+ },
+ "cravate": {
+  "seed": 1,
+  "passed": false
+ },
+ "sur": {
+  "seed": 1,
+  "passed": false
+ },
+ "gomme": {
+  "seed": 2,
+  "passed": true
+ },
+ "tasse": {
+  "seed": 1,
+  "passed": false
+ },
+ "soupe": {
+  "seed": 1,
+  "passed": false
+ },
+ "pantalon": {
+  "seed": 1,
+  "passed": false
+ },
+ "chemise": {
+  "seed": 1,
+  "passed": false
+ },
+ "île": {
+  "seed": 1,
+  "passed": true
+ },
+ "port": {
+  "seed": 1,
+  "passed": false
+ },
+ "hiver": {
+  "seed": 1,
+  "passed": false
+ },
+ "auteur": {
+  "seed": 1,
+  "passed": false
+ },
+ "dehors": {
+  "seed": 1,
+  "passed": false
+ },
+ "construction": {
+  "seed": 2,
+  "passed": true
+ },
+ "couleur": {
+  "seed": 1,
+  "passed": true
+ },
+ "noir": {
+  "seed": 1,
+  "passed": true
+ },
+ "fourchette": {
+  "seed": 1,
+  "passed": false
+ },
+ "mort": {
+  "seed": 1,
+  "passed": false
+ },
+ "temps": {
+  "seed": 1,
+  "passed": false
+ },
+ "fort": {
+  "seed": 1,
+  "passed": false
+ },
+ "expérience": {
+  "seed": 1,
+  "passed": false
+ },
+ "besoin": {
+  "seed": 1,
+  "passed": false
+ },
+ "appeler": {
+  "seed": 1,
+  "passed": false
+ },
+ "argent": {
+  "seed": 1,
+  "passed": true
+ },
+ "blanc": {
+  "seed": 2,
+  "passed": true
+ },
+ "bois": {
+  "seed": 1,
+  "passed": false
+ },
+ "boulangerie": {
+  "seed": 1,
+  "passed": false
+ },
+ "carotte": {
+  "seed": 2,
+  "passed": true
+ },
+ "chanson": {
+  "seed": 1,
+  "passed": false
+ },
+ "couper": {
+  "seed": 1,
+  "passed": false
+ },
+ "crayon": {
+  "seed": 1,
+  "passed": false
+ },
+ "cuillère": {
+  "seed": 1,
+  "passed": false
+ },
+ "cœur": {
+  "seed": 1,
+  "passed": false
+ },
+ "derrière": {
+  "seed": 1,
+  "passed": false
+ },
+ "enquête": {
+  "seed": 1,
+  "passed": false
+ },
+ "envoyer": {
+  "seed": 1,
+  "passed": false
+ },
+ "film": {
+  "seed": 1,
+  "passed": false
+ },
+ "fin": {
+  "seed": 1,
+  "passed": false
+ },
+ "fraise": {
+  "seed": 2,
+  "passed": true
+ },
+ "français": {
+  "seed": 1,
+  "passed": false,
+  "claude_pass": true
+ },
+ "fête": {
+  "seed": 1,
+  "passed": false
+ },
+ "gant": {
+  "seed": 1,
+  "passed": false
+ },
+ "gaz": {
+  "seed": 1,
+  "passed": false
+ },
+ "heureux": {
+  "seed": 2,
+  "passed": true
+ },
+ "huit": {
+  "seed": 1,
+  "passed": false
+ },
+ "hôtel": {
+  "seed": 1,
+  "passed": false
+ },
+ "joueur": {
+  "seed": 1,
+  "passed": false
+ },
+ "juge": {
+  "seed": 1,
+  "passed": false
+ },
+ "lampe": {
+  "seed": 1,
+  "passed": false
+ },
+ "lit": {
+  "seed": 1,
+  "passed": false
+ },
+ "livre": {
+  "seed": 1,
+  "passed": false
+ },
+ "manger": {
+  "seed": 1,
+  "passed": false
+ },
+ "montre": {
+  "seed": 1,
+  "passed": false
+ },
+ "musique": {
+  "seed": 1,
+  "passed": false
+ },
+ "parc": {
+  "seed": 1,
+  "passed": false
+ },
+ "partie": {
+  "seed": 1,
+  "passed": false
+ },
+ "passer": {
+  "seed": 1,
+  "passed": false
+ },
+ "petit": {
+  "seed": 2,
+  "passed": true
+ },
+ "place": {
+  "seed": 1,
+  "passed": false
+ },
+ "placer": {
+  "seed": 1,
+  "passed": false
+ },
+ "poster": {
+  "seed": 1,
+  "passed": false
+ },
+ "presser": {
+  "seed": 1,
+  "passed": false
+ },
+ "prison": {
+  "seed": 1,
+  "passed": true
+ },
+ "radio": {
+  "seed": 2,
+  "passed": true
+ },
+ "singe": {
+  "seed": 1,
+  "passed": false
+ },
+ "sport": {
+  "seed": 1,
+  "passed": true
+ },
+ "tenir": {
+  "seed": 1,
+  "passed": false
+ },
+ "terre": {
+  "seed": 1,
+  "passed": true
+ },
+ "théâtre": {
+  "seed": 2,
+  "passed": true
+ },
+ "tomate": {
+  "seed": 1,
+  "passed": false
+ },
+ "travailler": {
+  "seed": 1,
+  "passed": false
+ },
+ "trouver": {
+  "seed": 1,
+  "passed": false
+ },
+ "ville": {
+  "seed": 1,
+  "passed": true
+ },
+ "écharpe": {
+  "seed": 1,
+  "passed": false
+ }
+}

@@ -1,0 +1,2356 @@
+{
+ "boire": {
+  "file": "boire.091fcb2a77.gif",
+  "bytes": 511593,
+  "sha256": "091fcb2a77ea390d731a828b2cef4d6622e972e1b522f72f7582483b0d8c027e",
+  "size": [
+   320,
+   240
+  ],
+  "source": "out2/boire.gif",
+  "models": [
+   "DreamShaperXL_Lightning-SFW (still, OpenRAIL++)",
+   "DreamShaper_8_pruned (CreativeML OpenRAIL-M)",
+   "animatediff_lightning_4step_comfyui (CreativeML OpenRAIL-M)"
+  ],
+  "colors": 64,
+  "frames": 30,
+  "fps": 8.3,
+  "lossy": [
+   50,
+   30
+  ]
+ },
+ "aller": {
+  "file": "aller.ee9e04c195.gif",
+  "bytes": 483978,
+  "sha256": "ee9e04c1953d70e09df99a620d03194cd4d830c3a75e9769af54cf7546167c8e",
+  "size": [
+   320,
+   240
+  ],
+  "source": "out2/aller.gif",
+  "models": [
+   "DreamShaperXL_Lightning-SFW (still, OpenRAIL++)",
+   "DreamShaper_8_pruned (CreativeML OpenRAIL-M)",
+   "animatediff_lightning_4step_comfyui (CreativeML OpenRAIL-M)"
+  ],
+  "colors": 64,
+  "frames": 30,
+  "fps": 8.3,
+  "lossy": [
+   50,
+   30
+  ]
+ },
+ "huit": {
+  "file": "huit.aebd892503.gif",
+  "bytes": 461411,
+  "sha256": "aebd8925032a52b736ae83de7bc95d90c021d9c9e995db4b5faf90b1e65f5ae6",
+  "size": [
+   320,
+   240
+  ],
+  "source": "out2/huit.gif",
+  "models": [
+   "DreamShaperXL_Lightning-SFW (still, OpenRAIL++)",
+   "DreamShaper_8_pruned (CreativeML OpenRAIL-M)",
+   "animatediff_lightning_4step_comfyui (CreativeML OpenRAIL-M)"
+  ],
+  "colors": 64,
+  "frames": 30,
+  "fps": 8.3,
+  "lossy": [
+   60,
+   36
+  ]
+ },
+ "heure": {
+  "file": "heure.8ad50f23ec.gif",
+  "bytes": 492438,
+  "sha256": "8ad50f23ec2b897ec13aca5f21e912365f36ea6b20d45bb8706d5d8c00987711",
+  "size": [
+   320,
+   240
+  ],
+  "source": "out2/heure.gif",
+  "models": [
+   "DreamShaperXL_Lightning-SFW (still, OpenRAIL++)",
+   "DreamShaper_8_pruned (CreativeML OpenRAIL-M)",
+   "animatediff_lightning_4step_comfyui (CreativeML OpenRAIL-M)"
+  ],
+  "colors": 64,
+  "frames": 30,
+  "fps": 8.3,
+  "lossy": [
+   20,
+   12
+  ]
+ },
+ "courir": {
+  "file": "courir.cef636170e.gif",
+  "bytes": 478115,
+  "sha256": "cef636170e8f4fe7c3ad5ee3e91c351c03aa931a2c67ac143762769b845e1fd8",
+  "size": [
+   320,
+   240
+  ],
+  "source": "out2/courir.gif",
+  "models": [
+   "DreamShaperXL_Lightning-SFW (still, OpenRAIL++)",
+   "DreamShaper_8_pruned (CreativeML OpenRAIL-M)",
+   "animatediff_lightning_4step_comfyui (CreativeML OpenRAIL-M)"
+  ],
+  "colors": 64,
+  "frames": 30,
+  "fps": 8.3,
+  "lossy": [
+   50,
+   30
+  ]
+ },
+ "ce": {
+  "file": "ce.4aa31ede95.gif",
+  "bytes": 467586,
+  "sha256": "4aa31ede95b431627aa53b1a86615fe055108e2b3409a9d6711750e56960becd",
+  "size": [
+   320,
+   240
+  ],
+  "source": "out2/ce.gif",
+  "models": [
+   "DreamShaperXL_Lightning-SFW (still, OpenRAIL++)",
+   "DreamShaper_8_pruned (CreativeML OpenRAIL-M)",
+   "animatediff_lightning_4step_comfyui (CreativeML OpenRAIL-M)"
+  ],
+  "colors": 64,
+  "frames": 30,
+  "fps": 8.3,
+  "lossy": [
+   50,
+   30
+  ]
+ },
+ "ne": {
+  "file": "ne.d9b4cba43f.gif",
+  "bytes": 458653,
+  "sha256": "d9b4cba43f5aba92538f217222ce1721047c9d75089f998c5118c1c6b0419090",
+  "size": [
+   320,
+   240
+  ],
+  "source": "out2/ne.gif",
+  "models": [
+   "DreamShaperXL_Lightning-SFW (still, OpenRAIL++)",
+   "DreamShaper_8_pruned (CreativeML OpenRAIL-M)",
+   "animatediff_lightning_4step_comfyui (CreativeML OpenRAIL-M)"
+  ],
+  "colors": 64,
+  "frames": 30,
+  "fps": 8.3,
+  "lossy": [
+   40,
+   24
+  ]
+ },
+ "être": {
+  "file": "être.971a28f768.gif",
+  "bytes": 457991,
+  "sha256": "971a28f7686ec55e556f590fe4e4708bac238c3af2f7fd96126580b05be6c47d",
+  "size": [
+   320,
+   240
+  ],
+  "source": "out2/être.gif",
+  "models": [
+   "DreamShaperXL_Lightning-SFW (still, OpenRAIL++)",
+   "DreamShaper_8_pruned (CreativeML OpenRAIL-M)",
+   "animatediff_lightning_4step_comfyui (CreativeML OpenRAIL-M)"
+  ],
+  "colors": 64,
+  "frames": 30,
+  "fps": 8.3,
+  "lossy": [
+   40,
+   24
+  ]
+ },
+ "avoir": {
+  "file": "avoir.882ee334e3.gif",
+  "bytes": 469395,
+  "sha256": "882ee334e396d46f878e473d4f54a9cd59e9a6739d939a73b14f1ee48b9797e6",
+  "size": [
+   320,
+   240
+  ],
+  "source": "out2/avoir.gif",
+  "models": [
+   "DreamShaperXL_Lightning-SFW (still, OpenRAIL++)",
+   "DreamShaper_8_pruned (CreativeML OpenRAIL-M)",
+   "animatediff_lightning_4step_comfyui (CreativeML OpenRAIL-M)"
+  ],
+  "colors": 64,
+  "frames": 30,
+  "fps": 8.3,
+  "lossy": [
+   50,
+   30
+  ]
+ },
+ "fait": {
+  "file": "fait.4c629aa2bb.gif",
+  "bytes": 437595,
+  "sha256": "4c629aa2bbe5a2027c5511ebe71bb0de5db10adddeccc562cd584ca2ba584f62",
+  "size": [
+   320,
+   240
+  ],
+  "source": "out2/fait.gif",
+  "models": [
+   "DreamShaperXL_Lightning-SFW (still, OpenRAIL++)",
+   "DreamShaper_8_pruned (CreativeML OpenRAIL-M)",
+   "animatediff_lightning_4step_comfyui (CreativeML OpenRAIL-M)"
+  ],
+  "colors": 64,
+  "frames": 30,
+  "fps": 8.3,
+  "lossy": [
+   40,
+   24
+  ]
+ },
+ "faire": {
+  "file": "faire.baba16217a.gif",
+  "bytes": 503789,
+  "sha256": "baba16217a991cc7bbc23c8ce18d557ca79ee8898f532b8a00419094dcd1c4bd",
+  "size": [
+   320,
+   240
+  ],
+  "source": "out2/faire.gif",
+  "models": [
+   "DreamShaperXL_Lightning-SFW (still, OpenRAIL++)",
+   "DreamShaper_8_pruned (CreativeML OpenRAIL-M)",
+   "animatediff_lightning_4step_comfyui (CreativeML OpenRAIL-M)"
+  ],
+  "colors": 64,
+  "frames": 30,
+  "fps": 8.3,
+  "lossy": [
+   40,
+   24
+  ]
+ },
+ "été": {
+  "file": "été.d1cd93edc3.gif",
+  "bytes": 465415,
+  "sha256": "d1cd93edc33fa4ae53178cbd73d5dcb04880e243ce85caecd727deab5ab76fb0",
+  "size": [
+   320,
+   240
+  ],
+  "source": "out2/été.gif",
+  "models": [
+   "DreamShaperXL_Lightning-SFW (still, OpenRAIL++)",
+   "DreamShaper_8_pruned (CreativeML OpenRAIL-M)",
+   "animatediff_lightning_4step_comfyui (CreativeML OpenRAIL-M)"
+  ],
+  "colors": 64,
+  "frames": 30,
+  "fps": 8.3,
+  "lossy": [
+   40,
+   24
+  ]
+ },
+ "autre": {
+  "file": "autre.94e0eeb740.gif",
+  "bytes": 498029,
+  "sha256": "94e0eeb740a6f6bdc33fb5e5fa21cc1329c73ab91e9736d3b9f4929fbd6659e4",
+  "size": [
+   320,
+   240
+  ],
+  "source": "out2/autre.gif",
+  "models": [
+   "DreamShaperXL_Lightning-SFW (still, OpenRAIL++)",
+   "DreamShaper_8_pruned (CreativeML OpenRAIL-M)",
+   "animatediff_lightning_4step_comfyui (CreativeML OpenRAIL-M)"
+  ],
+  "colors": 64,
+  "frames": 30,
+  "fps": 8.3,
+  "lossy": [
+   40,
+   24
+  ]
+ },
+ "soit": {
+  "file": "soit.bd88733df2.gif",
+  "bytes": 478960,
+  "sha256": "bd88733df287f0f62e6753fd6906e69a3df841ce26a4406db82ee8d1bdbe7512",
+  "size": [
+   320,
+   240
+  ],
+  "source": "out2/soit.gif",
+  "models": [
+   "DreamShaperXL_Lightning-SFW (still, OpenRAIL++)",
+   "DreamShaper_8_pruned (CreativeML OpenRAIL-M)",
+   "animatediff_lightning_4step_comfyui (CreativeML OpenRAIL-M)"
+  ],
+  "colors": 64,
+  "frames": 30,
+  "fps": 8.3,
+  "lossy": [
+   30,
+   16
+  ]
+ },
+ "pendant": {
+  "file": "pendant.6c31d58124.gif",
+  "bytes": 486906,
+  "sha256": "6c31d58124d12ffc153720334f0c4f5e462504742d1dcb725e5d9d4d35259ac3",
+  "size": [
+   320,
+   240
+  ],
+  "source": "out2/pendant.gif",
+  "models": [
+   "DreamShaperXL_Lightning-SFW (still, OpenRAIL++)",
+   "DreamShaper_8_pruned (CreativeML OpenRAIL-M)",
+   "animatediff_lightning_4step_comfyui (CreativeML OpenRAIL-M)"
+  ],
+  "colors": 64,
+  "frames": 30,
+  "fps": 8.3,
+  "lossy": [
+   30,
+   16
+  ]
+ },
+ "pouvoir": {
+  "file": "pouvoir.51d7750dfa.gif",
+  "bytes": 486729,
+  "sha256": "51d7750dfaee582523a824d7845e0707afffa1488b844677159211c9031b1a72",
+  "size": [
+   320,
+   240
+  ],
+  "source": "out2/pouvoir.gif",
+  "models": [
+   "DreamShaperXL_Lightning-SFW (still, OpenRAIL++)",
+   "DreamShaper_8_pruned (CreativeML OpenRAIL-M)",
+   "animatediff_lightning_4step_comfyui (CreativeML OpenRAIL-M)"
+  ],
+  "colors": 64,
+  "frames": 30,
+  "fps": 8.3,
+  "lossy": [
+   40,
+   24
+  ]
+ },
+ "or": {
+  "file": "or.7cf6ffd1fe.gif",
+  "bytes": 494556,
+  "sha256": "7cf6ffd1fef34d466d05d325208d24edbbf16cbe230622afe7ecee5abf98167b",
+  "size": [
+   320,
+   240
+  ],
+  "source": "out2/or.gif",
+  "models": [
+   "DreamShaperXL_Lightning-SFW (still, OpenRAIL++)",
+   "DreamShaper_8_pruned (CreativeML OpenRAIL-M)",
+   "animatediff_lightning_4step_comfyui (CreativeML OpenRAIL-M)"
+  ],
+  "colors": 64,
+  "frames": 30,
+  "fps": 8.3,
+  "lossy": [
+   20,
+   12
+  ]
+ },
+ "voilà": {
+  "file": "voilà.14775d065d.gif",
+  "bytes": 498894,
+  "sha256": "14775d065d6a7b1aaf587d8bae626ba97de081471bf32225ecc8a7bf449b935f",
+  "size": [
+   320,
+   240
+  ],
+  "source": "out2/voilà.gif",
+  "models": [
+   "DreamShaperXL_Lightning-SFW (still, OpenRAIL++)",
+   "DreamShaper_8_pruned (CreativeML OpenRAIL-M)",
+   "animatediff_lightning_4step_comfyui (CreativeML OpenRAIL-M)"
+  ],
+  "colors": 64,
+  "frames": 30,
+  "fps": 8.3,
+  "lossy": [
+   50,
+   30
+  ]
+ },
+ "tel": {
+  "file": "tel.ced5857605.gif",
+  "bytes": 448488,
+  "sha256": "ced58576052610e30635a79e2bb0384071d34ea4f1c857c6303c9de071ff093a",
+  "size": [
+   320,
+   240
+  ],
+  "source": "out2/tel.gif",
+  "models": [
+   "DreamShaperXL_Lightning-SFW (still, OpenRAIL++)",
+   "DreamShaper_8_pruned (CreativeML OpenRAIL-M)",
+   "animatediff_lightning_4step_comfyui (CreativeML OpenRAIL-M)"
+  ],
+  "colors": 64,
+  "frames": 30,
+  "fps": 8.3,
+  "lossy": [
+   40,
+   24
+  ]
+ },
+ "voici": {
+  "file": "voici.7a40ea2ba2.gif",
+  "bytes": 488479,
+  "sha256": "7a40ea2ba227556ec894e53a1c20154bf07b2edc271884b288338892a16ebd98",
+  "size": [
+   320,
+   240
+  ],
+  "source": "out2/voici.gif",
+  "models": [
+   "DreamShaperXL_Lightning-SFW (still, OpenRAIL++)",
+   "DreamShaper_8_pruned (CreativeML OpenRAIL-M)",
+   "animatediff_lightning_4step_comfyui (CreativeML OpenRAIL-M)"
+  ],
+  "colors": 64,
+  "frames": 30,
+  "fps": 8.3,
+  "lossy": [
+   30,
+   16
+  ]
+ },
+ "certain": {
+  "file": "certain.e8fcfb6c32.gif",
+  "bytes": 483451,
+  "sha256": "e8fcfb6c32980263bd8f3fcdb3a107abae1044e6cb265f1cf1810b7b459d0f55",
+  "size": [
+   320,
+   240
+  ],
+  "source": "out2/certain.gif",
+  "models": [
+   "DreamShaperXL_Lightning-SFW (still, OpenRAIL++)",
+   "DreamShaper_8_pruned (CreativeML OpenRAIL-M)",
+   "animatediff_lightning_4step_comfyui (CreativeML OpenRAIL-M)"
+  ],
+  "colors": 64,
+  "frames": 30,
+  "fps": 8.3,
+  "lossy": [
+   40,
+   24
+  ]
+ },
+ "temps": {
+  "file": "temps.43f5b1bd50.gif",
+  "bytes": 498591,
+  "sha256": "43f5b1bd507f6682a28923b2903d4a68937a41353601254ce7f92d8e5fb06d52",
+  "size": [
+   320,
+   240
+  ],
+  "source": "out2/temps.gif",
+  "models": [
+   "DreamShaperXL_Lightning-SFW (still, OpenRAIL++)",
+   "DreamShaper_8_pruned (CreativeML OpenRAIL-M)",
+   "animatediff_lightning_4step_comfyui (CreativeML OpenRAIL-M)"
+  ],
+  "colors": 64,
+  "frames": 30,
+  "fps": 8.3,
+  "lossy": [
+   50,
+   30
+  ]
+ },
+ "an": {
+  "file": "an.ae26b8679b.gif",
+  "bytes": 487934,
+  "sha256": "ae26b8679b85af4f9d3eb0661f6d320ced60babe2bfa5e5d00b6c8f8df6c95c4",
+  "size": [
+   320,
+   240
+  ],
+  "source": "out2/an.gif",
+  "models": [
+   "DreamShaperXL_Lightning-SFW (still, OpenRAIL++)",
+   "DreamShaper_8_pruned (CreativeML OpenRAIL-M)",
+   "animatediff_lightning_4step_comfyui (CreativeML OpenRAIL-M)"
+  ],
+  "colors": 64,
+  "frames": 30,
+  "fps": 8.3,
+  "lossy": [
+   40,
+   24
+  ]
+ },
+ "dire": {
+  "file": "dire.be25a77114.gif",
+  "bytes": 498175,
+  "sha256": "be25a7711413b5c8d9a4bc7edf100530615b82b89013a1bd1f606e2e8eaa4026",
+  "size": [
+   320,
+   240
+  ],
+  "source": "out2/dire.gif",
+  "models": [
+   "DreamShaperXL_Lightning-SFW (still, OpenRAIL++)",
+   "DreamShaper_8_pruned (CreativeML OpenRAIL-M)",
+   "animatediff_lightning_4step_comfyui (CreativeML OpenRAIL-M)"
+  ],
+  "colors": 64,
+  "frames": 30,
+  "fps": 8.3,
+  "lossy": [
+   60,
+   36
+  ]
+ },
+ "monde": {
+  "file": "monde.9758b4854e.gif",
+  "bytes": 472290,
+  "sha256": "9758b4854e7518f69ebc717a3bd434da03bfccba80aa3d04d0d9b1a5b5b019ef",
+  "size": [
+   320,
+   240
+  ],
+  "source": "out2/monde.gif",
+  "models": [
+   "DreamShaperXL_Lightning-SFW (still, OpenRAIL++)",
+   "DreamShaper_8_pruned (CreativeML OpenRAIL-M)",
+   "animatediff_lightning_4step_comfyui (CreativeML OpenRAIL-M)"
+  ],
+  "colors": 64,
+  "frames": 30,
+  "fps": 8.3,
+  "lossy": [
+   30,
+   16
+  ]
+ },
+ "voir": {
+  "file": "voir.f676361f31.gif",
+  "bytes": 503599,
+  "sha256": "f676361f3154878624c2620a666d1542e6fa41291c1389537e7089a415c26005",
+  "size": [
+   320,
+   240
+  ],
+  "source": "out2/voir.gif",
+  "models": [
+   "DreamShaperXL_Lightning-SFW (still, OpenRAIL++)",
+   "DreamShaper_8_pruned (CreativeML OpenRAIL-M)",
+   "animatediff_lightning_4step_comfyui (CreativeML OpenRAIL-M)"
+  ],
+  "colors": 64,
+  "frames": 30,
+  "fps": 8.3,
+  "lossy": [
+   60,
+   36
+  ]
+ },
+ "bon": {
+  "file": "bon.85450ca641.gif",
+  "bytes": 501537,
+  "sha256": "85450ca641b6113ab71e4bbd6ce00615731c705dc4ac7f7a40f8735996158830",
+  "size": [
+   320,
+   240
+  ],
+  "source": "out2/bon.gif",
+  "models": [
+   "DreamShaperXL_Lightning-SFW (still, OpenRAIL++)",
+   "DreamShaper_8_pruned (CreativeML OpenRAIL-M)",
+   "animatediff_lightning_4step_comfyui (CreativeML OpenRAIL-M)"
+  ],
+  "colors": 64,
+  "frames": 30,
+  "fps": 8.3,
+  "lossy": [
+   50,
+   30
+  ]
+ },
+ "vie": {
+  "file": "vie.1a5bc720ab.gif",
+  "bytes": 501225,
+  "sha256": "1a5bc720ab67172b917d17beb4412c94246937023cc0fb01ab8588f2ac2535e6",
+  "size": [
+   320,
+   240
+  ],
+  "source": "out2/vie.gif",
+  "models": [
+   "DreamShaperXL_Lightning-SFW (still, OpenRAIL++)",
+   "DreamShaper_8_pruned (CreativeML OpenRAIL-M)",
+   "animatediff_lightning_4step_comfyui (CreativeML OpenRAIL-M)"
+  ],
+  "colors": 64,
+  "frames": 30,
+  "fps": 8.3,
+  "lossy": [
+   50,
+   30
+  ]
+ },
+ "juste": {
+  "file": "juste.a9c81209fc.gif",
+  "bytes": 501553,
+  "sha256": "a9c81209fcb458ca19355a80a123ca87f008c704631fa7c7b9ddaf650a3237af",
+  "size": [
+   320,
+   240
+  ],
+  "source": "out2/juste.gif",
+  "models": [
+   "DreamShaperXL_Lightning-SFW (still, OpenRAIL++)",
+   "DreamShaper_8_pruned (CreativeML OpenRAIL-M)",
+   "animatediff_lightning_4step_comfyui (CreativeML OpenRAIL-M)"
+  ],
+  "colors": 64,
+  "frames": 30,
+  "fps": 8.3,
+  "lossy": [
+   40,
+   24
+  ]
+ },
+ "grand": {
+  "file": "grand.4ae2df8d19.gif",
+  "bytes": 479960,
+  "sha256": "4ae2df8d19101a0f258d55c84a97d609c1cd0f362db76860d84f4fa0c6896b15",
+  "size": [
+   320,
+   240
+  ],
+  "source": "out2/grand.gif",
+  "models": [
+   "DreamShaperXL_Lightning-SFW (still, OpenRAIL++)",
+   "DreamShaper_8_pruned (CreativeML OpenRAIL-M)",
+   "animatediff_lightning_4step_comfyui (CreativeML OpenRAIL-M)"
+  ],
+  "colors": 64,
+  "frames": 30,
+  "fps": 8.3,
+  "lossy": [
+   50,
+   30
+  ]
+ },
+ "pays": {
+  "file": "pays.c1ba862f27.gif",
+  "bytes": 473253,
+  "sha256": "c1ba862f27ea08541ba2ad970b2af96821146aa5b2c8b3bc71b37f0a08503504",
+  "size": [
+   320,
+   240
+  ],
+  "source": "out2/pays.gif",
+  "models": [
+   "DreamShaperXL_Lightning-SFW (still, OpenRAIL++)",
+   "DreamShaper_8_pruned (CreativeML OpenRAIL-M)",
+   "animatediff_lightning_4step_comfyui (CreativeML OpenRAIL-M)"
+  ],
+  "colors": 64,
+  "frames": 30,
+  "fps": 8.3,
+  "lossy": [
+   50,
+   30
+  ]
+ },
+ "français": {
+  "file": "français.22a7774afe.gif",
+  "bytes": 478675,
+  "sha256": "22a7774afe9f796df8416cb659ec7a28b9676f4f044c1a5300d874686ac37b2c",
+  "size": [
+   320,
+   240
+  ],
+  "source": "out2/français.gif",
+  "models": [
+   "DreamShaperXL_Lightning-SFW (still, OpenRAIL++)",
+   "DreamShaper_8_pruned (CreativeML OpenRAIL-M)",
+   "animatediff_lightning_4step_comfyui (CreativeML OpenRAIL-M)"
+  ],
+  "colors": 64,
+  "frames": 30,
+  "fps": 8.3,
+  "lossy": [
+   50,
+   30
+  ]
+ },
+ "jour": {
+  "file": "jour.cbdbf6d4aa.gif",
+  "bytes": 440242,
+  "sha256": "cbdbf6d4aa96d6ad1e6a847940ad0e9c5b8d30af2e78b6d2fb576e5149fa261c",
+  "size": [
+   320,
+   240
+  ],
+  "source": "out2/jour.gif",
+  "models": [
+   "DreamShaperXL_Lightning-SFW (still, OpenRAIL++)",
+   "DreamShaper_8_pruned (CreativeML OpenRAIL-M)",
+   "animatediff_lightning_4step_comfyui (CreativeML OpenRAIL-M)"
+  ],
+  "colors": 64,
+  "frames": 30,
+  "fps": 8.3,
+  "lossy": [
+   40,
+   24
+  ]
+ },
+ "premier": {
+  "file": "premier.e8b6941e2d.gif",
+  "bytes": 361864,
+  "sha256": "e8b6941e2d4f3de2dde8d989efed90414c48694e099ceb3226cc3f022272c84f",
+  "size": [
+   320,
+   240
+  ],
+  "source": "out2/premier.gif",
+  "models": [
+   "DreamShaperXL_Lightning-SFW (still, OpenRAIL++)",
+   "DreamShaper_8_pruned (CreativeML OpenRAIL-M)",
+   "animatediff_lightning_4step_comfyui (CreativeML OpenRAIL-M)"
+  ],
+  "colors": 64,
+  "frames": 30,
+  "fps": 8.3,
+  "lossy": [
+   20,
+   12
+  ]
+ },
+ "homme": {
+  "file": "homme.29b7c10829.gif",
+  "bytes": 497209,
+  "sha256": "29b7c10829a174cab66e4590e391d1bfa2369a33082a606e6419bfeab7ca8fc3",
+  "size": [
+   320,
+   240
+  ],
+  "source": "out2/homme.gif",
+  "models": [
+   "DreamShaperXL_Lightning-SFW (still, OpenRAIL++)",
+   "DreamShaper_8_pruned (CreativeML OpenRAIL-M)",
+   "animatediff_lightning_4step_comfyui (CreativeML OpenRAIL-M)"
+  ],
+  "colors": 64,
+  "frames": 30,
+  "fps": 8.3,
+  "lossy": [
+   60,
+   36
+  ]
+ },
+ "cas": {
+  "file": "cas.0ffc54f1a9.gif",
+  "bytes": 498990,
+  "sha256": "0ffc54f1a9708de5bc3fc44c3a7729cb70537b5b330d3303998505f4b8650c42",
+  "size": [
+   320,
+   240
+  ],
+  "source": "out2/cas.gif",
+  "models": [
+   "DreamShaperXL_Lightning-SFW (still, OpenRAIL++)",
+   "DreamShaper_8_pruned (CreativeML OpenRAIL-M)",
+   "animatediff_lightning_4step_comfyui (CreativeML OpenRAIL-M)"
+  ],
+  "colors": 64,
+  "frames": 30,
+  "fps": 8.3,
+  "lossy": [
+   40,
+   24
+  ]
+ },
+ "chose": {
+  "file": "chose.fbe4121ced.gif",
+  "bytes": 464001,
+  "sha256": "fbe4121ced95880463d8295de72cf336dd07dd2f1402669e8e117222db9a0e1d",
+  "size": [
+   320,
+   240
+  ],
+  "source": "out2/chose.gif",
+  "models": [
+   "DreamShaperXL_Lightning-SFW (still, OpenRAIL++)",
+   "DreamShaper_8_pruned (CreativeML OpenRAIL-M)",
+   "animatediff_lightning_4step_comfyui (CreativeML OpenRAIL-M)"
+  ],
+  "colors": 64,
+  "frames": 30,
+  "fps": 8.3,
+  "lossy": [
+   40,
+   24
+  ]
+ },
+ "devoir": {
+  "file": "devoir.a120901b9b.gif",
+  "bytes": 444979,
+  "sha256": "a120901b9b4ec23569c925802435e2217afd56bc9a86975772b123afa6f6bae6",
+  "size": [
+   320,
+   240
+  ],
+  "source": "out2/devoir.gif",
+  "models": [
+   "DreamShaperXL_Lightning-SFW (still, OpenRAIL++)",
+   "DreamShaper_8_pruned (CreativeML OpenRAIL-M)",
+   "animatediff_lightning_4step_comfyui (CreativeML OpenRAIL-M)"
+  ],
+  "colors": 64,
+  "frames": 30,
+  "fps": 8.3,
+  "lossy": [
+   40,
+   24
+  ]
+ },
+ "parti": {
+  "file": "parti.507f4d6a59.gif",
+  "bytes": 461876,
+  "sha256": "507f4d6a59bf37bce743be02f497e2f2101d216d4eaa3aed3668d50f190141c9",
+  "size": [
+   320,
+   240
+  ],
+  "source": "out2/parti.gif",
+  "models": [
+   "DreamShaperXL_Lightning-SFW (still, OpenRAIL++)",
+   "DreamShaper_8_pruned (CreativeML OpenRAIL-M)",
+   "animatediff_lightning_4step_comfyui (CreativeML OpenRAIL-M)"
+  ],
+  "colors": 64,
+  "frames": 30,
+  "fps": 8.3,
+  "lossy": [
+   20,
+   12
+  ]
+ },
+ "partie": {
+  "file": "partie.55479094ba.gif",
+  "bytes": 429042,
+  "sha256": "55479094baf0db903e9c04cf98d32e9684ef20226488a01c4129ece23d4e07b4",
+  "size": [
+   320,
+   240
+  ],
+  "source": "out2/partie.gif",
+  "models": [
+   "DreamShaperXL_Lightning-SFW (still, OpenRAIL++)",
+   "DreamShaper_8_pruned (CreativeML OpenRAIL-M)",
+   "animatediff_lightning_4step_comfyui (CreativeML OpenRAIL-M)"
+  ],
+  "colors": 64,
+  "frames": 30,
+  "fps": 8.3,
+  "lossy": [
+   40,
+   24
+  ]
+ },
+ "mal": {
+  "file": "mal.5e046315d8.gif",
+  "bytes": 493495,
+  "sha256": "5e046315d84bf397a121454d0d3b9488dba470ebb5074c36cf86dd2fdd3ca53a",
+  "size": [
+   320,
+   240
+  ],
+  "source": "out2/mal.gif",
+  "models": [
+   "DreamShaperXL_Lightning-SFW (still, OpenRAIL++)",
+   "DreamShaper_8_pruned (CreativeML OpenRAIL-M)",
+   "animatediff_lightning_4step_comfyui (CreativeML OpenRAIL-M)"
+  ],
+  "colors": 64,
+  "frames": 30,
+  "fps": 8.3,
+  "lossy": [
+   30,
+   16
+  ]
+ },
+ "bonne": {
+  "file": "bonne.8bd820800d.gif",
+  "bytes": 477945,
+  "sha256": "8bd820800df5668e095a1e7dc5b19225b95239939470faea99f0d4446a4374e1",
+  "size": [
+   320,
+   240
+  ],
+  "source": "out2/bonne.gif",
+  "models": [
+   "DreamShaperXL_Lightning-SFW (still, OpenRAIL++)",
+   "DreamShaper_8_pruned (CreativeML OpenRAIL-M)",
+   "animatediff_lightning_4step_comfyui (CreativeML OpenRAIL-M)"
+  ],
+  "colors": 64,
+  "frames": 30,
+  "fps": 8.3,
+  "lossy": [
+   40,
+   24
+  ]
+ },
+ "fin": {
+  "file": "fin.e42d218e89.gif",
+  "bytes": 471946,
+  "sha256": "e42d218e89cf43e859a4d7c3e34370945eaf6f3078ace7d3eca7a2fb7c90de54",
+  "size": [
+   320,
+   240
+  ],
+  "source": "out2/fin.gif",
+  "models": [
+   "DreamShaperXL_Lightning-SFW (still, OpenRAIL++)",
+   "DreamShaper_8_pruned (CreativeML OpenRAIL-M)",
+   "animatediff_lightning_4step_comfyui (CreativeML OpenRAIL-M)"
+  ],
+  "colors": 64,
+  "frames": 30,
+  "fps": 8.3,
+  "lossy": [
+   40,
+   24
+  ]
+ },
+ "petit": {
+  "file": "petit.c1df3f587e.gif",
+  "bytes": 428454,
+  "sha256": "c1df3f587edf146ce4d2cfdcf0da2c94934844795a35bf2569b28f34aedb340a",
+  "size": [
+   320,
+   240
+  ],
+  "source": "out2/petit.gif",
+  "models": [
+   "DreamShaperXL_Lightning-SFW (still, OpenRAIL++)",
+   "DreamShaper_8_pruned (CreativeML OpenRAIL-M)",
+   "animatediff_lightning_4step_comfyui (CreativeML OpenRAIL-M)"
+  ],
+  "colors": 64,
+  "frames": 30,
+  "fps": 8.3,
+  "lossy": [
+   40,
+   24
+  ]
+ },
+ "année": {
+  "file": "année.0c95ee1b5f.gif",
+  "bytes": 510668,
+  "sha256": "0c95ee1b5f38ea2146054b666441ca8bb5bf48309298819ec8d6f19eaff316a2",
+  "size": [
+   320,
+   240
+  ],
+  "source": "out2/année.gif",
+  "models": [
+   "DreamShaperXL_Lightning-SFW (still, OpenRAIL++)",
+   "DreamShaper_8_pruned (CreativeML OpenRAIL-M)",
+   "animatediff_lightning_4step_comfyui (CreativeML OpenRAIL-M)"
+  ],
+  "colors": 64,
+  "frames": 30,
+  "fps": 8.3,
+  "lossy": [
+   30,
+   16
+  ]
+ },
+ "moment": {
+  "file": "moment.ed163a3701.gif",
+  "bytes": 467240,
+  "sha256": "ed163a37019b858f5c4a0a075fd8370d5257d95e0e701d230a282f3f653f1a2e",
+  "size": [
+   320,
+   240
+  ],
+  "source": "out2/moment.gif",
+  "models": [
+   "DreamShaperXL_Lightning-SFW (still, OpenRAIL++)",
+   "DreamShaper_8_pruned (CreativeML OpenRAIL-M)",
+   "animatediff_lightning_4step_comfyui (CreativeML OpenRAIL-M)"
+  ],
+  "colors": 64,
+  "frames": 30,
+  "fps": 8.3,
+  "lossy": [
+   60,
+   36
+  ]
+ },
+ "place": {
+  "file": "place.b0ccf75877.gif",
+  "bytes": 501026,
+  "sha256": "b0ccf75877dafd682a1142ff37912fc07b891ea6f543e9d0f47f8cb0eef40da9",
+  "size": [
+   320,
+   240
+  ],
+  "source": "out2/place.gif",
+  "models": [
+   "DreamShaperXL_Lightning-SFW (still, OpenRAIL++)",
+   "DreamShaper_8_pruned (CreativeML OpenRAIL-M)",
+   "animatediff_lightning_4step_comfyui (CreativeML OpenRAIL-M)"
+  ],
+  "colors": 64,
+  "frames": 30,
+  "fps": 8.3,
+  "lossy": [
+   60,
+   36
+  ]
+ },
+ "placer": {
+  "file": "placer.091cef9a41.gif",
+  "bytes": 471285,
+  "sha256": "091cef9a4164461f38d2167a29d27e9c570e85408c601da91049b75c536c154b",
+  "size": [
+   320,
+   240
+  ],
+  "source": "out2/placer.gif",
+  "models": [
+   "DreamShaperXL_Lightning-SFW (still, OpenRAIL++)",
+   "DreamShaper_8_pruned (CreativeML OpenRAIL-M)",
+   "animatediff_lightning_4step_comfyui (CreativeML OpenRAIL-M)"
+  ],
+  "colors": 64,
+  "frames": 30,
+  "fps": 8.3,
+  "lossy": [
+   40,
+   24
+  ]
+ },
+ "plusieurs": {
+  "file": "plusieurs.17859a5c50.gif",
+  "bytes": 506276,
+  "sha256": "17859a5c504aa4b24878819f57d3305c0487c5a1f8b2a9cb9794306a3a051102",
+  "size": [
+   320,
+   240
+  ],
+  "source": "out2/plusieurs.gif",
+  "models": [
+   "DreamShaperXL_Lightning-SFW (still, OpenRAIL++)",
+   "DreamShaper_8_pruned (CreativeML OpenRAIL-M)",
+   "animatediff_lightning_4step_comfyui (CreativeML OpenRAIL-M)"
+  ],
+  "colors": 64,
+  "frames": 30,
+  "fps": 8.3,
+  "lossy": [
+   50,
+   30
+  ]
+ },
+ "ville": {
+  "file": "ville.178b8e0e6f.gif",
+  "bytes": 498273,
+  "sha256": "178b8e0e6fd9cd7a1dc7ce0078e19c09b77b3a4bb85fa196e3182bc45860fed6",
+  "size": [
+   320,
+   240
+  ],
+  "source": "out2/ville.gif",
+  "models": [
+   "DreamShaperXL_Lightning-SFW (still, OpenRAIL++)",
+   "DreamShaper_8_pruned (CreativeML OpenRAIL-M)",
+   "animatediff_lightning_4step_comfyui (CreativeML OpenRAIL-M)"
+  ],
+  "colors": 64,
+  "frames": 30,
+  "fps": 8.3,
+  "lossy": [
+   70,
+   42
+  ]
+ },
+ "histoire": {
+  "file": "histoire.8316a9f411.gif",
+  "bytes": 505336,
+  "sha256": "8316a9f411dc2157f88af43af208e98f094a26fecf1df790c96a956738b07cf8",
+  "size": [
+   320,
+   240
+  ],
+  "source": "out2/histoire.gif",
+  "models": [
+   "DreamShaperXL_Lightning-SFW (still, OpenRAIL++)",
+   "DreamShaper_8_pruned (CreativeML OpenRAIL-M)",
+   "animatediff_lightning_4step_comfyui (CreativeML OpenRAIL-M)"
+  ],
+  "colors": 64,
+  "frames": 30,
+  "fps": 8.3,
+  "lossy": [
+   30,
+   16
+  ]
+ },
+ "savoir": {
+  "file": "savoir.1890477bed.gif",
+  "bytes": 501267,
+  "sha256": "1890477bed7aa5554a7b29a82e2b1c1b9dcac14e64f6d54cc4c277ac3c977fcf",
+  "size": [
+   320,
+   240
+  ],
+  "source": "out2/savoir.gif",
+  "models": [
+   "DreamShaperXL_Lightning-SFW (still, OpenRAIL++)",
+   "DreamShaper_8_pruned (CreativeML OpenRAIL-M)",
+   "animatediff_lightning_4step_comfyui (CreativeML OpenRAIL-M)"
+  ],
+  "colors": 64,
+  "frames": 30,
+  "fps": 8.3,
+  "lossy": [
+   20,
+   12
+  ]
+ },
+ "nouveau": {
+  "file": "nouveau.7b0cd42ca5.gif",
+  "bytes": 458001,
+  "sha256": "7b0cd42ca5dd5c7a26e5458edd8b3db799b2cdf56ecc39bf367d7594f7e5d072",
+  "size": [
+   320,
+   240
+  ],
+  "source": "out2/nouveau.gif",
+  "models": [
+   "DreamShaperXL_Lightning-SFW (still, OpenRAIL++)",
+   "DreamShaper_8_pruned (CreativeML OpenRAIL-M)",
+   "animatediff_lightning_4step_comfyui (CreativeML OpenRAIL-M)"
+  ],
+  "colors": 64,
+  "frames": 30,
+  "fps": 8.3,
+  "lossy": [
+   40,
+   24
+  ]
+ },
+ "part": {
+  "file": "part.e7c75d1726.gif",
+  "bytes": 451515,
+  "sha256": "e7c75d1726702fb6094330392a5a6ddbfcc6cd36f2618ef2ca15b6909cc5fc3c",
+  "size": [
+   320,
+   240
+  ],
+  "source": "out2/part.gif",
+  "models": [
+   "DreamShaperXL_Lightning-SFW (still, OpenRAIL++)",
+   "DreamShaper_8_pruned (CreativeML OpenRAIL-M)",
+   "animatediff_lightning_4step_comfyui (CreativeML OpenRAIL-M)"
+  ],
+  "colors": 64,
+  "frames": 30,
+  "fps": 8.3,
+  "lossy": [
+   40,
+   24
+  ]
+ },
+ "partir": {
+  "file": "partir.a9af83ce92.gif",
+  "bytes": 507159,
+  "sha256": "a9af83ce9217fe900481e96be2056ed660e70488231b1b01fa1d9b177e3ef34e",
+  "size": [
+   320,
+   240
+  ],
+  "source": "out2/partir.gif",
+  "models": [
+   "DreamShaperXL_Lightning-SFW (still, OpenRAIL++)",
+   "DreamShaper_8_pruned (CreativeML OpenRAIL-M)",
+   "animatediff_lightning_4step_comfyui (CreativeML OpenRAIL-M)"
+  ],
+  "colors": 64,
+  "frames": 30,
+  "fps": 8.3,
+  "lossy": [
+   20,
+   12
+  ]
+ },
+ "travail": {
+  "file": "travail.7620be2d93.gif",
+  "bytes": 441681,
+  "sha256": "7620be2d93a52ddee05bc45ab217fb41fe26d14109a357a1b8b30f0528cf1dcf",
+  "size": [
+   320,
+   240
+  ],
+  "source": "out2/travail.gif",
+  "models": [
+   "DreamShaperXL_Lightning-SFW (still, OpenRAIL++)",
+   "DreamShaper_8_pruned (CreativeML OpenRAIL-M)",
+   "animatediff_lightning_4step_comfyui (CreativeML OpenRAIL-M)"
+  ],
+  "colors": 64,
+  "frames": 30,
+  "fps": 8.3,
+  "lossy": [
+   40,
+   24
+  ]
+ },
+ "compte": {
+  "file": "compte.d6eaea18fb.gif",
+  "bytes": 466792,
+  "sha256": "d6eaea18fbdb499603b86797c42796f455268276fe7104e723886044ff1ca41d",
+  "size": [
+   320,
+   240
+  ],
+  "source": "out2/compte.gif",
+  "models": [
+   "DreamShaperXL_Lightning-SFW (still, OpenRAIL++)",
+   "DreamShaper_8_pruned (CreativeML OpenRAIL-M)",
+   "animatediff_lightning_4step_comfyui (CreativeML OpenRAIL-M)"
+  ],
+  "colors": 64,
+  "frames": 30,
+  "fps": 8.3,
+  "lossy": [
+   40,
+   24
+  ]
+ },
+ "prendre": {
+  "file": "prendre.2f3b0ca67d.gif",
+  "bytes": 497796,
+  "sha256": "2f3b0ca67d2fe85323fc72c1e52de4e3983dfbffa972f0ac320fff97d8843690",
+  "size": [
+   320,
+   240
+  ],
+  "source": "out2/prendre.gif",
+  "models": [
+   "DreamShaperXL_Lightning-SFW (still, OpenRAIL++)",
+   "DreamShaper_8_pruned (CreativeML OpenRAIL-M)",
+   "animatediff_lightning_4step_comfyui (CreativeML OpenRAIL-M)"
+  ],
+  "colors": 64,
+  "frames": 30,
+  "fps": 8.3,
+  "lossy": [
+   50,
+   30
+  ]
+ },
+ "vouloir": {
+  "file": "vouloir.9ce51e5a85.gif",
+  "bytes": 487531,
+  "sha256": "9ce51e5a85d387aaded9c3646be9dd759ccfbc9cb0d2307ab464fbeef92e694f",
+  "size": [
+   320,
+   240
+  ],
+  "source": "out2/vouloir.gif",
+  "models": [
+   "DreamShaperXL_Lightning-SFW (still, OpenRAIL++)",
+   "DreamShaper_8_pruned (CreativeML OpenRAIL-M)",
+   "animatediff_lightning_4step_comfyui (CreativeML OpenRAIL-M)"
+  ],
+  "colors": 64,
+  "frames": 30,
+  "fps": 8.3,
+  "lossy": [
+   40,
+   24
+  ]
+ },
+ "état": {
+  "file": "état.d9a5498286.gif",
+  "bytes": 450789,
+  "sha256": "d9a5498286cb0cf8f566c3fe2f998a981fcc4ad556db4ca9f3b15a0151b29284",
+  "size": [
+   320,
+   240
+  ],
+  "source": "out2/état.gif",
+  "models": [
+   "DreamShaperXL_Lightning-SFW (still, OpenRAIL++)",
+   "DreamShaper_8_pruned (CreativeML OpenRAIL-M)",
+   "animatediff_lightning_4step_comfyui (CreativeML OpenRAIL-M)"
+  ],
+  "colors": 64,
+  "frames": 30,
+  "fps": 8.3,
+  "lossy": [
+   40,
+   24
+  ]
+ },
+ "cour": {
+  "file": "cour.d93916957a.gif",
+  "bytes": 500674,
+  "sha256": "d93916957a75a9143d2b0225fbef5e7436bf0087db00b57beab27e9f0d0533ae",
+  "size": [
+   320,
+   240
+  ],
+  "source": "out2/cour.gif",
+  "models": [
+   "DreamShaperXL_Lightning-SFW (still, OpenRAIL++)",
+   "DreamShaper_8_pruned (CreativeML OpenRAIL-M)",
+   "animatediff_lightning_4step_comfyui (CreativeML OpenRAIL-M)"
+  ],
+  "colors": 64,
+  "frames": 30,
+  "fps": 8.3,
+  "lossy": [
+   60,
+   36
+  ]
+ },
+ "cours": {
+  "file": "cours.5f6a007af6.gif",
+  "bytes": 430317,
+  "sha256": "5f6a007af633018d0e45e7530902d78b85322e0316d17936b6dff05030212021",
+  "size": [
+   320,
+   240
+  ],
+  "source": "out2/cours.gif",
+  "models": [
+   "DreamShaperXL_Lightning-SFW (still, OpenRAIL++)",
+   "DreamShaper_8_pruned (CreativeML OpenRAIL-M)",
+   "animatediff_lightning_4step_comfyui (CreativeML OpenRAIL-M)"
+  ],
+  "colors": 64,
+  "frames": 30,
+  "fps": 8.3,
+  "lossy": [
+   40,
+   24
+  ]
+ },
+ "politique": {
+  "file": "politique.b3f8c3ca96.gif",
+  "bytes": 464937,
+  "sha256": "b3f8c3ca9621249232e985e6e56e8378da4b7230b6e9a555015a88a321222db5",
+  "size": [
+   320,
+   240
+  ],
+  "source": "out2/politique.gif",
+  "models": [
+   "DreamShaperXL_Lightning-SFW (still, OpenRAIL++)",
+   "DreamShaper_8_pruned (CreativeML OpenRAIL-M)",
+   "animatediff_lightning_4step_comfyui (CreativeML OpenRAIL-M)"
+  ],
+  "colors": 64,
+  "frames": 30,
+  "fps": 8.3,
+  "lossy": [
+   20,
+   12
+  ]
+ },
+ "rester": {
+  "file": "rester.17869549cc.gif",
+  "bytes": 451162,
+  "sha256": "17869549cc7ae808722e462e80608e205c5cb55b7eb4632c89a8c4fb0fd3aed4",
+  "size": [
+   320,
+   240
+  ],
+  "source": "out2/rester.gif",
+  "models": [
+   "DreamShaperXL_Lightning-SFW (still, OpenRAIL++)",
+   "DreamShaper_8_pruned (CreativeML OpenRAIL-M)",
+   "animatediff_lightning_4step_comfyui (CreativeML OpenRAIL-M)"
+  ],
+  "colors": 64,
+  "frames": 30,
+  "fps": 8.3,
+  "lossy": [
+   40,
+   24
+  ]
+ },
+ "reste": {
+  "file": "reste.5e675a9699.gif",
+  "bytes": 435542,
+  "sha256": "5e675a9699e41ed4ac35f23fffe128259556c2403f9f6963c860f7bc08f214ed",
+  "size": [
+   320,
+   240
+  ],
+  "source": "out2/reste.gif",
+  "models": [
+   "DreamShaperXL_Lightning-SFW (still, OpenRAIL++)",
+   "DreamShaper_8_pruned (CreativeML OpenRAIL-M)",
+   "animatediff_lightning_4step_comfyui (CreativeML OpenRAIL-M)"
+  ],
+  "colors": 64,
+  "frames": 30,
+  "fps": 8.3,
+  "lossy": [
+   40,
+   24
+  ]
+ },
+ "chaque": {
+  "file": "chaque.81f35db876.gif",
+  "bytes": 478065,
+  "sha256": "81f35db876b43ddd89e49722818f51ecf5513a83ebf9367e7d5f33107b891b12",
+  "size": [
+   320,
+   240
+  ],
+  "source": "out2/chaque.gif",
+  "models": [
+   "DreamShaperXL_Lightning-SFW (still, OpenRAIL++)",
+   "DreamShaper_8_pruned (CreativeML OpenRAIL-M)",
+   "animatediff_lightning_4step_comfyui (CreativeML OpenRAIL-M)"
+  ],
+  "colors": 64,
+  "frames": 30,
+  "fps": 8.3,
+  "lossy": [
+   60,
+   36
+  ]
+ },
+ "femme": {
+  "file": "femme.e30d94204d.gif",
+  "bytes": 510771,
+  "sha256": "e30d94204dc283ade9ba16fbc580f9522d14e96fa48ddcb960170de2a5405155",
+  "size": [
+   320,
+   240
+  ],
+  "source": "out2/femme.gif",
+  "models": [
+   "DreamShaperXL_Lightning-SFW (still, OpenRAIL++)",
+   "DreamShaper_8_pruned (CreativeML OpenRAIL-M)",
+   "animatediff_lightning_4step_comfyui (CreativeML OpenRAIL-M)"
+  ],
+  "colors": 64,
+  "frames": 30,
+  "fps": 8.3,
+  "lossy": [
+   40,
+   24
+  ]
+ },
+ "nom": {
+  "file": "nom.4f5589e305.gif",
+  "bytes": 456344,
+  "sha256": "4f5589e3059c22adb39f9f3a1966807a9cf346d5233e98a763433eb63796903c",
+  "size": [
+   320,
+   240
+  ],
+  "source": "out2/nom.gif",
+  "models": [
+   "DreamShaperXL_Lightning-SFW (still, OpenRAIL++)",
+   "DreamShaper_8_pruned (CreativeML OpenRAIL-M)",
+   "animatediff_lightning_4step_comfyui (CreativeML OpenRAIL-M)"
+  ],
+  "colors": 64,
+  "frames": 30,
+  "fps": 8.3,
+  "lossy": [
+   40,
+   24
+  ]
+ },
+ "prix": {
+  "file": "prix.7f3cb71e6a.gif",
+  "bytes": 434748,
+  "sha256": "7f3cb71e6a5dc8f6e4cce59bf9da5b47fce77afb82423cb3269ceb6dd0dec28e",
+  "size": [
+   320,
+   240
+  ],
+  "source": "out2/prix.gif",
+  "models": [
+   "DreamShaperXL_Lightning-SFW (still, OpenRAIL++)",
+   "DreamShaper_8_pruned (CreativeML OpenRAIL-M)",
+   "animatediff_lightning_4step_comfyui (CreativeML OpenRAIL-M)"
+  ],
+  "colors": 64,
+  "frames": 30,
+  "fps": 8.3,
+  "lossy": [
+   40,
+   24
+  ]
+ },
+ "point": {
+  "file": "point.f9718f8926.gif",
+  "bytes": 491349,
+  "sha256": "f9718f89264044854cd8c8b271324c3fa298403f32b0282551c1fd94e6428e51",
+  "size": [
+   320,
+   240
+  ],
+  "source": "out2/point.gif",
+  "models": [
+   "DreamShaperXL_Lightning-SFW (still, OpenRAIL++)",
+   "DreamShaper_8_pruned (CreativeML OpenRAIL-M)",
+   "animatediff_lightning_4step_comfyui (CreativeML OpenRAIL-M)"
+  ],
+  "colors": 64,
+  "frames": 30,
+  "fps": 8.3,
+  "lossy": [
+   40,
+   24
+  ]
+ },
+ "seul": {
+  "file": "seul.49c7922bf7.gif",
+  "bytes": 494189,
+  "sha256": "49c7922bf75676c382562192095308e1ab0a414564f501dfbe6e6d89fdeb9978",
+  "size": [
+   320,
+   240
+  ],
+  "source": "out2/seul.gif",
+  "models": [
+   "DreamShaperXL_Lightning-SFW (still, OpenRAIL++)",
+   "DreamShaper_8_pruned (CreativeML OpenRAIL-M)",
+   "animatediff_lightning_4step_comfyui (CreativeML OpenRAIL-M)"
+  ],
+  "colors": 64,
+  "frames": 30,
+  "fps": 8.3,
+  "lossy": [
+   50,
+   30
+  ]
+ },
+ "lieu": {
+  "file": "lieu.3255e0dca8.gif",
+  "bytes": 473838,
+  "sha256": "3255e0dca8b88b0f0363e5bbd5decafa0748343e89f5ecac40836f0c85615b28",
+  "size": [
+   320,
+   240
+  ],
+  "source": "out2/lieu.gif",
+  "models": [
+   "DreamShaperXL_Lightning-SFW (still, OpenRAIL++)",
+   "DreamShaper_8_pruned (CreativeML OpenRAIL-M)",
+   "animatediff_lightning_4step_comfyui (CreativeML OpenRAIL-M)"
+  ],
+  "colors": 64,
+  "frames": 30,
+  "fps": 8.3,
+  "lossy": [
+   50,
+   30
+  ]
+ },
+ "vrai": {
+  "file": "vrai.5d6cebbd1a.gif",
+  "bytes": 439486,
+  "sha256": "5d6cebbd1ae18cbcc0282624083c904ff3f3940b3ef7be752992437a6056e10e",
+  "size": [
+   320,
+   240
+  ],
+  "source": "out2/vrai.gif",
+  "models": [
+   "DreamShaperXL_Lightning-SFW (still, OpenRAIL++)",
+   "DreamShaper_8_pruned (CreativeML OpenRAIL-M)",
+   "animatediff_lightning_4step_comfyui (CreativeML OpenRAIL-M)"
+  ],
+  "colors": 64,
+  "frames": 30,
+  "fps": 8.3,
+  "lossy": [
+   40,
+   24
+  ]
+ },
+ "droit": {
+  "file": "droit.9e29888a0a.gif",
+  "bytes": 491098,
+  "sha256": "9e29888a0ade7cfcaff115ac59f555339b58993447efa6d897ff0de391bf8c0b",
+  "size": [
+   320,
+   240
+  ],
+  "source": "out2/droit.gif",
+  "models": [
+   "DreamShaperXL_Lightning-SFW (still, OpenRAIL++)",
+   "DreamShaper_8_pruned (CreativeML OpenRAIL-M)",
+   "animatediff_lightning_4step_comfyui (CreativeML OpenRAIL-M)"
+  ],
+  "colors": 64,
+  "frames": 30,
+  "fps": 8.3,
+  "lossy": [
+   20,
+   12
+  ]
+ },
+ "mettre": {
+  "file": "mettre.d706592fa1.gif",
+  "bytes": 503503,
+  "sha256": "d706592fa1603d808c80ff769835b3221192e05c0fa7e94aea56436f1d67d815",
+  "size": [
+   320,
+   240
+  ],
+  "source": "out2/mettre.gif",
+  "models": [
+   "DreamShaperXL_Lightning-SFW (still, OpenRAIL++)",
+   "DreamShaper_8_pruned (CreativeML OpenRAIL-M)",
+   "animatediff_lightning_4step_comfyui (CreativeML OpenRAIL-M)"
+  ],
+  "colors": 64,
+  "frames": 30,
+  "fps": 8.3,
+  "lossy": [
+   20,
+   12
+  ]
+ },
+ "groupe": {
+  "file": "groupe.c47b4463f5.gif",
+  "bytes": 474561,
+  "sha256": "c47b4463f595ed44d49c1e6de3af6d2becbe628c62a54e13630143d816c9a1d4",
+  "size": [
+   320,
+   240
+  ],
+  "source": "out2/groupe.gif",
+  "models": [
+   "DreamShaperXL_Lightning-SFW (still, OpenRAIL++)",
+   "DreamShaper_8_pruned (CreativeML OpenRAIL-M)",
+   "animatediff_lightning_4step_comfyui (CreativeML OpenRAIL-M)"
+  ],
+  "colors": 64,
+  "frames": 30,
+  "fps": 8.3,
+  "lossy": [
+   70,
+   42
+  ]
+ },
+ "maison": {
+  "file": "maison.1043ef8fc6.gif",
+  "bytes": 474521,
+  "sha256": "1043ef8fc645337e73ddc8df26a80b9a3d34fef45fda55294f26a300bda05fc6",
+  "size": [
+   320,
+   240
+  ],
+  "source": "out2/maison.gif",
+  "models": [
+   "DreamShaperXL_Lightning-SFW (still, OpenRAIL++)",
+   "DreamShaper_8_pruned (CreativeML OpenRAIL-M)",
+   "animatediff_lightning_4step_comfyui (CreativeML OpenRAIL-M)"
+  ],
+  "colors": 64,
+  "frames": 30,
+  "fps": 8.3,
+  "lossy": [
+   60,
+   36
+  ]
+ },
+ "saint": {
+  "file": "saint.a1ae74b68e.gif",
+  "bytes": 485034,
+  "sha256": "a1ae74b68e69c7a18de9b475d71d2012d6ff7edea54a1a867579e627a5b9fde0",
+  "size": [
+   320,
+   240
+  ],
+  "source": "out2/saint.gif",
+  "models": [
+   "DreamShaperXL_Lightning-SFW (still, OpenRAIL++)",
+   "DreamShaper_8_pruned (CreativeML OpenRAIL-M)",
+   "animatediff_lightning_4step_comfyui (CreativeML OpenRAIL-M)"
+  ],
+  "colors": 64,
+  "frames": 30,
+  "fps": 8.3,
+  "lossy": [
+   50,
+   30
+  ]
+ },
+ "tête": {
+  "file": "tête.5abefa71e5.gif",
+  "bytes": 485400,
+  "sha256": "5abefa71e5a4bb9b6306de5812c5cb837980ea287239755070bbec0b2a5fcce5",
+  "size": [
+   320,
+   240
+  ],
+  "source": "out2/tête.gif",
+  "models": [
+   "DreamShaperXL_Lightning-SFW (still, OpenRAIL++)",
+   "DreamShaper_8_pruned (CreativeML OpenRAIL-M)",
+   "animatediff_lightning_4step_comfyui (CreativeML OpenRAIL-M)"
+  ],
+  "colors": 64,
+  "frames": 30,
+  "fps": 8.3,
+  "lossy": [
+   20,
+   12
+  ]
+ },
+ "aimer": {
+  "file": "aimer.7d3f860449.gif",
+  "bytes": 451736,
+  "sha256": "7d3f860449e796c0440afd96066cdaf5ab50ae9a79df1ebd81c64b46b46d2504",
+  "size": [
+   320,
+   240
+  ],
+  "source": "out2/aimer.gif",
+  "models": [
+   "DreamShaperXL_Lightning-SFW (still, OpenRAIL++)",
+   "DreamShaper_8_pruned (CreativeML OpenRAIL-M)",
+   "animatediff_lightning_4step_comfyui (CreativeML OpenRAIL-M)"
+  ],
+  "colors": 64,
+  "frames": 30,
+  "fps": 8.3,
+  "lossy": [
+   40,
+   24
+  ]
+ },
+ "enfant": {
+  "file": "enfant.d15cefa517.gif",
+  "bytes": 489312,
+  "sha256": "d15cefa517ebdc2e44c5a0529aafa3331b9f01270877f124661a806946882eff",
+  "size": [
+   320,
+   240
+  ],
+  "source": "out2/enfant.gif",
+  "models": [
+   "DreamShaperXL_Lightning-SFW (still, OpenRAIL++)",
+   "DreamShaper_8_pruned (CreativeML OpenRAIL-M)",
+   "animatediff_lightning_4step_comfyui (CreativeML OpenRAIL-M)"
+  ],
+  "colors": 64,
+  "frames": 30,
+  "fps": 8.3,
+  "lossy": [
+   60,
+   36
+  ]
+ },
+ "famille": {
+  "file": "famille.693068a0da.gif",
+  "bytes": 498736,
+  "sha256": "693068a0da13288436949de68016375949c1c4a5ef9eaa9592e0c66289f903ad",
+  "size": [
+   320,
+   240
+  ],
+  "source": "out2/famille.gif",
+  "models": [
+   "DreamShaperXL_Lightning-SFW (still, OpenRAIL++)",
+   "DreamShaper_8_pruned (CreativeML OpenRAIL-M)",
+   "animatediff_lightning_4step_comfyui (CreativeML OpenRAIL-M)"
+  ],
+  "colors": 64,
+  "frames": 30,
+  "fps": 8.3,
+  "lossy": [
+   40,
+   24
+  ]
+ },
+ "parler": {
+  "file": "parler.94c55f8dfc.gif",
+  "bytes": 507227,
+  "sha256": "94c55f8dfc7b432cc1fa62a6b4e86d0e6d1507f979ee411b9d4808f8601dca17",
+  "size": [
+   320,
+   240
+  ],
+  "source": "out2/parler.gif",
+  "models": [
+   "DreamShaperXL_Lightning-SFW (still, OpenRAIL++)",
+   "DreamShaper_8_pruned (CreativeML OpenRAIL-M)",
+   "animatediff_lightning_4step_comfyui (CreativeML OpenRAIL-M)"
+  ],
+  "colors": 64,
+  "frames": 30,
+  "fps": 8.3,
+  "lossy": [
+   30,
+   16
+  ]
+ },
+ "suite": {
+  "file": "suite.26804ffd3e.gif",
+  "bytes": 435442,
+  "sha256": "26804ffd3e581eab58da08f865cbc0818c27c6d5325eedc1dbe8bfdd88b7921c",
+  "size": [
+   320,
+   240
+  ],
+  "source": "out2/suite.gif",
+  "models": [
+   "DreamShaperXL_Lightning-SFW (still, OpenRAIL++)",
+   "DreamShaper_8_pruned (CreativeML OpenRAIL-M)",
+   "animatediff_lightning_4step_comfyui (CreativeML OpenRAIL-M)"
+  ],
+  "colors": 64,
+  "frames": 30,
+  "fps": 8.3,
+  "lossy": [
+   40,
+   24
+  ]
+ },
+ "besoin": {
+  "file": "besoin.5681d3f2f6.gif",
+  "bytes": 472752,
+  "sha256": "5681d3f2f69ade469c672ea538c580c392674757b8bf4fef4dc9b595698f2c0a",
+  "size": [
+   320,
+   240
+  ],
+  "source": "out2/besoin.gif",
+  "models": [
+   "DreamShaperXL_Lightning-SFW (still, OpenRAIL++)",
+   "DreamShaper_8_pruned (CreativeML OpenRAIL-M)",
+   "animatediff_lightning_4step_comfyui (CreativeML OpenRAIL-M)"
+  ],
+  "colors": 64,
+  "frames": 30,
+  "fps": 8.3,
+  "lossy": [
+   50,
+   30
+  ]
+ },
+ "demander": {
+  "file": "demander.da52e43ff6.gif",
+  "bytes": 472443,
+  "sha256": "da52e43ff617a8cbdaa5d54e96a761531ab3c70a151d68e82f746f0811a96503",
+  "size": [
+   320,
+   240
+  ],
+  "source": "out2/demander.gif",
+  "models": [
+   "DreamShaperXL_Lightning-SFW (still, OpenRAIL++)",
+   "DreamShaper_8_pruned (CreativeML OpenRAIL-M)",
+   "animatediff_lightning_4step_comfyui (CreativeML OpenRAIL-M)"
+  ],
+  "colors": 64,
+  "frames": 30,
+  "fps": 8.3,
+  "lossy": [
+   20,
+   12
+  ]
+ },
+ "demande": {
+  "file": "demande.969aa0cbf3.gif",
+  "bytes": 460545,
+  "sha256": "969aa0cbf3fe73028995085eb8b6c675975124ecb5b53c3d0d005cf799249c13",
+  "size": [
+   320,
+   240
+  ],
+  "source": "out2/demande.gif",
+  "models": [
+   "DreamShaperXL_Lightning-SFW (still, OpenRAIL++)",
+   "DreamShaper_8_pruned (CreativeML OpenRAIL-M)",
+   "animatediff_lightning_4step_comfyui (CreativeML OpenRAIL-M)"
+  ],
+  "colors": 64,
+  "frames": 30,
+  "fps": 8.3,
+  "lossy": [
+   40,
+   24
+  ]
+ },
+ "genre": {
+  "file": "genre.9b58870d21.gif",
+  "bytes": 503358,
+  "sha256": "9b58870d21d8c8049715864a282ae39169285df9bea729aa61451c52e8b38cec",
+  "size": [
+   320,
+   240
+  ],
+  "source": "out2/genre.gif",
+  "models": [
+   "DreamShaperXL_Lightning-SFW (still, OpenRAIL++)",
+   "DreamShaper_8_pruned (CreativeML OpenRAIL-M)",
+   "animatediff_lightning_4step_comfyui (CreativeML OpenRAIL-M)"
+  ],
+  "colors": 64,
+  "frames": 30,
+  "fps": 8.3,
+  "lossy": [
+   40,
+   24
+  ]
+ },
+ "société": {
+  "file": "société.b0f38c9858.gif",
+  "bytes": 504160,
+  "sha256": "b0f38c985882fe8c3aa05e69748efd703a16255c444d0fb2c4284819d2a351e4",
+  "size": [
+   320,
+   240
+  ],
+  "source": "out2/société.gif",
+  "models": [
+   "DreamShaperXL_Lightning-SFW (still, OpenRAIL++)",
+   "DreamShaper_8_pruned (CreativeML OpenRAIL-M)",
+   "animatediff_lightning_4step_comfyui (CreativeML OpenRAIL-M)"
+  ],
+  "colors": 64,
+  "frames": 30,
+  "fps": 8.3,
+  "lossy": [
+   40,
+   24
+  ]
+ },
+ "trouver": {
+  "file": "trouver.b5f22297c0.gif",
+  "bytes": 494483,
+  "sha256": "b5f22297c0d2a40ddba76f267bb37a8c49f16c0ddb6c887400783d592667d228",
+  "size": [
+   320,
+   240
+  ],
+  "source": "out2/trouver.gif",
+  "models": [
+   "DreamShaperXL_Lightning-SFW (still, OpenRAIL++)",
+   "DreamShaper_8_pruned (CreativeML OpenRAIL-M)",
+   "animatediff_lightning_4step_comfyui (CreativeML OpenRAIL-M)"
+  ],
+  "colors": 64,
+  "frames": 30,
+  "fps": 8.3,
+  "lossy": [
+   60,
+   36
+  ]
+ },
+ "passer": {
+  "file": "passer.54f7becaae.gif",
+  "bytes": 485644,
+  "sha256": "54f7becaae41fe680919ce2a80eb01044fcccf2c98e9067eade660b8666b193e",
+  "size": [
+   320,
+   240
+  ],
+  "source": "out2/passer.gif",
+  "models": [
+   "DreamShaperXL_Lightning-SFW (still, OpenRAIL++)",
+   "DreamShaper_8_pruned (CreativeML OpenRAIL-M)",
+   "animatediff_lightning_4step_comfyui (CreativeML OpenRAIL-M)"
+  ],
+  "colors": 64,
+  "frames": 30,
+  "fps": 8.3,
+  "lossy": [
+   60,
+   36
+  ]
+ },
+ "question": {
+  "file": "question.fa5d62976c.gif",
+  "bytes": 473135,
+  "sha256": "fa5d62976c0e83ffbb7d41381753a5018b3c7d9efb5bbf4adbe23b52fa62564a",
+  "size": [
+   320,
+   240
+  ],
+  "source": "out2/question.gif",
+  "models": [
+   "DreamShaperXL_Lightning-SFW (still, OpenRAIL++)",
+   "DreamShaper_8_pruned (CreativeML OpenRAIL-M)",
+   "animatediff_lightning_4step_comfyui (CreativeML OpenRAIL-M)"
+  ],
+  "colors": 64,
+  "frames": 30,
+  "fps": 8.3,
+  "lossy": [
+   20,
+   12
+  ]
+ },
+ "fils": {
+  "file": "fils.018311cde5.gif",
+  "bytes": 464990,
+  "sha256": "018311cde505b5835b0630281079f06bafb11efa069cdb0f84f0c0b90f9e1428",
+  "size": [
+   320,
+   240
+  ],
+  "source": "out2/fils.gif",
+  "models": [
+   "DreamShaperXL_Lightning-SFW (still, OpenRAIL++)",
+   "DreamShaper_8_pruned (CreativeML OpenRAIL-M)",
+   "animatediff_lightning_4step_comfyui (CreativeML OpenRAIL-M)"
+  ],
+  "colors": 64,
+  "frames": 30,
+  "fps": 8.3,
+  "lossy": [
+   60,
+   36
+  ]
+ },
+ "jouer": {
+  "file": "jouer.0e64a66a34.gif",
+  "bytes": 467738,
+  "sha256": "0e64a66a3466d27f2f3cfc9b991fa187948f2de34e1f858dcb36f789f6a3b2ee",
+  "size": [
+   320,
+   240
+  ],
+  "source": "out2/jouer.gif",
+  "models": [
+   "DreamShaperXL_Lightning-SFW (still, OpenRAIL++)",
+   "DreamShaper_8_pruned (CreativeML OpenRAIL-M)",
+   "animatediff_lightning_4step_comfyui (CreativeML OpenRAIL-M)"
+  ],
+  "colors": 64,
+  "frames": 30,
+  "fps": 8.3,
+  "lossy": [
+   40,
+   24
+  ]
+ },
+ "marcher": {
+  "file": "marcher.f94089c684.gif",
+  "bytes": 455295,
+  "sha256": "f94089c684c26000ebf7d073b9ee4b6018f52645a029b4aca63d08eb7bbbf1c1",
+  "size": [
+   320,
+   240
+  ],
+  "source": "out2/marcher.gif",
+  "models": [
+   "DreamShaperXL_Lightning-SFW (still, OpenRAIL++)",
+   "DreamShaper_8_pruned (CreativeML OpenRAIL-M)",
+   "animatediff_lightning_4step_comfyui (CreativeML OpenRAIL-M)"
+  ],
+  "colors": 64,
+  "frames": 30,
+  "fps": 8.3,
+  "lossy": [
+   60,
+   36
+  ]
+ },
+ "sept": {
+  "file": "sept.fc6b80f150.gif",
+  "bytes": 467066,
+  "sha256": "fc6b80f150007c8ccae36544fb56881a72e8ea550ff41b7f83aeba159fe4b1ab",
+  "size": [
+   320,
+   240
+  ],
+  "source": "out2/sept.gif",
+  "models": [
+   "DreamShaperXL_Lightning-SFW (still, OpenRAIL++)",
+   "DreamShaper_8_pruned (CreativeML OpenRAIL-M)",
+   "animatediff_lightning_4step_comfyui (CreativeML OpenRAIL-M)"
+  ],
+  "colors": 64,
+  "frames": 30,
+  "fps": 8.3,
+  "lossy": [
+   40,
+   24
+  ]
+ },
+ "ouvrir": {
+  "file": "ouvrir.edc390ed49.gif",
+  "bytes": 459657,
+  "sha256": "edc390ed496902a65d89f7c3cda9e099a18eac4f3d95811813223d71c96b38ae",
+  "size": [
+   320,
+   240
+  ],
+  "source": "out2/ouvrir.gif",
+  "models": [
+   "DreamShaperXL_Lightning-SFW (still, OpenRAIL++)",
+   "DreamShaper_8_pruned (CreativeML OpenRAIL-M)",
+   "animatediff_lightning_4step_comfyui (CreativeML OpenRAIL-M)"
+  ],
+  "colors": 64,
+  "frames": 30,
+  "fps": 8.3,
+  "lossy": [
+   70,
+   42
+  ]
+ },
+ "boire~v1": {
+  "file": "boire~v1.6f3a8ecab2.gif",
+  "bytes": 465194,
+  "sha256": "6f3a8ecab246e5c67a8d96c9eae6cc58fc618b2aedd1556b13a900a1e28ef79c",
+  "size": [
+   320,
+   240
+  ],
+  "source": "out2/boire~v1.gif",
+  "models": [
+   "DreamShaperXL_Lightning-SFW (still, OpenRAIL++)",
+   "DreamShaper_8_pruned (CreativeML OpenRAIL-M)",
+   "animatediff_lightning_4step_comfyui (CreativeML OpenRAIL-M)"
+  ],
+  "colors": 64,
+  "frames": 30,
+  "fps": 8.3,
+  "lossy": [
+   60,
+   36
+  ]
+ },
+ "boire~v2": {
+  "file": "boire~v2.1bf81dee05.gif",
+  "bytes": 474469,
+  "sha256": "1bf81dee05aa98c32e5ad79c087b32c50cf72b9b185d3f4e49347ab7cc513176",
+  "size": [
+   320,
+   240
+  ],
+  "source": "out2/boire~v2.gif",
+  "models": [
+   "DreamShaperXL_Lightning-SFW (still, OpenRAIL++)",
+   "DreamShaper_8_pruned (CreativeML OpenRAIL-M)",
+   "animatediff_lightning_4step_comfyui (CreativeML OpenRAIL-M)"
+  ],
+  "colors": 64,
+  "frames": 30,
+  "fps": 8.3,
+  "lossy": [
+   20,
+   12
+  ]
+ },
+ "boire~v3": {
+  "file": "boire~v3.8a209659e2.gif",
+  "bytes": 510305,
+  "sha256": "8a209659e2f9c9a31d5ae087bf7058db91ffad301e524d57c56e83b117b42686",
+  "size": [
+   320,
+   240
+  ],
+  "source": "out2/boire~v3.gif",
+  "models": [
+   "DreamShaperXL_Lightning-SFW (still, OpenRAIL++)",
+   "DreamShaper_8_pruned (CreativeML OpenRAIL-M)",
+   "animatediff_lightning_4step_comfyui (CreativeML OpenRAIL-M)"
+  ],
+  "colors": 64,
+  "frames": 30,
+  "fps": 8.3,
+  "lossy": [
+   60,
+   36
+  ]
+ },
+ "boire~v4": {
+  "file": "boire~v4.4e2b9bf94b.gif",
+  "bytes": 449199,
+  "sha256": "4e2b9bf94b76c98bffe59bc5e99e8978852e357d449a6628ad1a7299301578d1",
+  "size": [
+   320,
+   240
+  ],
+  "source": "out2/boire~v4.gif",
+  "models": [
+   "DreamShaperXL_Lightning-SFW (still, OpenRAIL++)",
+   "DreamShaper_8_pruned (CreativeML OpenRAIL-M)",
+   "animatediff_lightning_4step_comfyui (CreativeML OpenRAIL-M)"
+  ],
+  "colors": 64,
+  "frames": 30,
+  "fps": 8.3,
+  "lossy": [
+   40,
+   24
+  ]
+ },
+ "boire~v5": {
+  "file": "boire~v5.8a7dcd09bc.gif",
+  "bytes": 483963,
+  "sha256": "8a7dcd09bc12407a97ba4aed5e7c9359fb6362250130e92be4c491a6024c0ceb",
+  "size": [
+   320,
+   240
+  ],
+  "source": "out2/boire~v5.gif",
+  "models": [
+   "DreamShaperXL_Lightning-SFW (still, OpenRAIL++)",
+   "DreamShaper_8_pruned (CreativeML OpenRAIL-M)",
+   "animatediff_lightning_4step_comfyui (CreativeML OpenRAIL-M)"
+  ],
+  "colors": 64,
+  "frames": 30,
+  "fps": 8.3,
+  "lossy": [
+   60,
+   36
+  ]
+ },
+ "courir~v1": {
+  "file": "courir~v1.a76e0f4987.gif",
+  "bytes": 471873,
+  "sha256": "a76e0f4987c6e5f415aed34880622a7314e3d4c0e54b6615c4d44c92a7d3dd96",
+  "size": [
+   320,
+   240
+  ],
+  "source": "out2/courir~v1.gif",
+  "models": [
+   "DreamShaperXL_Lightning-SFW (still, OpenRAIL++)",
+   "DreamShaper_8_pruned (CreativeML OpenRAIL-M)",
+   "animatediff_lightning_4step_comfyui (CreativeML OpenRAIL-M)"
+  ],
+  "colors": 64,
+  "frames": 30,
+  "fps": 8.3,
+  "lossy": [
+   70,
+   42
+  ]
+ },
+ "courir~v2": {
+  "file": "courir~v2.c17efc64c2.gif",
+  "bytes": 488344,
+  "sha256": "c17efc64c2bc44f3dd13dc6b04c4e6d8d881418404142884bfd47fb36736989a",
+  "size": [
+   320,
+   240
+  ],
+  "source": "out2/courir~v2.gif",
+  "models": [
+   "DreamShaperXL_Lightning-SFW (still, OpenRAIL++)",
+   "DreamShaper_8_pruned (CreativeML OpenRAIL-M)",
+   "animatediff_lightning_4step_comfyui (CreativeML OpenRAIL-M)"
+  ],
+  "colors": 64,
+  "frames": 30,
+  "fps": 8.3,
+  "lossy": [
+   70,
+   42
+  ]
+ },
+ "courir~v3": {
+  "file": "courir~v3.39c9d8bfcf.gif",
+  "bytes": 371530,
+  "sha256": "39c9d8bfcf4dc39929aed981f3f16ed52053938b302983fcb257b419646fe8ea",
+  "size": [
+   320,
+   240
+  ],
+  "source": "out2/courir~v3.gif",
+  "models": [
+   "DreamShaperXL_Lightning-SFW (still, OpenRAIL++)",
+   "DreamShaper_8_pruned (CreativeML OpenRAIL-M)",
+   "animatediff_lightning_4step_comfyui (CreativeML OpenRAIL-M)"
+  ],
+  "colors": 64,
+  "frames": 30,
+  "fps": 8.3,
+  "lossy": [
+   20,
+   12
+  ]
+ },
+ "courir~v4": {
+  "file": "courir~v4.54f49095e8.gif",
+  "bytes": 509709,
+  "sha256": "54f49095e8b682dd5a312fd93bc400edc0107264391192439b8023c2c371ac84",
+  "size": [
+   320,
+   240
+  ],
+  "source": "out2/courir~v4.gif",
+  "models": [
+   "DreamShaperXL_Lightning-SFW (still, OpenRAIL++)",
+   "DreamShaper_8_pruned (CreativeML OpenRAIL-M)",
+   "animatediff_lightning_4step_comfyui (CreativeML OpenRAIL-M)"
+  ],
+  "colors": 64,
+  "frames": 30,
+  "fps": 8.3,
+  "lossy": [
+   60,
+   36
+  ]
+ },
+ "courir~v5": {
+  "file": "courir~v5.9e099d0a6f.gif",
+  "bytes": 439636,
+  "sha256": "9e099d0a6f254b8798a370c5795ca81cffc121fbc94d3a3c8c7e2fa5b75c1585",
+  "size": [
+   320,
+   240
+  ],
+  "source": "out2/courir~v5.gif",
+  "models": [
+   "DreamShaperXL_Lightning-SFW (still, OpenRAIL++)",
+   "DreamShaper_8_pruned (CreativeML OpenRAIL-M)",
+   "animatediff_lightning_4step_comfyui (CreativeML OpenRAIL-M)"
+  ],
+  "colors": 64,
+  "frames": 30,
+  "fps": 8.3,
+  "lossy": [
+   20,
+   12
+  ]
+ }
+}

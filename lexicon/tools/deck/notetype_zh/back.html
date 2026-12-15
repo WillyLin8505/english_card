@@ -1,0 +1,34 @@
+{{FrontSide}}<hr id=answer><div class="pos">{{POS}}</div>{{#Meaning}}<div class="zh">{{Meaning}}</div>{{/Meaning}}{{#Image}}<div class="img">{{Image}}</div>{{/Image}}<div class="sec zhs"><h4>中文詞義</h4>{{#Chinese}}{{Chinese}}{{/Chinese}}{{^Chinese}}<span class="none">—</span>{{/Chinese}}{{#Usage}}<div class="usage">{{Usage}}</div>{{/Usage}}</div><div class="sec frs"><h4>法文釋義 · Définitions</h4>{{#French}}{{French}}{{/French}}{{^French}}<span class="none">—</span>{{/French}}</div><div class="sec en"><h4>English</h4>{{#English}}{{English}}{{/English}}{{^English}}<span class="none">—</span>{{/English}}</div><div class="sec exs"><h4>例句 · Exemples</h4>{{#Examples}}{{Examples}}{{/Examples}}{{^Examples}}<span class="none">—</span>{{/Examples}}</div>{{#Conjugation}}<div class="sec"><h4>動詞變位 · Conjugaison</h4>{{Conjugation}}</div>{{/Conjugation}}<div class="sec"><h4>詞形 · Formes</h4>{{#Forms}}{{Forms}}{{/Forms}}{{^Forms}}<span class="none">—</span>{{/Forms}}</div><div class="sec rel"><h4>同義詞 · Synonymes</h4>{{#Synonyms}}{{Synonyms}}{{/Synonyms}}{{^Synonyms}}<span class="none">—</span>{{/Synonyms}}</div><div class="sec rel"><h4>反義詞 · Antonymes</h4>{{#Antonyms}}{{Antonyms}}{{/Antonyms}}{{^Antonyms}}<span class="none">—</span>{{/Antonyms}}</div><div class="sec rel"><h4>同音詞 · Homophones</h4>{{#Homophones}}{{Homophones}}{{/Homophones}}{{^Homophones}}<span class="none">—</span>{{/Homophones}}</div><details class="sec rel"><summary>衍生詞 · Mots dérivés</summary>{{#Derived}}{{Derived}}{{/Derived}}{{^Derived}}<span class="none">—</span>{{/Derived}}</details><details class="sec"><summary>詞源 · Étymologie</summary>{{#Etymology}}{{Etymology}}{{/Etymology}}{{^Etymology}}<span class="none">—</span>{{/Etymology}}</details><div class="credit">{{Credit}}</div>
+<script>
+(function(){
+  /* #1953: examples 4-10 fold away; #7: native players become small play buttons. Without script everything still shows. */
+  var box=document.querySelector('.exs');
+  if(!box||box.getAttribute('data-done'))return;
+  box.setAttribute('data-done','1');
+  var exs=box.querySelectorAll(':scope > .ex');
+  if(exs.length>3){
+    var d=document.createElement('details');d.className='more';
+    var s=document.createElement('summary');s.textContent='更多例句（'+(exs.length-3)+'）';
+    d.appendChild(s);
+    for(var i=3;i<exs.length;i++)d.appendChild(exs[i]);
+    box.appendChild(d);
+  }
+  var cur=null;
+  box.querySelectorAll('audio').forEach(function(a){
+    var b=document.createElement('button');b.type='button';b.className='play';b.textContent='▶';
+    b.setAttribute('aria-label','play');
+    a.removeAttribute('controls');a.style.display='none';
+    a.parentNode.insertBefore(b,a);
+    function off(){b.classList.remove('on');b.textContent='▶';}
+    a.addEventListener('ended',off);a.addEventListener('pause',off);
+    b.addEventListener('click',function(e){
+      e.preventDefault();e.stopPropagation();
+      if(cur&&cur!==a){cur.pause();}
+      if(!a.paused){a.pause();return;}
+      cur=a;a.currentTime=0;
+      var p=a.play();b.classList.add('on');b.textContent='❚❚';
+      if(p&&p.catch)p.catch(off);
+    });
+  });
+})();
+</script>

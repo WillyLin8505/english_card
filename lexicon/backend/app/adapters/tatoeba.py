@@ -23,8 +23,8 @@ from . import http
 from .fr_example_match import exclusion as fr_example_exclusion
 from .base import Candidate, Context, SourceAdapter
 from .kaikki import fr_agreement_form_pos
-from .local import (fr_noun_verb_use, LEVELS, _usage_pos, _usage_pos_fr, _verb_only_forms, fr_agreement_use,
-                    sentence_level, word_forms)
+from .local import (fr_noun_verb_use, fr_participle_use, LEVELS, _usage_pos, _usage_pos_fr, _verb_only_forms,
+                    fr_agreement_use, sentence_level, word_forms)
 
 CODE3 = {"en": "eng", "fr": "fra", "zh-TW": "cmn"}
 EXPORTS = "https://downloads.tatoeba.org/exports/per_language"
@@ -217,6 +217,8 @@ class Tatoeba(SourceAdapter):
                     continue  # compound fragment or suspected proper name (#1621)
                 elif ctx.target == "fr" and fr_noun_verb_use(s["text"], forms, own_pos):
                     continue  # hold ambiguous noun/conjugation homographs for review (#1620)
+                elif ctx.target == "fr" and fr_participle_use(s["text"], forms, own_pos):
+                    continue  # «a décliné» on the adjective entry: the verb's participle (#1970)
                 elif ctx.target == "fr" and _usage_pos_fr(s["text"], forms, verb_only) == "other":
                     # 「la place」 on placer, 「un masque」 on masquer: a verb form
                     # after a determiner is a noun, another word (問題回報 #575).

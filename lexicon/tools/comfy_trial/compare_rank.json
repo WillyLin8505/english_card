@@ -1,0 +1,180 @@
+[
+ {
+  "trial": "try4",
+  "word": "boire",
+  "pick35": 0,
+  "points35": [
+   3,
+   3,
+   2
+  ],
+  "pick4b": 0,
+  "points4b": [
+   3,
+   3,
+   2
+  ],
+  "same": true,
+  "sec_per_still": 3.6
+ },
+ {
+  "trial": "try4",
+  "word": "tasse",
+  "pick35": 0,
+  "points35": [
+   6
+  ],
+  "pick4b": 0,
+  "points4b": [
+   6,
+   2,
+   6
+  ],
+  "same": true,
+  "sec_per_still": 3.5
+ },
+ {
+  "trial": "try4",
+  "word": "crayon",
+  "pick35": 0,
+  "points35": [
+   2,
+   2,
+   2
+  ],
+  "pick4b": 0,
+  "points4b": [
+   2,
+   2,
+   2
+  ],
+  "same": true,
+  "sec_per_still": 3.6
+ },
+ {
+  "trial": "try4",
+  "word": "lampe",
+  "pick35": 1,
+  "points35": [
+   2,
+   3,
+   3
+  ],
+  "pick4b": 0,
+  "points4b": [
+   2,
+   2,
+   2
+  ],
+  "same": false,
+  "sec_per_still": 3.5
+ },
+ {
+  "trial": "try4",
+  "word": "prendre",
+  "pick35": 0,
+  "points35": [
+   3,
+   3,
+   3
+  ],
+  "pick4b": 1,
+  "points4b": [
+   2,
+   4,
+   3
+  ],
+  "same": false,
+  "sec_per_still": 3.5
+ },
+ {
+  "trial": "5c",
+  "word": "crayon",
+  "pick35": 0,
+  "points35": [
+   3,
+   2,
+   2
+  ],
+  "pick4b": 0,
+  "points4b": [
+   3,
+   2,
+   2
+  ],
+  "same": true,
+  "sec_per_still": 3.4
+ },
+ {
+  "trial": "5c",
+  "word": "lampe",
+  "pick35": 0,
+  "points35": [
+   4,
+   4,
+   3
+  ],
+  "pick4b": 0,
+  "points4b": [
+   3,
+   3,
+   3
+  ],
+  "same": true,
+  "sec_per_still": 3.4
+ },
+ {
+  "trial": "5c",
+  "word": "prendre",
+  "pick35": 0,
+  "points35": [
+   2,
+   2,
+   2
+  ],
+  "pick4b": 2,
+  "points4b": [
+   3,
+   3,
+   5
+  ],
+  "same": false,
+  "sec_per_still": 3.4
+ },
+ {
+  "trial": "5c",
+  "word": "livre",
+  "pick35": 1,
+  "points35": [
+   3,
+   4,
+   3
+  ],
+  "pick4b": 0,
+  "points4b": [
+   5,
+   5,
+   5
+  ],
+  "same": false,
+  "sec_per_still": 3.6
+ },
+ {
+  "trial": "5c",
+  "word": "manger",
+  "pick35": 0,
+  "points35": [
+   3,
+   3,
+   3
+  ],
+  "pick4b": 0,
+  "points4b": [
+   3,
+   3,
+   3
+  ],
+  "same": true,
+  "sec_per_still": 3.7
+ }
+]

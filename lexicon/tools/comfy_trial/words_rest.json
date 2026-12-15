@@ -1,0 +1,5354 @@
+[
+{
+"rank": 1,
+"word": "de",
+"pos": "prep",
+"gloss": "from (used to indicate origin); of (indicates possession, association or relationship)"
+},
+{
+"rank": 2,
+"word": "la",
+"pos": "pron",
+"gloss": "the (feminine singular definite article); her, it (direct object)"
+},
+{
+"rank": 3,
+"word": "le",
+"pos": "pron",
+"gloss": "the (definite article); the; my, your, etc."
+},
+{
+"rank": 4,
+"word": "et",
+"pos": "conj",
+"gloss": "and"
+},
+{
+"rank": 5,
+"word": "à",
+"pos": "prep",
+"gloss": "to (destination); at, in, on (said of a particular place)"
+},
+{
+"rank": 6,
+"word": "en",
+"pos": "prep",
+"gloss": "in (used to indicate space, also see usage notes); to (indicates direction towards certain"
+},
+{
+"rank": 7,
+"word": "un",
+"pos": "num",
+"gloss": "an, a; one"
+},
+{
+"rank": 8,
+"word": "que",
+"pos": "conj",
+"gloss": "that (introduces a subordinate noun clause and connects it to its parent clause); Substitu"
+},
+{
+"rank": 9,
+"word": "du",
+"pos": "det",
+"gloss": "Forms the partitive article."
+},
+{
+"rank": 10,
+"word": "il",
+"pos": "pron",
+"gloss": "he (third-person singular masculine subject pronoun for human subject); it (third-person s"
+},
+{
+"rank": 11,
+"word": "pour",
+"pos": "prep",
+"gloss": "for (meant for, intended for); for (in support of)"
+},
+{
+"rank": 12,
+"word": "dans",
+"pos": "prep",
+"gloss": "in, inside (enclosed in a physical space, a group, a state); to (indicates direction towar"
+},
+{
+"rank": 13,
+"word": "je",
+"pos": "pron",
+"gloss": ""
+},
+{
+"rank": 14,
+"word": "qui",
+"pos": "pron",
+"gloss": "who, whom; who, which, that"
+},
+{
+"rank": 16,
+"word": "sur",
+"pos": "prep",
+"gloss": "on, upon; on top of"
+},
+{
+"rank": 17,
+"word": "par",
+"pos": "prep",
+"gloss": "through; by (used to introduce a means; used to introduce an agent in a passive constructi"
+},
+{
+"rank": 18,
+"word": "on",
+"pos": "pron",
+"gloss": "one, people, you, someone (an unspecified individual); we"
+},
+{
+"rank": 20,
+"word": "avec",
+"pos": "prep",
+"gloss": "with; too, also"
+},
+{
+"rank": 21,
+"word": "mais",
+"pos": "conj",
+"gloss": "but, although; an expression of surprise, disbelief, or frustration roughly equivalent to "
+},
+{
+"rank": 22,
+"word": "se",
+"pos": "pron",
+"gloss": "himself; herself"
+},
+{
+"rank": 23,
+"word": "vous",
+"pos": "pron",
+"gloss": "you (all); you, to you (indirect object pronoun)"
+},
+{
+"rank": 24,
+"word": "ça",
+"pos": "pron",
+"gloss": "that (distal demonstrative pronoun); this (proximal demonstrative pronoun)"
+},
+{
+"rank": 25,
+"word": "tu",
+"pos": "pron",
+"gloss": "you (singular)"
+},
+{
+"rank": 26,
+"word": "elle",
+"pos": "pron",
+"gloss": "she; it (feminine gender third-person singular subject pronoun)"
+},
+{
+"rank": 28,
+"word": "y",
+"pos": "pron",
+"gloss": "there (at a place); there, thither (to there)"
+},
+{
+"rank": 29,
+"word": "ou",
+"pos": "conj",
+"gloss": "or; either...or"
+},
+{
+"rank": 30,
+"word": "si",
+"pos": "conj",
+"gloss": "if, whether; if (assuming that)"
+},
+{
+"rank": 31,
+"word": "tout",
+"pos": "adv",
+"gloss": "all; totally; completely"
+},
+{
+"rank": 32,
+"word": "nous",
+"pos": "pron",
+"gloss": "we; us, to us"
+},
+{
+"rank": 33,
+"word": "comme",
+"pos": "conj",
+"gloss": "as (in the role of, by way of); like, as"
+},
+{
+"rank": 35,
+"word": "pas",
+"pos": "adv",
+"gloss": "step, pace, footstep; The most common adverb of negation in French, typically translating "
+},
+{
+"rank": 36,
+"word": "plus",
+"pos": "adv",
+"gloss": "more, -er (comparative); most, -est (superlative)"
+},
+{
+"rank": 37,
+"word": "ils",
+"pos": "pron",
+"gloss": "they (male or mixed group); they (female)"
+},
+{
+"rank": 38,
+"word": "sa",
+"pos": "det",
+"gloss": "his, her, its, their, one's"
+},
+{
+"rank": 39,
+"word": "me",
+"pos": "pron",
+"gloss": "me (direct object); me (indirect object)"
+},
+{
+"rank": 40,
+"word": "mon",
+"pos": "det",
+"gloss": "my (used to qualify masculine nouns and vowel-initial words regardless of gender); Followe"
+},
+{
+"rank": 41,
+"word": "ses",
+"pos": "det",
+"gloss": "his, her, its, their, one's (when referring to a plural noun)"
+},
+{
+"rank": 42,
+"word": "lui",
+"pos": "pron",
+"gloss": "him, he, it; the third-person masculine singular personal pronoun used after a preposition"
+},
+{
+"rank": 43,
+"word": "aussi",
+"pos": "adv",
+"gloss": "too, also, as well; as (used for equal comparisons)"
+},
+{
+"rank": 44,
+"word": "leur",
+"pos": "pron",
+"gloss": "(to) them; their"
+},
+{
+"rank": 45,
+"word": "moi",
+"pos": "pron",
+"gloss": "me (first-person singular disjunctive pronoun); me (first-person singular object pronoun o"
+},
+{
+"rank": 46,
+"word": "quand",
+"pos": "adv",
+"gloss": "when (at what time); when (at the time that)"
+},
+{
+"rank": 47,
+"word": "après",
+"pos": "prep",
+"gloss": "after, later than in time.; after, coming for, trying to get (someone)."
+},
+{
+"rank": 48,
+"word": "sans",
+"pos": "prep",
+"gloss": "without (not having); without (not doing or having done)"
+},
+{
+"rank": 52,
+"word": "bien",
+"pos": "adv",
+"gloss": "good, all right, great; good looking, nice"
+},
+{
+"rank": 53,
+"word": "même",
+"pos": "adv",
+"gloss": "even; same"
+},
+{
+"rank": 55,
+"word": "non",
+"pos": "adv",
+"gloss": "no; not"
+},
+{
+"rank": 56,
+"word": "entre",
+"pos": "prep",
+"gloss": "between; among"
+},
+{
+"rank": 58,
+"word": "rien",
+"pos": "pron",
+"gloss": "nothing; a nothing"
+},
+{
+"rank": 59,
+"word": "te",
+"pos": "pron",
+"gloss": "you; yourself"
+},
+{
+"rank": 60,
+"word": "contre",
+"pos": "prep",
+"gloss": "against (in physical contact with); against (not in favor of)"
+},
+{
+"rank": 61,
+"word": "votre",
+"pos": "det",
+"gloss": "your, belonging to you (plural or formal)"
+},
+{
+"rank": 62,
+"word": "avant",
+"pos": "adv",
+"gloss": "beforehand; earlier; before (in time)"
+},
+{
+"rank": 63,
+"word": "depuis",
+"pos": "prep",
+"gloss": "since; since, ever since"
+},
+{
+"rank": 64,
+"word": "notre",
+"pos": "det",
+"gloss": "our"
+},
+{
+"rank": 65,
+"word": "sous",
+"pos": "prep",
+"gloss": "below, under; money"
+},
+{
+"rank": 66,
+"word": "moins",
+"pos": "adv",
+"gloss": "minus; negative; the minus sign"
+},
+{
+"rank": 67,
+"word": "dont",
+"pos": "pron",
+"gloss": "of/from whom/which, whose; whereof; by which"
+},
+{
+"rank": 68,
+"word": "toi",
+"pos": "pron",
+"gloss": "you (informal second-person singular personal pronoun, disjunctive); yourself (reflexive o"
+},
+{
+"rank": 69,
+"word": "quoi",
+"pos": "pron",
+"gloss": "what; what, (that) which"
+},
+{
+"rank": 71,
+"word": "ton",
+"pos": "det",
+"gloss": "your; tone (sound of a particular frequency)"
+},
+{
+"rank": 72,
+"word": "chez",
+"pos": "prep",
+"gloss": "to, at, in or into the place of; by extension, to, at or in the country of"
+},
+{
+"rank": 73,
+"word": "mes",
+"pos": "det",
+"gloss": "my (when referring to a plural noun)"
+},
+{
+"rank": 74,
+"word": "parce",
+"pos": "prep",
+"gloss": "only used in parce que"
+},
+{
+"rank": 75,
+"word": "cela",
+"pos": "pron",
+"gloss": "that"
+},
+{
+"rank": 76,
+"word": "car",
+"pos": "conj",
+"gloss": "as, since, because, for; a single-decked long-distance, or privately hired, bus, a coach"
+},
+{
+"rank": 78,
+"word": "puis",
+"pos": "adv",
+"gloss": "then; after; next; and"
+},
+{
+"rank": 79,
+"word": "cet",
+"pos": "det",
+"gloss": "this"
+},
+{
+"rank": 80,
+"word": "elles",
+"pos": "pron",
+"gloss": "they (female)"
+},
+{
+"rank": 81,
+"word": "ta",
+"pos": "det",
+"gloss": "your"
+},
+{
+"rank": 82,
+"word": "vers",
+"pos": "prep",
+"gloss": "towards; to"
+},
+{
+"rank": 84,
+"word": "celui",
+"pos": "pron",
+"gloss": "the one"
+},
+{
+"rank": 85,
+"word": "selon",
+"pos": "prep",
+"gloss": "according to; whichever applies; depending on"
+},
+{
+"rank": 86,
+"word": "quelque",
+"pos": "det",
+"gloss": "some (singular)"
+},
+{
+"rank": 88,
+"word": "deux",
+"pos": "num",
+"gloss": "two"
+},
+{
+"rank": 89,
+"word": "devant",
+"pos": "prep",
+"gloss": "confronted with, faced with; in front of, before"
+},
+{
+"rank": 90,
+"word": "ni",
+"pos": "conj",
+"gloss": "neither; nor"
+},
+{
+"rank": 91,
+"word": "près",
+"pos": "adv",
+"gloss": "near (a time or a place); close (to a time or a place); attached to, connects a person or "
+},
+{
+"rank": 92,
+"word": "quel",
+"pos": "det",
+"gloss": "which; what, what a (used to form exclamations)"
+},
+{
+"rank": 93,
+"word": "tes",
+"pos": "det",
+"gloss": "your (when referring to a plural noun)"
+},
+{
+"rank": 94,
+"word": "aucun",
+"pos": "det",
+"gloss": "no, none, not any; none, no-one"
+},
+{
+"rank": 95,
+"word": "dès",
+"pos": "prep",
+"gloss": "from […] onward; starting from; as early as, as soon as"
+},
+{
+"rank": 97,
+"word": "afin",
+"pos": "conj",
+"gloss": "to; so that"
+},
+{
+"rank": 99,
+"word": "lorsque",
+"pos": "conj",
+"gloss": "when (at a time when)"
+},
+{
+"rank": 100,
+"word": "parmi",
+"pos": "prep",
+"gloss": "among, amongst; amid, amidst"
+},
+{
+"rank": 101,
+"word": "autour",
+"pos": "adv",
+"gloss": "around; around, about"
+},
+{
+"rank": 102,
+"word": "malgré",
+"pos": "prep",
+"gloss": "despite, in spite of; against (one's) will, despite (one's) protest"
+},
+{
+"rank": 103,
+"word": "derrière",
+"pos": "prep",
+"gloss": "behind; at the bottom of, behind (covertly responsible for)"
+},
+{
+"rank": 105,
+"word": "sinon",
+"pos": "conj",
+"gloss": "except, apart from; if not"
+},
+{
+"rank": 108,
+"word": "durant",
+"pos": "prep",
+"gloss": "during, while"
+},
+{
+"rank": 109,
+"word": "chacun",
+"pos": "pron",
+"gloss": "each, each one; every, everyone"
+},
+{
+"rank": 110,
+"word": "hors",
+"pos": "prep",
+"gloss": "outside, out of, off; apart from, if not, except, but"
+},
+{
+"rank": 111,
+"word": "lequel",
+"pos": "pron",
+"gloss": "which, that, whom; which one"
+},
+{
+"rank": 113,
+"word": "puisque",
+"pos": "conj",
+"gloss": "since, because"
+},
+{
+"rank": 115,
+"word": "très",
+"pos": "adv",
+"gloss": "very"
+},
+{
+"rank": 116,
+"word": "où",
+"pos": "adv",
+"gloss": "where (interrogative); where (relative pronoun)"
+},
+{
+"rank": 117,
+"word": "encore",
+"pos": "adv",
+"gloss": "still; more"
+},
+{
+"rank": 118,
+"word": "alors",
+"pos": "adv",
+"gloss": "then (at that time); so, hence (as a consequence)"
+},
+{
+"rank": 122,
+"word": "là",
+"pos": "adv",
+"gloss": "there; here; present (used with être)"
+},
+{
+"rank": 123,
+"word": "peu",
+"pos": "adv",
+"gloss": "little; not very much/many; few"
+},
+{
+"rank": 125,
+"word": "toujours",
+"pos": "adv",
+"gloss": "always; still"
+},
+{
+"rank": 128,
+"word": "donc",
+"pos": "adv",
+"gloss": "therefore, consequently; thus"
+},
+{
+"rank": 129,
+"word": "jamais",
+"pos": "adv",
+"gloss": "never; ever"
+},
+{
+"rank": 131,
+"word": "déjà",
+"pos": "adv",
+"gloss": "already, before; again (following a question)"
+},
+{
+"rank": 132,
+"word": "trop",
+"pos": "adv",
+"gloss": "too; too much; very, really, so"
+},
+{
+"rank": 135,
+"word": "oui",
+"pos": "adv",
+"gloss": "yes; yes"
+},
+{
+"rank": 136,
+"word": "vraiment",
+"pos": "adv",
+"gloss": "truly, really, genuinely; really; very"
+},
+{
+"rank": 137,
+"word": "ainsi",
+"pos": "adv",
+"gloss": "in this way, thus"
+},
+{
+"rank": 141,
+"word": "beaucoup",
+"pos": "adv",
+"gloss": "much, very much, a lot; very"
+},
+{
+"rank": 143,
+"word": "comment",
+"pos": "adv",
+"gloss": "how; how many; how much"
+},
+{
+"rank": 145,
+"word": "trois",
+"pos": "num",
+"gloss": "three"
+},
+{
+"rank": 147,
+"word": "ici",
+"pos": "adv",
+"gloss": "here"
+},
+{
+"rank": 156,
+"word": "mieux",
+"pos": "adv",
+"gloss": "more, -er.; the best of one's ability, one's best"
+},
+{
+"rank": 161,
+"word": "tandis",
+"pos": "prep",
+"gloss": "whilst; while"
+},
+{
+"rank": 162,
+"word": "ceci",
+"pos": "pron",
+"gloss": "this"
+},
+{
+"rank": 163,
+"word": "lesquels",
+"pos": "pron",
+"gloss": "which ones"
+},
+{
+"rank": 164,
+"word": "auquel",
+"pos": "pron",
+"gloss": "to which, at which, of which"
+},
+{
+"rank": 165,
+"word": "jusque",
+"pos": "prep",
+"gloss": "until, up to"
+},
+{
+"rank": 168,
+"word": "pourquoi",
+"pos": "adv",
+"gloss": "why"
+},
+{
+"rank": 181,
+"word": "merci",
+"pos": "intj",
+"gloss": "thank you; mercy"
+},
+{
+"rank": 195,
+"word": "également",
+"pos": "adv",
+"gloss": "equally; too; also"
+},
+{
+"rank": 199,
+"word": "lors",
+"pos": "adv",
+"gloss": "then, at that time"
+},
+{
+"rank": 205,
+"word": "tant",
+"pos": "adv",
+"gloss": "so much; so many"
+},
+{
+"rank": 216,
+"word": "assez",
+"pos": "adv",
+"gloss": "to a sufficient or moderate degree; enough; sufficiently"
+},
+{
+"rank": 225,
+"word": "raison",
+"pos": "noun",
+"gloss": "reason (cause); reason (mental faculties)"
+},
+{
+"rank": 226,
+"word": "sens",
+"pos": "noun",
+"gloss": "meaning, sense; sense, sensation"
+},
+{
+"rank": 227,
+"word": "sentir",
+"pos": "verb",
+"gloss": "to smell (to have a certain odor); to taste"
+},
+{
+"rank": 228,
+"word": "ailleurs",
+"pos": "adv",
+"gloss": "elsewhere; somewhere else"
+},
+{
+"rank": 229,
+"word": "ci",
+"pos": "adv",
+"gloss": "see -ci"
+},
+{
+"rank": 230,
+"word": "jeu",
+"pos": "noun",
+"gloss": "game (activity performed for amusement); play (in a theatre/theater)"
+},
+{
+"rank": 231,
+"word": "soir",
+"pos": "noun",
+"gloss": "evening"
+},
+{
+"rank": 232,
+"word": "souvent",
+"pos": "adv",
+"gloss": "often"
+},
+{
+"rank": 233,
+"word": "effet",
+"pos": "noun",
+"gloss": "effect; spin, bend, curl"
+},
+{
+"rank": 234,
+"word": "général",
+"pos": "noun",
+"gloss": "general; general, usual"
+},
+{
+"rank": 235,
+"word": "jean",
+"pos": "noun",
+"gloss": "a pair of jeans"
+},
+{
+"rank": 236,
+"word": "surtout",
+"pos": "adv",
+"gloss": "above all; especially"
+},
+{
+"rank": 237,
+"word": "équipe",
+"pos": "noun",
+"gloss": "team"
+},
+{
+"rank": 238,
+"word": "dernier",
+"pos": "adj",
+"gloss": "last; latest (most recent)"
+},
+{
+"rank": 239,
+"word": "enfin",
+"pos": "adv",
+"gloss": "finally; in the end; at last, finally"
+},
+{
+"rank": 240,
+"word": "nombre",
+"pos": "noun",
+"gloss": "number"
+},
+{
+"rank": 241,
+"word": "porter",
+"pos": "verb",
+"gloss": "to carry; to support, to bear"
+},
+{
+"rank": 242,
+"word": "porte",
+"pos": "noun",
+"gloss": "door; gate (to a city, at airport)"
+},
+{
+"rank": 243,
+"word": "seulement",
+"pos": "adv",
+"gloss": "only"
+},
+{
+"rank": 244,
+"word": "site",
+"pos": "noun",
+"gloss": "site; website"
+},
+{
+"rank": 245,
+"word": "eau",
+"pos": "noun",
+"gloss": "water, a liquid that is transparent, colorless, odorless, and tasteless in its pure form, "
+},
+{
+"rank": 246,
+"word": "ensemble",
+"pos": "adv",
+"gloss": "together; set, grouping, aggregate, collection, body (a coming together of elements formin"
+},
+{
+"rank": 247,
+"word": "mère",
+"pos": "noun",
+"gloss": "mother"
+},
+{
+"rank": 248,
+"word": "loi",
+"pos": "noun",
+"gloss": "law (legal code); law (scientific principle)"
+},
+{
+"rank": 249,
+"word": "père",
+"pos": "noun",
+"gloss": "father (parent); father (clergyman)"
+},
+{
+"rank": 250,
+"word": "rapport",
+"pos": "noun",
+"gloss": "ratio; report"
+},
+{
+"rank": 251,
+"word": "autant",
+"pos": "adv",
+"gloss": "so much; just as well, might as well/may as well"
+},
+{
+"rank": 252,
+"word": "face",
+"pos": "noun",
+"gloss": "face; surface, side"
+},
+{
+"rank": 253,
+"word": "fille",
+"pos": "noun",
+"gloss": "girl; daughter"
+},
+{
+"rank": 254,
+"word": "gouvernement",
+"pos": "noun",
+"gloss": "government"
+},
+{
+"rank": 255,
+"word": "gros",
+"pos": "adj",
+"gloss": "big, thick, fat; coarse, rough"
+},
+{
+"rank": 256,
+"word": "guerre",
+"pos": "noun",
+"gloss": "war"
+},
+{
+"rank": 257,
+"word": "niveau",
+"pos": "noun",
+"gloss": "level (general); level (measuring instrument)"
+},
+{
+"rank": 258,
+"word": "passé",
+"pos": "noun",
+"gloss": "past tense; past (opposite of future)"
+},
+{
+"rank": 259,
+"word": "quatre",
+"pos": "num",
+"gloss": "four"
+},
+{
+"rank": 260,
+"word": "semaine",
+"pos": "noun",
+"gloss": "week; menstrual period"
+},
+{
+"rank": 261,
+"word": "service",
+"pos": "noun",
+"gloss": "service; cutlery"
+},
+{
+"rank": 262,
+"word": "accord",
+"pos": "noun",
+"gloss": "chord; agreement"
+},
+{
+"rank": 263,
+"word": "article",
+"pos": "noun",
+"gloss": "article (a piece of nonfictional writing); article"
+},
+{
+"rank": 264,
+"word": "donner",
+"pos": "verb",
+"gloss": "to give, to transfer the possession/holding of something to someone else; to donate"
+},
+{
+"rank": 265,
+"word": "ligne",
+"pos": "noun",
+"gloss": "line; route, course, service, line"
+},
+{
+"rank": 266,
+"word": "problème",
+"pos": "noun",
+"gloss": "problem; trouble"
+},
+{
+"rank": 267,
+"word": "président",
+"pos": "noun",
+"gloss": "president; chairperson"
+},
+{
+"rank": 268,
+"word": "venir",
+"pos": "verb",
+"gloss": "to come (to move from one place to another that is nearer the speaker); used in venir de w"
+},
+{
+"rank": 269,
+"word": "cause",
+"pos": "noun",
+"gloss": "cause; case (a legal proceeding)"
+},
+{
+"rank": 270,
+"word": "causer",
+"pos": "verb",
+"gloss": "to cause (be the cause of); to speak (a language)"
+},
+{
+"rank": 271,
+"word": "croire",
+"pos": "verb",
+"gloss": "to believe (someone); to believe, to accept as true"
+},
+{
+"rank": 272,
+"word": "dieu",
+"pos": "noun",
+"gloss": "a god, male divinity"
+},
+{
+"rank": 273,
+"word": "début",
+"pos": "noun",
+"gloss": "start, beginning"
+},
+{
+"rank": 274,
+"word": "exemple",
+"pos": "noun",
+"gloss": "example"
+},
+{
+"rank": 275,
+"word": "fil",
+"pos": "noun",
+"gloss": "yarn, thread, wire; grain (of wood etc.)"
+},
+{
+"rank": 277,
+"word": "jeune",
+"pos": "adj",
+"gloss": "young; who has recently acquired a new status, who has newly become something (without bei"
+},
+{
+"rank": 278,
+"word": "mi",
+"pos": "noun",
+"gloss": "mi, the note 'E'"
+},
+{
+"rank": 279,
+"word": "système",
+"pos": "noun",
+"gloss": "system (various meanings); period"
+},
+{
+"rank": 280,
+"word": "air",
+"pos": "noun",
+"gloss": "air (gases of the atmosphere); tune, aria"
+},
+{
+"rank": 281,
+"word": "bas",
+"pos": "adj",
+"gloss": "low; bass"
+},
+{
+"rank": 282,
+"word": "centre",
+"pos": "noun",
+"gloss": "centre, center; cross, specifically one directed into the penalty area"
+},
+{
+"rank": 283,
+"word": "façon",
+"pos": "noun",
+"gloss": "way; manner; fashion"
+},
+{
+"rank": 285,
+"word": "loin",
+"pos": "adv",
+"gloss": "far, distant"
+},
+{
+"rank": 286,
+"word": "possible",
+"pos": "adj",
+"gloss": "possible; the possible, feasible, what can be done, achieved etc."
+},
+{
+"rank": 287,
+"word": "projet",
+"pos": "noun",
+"gloss": "project; plan"
+},
+{
+"rank": 288,
+"word": "conseil",
+"pos": "noun",
+"gloss": "piece of advice; council"
+},
+{
+"rank": 289,
+"word": "idée",
+"pos": "noun",
+"gloss": "idea"
+},
+{
+"rank": 290,
+"word": "notamment",
+"pos": "adv",
+"gloss": "especially, in particular, not least; for example, for instance"
+},
+{
+"rank": 291,
+"word": "nuit",
+"pos": "noun",
+"gloss": "night"
+},
+{
+"rank": 292,
+"word": "nuire",
+"pos": "verb",
+"gloss": "to harm, to spoil"
+},
+{
+"rank": 293,
+"word": "argent",
+"pos": "noun",
+"gloss": "silver; money, cash"
+},
+{
+"rank": 294,
+"word": "tour",
+"pos": "noun",
+"gloss": "tower; rook"
+},
+{
+"rank": 295,
+"word": "dessus",
+"pos": "adv",
+"gloss": "on (it); on top (of it)"
+},
+{
+"rank": 296,
+"word": "film",
+"pos": "noun",
+"gloss": "movie, film"
+},
+{
+"rank": 297,
+"word": "meilleur",
+"pos": "noun",
+"gloss": "best"
+},
+{
+"rank": 298,
+"word": "corps",
+"pos": "noun",
+"gloss": "body; corpse"
+},
+{
+"rank": 299,
+"word": "ensuite",
+"pos": "adv",
+"gloss": "in turn, subsequently, thereafter, then"
+},
+{
+"rank": 300,
+"word": "former",
+"pos": "verb",
+"gloss": "to form (generic sense); to shape (to make into a certain shape)"
+},
+{
+"rank": 301,
+"word": "forme",
+"pos": "noun",
+"gloss": "shape (physical appearance); form"
+},
+{
+"rank": 302,
+"word": "haut",
+"pos": "adj",
+"gloss": "high; tall"
+},
+{
+"rank": 303,
+"word": "plutôt",
+"pos": "adv",
+"gloss": "rather, instead (indicating preference); rather (introducing a correction or clarification"
+},
+{
+"rank": 304,
+"word": "arriver",
+"pos": "verb",
+"gloss": "to arrive (often followed by a location); to happen (unlike other translations of happen, "
+},
+{
+"rank": 305,
+"word": "chef",
+"pos": "noun",
+"gloss": "head; article, principal point"
+},
+{
+"rank": 306,
+"word": "fort",
+"pos": "adj",
+"gloss": "strong; powerful; (informal) skilled, proficient, successful, sometimes translated \"good\" "
+},
+{
+"rank": 307,
+"word": "public",
+"pos": "adj",
+"gloss": "of the people as a whole; seen or known by everyone"
+},
+{
+"rank": 308,
+"word": "tard",
+"pos": "adv",
+"gloss": "late"
+},
+{
+"rank": 309,
+"word": "main",
+"pos": "noun",
+"gloss": "hand; handball"
+},
+{
+"rank": 310,
+"word": "terre",
+"pos": "noun",
+"gloss": "earth; soil; land, property (delimited area)"
+},
+{
+"rank": 311,
+"word": "titre",
+"pos": "noun",
+"gloss": "heading, title (name of a piece of work); title (extra name bestowed upon somebody)"
+},
+{
+"rank": 312,
+"word": "matin",
+"pos": "noun",
+"gloss": "morning"
+},
+{
+"rank": 313,
+"word": "mise",
+"pos": "noun",
+"gloss": "placement; (act of) putting; bet; wager, ante"
+},
+{
+"rank": 314,
+"word": "plan",
+"pos": "noun",
+"gloss": "map (schematic maps of streets, subways, etc.); planar"
+},
+{
+"rank": 315,
+"word": "saison",
+"pos": "noun",
+"gloss": "season (one of the four parts of the year in temperate regions: winter, spring, summer and"
+},
+{
+"rank": 316,
+"word": "type",
+"pos": "noun",
+"gloss": "type; sort, kind; guy, bloke, man"
+},
+{
+"rank": 317,
+"word": "ah",
+"pos": "intj",
+"gloss": "ah"
+},
+{
+"rank": 318,
+"word": "aider",
+"pos": "verb",
+"gloss": "to help; to aid; to use"
+},
+{
+"rank": 319,
+"word": "aide",
+"pos": "noun",
+"gloss": "help, support; aide (person)"
+},
+{
+"rank": 320,
+"word": "beau",
+"pos": "adj",
+"gloss": "handsome, fine, attractive; nice"
+},
+{
+"rank": 321,
+"word": "choix",
+"pos": "noun",
+"gloss": "choice; pick, draft pick"
+},
+{
+"rank": 322,
+"word": "long",
+"pos": "adj",
+"gloss": "long; length"
+},
+{
+"rank": 323,
+"word": "minute",
+"pos": "noun",
+"gloss": "minute (time unit); wait a sec!"
+},
+{
+"rank": 324,
+"word": "retour",
+"pos": "noun",
+"gloss": "return; second coming"
+},
+{
+"rank": 325,
+"word": "situation",
+"pos": "noun",
+"gloss": "situation (all meanings)"
+},
+{
+"rank": 326,
+"word": "somme",
+"pos": "noun",
+"gloss": "sum; total; nap; doze; quick sleep"
+},
+{
+"rank": 327,
+"word": "œil",
+"pos": "noun",
+"gloss": "eye, organ that is sensitive to light, helping organisms to see; glyph, rendering of a sin"
+},
+{
+"rank": 328,
+"word": "amour",
+"pos": "noun",
+"gloss": "love"
+},
+{
+"rank": 329,
+"word": "base",
+"pos": "noun",
+"gloss": "base (bottom part of something); base (safe place)"
+},
+{
+"rank": 330,
+"word": "journée",
+"pos": "noun",
+"gloss": "day; daytime"
+},
+{
+"rank": 331,
+"word": "nord",
+"pos": "noun",
+"gloss": "north"
+},
+{
+"rank": 332,
+"word": "grâce",
+"pos": "noun",
+"gloss": "grace, charm; favour"
+},
+{
+"rank": 333,
+"word": "moyen",
+"pos": "noun",
+"gloss": "method, way of doing; tool, device"
+},
+{
+"rank": 334,
+"word": "ordre",
+"pos": "noun",
+"gloss": "order (way in which things are arranged); order (group)"
+},
+{
+"rank": 335,
+"word": "école",
+"pos": "noun",
+"gloss": "school"
+},
+{
+"rank": 337,
+"word": "but",
+"pos": "noun",
+"gloss": "aim; goal (result one is attempting to achieve)"
+},
+{
+"rank": 338,
+"word": "cinq",
+"pos": "num",
+"gloss": "five"
+},
+{
+"rank": 339,
+"word": "manière",
+"pos": "noun",
+"gloss": "manner, way; somewhat, kinda, sorta, a bit, a little"
+},
+{
+"rank": 340,
+"word": "mars",
+"pos": "noun",
+"gloss": "March (month)"
+},
+{
+"rank": 341,
+"word": "pierre",
+"pos": "noun",
+"gloss": "stone (substance); stone (rock, a pebble)"
+},
+{
+"rank": 342,
+"word": "sujet",
+"pos": "noun",
+"gloss": "subject; subject (in a monarchy)"
+},
+{
+"rank": 343,
+"word": "truc",
+"pos": "noun",
+"gloss": "procedure, technique; thingamajig, thingy, thing"
+},
+{
+"rank": 344,
+"word": "agir",
+"pos": "verb",
+"gloss": "to act, to do (something); to work, to have an effect; (followed by sur) to act (on)"
+},
+{
+"rank": 345,
+"word": "ministre",
+"pos": "noun",
+"gloss": "minister; indigo bunting, a bird with taxonomic name Passerina cyanea"
+},
+{
+"rank": 346,
+"word": "nouvelle",
+"pos": "noun",
+"gloss": "news, a piece of information; novella, short story"
+},
+{
+"rank": 347,
+"word": "parfois",
+"pos": "adv",
+"gloss": "sometimes"
+},
+{
+"rank": 348,
+"word": "rue",
+"pos": "noun",
+"gloss": "street, road; rue (the plant)"
+},
+{
+"rank": 349,
+"word": "sud",
+"pos": "noun",
+"gloss": "south"
+},
+{
+"rank": 350,
+"word": "super",
+"pos": "adj",
+"gloss": "superb, great; extremely, very (as an intensifier)"
+},
+{
+"rank": 351,
+"word": "sûr",
+"pos": "adj",
+"gloss": "sure, certain; trustworthy"
+},
+{
+"rank": 352,
+"word": "vidéo",
+"pos": "adj",
+"gloss": "video; video (television show, movie)"
+},
+{
+"rank": 353,
+"word": "ami",
+"pos": "noun",
+"gloss": "friend (one who is affectionately attached to another); Citroën Ami"
+},
+{
+"rank": 354,
+"word": "art",
+"pos": "noun",
+"gloss": "art"
+},
+{
+"rank": 355,
+"word": "comprendre",
+"pos": "verb",
+"gloss": "to understand, comprehend; to comprise, include"
+},
+{
+"rank": 356,
+"word": "gauche",
+"pos": "adj",
+"gloss": "left; awkward, gawky, clumsy"
+},
+{
+"rank": 357,
+"word": "livre",
+"pos": "noun",
+"gloss": "book; metrical pound, half a kilogramme, 500 g"
+},
+{
+"rank": 358,
+"word": "livrer",
+"pos": "verb",
+"gloss": "to deliver (a package, merchandise etc.); to hand over, deliver (someone to an enemy, poli"
+},
+{
+"rank": 359,
+"word": "musique",
+"pos": "noun",
+"gloss": "music"
+},
+{
+"rank": 360,
+"word": "région",
+"pos": "noun",
+"gloss": "region; area; a political subdivision of France and some other Francophone countries, bigg"
+},
+{
+"rank": 361,
+"word": "entreprise",
+"pos": "noun",
+"gloss": "company, business; enterprise, project"
+},
+{
+"rank": 362,
+"word": "longtemps",
+"pos": "adv",
+"gloss": "for a long time; over a long period"
+},
+{
+"rank": 363,
+"word": "match",
+"pos": "noun",
+"gloss": "match, game"
+},
+{
+"rank": 364,
+"word": "permettre",
+"pos": "verb",
+"gloss": "to permit, to allow (to grant permission or access); to allow, to enable (to provide the m"
+},
+{
+"rank": 365,
+"word": "simple",
+"pos": "adj",
+"gloss": "single; single"
+},
+{
+"rank": 366,
+"word": "chambre",
+"pos": "noun",
+"gloss": "a room.; a hotel room."
+},
+{
+"rank": 367,
+"word": "deuxième",
+"pos": "adj",
+"gloss": "second"
+},
+{
+"rank": 368,
+"word": "juin",
+"pos": "noun",
+"gloss": "June"
+},
+{
+"rank": 369,
+"word": "mai",
+"pos": "noun",
+"gloss": "May (month)"
+},
+{
+"rank": 370,
+"word": "peur",
+"pos": "noun",
+"gloss": "fear"
+},
+{
+"rank": 371,
+"word": "police",
+"pos": "noun",
+"gloss": "police; cop (police officer)"
+},
+{
+"rank": 372,
+"word": "septembre",
+"pos": "noun",
+"gloss": "September (the ninth month of the Gregorian calendar, following August and preceding Octob"
+},
+{
+"rank": 373,
+"word": "sécurité",
+"pos": "noun",
+"gloss": "security, safety"
+},
+{
+"rank": 374,
+"word": "série",
+"pos": "noun",
+"gloss": "series; serial, television program in installments"
+},
+{
+"rank": 375,
+"word": "ancien",
+"pos": "adj",
+"gloss": "old, former, ex- (no longer current); ancient (very old)"
+},
+{
+"rank": 376,
+"word": "anglais",
+"pos": "adj",
+"gloss": "English; Anglo-American or Anglophone"
+},
+{
+"rank": 378,
+"word": "membre",
+"pos": "noun",
+"gloss": "member (of a group or organization); limb, member"
+},
+{
+"rank": 379,
+"word": "merde",
+"pos": "intj",
+"gloss": "break a leg!; shit (something undesirable or unwanted)"
+},
+{
+"rank": 380,
+"word": "peine",
+"pos": "noun",
+"gloss": "punishment; psychological pain, sorrow"
+},
+{
+"rank": 381,
+"word": "presque",
+"pos": "adv",
+"gloss": "almost"
+},
+{
+"rank": 382,
+"word": "tellement",
+"pos": "adv",
+"gloss": "so; so much; very; so much (singular); so many (plural)"
+},
+{
+"rank": 383,
+"word": "époque",
+"pos": "noun",
+"gloss": "vintage; epoch"
+},
+{
+"rank": 384,
+"word": "doute",
+"pos": "noun",
+"gloss": "doubt"
+},
+{
+"rank": 385,
+"word": "douter",
+"pos": "verb",
+"gloss": "to doubt; to suspect, to have an inkling"
+},
+{
+"rank": 386,
+"word": "forcer",
+"pos": "verb",
+"gloss": "to force"
+},
+{
+"rank": 387,
+"word": "force",
+"pos": "noun",
+"gloss": "force; strength"
+},
+{
+"rank": 388,
+"word": "lire",
+"pos": "verb",
+"gloss": "to read; lira (unit of currency)"
+},
+{
+"rank": 389,
+"word": "marché",
+"pos": "noun",
+"gloss": "market; deal, contract"
+},
+{
+"rank": 391,
+"word": "mot",
+"pos": "noun",
+"gloss": "word; note, (short) message"
+},
+{
+"rank": 392,
+"word": "rechercher",
+"pos": "verb",
+"gloss": "to search for, seek, to look for; to search again, to look for again"
+},
+{
+"rank": 393,
+"word": "recherche",
+"pos": "noun",
+"gloss": "research; search"
+},
+{
+"rank": 394,
+"word": "santé",
+"pos": "noun",
+"gloss": "health; cheers! (as said when drinking)"
+},
+{
+"rank": 395,
+"word": "train",
+"pos": "noun",
+"gloss": "train (rail mounted vehicle); pace"
+},
+{
+"rank": 396,
+"word": "voix",
+"pos": "noun",
+"gloss": "voice; vote"
+},
+{
+"rank": 397,
+"word": "écrire",
+"pos": "verb",
+"gloss": "to write"
+},
+{
+"rank": 398,
+"word": "affaires",
+"pos": "noun",
+"gloss": "belongings; business"
+},
+{
+"rank": 399,
+"word": "avis",
+"pos": "noun",
+"gloss": "opinion; piece of advice"
+},
+{
+"rank": 400,
+"word": "cependant",
+"pos": "adv",
+"gloss": "meanwhile; however, nevertheless, yet, notwithstanding"
+},
+{
+"rank": 401,
+"word": "développement",
+"pos": "noun",
+"gloss": "development; net"
+},
+{
+"rank": 402,
+"word": "hier",
+"pos": "adv",
+"gloss": "yesterday"
+},
+{
+"rank": 403,
+"word": "juillet",
+"pos": "noun",
+"gloss": "July"
+},
+{
+"rank": 404,
+"word": "million",
+"pos": "num",
+"gloss": "million (10⁶)"
+},
+{
+"rank": 405,
+"word": "national",
+"pos": "adj",
+"gloss": "national"
+},
+{
+"rank": 406,
+"word": "nombreux",
+"pos": "adj",
+"gloss": "numerous, many"
+},
+{
+"rank": 407,
+"word": "parent",
+"pos": "noun",
+"gloss": "relative, relation, family member; parent"
+},
+{
+"rank": 408,
+"word": "propre",
+"pos": "adj",
+"gloss": "own; clean"
+},
+{
+"rank": 409,
+"word": "rendre",
+"pos": "verb",
+"gloss": "to return, to restore, to give back; to repay; to reciprocate (an action, emotions)"
+},
+{
+"rank": 410,
+"word": "vivre",
+"pos": "verb",
+"gloss": "to live; to experience"
+},
+{
+"rank": 411,
+"word": "droite",
+"pos": "noun",
+"gloss": "straight line; the right, right wing"
+},
+{
+"rank": 412,
+"word": "environ",
+"pos": "adv",
+"gloss": "about, close to, around; a surrounding area"
+},
+{
+"rank": 413,
+"word": "fondre",
+"pos": "verb",
+"gloss": "to melt, melt down, smelt; to melt"
+},
+{
+"rank": 414,
+"word": "fond",
+"pos": "noun",
+"gloss": "back; bottom"
+},
+{
+"rank": 415,
+"word": "mec",
+"pos": "noun",
+"gloss": "guy, fellow, bloke, chap, dude, boyfriend; term of address between adult males: man, buddy"
+},
+{
+"rank": 416,
+"word": "mesure",
+"pos": "noun",
+"gloss": "measure; measurement"
+},
+{
+"rank": 417,
+"word": "mesurer",
+"pos": "verb",
+"gloss": "to measure"
+},
+{
+"rank": 418,
+"word": "ouais",
+"pos": "intj",
+"gloss": "synonym of oui; yeah, yep, yup, yes, affirmative expression; synonym of oui (used to expre"
+},
+{
+"rank": 419,
+"word": "pourtant",
+"pos": "adv",
+"gloss": "however, yet"
+},
+{
+"rank": 420,
+"word": "montre",
+"pos": "noun",
+"gloss": "watch, wristwatch; display, showcase"
+},
+{
+"rank": 421,
+"word": "bus",
+"pos": "noun",
+"gloss": "bus"
+},
+{
+"rank": 422,
+"word": "souris",
+"pos": "noun",
+"gloss": "mouse (rodent); computer mouse"
+},
+{
+"rank": 423,
+"word": "colle",
+"pos": "noun",
+"gloss": "glue; oral examination at a prépa or during the PASS"
+},
+{
+"rank": 424,
+"word": "agenda",
+"pos": "noun",
+"gloss": "organiser, appointment book, engagement book"
+},
+{
+"rank": 425,
+"word": "cahier",
+"pos": "noun",
+"gloss": "notebook, exercise book; quire"
+},
+{
+"rank": 426,
+"word": "short",
+"pos": "noun",
+"gloss": "shorts, short trousers (UK)"
+},
+{
+"rank": 427,
+"word": "yaourt",
+"pos": "noun",
+"gloss": "yoghurt; a song where the singer makes up the words as they're singing, either as dummy ly"
+},
+{
+"rank": 428,
+"word": "poivre",
+"pos": "noun",
+"gloss": "pepper (spice)"
+},
+{
+"rank": 429,
+"word": "gomme",
+"pos": "noun",
+"gloss": "gum (adhesive on an envelope); natural rubber"
+},
+{
+"rank": 430,
+"word": "boulangerie",
+"pos": "noun",
+"gloss": "bread shop; bakery, baker's"
+},
+{
+"rank": 431,
+"word": "casserole",
+"pos": "noun",
+"gloss": "saucepan (utensil); saucepan (contents of a saucepan)"
+},
+{
+"rank": 432,
+"word": "écharpe",
+"pos": "noun",
+"gloss": "scarf; sash"
+},
+{
+"rank": 433,
+"word": "tortue",
+"pos": "noun",
+"gloss": "turtle or tortoise"
+},
+{
+"rank": 434,
+"word": "cartable",
+"pos": "noun",
+"gloss": "satchel; schoolbag; ring binder"
+},
+{
+"rank": 435,
+"word": "craie",
+"pos": "noun",
+"gloss": "chalk"
+},
+{
+"rank": 436,
+"word": "fourchette",
+"pos": "noun",
+"gloss": "fork (for eating); diner, eater"
+},
+{
+"rank": 437,
+"word": "carotte",
+"pos": "noun",
+"gloss": "carrot (vegetable); carotte (cylindrical roll of tobacco)"
+},
+{
+"rank": 438,
+"word": "cuillère",
+"pos": "noun",
+"gloss": "spoon"
+},
+{
+"rank": 439,
+"word": "confiture",
+"pos": "noun",
+"gloss": "jam (UK), jelly (US); preserve"
+},
+{
+"rank": 440,
+"word": "poire",
+"pos": "noun",
+"gloss": "pear; mug, sucker, soft touch"
+},
+{
+"rank": 441,
+"word": "bonnet",
+"pos": "noun",
+"gloss": "beanie; hat, cap"
+},
+{
+"rank": 442,
+"word": "trousse",
+"pos": "noun",
+"gloss": "kit (small handheld package containing a set of tools for a particular purpose); pencil ca"
+},
+{
+"rank": 443,
+"word": "jambon",
+"pos": "noun",
+"gloss": "ham"
+},
+{
+"rank": 444,
+"word": "armoire",
+"pos": "noun",
+"gloss": "wardrobe (British), closet (US), a cabinet, taller than it is wide, for storing things.; a"
+},
+{
+"rank": 445,
+"word": "pharmacie",
+"pos": "noun",
+"gloss": "pharmacy, drugstore; pharmacy (science of medicinal substances)"
+},
+{
+"rank": 446,
+"word": "crayon",
+"pos": "noun",
+"gloss": "pencil; pen (writing utensil)"
+},
+{
+"rank": 447,
+"word": "banane",
+"pos": "noun",
+"gloss": "banana (the fruit); chopper, copter, whirlybird (a two-rotor helicopter)"
+},
+{
+"rank": 448,
+"word": "fraise",
+"pos": "noun",
+"gloss": "strawberry; nipple"
+},
+{
+"rank": 449,
+"word": "baignoire",
+"pos": "noun",
+"gloss": "bath (British), bathtub, tub (especially US)"
+},
+{
+"rank": 450,
+"word": "jupe",
+"pos": "noun",
+"gloss": "skirt"
+},
+{
+"rank": 451,
+"word": "biscuit",
+"pos": "noun",
+"gloss": "biscuit (cookie)"
+},
+{
+"rank": 452,
+"word": "pull",
+"pos": "noun",
+"gloss": "pullover"
+},
+{
+"rank": 453,
+"word": "mouton",
+"pos": "noun",
+"gloss": "sheep (animal); mutton (meat)"
+},
+{
+"rank": 454,
+"word": "chaussette",
+"pos": "noun",
+"gloss": "sock; woman's or child's sock"
+},
+{
+"rank": 455,
+"word": "miel",
+"pos": "noun",
+"gloss": "honey (sticky sweet substance)"
+},
+{
+"rank": 456,
+"word": "cravate",
+"pos": "noun",
+"gloss": "necktie; headlock (wrestling move)"
+},
+{
+"rank": 457,
+"word": "stylo",
+"pos": "noun",
+"gloss": "pen (for writing)"
+},
+{
+"rank": 458,
+"word": "canapé",
+"pos": "noun",
+"gloss": "sofa; piece of bread covered with some savory (finger) food"
+},
+{
+"rank": 459,
+"word": "frigo",
+"pos": "noun",
+"gloss": "fridge; refrigerator"
+},
+{
+"rank": 460,
+"word": "tomate",
+"pos": "noun",
+"gloss": "tomato (plant); tomato (fruit)"
+},
+{
+"rank": 461,
+"word": "assiette",
+"pos": "noun",
+"gloss": "dish (the food); plate, dish (the crockery)"
+},
+{
+"rank": 462,
+"word": "tasse",
+"pos": "noun",
+"gloss": "cup; cupful"
+},
+{
+"rank": 463,
+"word": "salade",
+"pos": "noun",
+"gloss": "salad (raw vegetables in general); salad (a serving of raw vegetables)"
+},
+{
+"rank": 464,
+"word": "gant",
+"pos": "noun",
+"gloss": "glove"
+},
+{
+"rank": 465,
+"word": "serviette",
+"pos": "noun",
+"gloss": "towel (cloth used for wiping); napkin"
+},
+{
+"rank": 466,
+"word": "lampe",
+"pos": "noun",
+"gloss": "lamp, light; bulb"
+},
+{
+"rank": 467,
+"word": "éléphant",
+"pos": "noun",
+"gloss": "elephant (large mammal of the family Elephantidae in the order Proboscidea); male elephant"
+},
+{
+"rank": 468,
+"word": "soupe",
+"pos": "noun",
+"gloss": "soup"
+},
+{
+"rank": 469,
+"word": "singe",
+"pos": "noun",
+"gloss": "monkey; ape"
+},
+{
+"rank": 470,
+"word": "pantalon",
+"pos": "noun",
+"gloss": "trousers (UK), pants (US); knickers"
+},
+{
+"rank": 471,
+"word": "manteau",
+"pos": "noun",
+"gloss": "coat; mantle (garment worn by Orthodox bishops)"
+},
+{
+"rank": 472,
+"word": "chemise",
+"pos": "noun",
+"gloss": "shirt (that opens in the front); folder (office supplies)"
+},
+{
+"rank": 473,
+"word": "vache",
+"pos": "noun",
+"gloss": "cow (bovine); harsh"
+},
+{
+"rank": 474,
+"word": "valise",
+"pos": "noun",
+"gloss": "case, suitcase; eyebag"
+},
+{
+"rank": 475,
+"word": "cochon",
+"pos": "noun",
+"gloss": "pig; dirty, smutty"
+},
+{
+"rank": 476,
+"word": "tante",
+"pos": "noun",
+"gloss": "aunt; homosexual (man); faggot, fag (US); poof (UK)"
+},
+{
+"rank": 477,
+"word": "lapin",
+"pos": "noun",
+"gloss": "rabbit"
+},
+{
+"rank": 478,
+"word": "abord",
+"pos": "noun",
+"gloss": "the manner with which one acts in the presence of another person or persons, especially in"
+},
+{
+"rank": 479,
+"word": "affaire",
+"pos": "noun",
+"gloss": "business; matter; affair; deal, transaction, bargain"
+},
+{
+"rank": 480,
+"word": "envie",
+"pos": "noun",
+"gloss": "desire, lust, urge; appetite, craving"
+},
+{
+"rank": 481,
+"word": "gars",
+"pos": "noun",
+"gloss": "lad, guy; guys (usually all male)"
+},
+{
+"rank": 482,
+"word": "octobre",
+"pos": "noun",
+"gloss": "October"
+},
+{
+"rank": 483,
+"word": "siècle",
+"pos": "noun",
+"gloss": "century (period of 100 years)"
+},
+{
+"rank": 484,
+"word": "sortir",
+"pos": "verb",
+"gloss": "to exit, go out, come out; end, closing"
+},
+{
+"rank": 485,
+"word": "terme",
+"pos": "noun",
+"gloss": "terms (conditions); conclusion, end (of a period of time, distance, or journey)"
+},
+{
+"rank": 486,
+"word": "voiture",
+"pos": "noun",
+"gloss": "car (wagon); car (motorized vehicle)"
+},
+{
+"rank": 487,
+"word": "avril",
+"pos": "noun",
+"gloss": "April, the fourth month of the Gregorian calendar, having 30 days"
+},
+{
+"rank": 488,
+"word": "frère",
+"pos": "noun",
+"gloss": "brother (son of the same parents as another person); brother (male fellow member of a reli"
+},
+{
+"rank": 489,
+"word": "janvier",
+"pos": "noun",
+"gloss": "January"
+},
+{
+"rank": 490,
+"word": "population",
+"pos": "noun",
+"gloss": "population; the public"
+},
+{
+"rank": 491,
+"word": "roi",
+"pos": "noun",
+"gloss": "king"
+},
+{
+"rank": 492,
+"word": "action",
+"pos": "noun",
+"gloss": "action, act, deed; campaign"
+},
+{
+"rank": 493,
+"word": "club",
+"pos": "noun",
+"gloss": "club (an association of members joining together for some common purpose, especially sport"
+},
+{
+"rank": 494,
+"word": "culture",
+"pos": "noun",
+"gloss": "farming, cultivation, crop growing; culture (microbiology)"
+},
+{
+"rank": 495,
+"word": "cœur",
+"pos": "noun",
+"gloss": "heart (organ); heart (shape)"
+},
+{
+"rank": 496,
+"word": "difficile",
+"pos": "adj",
+"gloss": "difficult; choosy, fussy, picky"
+},
+{
+"rank": 497,
+"word": "exister",
+"pos": "verb",
+"gloss": "to exist"
+},
+{
+"rank": 498,
+"word": "laisser",
+"pos": "verb",
+"gloss": "to leave, to leave behind; to forget, to leave alone"
+},
+{
+"rank": 499,
+"word": "laisse",
+"pos": "noun",
+"gloss": "leash, lead; foreshore"
+},
+{
+"rank": 500,
+"word": "milieu",
+"pos": "noun",
+"gloss": "middle; center; setting; environment; surroundings"
+},
+{
+"rank": 501,
+"word": "produire",
+"pos": "verb",
+"gloss": "to produce, to yield; to happen, take place (of an event)"
+},
+{
+"rank": 502,
+"word": "programme",
+"pos": "noun",
+"gloss": "a program (set of structured activities); a program (leaflet listing information about a p"
+},
+{
+"rank": 503,
+"word": "propos",
+"pos": "noun",
+"gloss": "aim, intention; remark"
+},
+{
+"rank": 504,
+"word": "route",
+"pos": "noun",
+"gloss": "road (sometimes route like \"Route 66\"); route, way, path"
+},
+{
+"rank": 505,
+"word": "direction",
+"pos": "noun",
+"gloss": "direction; government"
+},
+{
+"rank": 506,
+"word": "emploi",
+"pos": "noun",
+"gloss": "job; employment"
+},
+{
+"rank": 507,
+"word": "feu",
+"pos": "noun",
+"gloss": "fire; lighter, something to light a cigarette with"
+},
+{
+"rank": 508,
+"word": "marche",
+"pos": "noun",
+"gloss": "march (formal, rhythmic way of walking); march (song in the genre of music written for mar"
+},
+{
+"rank": 509,
+"word": "période",
+"pos": "noun",
+"gloss": "period; as in interval of time; era"
+},
+{
+"rank": 510,
+"word": "âge",
+"pos": "noun",
+"gloss": "age"
+},
+{
+"rank": 511,
+"word": "armée",
+"pos": "noun",
+"gloss": "army; armed forces"
+},
+{
+"rank": 512,
+"word": "bois",
+"pos": "noun",
+"gloss": "wood (substance making up the central part of the trunk and branches of a tree); wood (woo"
+},
+{
+"rank": 513,
+"word": "chance",
+"pos": "noun",
+"gloss": "chance; luck"
+},
+{
+"rank": 514,
+"word": "confiance",
+"pos": "noun",
+"gloss": "confidence; trust"
+},
+{
+"rank": 515,
+"word": "date",
+"pos": "noun",
+"gloss": "date (point in time); date (romantic meeting)"
+},
+{
+"rank": 516,
+"word": "dix",
+"pos": "num",
+"gloss": "ten"
+},
+{
+"rank": 517,
+"word": "décembre",
+"pos": "noun",
+"gloss": "December"
+},
+{
+"rank": 518,
+"word": "manquer",
+"pos": "verb",
+"gloss": "to lack; to be lacking in; to be short of [with de] (something); to miss [with à] (someone"
+},
+{
+"rank": 519,
+"word": "mode",
+"pos": "noun",
+"gloss": "fashion, trend; method, means, way, mode"
+},
+{
+"rank": 520,
+"word": "novembre",
+"pos": "noun",
+"gloss": "November"
+},
+{
+"rank": 521,
+"word": "plaisir",
+"pos": "noun",
+"gloss": "pleasure"
+},
+{
+"rank": 522,
+"word": "produit",
+"pos": "noun",
+"gloss": "product; production"
+},
+{
+"rank": 523,
+"word": "rencontrer",
+"pos": "verb",
+"gloss": "to meet; to come across"
+},
+{
+"rank": 524,
+"word": "résultat",
+"pos": "noun",
+"gloss": "outcome; result; bottom line"
+},
+{
+"rank": 525,
+"word": "six",
+"pos": "num",
+"gloss": "six"
+},
+{
+"rank": 526,
+"word": "août",
+"pos": "noun",
+"gloss": "August"
+},
+{
+"rank": 527,
+"word": "blanc",
+"pos": "adj",
+"gloss": "white color; blank, unused"
+},
+{
+"rank": 528,
+"word": "classe",
+"pos": "noun",
+"gloss": "class, type, group; class, cohort (all the recruits conscripted in a particular year)"
+},
+{
+"rank": 529,
+"word": "commencer",
+"pos": "verb",
+"gloss": "to begin, commence"
+},
+{
+"rank": 530,
+"word": "demain",
+"pos": "adv",
+"gloss": "tomorrow"
+},
+{
+"rank": 531,
+"word": "formation",
+"pos": "noun",
+"gloss": "formation, forming, development; education; training"
+},
+{
+"rank": 532,
+"word": "liste",
+"pos": "noun",
+"gloss": "list"
+},
+{
+"rank": 533,
+"word": "photo",
+"pos": "noun",
+"gloss": "photo"
+},
+{
+"rank": 534,
+"word": "rôle",
+"pos": "noun",
+"gloss": "role; character"
+},
+{
+"rank": 535,
+"word": "attention",
+"pos": "noun",
+"gloss": "attention (mental focus); vigilance"
+},
+{
+"rank": 536,
+"word": "bout",
+"pos": "noun",
+"gloss": "end, extremity, tip (of a physical object); bit, piece, scrap"
+},
+{
+"rank": 537,
+"word": "condition",
+"pos": "noun",
+"gloss": "term, condition; condition, state"
+},
+{
+"rank": 538,
+"word": "esprit",
+"pos": "noun",
+"gloss": "immaterial or incorporeal substance; disembodied mind; spirit"
+},
+{
+"rank": 539,
+"word": "espérer",
+"pos": "verb",
+"gloss": "to hope; to hope for"
+},
+{
+"rank": 540,
+"word": "garder",
+"pos": "verb",
+"gloss": "to keep; to retain; to store; to save; to guard"
+},
+{
+"rank": 541,
+"word": "garde",
+"pos": "noun",
+"gloss": "a watch, guard; a battalion responsible for guarding, defending a sovereign, a prince, mor"
+},
+{
+"rank": 542,
+"word": "internet",
+"pos": "noun",
+"gloss": "the Internet"
+},
+{
+"rank": 543,
+"word": "intérieur",
+"pos": "adj",
+"gloss": "interior; interior, inside"
+},
+{
+"rank": 544,
+"word": "intérêt",
+"pos": "noun",
+"gloss": "interest (great attention and concern from someone); interest"
+},
+{
+"rank": 545,
+"word": "mouvement",
+"pos": "noun",
+"gloss": "movement; motion"
+},
+{
+"rank": 546,
+"word": "noir",
+"pos": "adj",
+"gloss": "black in colour; dark"
+},
+{
+"rank": 547,
+"word": "origine",
+"pos": "noun",
+"gloss": "origin (start place); origin (place of creation)"
+},
+{
+"rank": 548,
+"word": "présent",
+"pos": "adj",
+"gloss": "present; current, present"
+},
+{
+"rank": 549,
+"word": "présenter",
+"pos": "verb",
+"gloss": "to present, to introduce; to show, to present"
+},
+{
+"rank": 550,
+"word": "regarder",
+"pos": "verb",
+"gloss": "to look at; to watch"
+},
+{
+"rank": 551,
+"word": "rouge",
+"pos": "adj",
+"gloss": "red (of a red color); red (left-wing, socialist)"
+},
+{
+"rank": 552,
+"word": "sortie",
+"pos": "noun",
+"gloss": "exit; way out; act of exiting"
+},
+{
+"rank": 553,
+"word": "auteur",
+"pos": "noun",
+"gloss": "author; composer, artist"
+},
+{
+"rank": 554,
+"word": "bonjour",
+"pos": "noun",
+"gloss": "greetings; hello (general salutation); good day; good afternoon"
+},
+{
+"rank": 555,
+"word": "février",
+"pos": "noun",
+"gloss": "February"
+},
+{
+"rank": 556,
+"word": "justice",
+"pos": "noun",
+"gloss": "justice"
+},
+{
+"rank": 557,
+"word": "langue",
+"pos": "noun",
+"gloss": "tongue; language (system of communication using written or spoken words)"
+},
+{
+"rank": 558,
+"word": "occasion",
+"pos": "noun",
+"gloss": "occasion, opportunity; cause"
+},
+{
+"rank": 559,
+"word": "offrir",
+"pos": "verb",
+"gloss": "to offer; to provide; to give as a gift"
+},
+{
+"rank": 560,
+"word": "perdre",
+"pos": "verb",
+"gloss": "to lose (be unable to find); to lose (not win)"
+},
+{
+"rank": 561,
+"word": "qualité",
+"pos": "noun",
+"gloss": "quality"
+},
+{
+"rank": 562,
+"word": "risquer",
+"pos": "verb",
+"gloss": "to risk, to put at risk; to face, to incur"
+},
+{
+"rank": 563,
+"word": "risque",
+"pos": "noun",
+"gloss": "risk"
+},
+{
+"rank": 564,
+"word": "scène",
+"pos": "noun",
+"gloss": "stage (where performances are held); location of a play's plot"
+},
+{
+"rank": 565,
+"word": "travaux",
+"pos": "noun",
+"gloss": "roadwork"
+},
+{
+"rank": 566,
+"word": "appeler",
+"pos": "verb",
+"gloss": "to call (out); to call, phone, ring"
+},
+{
+"rank": 567,
+"word": "cadre",
+"pos": "noun",
+"gloss": "frame (of a door or picture); backbone (of an organization)"
+},
+{
+"rank": 568,
+"word": "changer",
+"pos": "verb",
+"gloss": "to exchange (something); to change (money, a job, one's circumstances etc.)"
+},
+{
+"rank": 569,
+"word": "libre",
+"pos": "adj",
+"gloss": "free, at liberty; clear, free, vacant"
+},
+{
+"rank": 570,
+"word": "production",
+"pos": "noun",
+"gloss": "production"
+},
+{
+"rank": 571,
+"word": "vieux",
+"pos": "adj",
+"gloss": "old; old person"
+},
+{
+"rank": 572,
+"word": "connaître",
+"pos": "verb",
+"gloss": "to know (of), to be familiar with (a person, place, fact, event); to know, to experience ("
+},
+{
+"rank": 573,
+"word": "facile",
+"pos": "adj",
+"gloss": "easy, simple; easy, promiscuous (consenting readily to sex)"
+},
+{
+"rank": 574,
+"word": "image",
+"pos": "noun",
+"gloss": "picture, image; frame"
+},
+{
+"rank": 575,
+"word": "lien",
+"pos": "noun",
+"gloss": "tie, bond; link"
+},
+{
+"rank": 576,
+"word": "mer",
+"pos": "noun",
+"gloss": "sea (large body of water); the ocean (the continuous body of salt water covering a majorit"
+},
+{
+"rank": 577,
+"word": "pire",
+"pos": "adj",
+"gloss": "bad; harmful, serious; the worst"
+},
+{
+"rank": 578,
+"word": "source",
+"pos": "noun",
+"gloss": "source, spring (of water); source, origin (of anything)"
+},
+{
+"rank": 579,
+"word": "troisième",
+"pos": "adj",
+"gloss": "third"
+},
+{
+"rank": 580,
+"word": "campagne",
+"pos": "noun",
+"gloss": "country (the country, rural area, as opposed to the town or city), countryside; campaign"
+},
+{
+"rank": 581,
+"word": "couper",
+"pos": "verb",
+"gloss": "to cut, cut up; to chop, to sever; to cut, to clip, to trim"
+},
+{
+"rank": 582,
+"word": "objet",
+"pos": "noun",
+"gloss": "thing, object; in particular crafted or manufactured thing"
+},
+{
+"rank": 583,
+"word": "oh",
+"pos": "intj",
+"gloss": "oh"
+},
+{
+"rank": 584,
+"word": "partout",
+"pos": "adv",
+"gloss": "everywhere"
+},
+{
+"rank": 585,
+"word": "plupart",
+"pos": "noun",
+"gloss": "main part, majority; most of"
+},
+{
+"rank": 586,
+"word": "second",
+"pos": "adj",
+"gloss": "second; assistant, first mate"
+},
+{
+"rank": 587,
+"word": "seconde",
+"pos": "noun",
+"gloss": "second (for indicating time); second (interval between two adjacent notes in a diatonic sc"
+},
+{
+"rank": 588,
+"word": "valeur",
+"pos": "noun",
+"gloss": "value, worth; valor, gallantry"
+},
+{
+"rank": 589,
+"word": "étude",
+"pos": "noun",
+"gloss": "study (act of studying or examining); study (artwork made in order to practise or demonstr"
+},
+{
+"rank": 590,
+"word": "cher",
+"pos": "adj",
+"gloss": "dear, honey, hon; dear, beloved"
+},
+{
+"rank": 591,
+"word": "devenir",
+"pos": "verb",
+"gloss": "future; to become"
+},
+{
+"rank": 592,
+"word": "hein",
+"pos": "intj",
+"gloss": "huh, hey, eh"
+},
+{
+"rank": 593,
+"word": "montrer",
+"pos": "verb",
+"gloss": "to show; to point to"
+},
+{
+"rank": 594,
+"word": "particulier",
+"pos": "adj",
+"gloss": "particular; peculiar"
+},
+{
+"rank": 595,
+"word": "poster",
+"pos": "verb",
+"gloss": "to post, (put in the) mail; to post"
+},
+{
+"rank": 596,
+"word": "poste",
+"pos": "noun",
+"gloss": "post office; mail, postal service/system"
+},
+{
+"rank": 597,
+"word": "réponse",
+"pos": "noun",
+"gloss": "response, answer, reply (a communication); response, reaction (biological or organic proce"
+},
+{
+"rank": 598,
+"word": "réseau",
+"pos": "noun",
+"gloss": "network"
+},
+{
+"rank": 599,
+"word": "salle",
+"pos": "noun",
+"gloss": "hall; room (in a house)"
+},
+{
+"rank": 600,
+"word": "texte",
+"pos": "noun",
+"gloss": "text (piece of writing); original, as opposed to translation"
+},
+{
+"rank": 601,
+"word": "appel",
+"pos": "noun",
+"gloss": "call; appeal"
+},
+{
+"rank": 602,
+"word": "contrôle",
+"pos": "noun",
+"gloss": "control (all senses); verification, checking"
+},
+{
+"rank": 603,
+"word": "contrôler",
+"pos": "verb",
+"gloss": "to check or examine; to control"
+},
+{
+"rank": 604,
+"word": "message",
+"pos": "noun",
+"gloss": "message"
+},
+{
+"rank": 605,
+"word": "position",
+"pos": "noun",
+"gloss": "position"
+},
+{
+"rank": 606,
+"word": "république",
+"pos": "noun",
+"gloss": "republic"
+},
+{
+"rank": 607,
+"word": "succès",
+"pos": "noun",
+"gloss": "success; achievement"
+},
+{
+"rank": 608,
+"word": "économique",
+"pos": "adj",
+"gloss": "economy; economic; economic (frugal)"
+},
+{
+"rank": 609,
+"word": "activité",
+"pos": "noun",
+"gloss": "activity (something to do for educational, recreational, or other purposes); activity, hus"
+},
+{
+"rank": 610,
+"word": "américain",
+"pos": "adj",
+"gloss": "of or pertaining to America; American; English (of or pertaining to the English language);"
+},
+{
+"rank": 611,
+"word": "association",
+"pos": "noun",
+"gloss": "association, society, group; association (of related terms, ideas etc.), combination"
+},
+{
+"rank": 612,
+"word": "carte",
+"pos": "noun",
+"gloss": "card; chart; map"
+},
+{
+"rank": 613,
+"word": "chercher",
+"pos": "verb",
+"gloss": "to look for, to seek; to look (to do something)"
+},
+{
+"rank": 614,
+"word": "création",
+"pos": "noun",
+"gloss": "creation"
+},
+{
+"rank": 615,
+"word": "euro",
+"pos": "noun",
+"gloss": "euro (currency)"
+},
+{
+"rank": 616,
+"word": "expérience",
+"pos": "noun",
+"gloss": "experiment, trial, test; experience (something one goes through)"
+},
+{
+"rank": 617,
+"word": "fonction",
+"pos": "noun",
+"gloss": "function (what something does or is used for); role (function or position of something or "
+},
+{
+"rank": 618,
+"word": "impression",
+"pos": "noun",
+"gloss": "an impression, the overall effect of something; the indentation or depression made by the "
+},
+{
+"rank": 619,
+"word": "louis",
+"pos": "noun",
+"gloss": "20 francs; a louis: various gold and silver coins issued by the Kingdom, Republic, and (sl"
+},
+{
+"rank": 620,
+"word": "nature",
+"pos": "noun",
+"gloss": "nature; lexical category"
+},
+{
+"rank": 621,
+"word": "simplement",
+"pos": "adv",
+"gloss": "simply"
+},
+{
+"rank": 622,
+"word": "travers",
+"pos": "noun",
+"gloss": "outside (the external part of); wide side (the side of which the width is measured)"
+},
+{
+"rank": 623,
+"word": "annoncer",
+"pos": "verb",
+"gloss": "to announce; to predict, foretell"
+},
+{
+"rank": 624,
+"word": "arrêter",
+"pos": "verb",
+"gloss": "to stop, to come to a standstill; to halt, to stop from moving; to arrest (someone, a crim"
+},
+{
+"rank": 625,
+"word": "bientôt",
+"pos": "adv",
+"gloss": "soon"
+},
+{
+"rank": 626,
+"word": "chemin",
+"pos": "noun",
+"gloss": "path, way, road; road"
+},
+{
+"rank": 627,
+"word": "demi",
+"pos": "adj",
+"gloss": "half; half; partially; almost"
+},
+{
+"rank": 628,
+"word": "différent",
+"pos": "adj",
+"gloss": "different"
+},
+{
+"rank": 629,
+"word": "directeur",
+"pos": "noun",
+"gloss": "director; school principal"
+},
+{
+"rank": 630,
+"word": "espace",
+"pos": "noun",
+"gloss": "space"
+},
+{
+"rank": 631,
+"word": "liberté",
+"pos": "noun",
+"gloss": "liberty, freedom. 1688, Guy Miège, The Great French Dictionary. \"Qu'y a-t-il de plus doux "
+},
+{
+"rank": 632,
+"word": "mariage",
+"pos": "noun",
+"gloss": "marriage; wedding"
+},
+{
+"rank": 633,
+"word": "organisation",
+"pos": "noun",
+"gloss": "organization"
+},
+{
+"rank": 634,
+"word": "passager",
+"pos": "noun",
+"gloss": "passenger; traveller"
+},
+{
+"rank": 635,
+"word": "passage",
+"pos": "noun",
+"gloss": "the act of going through a place or event; the time when such an act occurs"
+},
+{
+"rank": 636,
+"word": "présence",
+"pos": "noun",
+"gloss": "presence"
+},
+{
+"rank": 637,
+"word": "sein",
+"pos": "noun",
+"gloss": "breast (the chest); breast"
+},
+{
+"rank": 638,
+"word": "zone",
+"pos": "noun",
+"gloss": "zone"
+},
+{
+"rank": 639,
+"word": "économie",
+"pos": "noun",
+"gloss": "economy; economics (the study of resource and wealth allocation, consumption, and distribu"
+},
+{
+"rank": 640,
+"word": "bureau",
+"pos": "noun",
+"gloss": "desk; office (room)"
+},
+{
+"rank": 641,
+"word": "compagnie",
+"pos": "noun",
+"gloss": "company"
+},
+{
+"rank": 642,
+"word": "entrée",
+"pos": "noun",
+"gloss": "entry, act of entering; entrance, way in"
+},
+{
+"rank": 643,
+"word": "ok",
+"pos": "intj",
+"gloss": "OK (endorsement; approval)"
+},
+{
+"rank": 644,
+"word": "pied",
+"pos": "noun",
+"gloss": "foot; leg, foot (projection on the bottom of a piece of equipment to support it)"
+},
+{
+"rank": 645,
+"word": "presse",
+"pos": "noun",
+"gloss": "press, papers (the media); press (e.g. printing press)"
+},
+{
+"rank": 646,
+"word": "presser",
+"pos": "verb",
+"gloss": "to urge; to squeeze, to squash"
+},
+{
+"rank": 647,
+"word": "réalité",
+"pos": "noun",
+"gloss": "reality; actuality; truth; realia, entity in the world"
+},
+{
+"rank": 648,
+"word": "social",
+"pos": "adj",
+"gloss": "social, related to society, community; social, living in society"
+},
+{
+"rank": 649,
+"word": "sorte",
+"pos": "noun",
+"gloss": "sort, kind, type; way, manner"
+},
+{
+"rank": 650,
+"word": "université",
+"pos": "noun",
+"gloss": "university (institution of higher education)"
+},
+{
+"rank": 651,
+"word": "utiliser",
+"pos": "verb",
+"gloss": "to use, to utilize"
+},
+{
+"rank": 652,
+"word": "œuvre",
+"pos": "noun",
+"gloss": "work, book, piece; activity, operation"
+},
+{
+"rank": 653,
+"word": "accès",
+"pos": "noun",
+"gloss": "access; attack, sudden fit, bout"
+},
+{
+"rank": 654,
+"word": "commission",
+"pos": "noun",
+"gloss": "commission (fee charged by an agent or broker for carrying out a transaction); message"
+},
+{
+"rank": 655,
+"word": "dimanche",
+"pos": "noun",
+"gloss": "Sunday"
+},
+{
+"rank": 656,
+"word": "départ",
+"pos": "noun",
+"gloss": "departure, start"
+},
+{
+"rank": 657,
+"word": "lit",
+"pos": "noun",
+"gloss": "bed; layer"
+},
+{
+"rank": 658,
+"word": "marier",
+"pos": "verb",
+"gloss": "to marry, to marry off; to perform or cause the marriage of; to wed, to marry (one's spous"
+},
+{
+"rank": 659,
+"word": "mauvais",
+"pos": "adj",
+"gloss": "bad; wrong, incorrect"
+},
+{
+"rank": 660,
+"word": "numéro",
+"pos": "noun",
+"gloss": "number; phone number"
+},
+{
+"rank": 661,
+"word": "soleil",
+"pos": "noun",
+"gloss": "sun (star); sunflower"
+},
+{
+"rank": 662,
+"word": "taux",
+"pos": "noun",
+"gloss": "rate, level"
+},
+{
+"rank": 663,
+"word": "travailler",
+"pos": "verb",
+"gloss": "to work; to study"
+},
+{
+"rank": 664,
+"word": "voie",
+"pos": "noun",
+"gloss": "way, track; lane (of a highway)"
+},
+{
+"rank": 665,
+"word": "acheter",
+"pos": "verb",
+"gloss": "to purchase; buy"
+},
+{
+"rank": 666,
+"word": "attendre",
+"pos": "verb",
+"gloss": "to wait for, to await; to expect"
+},
+{
+"rank": 667,
+"word": "bras",
+"pos": "noun",
+"gloss": "arm"
+},
+{
+"rank": 668,
+"word": "charger",
+"pos": "verb",
+"gloss": "to load (up) (vehicle, animal etc.); to load (firearm)"
+},
+{
+"rank": 669,
+"word": "ex",
+"pos": "noun",
+"gloss": "ex (former partner)"
+},
+{
+"rank": 670,
+"word": "finalement",
+"pos": "adv",
+"gloss": "finally; last; lastly; finally; eventually; after all"
+},
+{
+"rank": 671,
+"word": "finir",
+"pos": "verb",
+"gloss": "to finish, end, complete; to end up"
+},
+{
+"rank": 672,
+"word": "manger",
+"pos": "verb",
+"gloss": "to eat; food, foodstuff"
+},
+{
+"rank": 673,
+"word": "marquer",
+"pos": "verb",
+"gloss": "to mark, mark down (to add a mark or a spot to something); to mark (to place a mark in som"
+},
+{
+"rank": 674,
+"word": "pièce",
+"pos": "noun",
+"gloss": "room in a house, etc.; patch"
+},
+{
+"rank": 675,
+"word": "pratiquer",
+"pos": "verb",
+"gloss": "to do; to practise"
+},
+{
+"rank": 676,
+"word": "victoire",
+"pos": "noun",
+"gloss": "victory; win"
+},
+{
+"rank": 677,
+"word": "vérité",
+"pos": "noun",
+"gloss": "truth"
+},
+{
+"rank": 678,
+"word": "ben",
+"pos": "intj",
+"gloss": "Well; uh; pants, trousers"
+},
+{
+"rank": 679,
+"word": "communauté",
+"pos": "noun",
+"gloss": "community; commonwealth"
+},
+{
+"rank": 680,
+"word": "domaine",
+"pos": "noun",
+"gloss": "domain; zone"
+},
+{
+"rank": 681,
+"word": "monsieur",
+"pos": "noun",
+"gloss": "mister, sir (a title or form of address for a man, used with or without the name in direct"
+},
+{
+"rank": 682,
+"word": "payer",
+"pos": "verb",
+"gloss": "to pay (for); to pay (someone)"
+},
+{
+"rank": 683,
+"word": "peuple",
+"pos": "noun",
+"gloss": "people (nation, distinct ethnic group); the people, the general population, the common fol"
+},
+{
+"rank": 684,
+"word": "proche",
+"pos": "adj",
+"gloss": "close, near, closeby, nearby (to a place); close, near (a time)"
+},
+{
+"rank": 685,
+"word": "publier",
+"pos": "verb",
+"gloss": "to publish, to release, to issue"
+},
+{
+"rank": 686,
+"word": "quant",
+"pos": "adv",
+"gloss": "only used in quant à"
+},
+{
+"rank": 687,
+"word": "recevoir",
+"pos": "verb",
+"gloss": "to receive; to entertain (to welcome guests)"
+},
+{
+"rank": 688,
+"word": "répondre",
+"pos": "verb",
+"gloss": "to reply, to answer; to answer for"
+},
+{
+"rank": 689,
+"word": "administration",
+"pos": "noun",
+"gloss": "management (administration; the process or practice of managing)"
+},
+{
+"rank": 690,
+"word": "code",
+"pos": "noun",
+"gloss": "code"
+},
+{
+"rank": 691,
+"word": "entendre",
+"pos": "verb",
+"gloss": "to hear; to be able to hear"
+},
+{
+"rank": 692,
+"word": "gagner",
+"pos": "verb",
+"gloss": "to win; to earn"
+},
+{
+"rank": 693,
+"word": "honneur",
+"pos": "noun",
+"gloss": "honor; face card"
+},
+{
+"rank": 694,
+"word": "journal",
+"pos": "noun",
+"gloss": "That is relative to each day; journal; diary, journal"
+},
+{
+"rank": 695,
+"word": "matière",
+"pos": "noun",
+"gloss": "material (substance of which something is made); matter (material things, things in genera"
+},
+{
+"rank": 696,
+"word": "ouest",
+"pos": "noun",
+"gloss": "west"
+},
+{
+"rank": 697,
+"word": "rapidement",
+"pos": "adv",
+"gloss": "speedily; quickly"
+},
+{
+"rank": 698,
+"word": "retrouver",
+"pos": "verb",
+"gloss": "to find (again); to rediscover; to remember; to recall"
+},
+{
+"rank": 700,
+"word": "soirée",
+"pos": "noun",
+"gloss": "evening; evening activity, party"
+},
+{
+"rank": 701,
+"word": "sol",
+"pos": "noun",
+"gloss": "soil, earth; ground"
+},
+{
+"rank": 702,
+"word": "sport",
+"pos": "noun",
+"gloss": "sport"
+},
+{
+"rank": 703,
+"word": "téléphone",
+"pos": "noun",
+"gloss": "telephone"
+},
+{
+"rank": 704,
+"word": "version",
+"pos": "noun",
+"gloss": "version; model (a specific state, variant, or form of something); translation (from a fore"
+},
+{
+"rank": 705,
+"word": "armes",
+"pos": "noun",
+"gloss": "coat of arms"
+},
+{
+"rank": 706,
+"word": "armer",
+"pos": "verb",
+"gloss": "to arm (equip with weapons); to dub (a knight)"
+},
+{
+"rank": 707,
+"word": "arrivée",
+"pos": "noun",
+"gloss": "arrival"
+},
+{
+"rank": 708,
+"word": "construction",
+"pos": "noun",
+"gloss": "construction"
+},
+{
+"rank": 709,
+"word": "doubler",
+"pos": "verb",
+"gloss": "to double, duplicate; to double-cross"
+},
+{
+"rank": 710,
+"word": "double",
+"pos": "adj",
+"gloss": "double (all senses), two; sixteenth note"
+},
+{
+"rank": 711,
+"word": "information",
+"pos": "noun",
+"gloss": "piece of information]; news"
+},
+{
+"rank": 712,
+"word": "midi",
+"pos": "noun",
+"gloss": "noon, midday (time of the day at which the sun reaches its highest point); south (cardinal"
+},
+{
+"rank": 713,
+"word": "mission",
+"pos": "noun",
+"gloss": "mission (duty that involves fulfilling a request); mission (religious evangelism)"
+},
+{
+"rank": 714,
+"word": "moitié",
+"pos": "noun",
+"gloss": "half; significant other"
+},
+{
+"rank": 715,
+"word": "page",
+"pos": "noun",
+"gloss": "page (of a book, etc.); page, web page"
+},
+{
+"rank": 716,
+"word": "particulièrement",
+"pos": "adv",
+"gloss": "particularly, specifically; especially"
+},
+{
+"rank": 717,
+"word": "prochain",
+"pos": "adj",
+"gloss": "upcoming; nearby"
+},
+{
+"rank": 718,
+"word": "prêt",
+"pos": "adj",
+"gloss": "ready; loan"
+},
+{
+"rank": 719,
+"word": "technique",
+"pos": "adj",
+"gloss": "technical; technique, technology"
+},
+{
+"rank": 720,
+"word": "union",
+"pos": "noun",
+"gloss": "union"
+},
+{
+"rank": 721,
+"word": "voyage",
+"pos": "noun",
+"gloss": "trip, journey, voyage; travel"
+},
+{
+"rank": 722,
+"word": "voyager",
+"pos": "verb",
+"gloss": "to travel, to voyage"
+},
+{
+"rank": 723,
+"word": "énergie",
+"pos": "noun",
+"gloss": "energy (quantity that denotes the ability to do work); energy, motivation"
+},
+{
+"rank": 724,
+"word": "éviter",
+"pos": "verb",
+"gloss": "to avoid; to dodge, to shun, to bypass"
+},
+{
+"rank": 725,
+"word": "bord",
+"pos": "noun",
+"gloss": "border, edge, limit; boundary; rim"
+},
+{
+"rank": 726,
+"word": "combien",
+"pos": "adv",
+"gloss": "how much (for uncountable nouns and portions); how much (for money)"
+},
+{
+"rank": 727,
+"word": "continu",
+"pos": "adj",
+"gloss": "continuous, uninterrupted"
+},
+{
+"rank": 728,
+"word": "continuer",
+"pos": "verb",
+"gloss": "to continue"
+},
+{
+"rank": 729,
+"word": "contraire",
+"pos": "adj",
+"gloss": "opposite; contradictory"
+},
+{
+"rank": 730,
+"word": "courant",
+"pos": "adj",
+"gloss": "current, present; fluent (able to speak a language accurately and confidently)"
+},
+{
+"rank": 731,
+"word": "faute",
+"pos": "noun",
+"gloss": "error, mistake; fault, blame"
+},
+{
+"rank": 732,
+"word": "final",
+"pos": "adj",
+"gloss": "final (last); expressing purpose"
+},
+{
+"rank": 733,
+"word": "heureux",
+"pos": "adj",
+"gloss": "happy; glad"
+},
+{
+"rank": 734,
+"word": "impossible",
+"pos": "adj",
+"gloss": "impossible; unbearable"
+},
+{
+"rank": 735,
+"word": "joueur",
+"pos": "noun",
+"gloss": "player; playful"
+},
+{
+"rank": 736,
+"word": "nécessaire",
+"pos": "adj",
+"gloss": "necessary; kit"
+},
+{
+"rank": 737,
+"word": "samedi",
+"pos": "noun",
+"gloss": "Saturday"
+},
+{
+"rank": 738,
+"word": "sang",
+"pos": "noun",
+"gloss": "blood"
+},
+{
+"rank": 739,
+"word": "style",
+"pos": "noun",
+"gloss": "style (manner of doing something); style (of a flower)"
+},
+{
+"rank": 740,
+"word": "sérieux",
+"pos": "adj",
+"gloss": "serious; really? for real?"
+},
+{
+"rank": 741,
+"word": "terrain",
+"pos": "noun",
+"gloss": "ground, landscape; field (as in soccer field)"
+},
+{
+"rank": 742,
+"word": "église",
+"pos": "noun",
+"gloss": "church"
+},
+{
+"rank": 743,
+"word": "créer",
+"pos": "verb",
+"gloss": "to create"
+},
+{
+"rank": 744,
+"word": "décision",
+"pos": "noun",
+"gloss": "decision"
+},
+{
+"rank": 745,
+"word": "défense",
+"pos": "noun",
+"gloss": "defence (action of defending or protecting from attack, danger or injury, or any means for"
+},
+{
+"rank": 746,
+"word": "désormais",
+"pos": "adv",
+"gloss": "henceforth, from now on"
+},
+{
+"rank": 747,
+"word": "frais",
+"pos": "adj",
+"gloss": "fresh (recently produced, unspoiled); fresh (well-rested)"
+},
+{
+"rank": 748,
+"word": "hôtel",
+"pos": "noun",
+"gloss": "mansion, town house, hotel (in the sense of a town house or mansion); hotel (modern sense)"
+},
+{
+"rank": 749,
+"word": "instant",
+"pos": "noun",
+"gloss": "pressing, insistent; instant, minute, moment"
+},
+{
+"rank": 750,
+"word": "majorité",
+"pos": "noun",
+"gloss": "majority; adulthood, age of majority"
+},
+{
+"rank": 751,
+"word": "modèle",
+"pos": "noun",
+"gloss": "model, example, design; template"
+},
+{
+"rank": 752,
+"word": "obtenir",
+"pos": "verb",
+"gloss": "to get, to obtain"
+},
+{
+"rank": 753,
+"word": "outre",
+"pos": "noun",
+"gloss": "goatskin, wine skin, water skin; as well as, besides, on top of"
+},
+{
+"rank": 754,
+"word": "paix",
+"pos": "noun",
+"gloss": "peace"
+},
+{
+"rank": 755,
+"word": "rappeler",
+"pos": "verb",
+"gloss": "to call again; to call back; to remind"
+},
+{
+"rank": 756,
+"word": "solution",
+"pos": "noun",
+"gloss": "solution"
+},
+{
+"rank": 757,
+"word": "actuellement",
+"pos": "adv",
+"gloss": "currently; in actuality"
+},
+{
+"rank": 758,
+"word": "assemblée",
+"pos": "noun",
+"gloss": "assembly; audience (group of people within hearing; specifically, a large gathering of peo"
+},
+{
+"rank": 759,
+"word": "bande",
+"pos": "noun",
+"gloss": "band, strip; stripe"
+},
+{
+"rank": 760,
+"word": "commun",
+"pos": "adj",
+"gloss": "common (shared); common (widespread)"
+},
+{
+"rank": 761,
+"word": "contrat",
+"pos": "noun",
+"gloss": "contract"
+},
+{
+"rank": 762,
+"word": "faux",
+"pos": "adj",
+"gloss": "false; untrue; false; not real"
+},
+{
+"rank": 763,
+"word": "international",
+"pos": "adj",
+"gloss": "international"
+},
+{
+"rank": 764,
+"word": "noter",
+"pos": "verb",
+"gloss": "to note; to notice (become aware)"
+},
+{
+"rank": 765,
+"word": "note",
+"pos": "noun",
+"gloss": "note (written or spoken); mark (UK), grade (US)"
+},
+{
+"rank": 766,
+"word": "suffire",
+"pos": "verb",
+"gloss": "to be enough, to suffice"
+},
+{
+"rank": 767,
+"word": "total",
+"pos": "adj",
+"gloss": "total; perfect"
+},
+{
+"rank": 768,
+"word": "tôt",
+"pos": "adv",
+"gloss": "early"
+},
+{
+"rank": 769,
+"word": "vol",
+"pos": "noun",
+"gloss": "flight; stealing, theft, robbery"
+},
+{
+"rank": 770,
+"word": "élément",
+"pos": "noun",
+"gloss": "element (part of a whole); element (chemical element)"
+},
+{
+"rank": 771,
+"word": "avenir",
+"pos": "noun",
+"gloss": "future"
+},
+{
+"rank": 772,
+"word": "critiquer",
+"pos": "verb",
+"gloss": "to criticise"
+},
+{
+"rank": 773,
+"word": "dehors",
+"pos": "adv",
+"gloss": "outside; outside"
+},
+{
+"rank": 774,
+"word": "directement",
+"pos": "adv",
+"gloss": "directly"
+},
+{
+"rank": 775,
+"word": "discours",
+"pos": "noun",
+"gloss": "speech; speech, address, talk, oral presentation"
+},
+{
+"rank": 776,
+"word": "dur",
+"pos": "adj",
+"gloss": "hard, tough (difficult to penetrate); hard (not soft)"
+},
+{
+"rank": 777,
+"word": "expliquer",
+"pos": "verb",
+"gloss": "to explain"
+},
+{
+"rank": 778,
+"word": "fête",
+"pos": "noun",
+"gloss": "winter holidays (always in plural); party"
+},
+{
+"rank": 779,
+"word": "fêter",
+"pos": "verb",
+"gloss": "to celebrate (an event); to celebrate (somebody)"
+},
+{
+"rank": 780,
+"word": "maître",
+"pos": "noun",
+"gloss": "master; Military rank in the Navy, usually equivalent to the rank of sergent-chef in the A"
+},
+{
+"rank": 781,
+"word": "personnel",
+"pos": "adj",
+"gloss": "personal; staff, members of staff, personnel"
+},
+{
+"rank": 782,
+"word": "preuve",
+"pos": "noun",
+"gloss": "evidence, proof"
+},
+{
+"rank": 783,
+"word": "prison",
+"pos": "noun",
+"gloss": "prison"
+},
+{
+"rank": 784,
+"word": "proposer",
+"pos": "verb",
+"gloss": "to propose, suggest; to propose (offer)"
+},
+{
+"rank": 785,
+"word": "vendredi",
+"pos": "noun",
+"gloss": "Friday"
+},
+{
+"rank": 786,
+"word": "éducation",
+"pos": "noun",
+"gloss": "education (all meanings); upbringing"
+},
+{
+"rank": 787,
+"word": "adresse",
+"pos": "noun",
+"gloss": "address (the description or instructions to determine a geographic location); address (loc"
+},
+{
+"rank": 788,
+"word": "adresser",
+"pos": "verb",
+"gloss": "to direct; to address"
+},
+{
+"rank": 789,
+"word": "apprendre",
+"pos": "verb",
+"gloss": "to learn; to teach"
+},
+{
+"rank": 790,
+"word": "attaquer",
+"pos": "verb",
+"gloss": "to attack; to diminish; to spoil; to erode"
+},
+{
+"rank": 791,
+"word": "attaque",
+"pos": "noun",
+"gloss": "attack; onset of a syllable"
+},
+{
+"rank": 792,
+"word": "avance",
+"pos": "noun",
+"gloss": "progression, advance; advance (amount of money or credit given as a loan, or paid before i"
+},
+{
+"rank": 793,
+"word": "avancer",
+"pos": "verb",
+"gloss": "to advance, to go forward; to progress"
+},
+{
+"rank": 794,
+"word": "dos",
+"pos": "noun",
+"gloss": "back (of a person); backstroke"
+},
+{
+"rank": 795,
+"word": "endroit",
+"pos": "noun",
+"gloss": "place, spot (specified area)"
+},
+{
+"rank": 796,
+"word": "essayer",
+"pos": "verb",
+"gloss": "to test, to try on; to try, to attempt"
+},
+{
+"rank": 797,
+"word": "exactement",
+"pos": "adv",
+"gloss": "exactly, quite"
+},
+{
+"rank": 798,
+"word": "grave",
+"pos": "adj",
+"gloss": "serious; solemn"
+},
+{
+"rank": 800,
+"word": "lumière",
+"pos": "noun",
+"gloss": "light; traffic light"
+},
+{
+"rank": 801,
+"word": "média",
+"pos": "noun",
+"gloss": "media; outlet"
+},
+{
+"rank": 802,
+"word": "régime",
+"pos": "noun",
+"gloss": "regime; kind of political system; regimen"
+},
+{
+"rank": 803,
+"word": "toutefois",
+"pos": "adv",
+"gloss": "however, nonetheless"
+},
+{
+"rank": 804,
+"word": "arrière",
+"pos": "noun",
+"gloss": "back; rear; fullback"
+},
+{
+"rank": 805,
+"word": "commerce",
+"pos": "noun",
+"gloss": "commerce, trade; store, shop, trader"
+},
+{
+"rank": 806,
+"word": "complètement",
+"pos": "adv",
+"gloss": "completely; completion"
+},
+{
+"rank": 807,
+"word": "habitant",
+"pos": "noun",
+"gloss": "an inhabitant of some place; someone who has a poor understanding of social conventions, m"
+},
+{
+"rank": 808,
+"word": "physique",
+"pos": "adj",
+"gloss": "physical, sportive; physique"
+},
+{
+"rank": 809,
+"word": "quartier",
+"pos": "noun",
+"gloss": "quarter, district (part of town), neighbourhood; impoverished neighbourhood, often suburba"
+},
+{
+"rank": 810,
+"word": "territoire",
+"pos": "noun",
+"gloss": "territory; country"
+},
+{
+"rank": 811,
+"word": "unique",
+"pos": "adj",
+"gloss": "unique; only"
+},
+{
+"rank": 812,
+"word": "vente",
+"pos": "noun",
+"gloss": "sale"
+},
+{
+"rank": 813,
+"word": "changement",
+"pos": "noun",
+"gloss": "change"
+},
+{
+"rank": 814,
+"word": "cul",
+"pos": "noun",
+"gloss": "the bottom, rear (of an object); sex (sexual intercourse)"
+},
+{
+"rank": 815,
+"word": "européen",
+"pos": "adj",
+"gloss": "European; European; resident or native of Europe"
+},
+{
+"rank": 816,
+"word": "lettre",
+"pos": "noun",
+"gloss": "letter (written character); letter (written message)"
+},
+{
+"rank": 817,
+"word": "parole",
+"pos": "noun",
+"gloss": "speech, language (the faculty of using spoken language to communicate or express thought, "
+},
+{
+"rank": 818,
+"word": "principe",
+"pos": "noun",
+"gloss": "principle; beginning; start; commencement"
+},
+{
+"rank": 819,
+"word": "radio",
+"pos": "noun",
+"gloss": "radio, tuner"
+},
+{
+"rank": 820,
+"word": "relation",
+"pos": "noun",
+"gloss": "relation; relationship"
+},
+{
+"rank": 821,
+"word": "règle",
+"pos": "noun",
+"gloss": "rule, regulation; rule, period of ruling"
+},
+{
+"rank": 822,
+"word": "table",
+"pos": "noun",
+"gloss": "table (furniture with a top surface to accommodate a variety of uses); flat surface atop v"
+},
+{
+"rank": 823,
+"word": "valoir",
+"pos": "verb",
+"gloss": "to be worth; to earn, to win, to bring (something of value, ironic usage notwithstanding)"
+},
+{
+"rank": 824,
+"word": "édition",
+"pos": "noun",
+"gloss": "edition (of a magazine, etc.); publishing industry"
+},
+{
+"rank": 825,
+"word": "élection",
+"pos": "noun",
+"gloss": "election"
+},
+{
+"rank": 826,
+"word": "analyser",
+"pos": "verb",
+"gloss": "to analyse; to parse, to construe"
+},
+{
+"rank": 827,
+"word": "assurer",
+"pos": "verb",
+"gloss": "to assure, to ensure, to make sure; to do; to take care of; to carry out; to be in charge "
+},
+{
+"rank": 828,
+"word": "carrière",
+"pos": "noun",
+"gloss": "career; quarry"
+},
+{
+"rank": 829,
+"word": "couleur",
+"pos": "noun",
+"gloss": "color/colour; a flush"
+},
+{
+"rank": 830,
+"word": "durée",
+"pos": "noun",
+"gloss": "duration, period, time taken"
+},
+{
+"rank": 831,
+"word": "erreur",
+"pos": "noun",
+"gloss": "error (a faulty process of thought that leads to conclusions out of agreement with reality"
+},
+{
+"rank": 832,
+"word": "espèce",
+"pos": "noun",
+"gloss": "type, sort, kind; species"
+},
+{
+"rank": 833,
+"word": "faible",
+"pos": "adj",
+"gloss": "weak; low, small (amount, degree, percentage)"
+},
+{
+"rank": 834,
+"word": "large",
+"pos": "adj",
+"gloss": "wide, broad; large"
+},
+{
+"rank": 835,
+"word": "lundi",
+"pos": "noun",
+"gloss": "Monday"
+},
+{
+"rank": 836,
+"word": "ministère",
+"pos": "noun",
+"gloss": "ministry"
+},
+{
+"rank": 837,
+"word": "neuf",
+"pos": "num",
+"gloss": "nine; brand new, very new"
+},
+{
+"rank": 838,
+"word": "objectif",
+"pos": "adj",
+"gloss": "of a material object; objective; objective; impartial"
+},
+{
+"rank": 839,
+"word": "pro",
+"pos": "noun",
+"gloss": "professional; professional"
+},
+{
+"rank": 840,
+"word": "probablement",
+"pos": "adv",
+"gloss": "probably"
+},
+{
+"rank": 841,
+"word": "respect",
+"pos": "noun",
+"gloss": "respect"
+},
+{
+"rank": 842,
+"word": "responsable",
+"pos": "adj",
+"gloss": "responsible; person in charge, manager"
+},
+{
+"rank": 843,
+"word": "secteur",
+"pos": "noun",
+"gloss": "circular sector (part of a circle, extending to the center); sector (field of economic act"
+},
+{
+"rank": 844,
+"word": "soutien",
+"pos": "noun",
+"gloss": "support (physical); support (psychological/emotional)"
+},
+{
+"rank": 845,
+"word": "tomber",
+"pos": "verb",
+"gloss": "to fall; to come down"
+},
+{
+"rank": 846,
+"word": "vacance",
+"pos": "noun",
+"gloss": "vacancy; holidays, vacation"
+},
+{
+"rank": 847,
+"word": "concours",
+"pos": "noun",
+"gloss": "competition; contest; competitive examination; concourse, gathering, assemblage, assembly;"
+},
+{
+"rank": 848,
+"word": "couple",
+"pos": "noun",
+"gloss": "two partners in a romantic or sexual relationship; a force couple; a pure moment"
+},
+{
+"rank": 849,
+"word": "course",
+"pos": "noun",
+"gloss": "run, running; race"
+},
+{
+"rank": 850,
+"word": "différence",
+"pos": "noun",
+"gloss": "difference"
+},
+{
+"rank": 851,
+"word": "décider",
+"pos": "verb",
+"gloss": "to decide; to persuade, convince (someone)"
+},
+{
+"rank": 852,
+"word": "fou",
+"pos": "adj",
+"gloss": "mad, crazy; madman"
+},
+{
+"rank": 853,
+"word": "gestion",
+"pos": "noun",
+"gloss": "administration; management, control"
+},
+{
+"rank": 854,
+"word": "juger",
+"pos": "verb",
+"gloss": "to judge, to try; to judge, to deem"
+},
+{
+"rank": 855,
+"word": "juge",
+"pos": "noun",
+"gloss": "judge; referee"
+},
+{
+"rank": 856,
+"word": "mètre",
+"pos": "noun",
+"gloss": "metre/meter"
+},
+{
+"rank": 857,
+"word": "normal",
+"pos": "adj",
+"gloss": "normal (according to norms, usual); normal (relating to a school to teach teachers how to "
+},
+{
+"rank": 858,
+"word": "ouverture",
+"pos": "noun",
+"gloss": "opening; overture"
+},
+{
+"rank": 859,
+"word": "poids",
+"pos": "noun",
+"gloss": "weight"
+},
+{
+"rank": 860,
+"word": "réussir",
+"pos": "verb",
+"gloss": "to manage to do something; to pass (a test); to succeed at something"
+},
+{
+"rank": 861,
+"word": "servir",
+"pos": "verb",
+"gloss": "to serve (to help in a shop; to bring a meal to someone); to be used for"
+},
+{
+"rank": 862,
+"word": "suivant",
+"pos": "adj",
+"gloss": "next, following; follower, attendant"
+},
+{
+"rank": 863,
+"word": "taille",
+"pos": "noun",
+"gloss": "the act of cutting, pruning, trimming; size"
+},
+{
+"rank": 864,
+"word": "village",
+"pos": "noun",
+"gloss": "village; town, city"
+},
+{
+"rank": 865,
+"word": "visiter",
+"pos": "verb",
+"gloss": "to visit (a place)"
+},
+{
+"rank": 866,
+"word": "visite",
+"pos": "noun",
+"gloss": "visit"
+},
+{
+"rank": 867,
+"word": "absolument",
+"pos": "adv",
+"gloss": "absolutely; totally; completely; at all costs"
+},
+{
+"rank": 868,
+"word": "bref",
+"pos": "adj",
+"gloss": "brief (of short duration); in short, in brief, briefly"
+},
+{
+"rank": 869,
+"word": "ciel",
+"pos": "noun",
+"gloss": "sky; heaven"
+},
+{
+"rank": 870,
+"word": "clair",
+"pos": "adj",
+"gloss": "clear (see-through); clear (understandable)"
+},
+{
+"rank": 871,
+"word": "combattre",
+"pos": "verb",
+"gloss": "to fight, to combat (against); to oppose, to struggle"
+},
+{
+"rank": 872,
+"word": "combat",
+"pos": "noun",
+"gloss": "combat (hostile interaction); combat (contest; competition)"
+},
+{
+"rank": 873,
+"word": "comité",
+"pos": "noun",
+"gloss": "committee"
+},
+{
+"rank": 874,
+"word": "falloir",
+"pos": "verb",
+"gloss": "to need, have to, to be necessary (that); to take (time)"
+},
+{
+"rank": 875,
+"word": "mémoire",
+"pos": "noun",
+"gloss": "memory; memo"
+},
+{
+"rank": 877,
+"word": "protection",
+"pos": "noun",
+"gloss": "protection; protection (means, such as a condom, of preventing pregnancy or sexually trans"
+},
+{
+"rank": 878,
+"word": "revenir",
+"pos": "verb",
+"gloss": "to come back, to return; to grow back"
+},
+{
+"rank": 879,
+"word": "signe",
+"pos": "noun",
+"gloss": "sign (indicator; indication; mathematical polarity); gesture"
+},
+{
+"rank": 880,
+"word": "signer",
+"pos": "verb",
+"gloss": "to sign (put a signature on); to sign (communicate using sign language)"
+},
+{
+"rank": 881,
+"word": "suisse",
+"pos": "adj",
+"gloss": "Swiss (of, from or relating to Switzerland); chipmunk"
+},
+{
+"rank": 882,
+"word": "tenir",
+"pos": "verb",
+"gloss": "to have; to hold; to keep"
+},
+{
+"rank": 883,
+"word": "album",
+"pos": "noun",
+"gloss": "album (all meanings)"
+},
+{
+"rank": 884,
+"word": "bah",
+"pos": "intj",
+"gloss": "No.; An exclamation to fill space, often used as an intensifier; well, err, um"
+},
+{
+"rank": 885,
+"word": "cinéma",
+"pos": "noun",
+"gloss": "cinema, filmmaking (the art of making films and movies); cinema (the film and movie indust"
+},
+{
+"rank": 886,
+"word": "crise",
+"pos": "noun",
+"gloss": "crisis; attack, fit"
+},
+{
+"rank": 887,
+"word": "généralement",
+"pos": "adv",
+"gloss": "generally, in general"
+},
+{
+"rank": 888,
+"word": "historique",
+"pos": "adj",
+"gloss": "historical (pertaining to history); chronological narration of past events, history"
+},
+{
+"rank": 889,
+"word": "industrie",
+"pos": "noun",
+"gloss": "diligence, zeal; inventiveness, notably for disapproved purposes"
+},
+{
+"rank": 890,
+"word": "maladie",
+"pos": "noun",
+"gloss": "illness, disease"
+},
+{
+"rank": 891,
+"word": "militaire",
+"pos": "adj",
+"gloss": "military, militaristic; military"
+},
+{
+"rank": 892,
+"word": "mondial",
+"pos": "adj",
+"gloss": "global, worldwide"
+},
+{
+"rank": 893,
+"word": "médecin",
+"pos": "noun",
+"gloss": "physician; (medical) doctor"
+},
+{
+"rank": 894,
+"word": "soi",
+"pos": "pron",
+"gloss": "Designating or reinforcing a reflexive (direct) object or the regime of a preposition; one"
+},
+{
+"rank": 895,
+"word": "voter",
+"pos": "verb",
+"gloss": "to vote"
+},
+{
+"rank": 896,
+"word": "écouter",
+"pos": "verb",
+"gloss": "to listen; to listen to"
+},
+{
+"rank": 897,
+"word": "île",
+"pos": "noun",
+"gloss": "island"
+},
+{
+"rank": 898,
+"word": "animal",
+"pos": "noun",
+"gloss": "animal; animal"
+},
+{
+"rank": 899,
+"word": "application",
+"pos": "noun",
+"gloss": "application; mapping"
+},
+{
+"rank": 900,
+"word": "banque",
+"pos": "noun",
+"gloss": "bank"
+},
+{
+"rank": 901,
+"word": "chanson",
+"pos": "noun",
+"gloss": "song"
+},
+{
+"rank": 902,
+"word": "département",
+"pos": "noun",
+"gloss": "department; département"
+},
+{
+"rank": 903,
+"word": "environnement",
+"pos": "noun",
+"gloss": "environment; nature"
+},
+{
+"rank": 904,
+"word": "ferme",
+"pos": "adj",
+"gloss": "firm; farm"
+},
+{
+"rank": 905,
+"word": "fermer",
+"pos": "verb",
+"gloss": "to shut; to close"
+},
+{
+"rank": 906,
+"word": "macron",
+"pos": "noun",
+"gloss": "macron"
+},
+{
+"rank": 907,
+"word": "maigre",
+"pos": "adj",
+"gloss": "meagre, skinny; lean, thin"
+},
+{
+"rank": 908,
+"word": "maire",
+"pos": "noun",
+"gloss": "mayor"
+},
+{
+"rank": 909,
+"word": "opération",
+"pos": "noun",
+"gloss": "operation (method by which a device performs its function); operation (medical operation)"
+},
+{
+"rank": 910,
+"word": "parc",
+"pos": "noun",
+"gloss": "park; playpen (for children)"
+},
+{
+"rank": 911,
+"word": "poser",
+"pos": "verb",
+"gloss": "to stop carrying, to put down (something or somebody); to ask or pose (a question)"
+},
+{
+"rank": 912,
+"word": "seigneur",
+"pos": "noun",
+"gloss": "lord (aristocrat, man of high rank); lord (master)"
+},
+{
+"rank": 913,
+"word": "traitement",
+"pos": "noun",
+"gloss": "treatment; processing"
+},
+{
+"rank": 914,
+"word": "visage",
+"pos": "noun",
+"gloss": "face (of a human)"
+},
+{
+"rank": 915,
+"word": "véritable",
+"pos": "adj",
+"gloss": "veritable"
+},
+{
+"rank": 916,
+"word": "avion",
+"pos": "noun",
+"gloss": "aeroplane"
+},
+{
+"rank": 917,
+"word": "calmer",
+"pos": "verb",
+"gloss": "to calm, pacify, soothe; to calm down, abate, subside"
+},
+{
+"rank": 918,
+"word": "calme",
+"pos": "adj",
+"gloss": "calm; quiet, peaceful"
+},
+{
+"rank": 919,
+"word": "chien",
+"pos": "noun",
+"gloss": "dog; cock, hammer (of a firearm)"
+},
+{
+"rank": 920,
+"word": "cool",
+"pos": "adj",
+"gloss": "cool (only its informal senses, mainly fashionable); cool! great!"
+},
+{
+"rank": 921,
+"word": "eh",
+"pos": "intj",
+"gloss": "signifying indifference or surprise"
+},
+{
+"rank": 922,
+"word": "enquêter",
+"pos": "verb",
+"gloss": "to investigate; to survey"
+},
+{
+"rank": 923,
+"word": "enquête",
+"pos": "noun",
+"gloss": "inquest, investigation, examination; survey, inquiry"
+},
+{
+"rank": 924,
+"word": "envoyer",
+"pos": "verb",
+"gloss": "to send; to gulp down with relish"
+},
+{
+"rank": 925,
+"word": "ligue",
+"pos": "noun",
+"gloss": "league (alliance, group)"
+},
+{
+"rank": 926,
+"word": "limiter",
+"pos": "verb",
+"gloss": "to mark, to limit (to show a physical limit or boundary); to limit (to state a limit for)"
+},
+{
+"rank": 927,
+"word": "parfait",
+"pos": "adj",
+"gloss": "perfect (exactly right); perfect tense"
+},
+{
+"rank": 928,
+"word": "port",
+"pos": "noun",
+"gloss": "port, harbour; port, harbour city"
+},
+{
+"rank": 929,
+"word": "professeur",
+"pos": "noun",
+"gloss": "teacher; professor"
+},
+{
+"rank": 930,
+"word": "transport",
+"pos": "noun",
+"gloss": "transport"
+},
+{
+"rank": 931,
+"word": "vitesse",
+"pos": "noun",
+"gloss": "speed; gear"
+},
+{
+"rank": 932,
+"word": "étranger",
+"pos": "adj",
+"gloss": "foreign; unacquainted"
+},
+{
+"rank": 933,
+"word": "cheveu",
+"pos": "noun",
+"gloss": "a headhair"
+},
+{
+"rank": 934,
+"word": "dollar",
+"pos": "noun",
+"gloss": "dollar, usually the US dollar.; Canadian dollar."
+},
+{
+"rank": 935,
+"word": "dossier",
+"pos": "noun",
+"gloss": "back of furniture, to rest the sitter's back on; dossier"
+},
+{
+"rank": 936,
+"word": "hiver",
+"pos": "noun",
+"gloss": "winter"
+},
+{
+"rank": 937,
+"word": "hôpital",
+"pos": "noun",
+"gloss": "hospital"
+},
+{
+"rank": 938,
+"word": "importance",
+"pos": "noun",
+"gloss": "importance; significance"
+},
+{
+"rank": 939,
+"word": "lutter",
+"pos": "verb",
+"gloss": "to struggle, to fight; to wrestle"
+},
+{
+"rank": 940,
+"word": "marin",
+"pos": "adj",
+"gloss": "maritime; marine"
+},
+{
+"rank": 941,
+"word": "pression",
+"pos": "noun",
+"gloss": "pressure; popper (UK), snap (US) (fastener)"
+},
+{
+"rank": 942,
+"word": "puissance",
+"pos": "noun",
+"gloss": "power (physical or figuratively); dominion (state within the British Empire)"
+},
+{
+"rank": 943,
+"word": "religion",
+"pos": "noun",
+"gloss": "religion"
+},
+{
+"rank": 944,
+"word": "st",
+"pos": "noun",
+"gloss": "ST (“steam”) abbreviation of vapeur"
+},
+{
+"rank": 945,
+"word": "stade",
+"pos": "noun",
+"gloss": "stadium (Greek race course); stadium (sports arena)"
+},
+{
+"rank": 946,
+"word": "théâtre",
+"pos": "noun",
+"gloss": "theatre (venue for performing plays and drama; performing art form); a movie theater"
+},
+{
+"rank": 947,
+"word": "volonté",
+"pos": "noun",
+"gloss": "wish, will"
+},
+{
+"rank": 948,
+"word": "élever",
+"pos": "verb",
+"gloss": "to raise; to bring up"
+},
+{
+"rank": 949,
+"word": "élève",
+"pos": "noun",
+"gloss": "schoolboy, pupil, student; schoolchild, pupil, student"
+},
+{
+"rank": 950,
+"word": "évolution",
+"pos": "noun",
+"gloss": "evolution"
+},
+{
+"rank": 951,
+"word": "adorer",
+"pos": "verb",
+"gloss": "to love, to adore; to worship"
+},
+{
+"rank": 952,
+"word": "camp",
+"pos": "noun",
+"gloss": "camp (outdoor area for tents, etc.); camp (area for politically motivated confinement)"
+},
+{
+"rank": 953,
+"word": "drôle",
+"pos": "adj",
+"gloss": "funny, amusing; child, kid, lad"
+},
+{
+"rank": 954,
+"word": "débattre",
+"pos": "verb",
+"gloss": "to negotiate; to discuss, debate"
+},
+{
+"rank": 955,
+"word": "oublier",
+"pos": "verb",
+"gloss": "to forget; to leave something behind by accident"
+},
+{
+"rank": 956,
+"word": "pauvre",
+"pos": "adj",
+"gloss": "poor (financially deprived); lacking, scanty"
+},
+{
+"rank": 957,
+"word": "regard",
+"pos": "noun",
+"gloss": "look, glance; sight, gaze, eyes"
+},
+{
+"rank": 958,
+"word": "représenter",
+"pos": "verb",
+"gloss": "to represent (to be the representative of); to represent (to show, as a replacement)"
+},
+{
+"rank": 959,
+"word": "rêver",
+"pos": "verb",
+"gloss": "to dream"
+},
+{
+"rank": 960,
+"word": "rêve",
+"pos": "noun",
+"gloss": "dream"
+},
+{
+"rank": 961,
+"word": "science",
+"pos": "noun",
+"gloss": "science (field of study, etc.); knowledge"
+},
+{
+"rank": 962,
+"word": "souhaiter",
+"pos": "verb",
+"gloss": "to wish (for); to hope (for); to wish someone well, particularly in a complimentary or pol"
+},
+{
+"rank": 963,
+"word": "toucher",
+"pos": "verb",
+"gloss": "the act of touching (see below); a way of touching"
+},
+{
+"rank": 964,
+"word": "utilisation",
+"pos": "noun",
+"gloss": "purpose, use, utilisation"
+},
+{
+"rank": 965,
+"word": "étudiant",
+"pos": "noun",
+"gloss": "student; studying (in the process of studying)"
+},
+{
+"rank": 966,
+"word": "absence",
+"pos": "noun",
+"gloss": "absence (state of being absent or withdrawn)"
+},
+{
+"rank": 967,
+"word": "capable",
+"pos": "adj",
+"gloss": "able, capable"
+},
+{
+"rank": 968,
+"word": "citer",
+"pos": "verb",
+"gloss": "to cite, quote; to summon"
+},
+{
+"rank": 969,
+"word": "client",
+"pos": "noun",
+"gloss": "customer (one who purchases or receives a product or service); client, retainer, follower "
+},
+{
+"rank": 970,
+"word": "connaissance",
+"pos": "noun",
+"gloss": "knowledge; acquaintance"
+},
+{
+"rank": 971,
+"word": "habitude",
+"pos": "noun",
+"gloss": "habit (action done on a regular basis)"
+},
+{
+"rank": 972,
+"word": "jacques",
+"pos": "noun",
+"gloss": "a stupid person; a jemmy or crowbar"
+},
+{
+"rank": 973,
+"word": "principal",
+"pos": "adj",
+"gloss": "main, key, principal; someone or something which is important, key, paramount; that which "
+},
+{
+"rank": 974,
+"word": "royaume",
+"pos": "noun",
+"gloss": "kingdom"
+},
+{
+"rank": 975,
+"word": "russe",
+"pos": "adj",
+"gloss": "Russian; Russian language"
+},
+{
+"rank": 976,
+"word": "référence",
+"pos": "noun",
+"gloss": "reference; gold standard"
+},
+{
+"rank": 977,
+"word": "secret",
+"pos": "adj",
+"gloss": "secret; secret"
+},
+{
+"rank": 978,
+"word": "tombe",
+"pos": "noun",
+"gloss": "grave; tomb (small building or vault)"
+},
+{
+"rank": 979,
+"word": "top",
+"pos": "noun",
+"gloss": "top; shirt or garment covering the upper body; a signalling sound; beep"
+},
+{
+"rank": 980,
+"word": "totalement",
+"pos": "adv",
+"gloss": "totally"
+},
+{
+"rank": 981,
+"word": "usage",
+"pos": "noun",
+"gloss": "usage, use; the ways and contexts in which spoken and written words are actually used, det"
+},
+{
+"rank": 982,
+"word": "émission",
+"pos": "noun",
+"gloss": "emission; programme, show"
+},
+{
+"rank": 983,
+"word": "chaîne",
+"pos": "noun",
+"gloss": "chain; hi-fi or stereo system"
+},
+{
+"rank": 984,
+"word": "chinois",
+"pos": "noun",
+"gloss": "Chinese (language); Greek (something difficult to understand)"
+},
+{
+"rank": 985,
+"word": "classique",
+"pos": "adj",
+"gloss": "classic; classical"
+},
+{
+"rank": 986,
+"word": "concerner",
+"pos": "verb",
+"gloss": "to concern (be concerned with, be associated with)"
+},
+{
+"rank": 987,
+"word": "contact",
+"pos": "noun",
+"gloss": "contact; contact (with another person); contact (person that one knows)"
+},
+{
+"rank": 988,
+"word": "dame",
+"pos": "noun",
+"gloss": "lady; why, indeed"
+},
+{
+"rank": 989,
+"word": "direct",
+"pos": "adj",
+"gloss": "direct; live broadcast, live reporting"
+},
+{
+"rank": 990,
+"word": "divers",
+"pos": "adj",
+"gloss": "various; varying"
+},
+{
+"rank": 991,
+"word": "envers",
+"pos": "noun",
+"gloss": "reverse; inverse"
+},
+{
+"rank": 992,
+"word": "expression",
+"pos": "noun",
+"gloss": "expression"
+},
+{
+"rank": 993,
+"word": "facilement",
+"pos": "adv",
+"gloss": "easily"
+},
+{
+"rank": 994,
+"word": "fer",
+"pos": "noun",
+"gloss": "iron; horseshoe; steel tip"
+},
+{
+"rank": 995,
+"word": "froid",
+"pos": "adj",
+"gloss": "cold (temperature); distant, unfriendly"
+},
+{
+"rank": 996,
+"word": "futur",
+"pos": "adj",
+"gloss": "future; future (what will happen)"
+},
+{
+"rank": 997,
+"word": "gaz",
+"pos": "noun",
+"gloss": "gas; flatulence"
+},
+{
+"rank": 998,
+"word": "malade",
+"pos": "adj",
+"gloss": "ill, unwell, sick; Mentally disturbed; crazy; nuts; mental"
+},
+{
+"rank": 999,
+"word": "pareil",
+"pos": "adj",
+"gloss": "such; like, alike, same"
+},
+{
+"rank": 1000,
+"word": "priver",
+"pos": "verb",
+"gloss": "to deprive"
+}
+]

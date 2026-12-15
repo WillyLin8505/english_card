@@ -66,6 +66,13 @@ DEPENDS: dict[str, list[str]] = {
 }
 
 
+def _depends(f: str, target: str) -> list[str]:
+    """DEPENDS plus card #1665: a French example's sense is judged against the
+    sentence's English translation, so that comes first."""
+    deps = DEPENDS.get(f, [])
+    return [*deps, "example_translation"] if f == "example_sense" and target == "fr" else deps
+
+
 def field_order(target: str, wanted: list[str] | None = None) -> list[str]:
     """Requested fields plus their dependencies, dependencies first."""
     available = [f.key for f in catalog.fields_for(target)]
@@ -73,7 +80,7 @@ def field_order(target: str, wanted: list[str] | None = None) -> list[str]:
     stack = list(need)
     while stack:
         f = stack.pop()
-        for d in DEPENDS.get(f, []):
+        for d in _depends(f, target):
             if d in available and d not in need:
                 need.add(d)
                 stack.append(d)
@@ -84,7 +91,7 @@ def field_order(target: str, wanted: list[str] | None = None) -> list[str]:
         if f in seen:
             return
         seen.add(f)
-        for d in DEPENDS.get(f, []):
+        for d in _depends(f, target):
             if d in need:
                 visit(d)
         out.append(f)

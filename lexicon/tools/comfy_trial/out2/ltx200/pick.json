@@ -1,0 +1,402 @@
+{
+ "porter": {
+  "still": 0,
+  "passed": null
+ },
+ "eau": {
+  "still": 0,
+  "passed": null
+ },
+ "livre": {
+  "still": 0,
+  "passed": null
+ },
+ "écrire": {
+  "still": 0,
+  "passed": null
+ },
+ "banane": {
+  "still": 0,
+  "passed": null
+ },
+ "lampe": {
+  "still": 0,
+  "passed": null
+ },
+ "dans": {
+  "still": 0,
+  "passed": null
+ },
+ "sur": {
+  "still": 0,
+  "passed": null
+ },
+ "sous": {
+  "still": 0,
+  "passed": null
+ },
+ "devant": {
+  "still": 0,
+  "passed": null
+ },
+ "derrière": {
+  "still": 0,
+  "passed": null
+ },
+ "entre": {
+  "still": 0,
+  "passed": null
+ },
+ "autour": {
+  "still": 0,
+  "passed": null
+ },
+ "merci": {
+  "still": 0,
+  "passed": null
+ },
+ "oui": {
+  "still": 0,
+  "passed": null
+ },
+ "non": {
+  "still": 0,
+  "passed": null
+ },
+ "sentir": {
+  "still": 0,
+  "passed": null
+ },
+ "jeu": {
+  "still": 0,
+  "passed": null
+ },
+ "soir": {
+  "still": 0,
+  "passed": null
+ },
+ "jean": {
+  "still": 0,
+  "passed": null
+ },
+ "équipe": {
+  "still": 0,
+  "passed": null
+ },
+ "porte": {
+  "still": 0,
+  "passed": null
+ },
+ "mère": {
+  "still": 0,
+  "passed": null
+ },
+ "père": {
+  "still": 0,
+  "passed": null
+ },
+ "fille": {
+  "still": 0,
+  "passed": null
+ },
+ "gros": {
+  "still": 0,
+  "passed": null
+ },
+ "donner": {
+  "still": 0,
+  "passed": null
+ },
+ "venir": {
+  "still": 0,
+  "passed": null
+ },
+ "fil": {
+  "still": 0,
+  "passed": null
+ },
+ "jeune": {
+  "still": 0,
+  "passed": null
+ },
+ "nuit": {
+  "still": 0,
+  "passed": null
+ },
+ "argent": {
+  "still": 0,
+  "passed": null
+ },
+ "tour": {
+  "still": 0,
+  "passed": null
+ },
+ "film": {
+  "still": 0,
+  "passed": null
+ },
+ "haut": {
+  "still": 0,
+  "passed": null
+ },
+ "arriver": {
+  "still": 0,
+  "passed": null
+ },
+ "fort": {
+  "still": 0,
+  "passed": null
+ },
+ "main": {
+  "still": 0,
+  "passed": null
+ },
+ "terre": {
+  "still": 0,
+  "passed": null
+ },
+ "matin": {
+  "still": 0,
+  "passed": null
+ },
+ "aider": {
+  "still": 0,
+  "passed": null
+ },
+ "beau": {
+  "still": 0,
+  "passed": null
+ },
+ "long": {
+  "still": 0,
+  "passed": null
+ },
+ "œil": {
+  "still": 0,
+  "passed": null
+ },
+ "école": {
+  "still": 0,
+  "passed": null
+ },
+ "pierre": {
+  "still": 0,
+  "passed": null
+ },
+ "rue": {
+  "still": 0,
+  "passed": null
+ },
+ "ami": {
+  "still": 0,
+  "passed": null
+ },
+ "livrer": {
+  "still": 0,
+  "passed": null
+ },
+ "musique": {
+  "still": 0,
+  "passed": null
+ },
+ "match": {
+  "still": 0,
+  "passed": null
+ },
+ "chambre": {
+  "still": 0,
+  "passed": null
+ },
+ "peur": {
+  "still": 0,
+  "passed": null
+ },
+ "police": {
+  "still": 0,
+  "passed": null
+ },
+ "lire": {
+  "still": 0,
+  "passed": null
+ },
+ "marché": {
+  "still": 0,
+  "passed": null
+ },
+ "train": {
+  "still": 0,
+  "passed": null
+ },
+ "fondre": {
+  "still": 0,
+  "passed": null
+ },
+ "montre": {
+  "still": 0,
+  "passed": null
+ },
+ "bus": {
+  "still": 0,
+  "passed": null
+ },
+ "colle": {
+  "still": 0,
+  "passed": null
+ },
+ "cahier": {
+  "still": 0,
+  "passed": null
+ },
+ "short": {
+  "still": 0,
+  "passed": null
+ },
+ "yaourt": {
+  "still": 0,
+  "passed": null
+ },
+ "poivre": {
+  "still": 0,
+  "passed": null
+ },
+ "gomme": {
+  "still": 0,
+  "passed": null
+ },
+ "boulangerie": {
+  "still": 0,
+  "passed": null
+ },
+ "casserole": {
+  "still": 0,
+  "passed": null
+ },
+ "écharpe": {
+  "still": 0,
+  "passed": null
+ },
+ "tortue": {
+  "still": 0,
+  "passed": null
+ },
+ "cartable": {
+  "still": 0,
+  "passed": null
+ },
+ "craie": {
+  "still": 0,
+  "passed": null
+ },
+ "fourchette": {
+  "still": 0,
+  "passed": null
+ },
+ "carotte": {
+  "still": 0,
+  "passed": null
+ },
+ "cuillère": {
+  "still": 0,
+  "passed": null
+ },
+ "confiture": {
+  "still": 0,
+  "passed": null
+ },
+ "poire": {
+  "still": 0,
+  "passed": null
+ },
+ "bonnet": {
+  "still": 0,
+  "passed": null
+ },
+ "trousse": {
+  "still": 0,
+  "passed": null
+ },
+ "jambon": {
+  "still": 0,
+  "passed": null
+ },
+ "armoire": {
+  "still": 0,
+  "passed": null
+ },
+ "pharmacie": {
+  "still": 0,
+  "passed": null
+ },
+ "crayon": {
+  "still": 0,
+  "passed": null
+ },
+ "fraise": {
+  "still": 0,
+  "passed": null
+ },
+ "baignoire": {
+  "still": 0,
+  "passed": null
+ },
+ "jupe": {
+  "still": 0,
+  "passed": null
+ },
+ "biscuit": {
+  "still": 0,
+  "passed": null
+ },
+ "pull": {
+  "still": 0,
+  "passed": null
+ },
+ "mouton": {
+  "still": 0,
+  "passed": null
+ },
+ "chaussette": {
+  "still": 0,
+  "passed": null
+ },
+ "miel": {
+  "still": 0,
+  "passed": null
+ },
+ "cravate": {
+  "still": 0,
+  "passed": null
+ },
+ "stylo": {
+  "still": 0,
+  "passed": null
+ },
+ "canapé": {
+  "still": 0,
+  "passed": null
+ },
+ "frigo": {
+  "still": 0,
+  "passed": null
+ },
+ "tomate": {
+  "still": 0,
+  "passed": null
+ },
+ "assiette": {
+  "still": 0,
+  "passed": null
+ },
+ "tasse": {
+  "still": 0,
+  "passed": null
+ },
+ "salade": {
+  "still": 0,
+  "passed": null
+ },
+ "gant": {
+  "still": 0,
+  "passed": null
+ }
+}
