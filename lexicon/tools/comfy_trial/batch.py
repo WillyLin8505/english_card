@@ -134,13 +134,18 @@ def judge_prompts(L, words, seed):
 
 # ---------------------------------------------------------------- 5. delivery
 def _guids(L, words):
-    """guid per lemma: the word list (scenes<set>.json 'guid'), then earlier deliveries, else the lemma itself."""
+    """guid per lemma: the word list (scenes<set>.json 'guid'), then earlier deliveries, else frt + sha1(lemma)[:12]
+    (the deck's rule for every note; 12/22 bench: a bare lemma as guid made import_delivery skip boire/prendre/courir)."""
     g = {w: v['guid'] for w, v in L.SCN.items() if v.get('guid')}
     prev = {}
     for f in sorted(NOTES.glob('delivery*/guid_animation.json')):
         for x in _rd(f, []):
-            prev[x['lemma']] = (x['guid'], x.get('media'))
-    return {w: g.get(w) or (prev.get(w) or (w, None))[0] for w in words}, {w: (prev.get(w) or (None, None))[1] for w in words}
+            if str(x['guid']).startswith('frt'):
+                prev[x['lemma']] = (x['guid'], x.get('media'))
+    def sha(w):
+        return 'frt' + hashlib.sha1(w.encode('utf-8')).hexdigest()[:12]
+    return ({w: g.get(w) or (prev.get(w) or (sha(w), None))[0] for w in words},
+            {w: (prev.get(w) or (None, None))[1] for w in words})
 
 
 def media_name(guid, lemma):
@@ -162,9 +167,13 @@ def delivery(L, words, verdicts, st, no_anim):
                        'replaces': old[w] if old[w] != name else None, 'seed': v['seed'], 'set': L.D.name,
                        'by': 'claude judge (#1692)'})
         else:
-            clear.append({'guid': guids[w], 'lemma': w, 'Animation': '', 'why': '兩支都沒過 Claude 判定：' + (v.get('why') or '')})
+            # 12/22 bench pitfall: a failed redo must not wipe an animation the card already has; import_delivery keeps a
+            # non-empty Animation unless the entry says force. failed.json keeps the reason for anim_fail_reasons.
+            clear.append({'guid': guids[w], 'lemma': w, 'Animation': '', 'keep_existing': True,
+                          'why': '兩支都沒過 Claude 判定：' + (v.get('why') or '')})
     for w, why in no_anim.items():
-        clear.append({'guid': guids[w], 'lemma': w, 'Animation': '', 'why': '不做動畫（畫之前預檢）：' + why})
+        clear.append({'guid': guids[w], 'lemma': w, 'Animation': '', 'keep_existing': True, 'why': '不做動畫（畫之前預檢）：' + why})
+    _wr(dd / 'failed.json', {w: (verdicts.get(w, {}).get('why') or '') for w in words if not verdicts.get(w, {}).get('ok')})
     _wr(dd / 'guid_animation.json', ga)
     _wr(dd / 'clear.json', clear)
     sheet(L, words, verdicts, dd / 'review_sheet.jpg')

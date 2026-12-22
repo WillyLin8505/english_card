@@ -72,11 +72,16 @@ def main(argv=None) -> int:
     want: dict[str, dict[str, str]] = collections.defaultdict(dict)
     for r in anim:
         want[r["guid"]]["Animation"] = r["Animation"]
+    # 12/22 bench pitfall: a redo that failed must not wipe an animation the card already has. A clear entry only
+    # empties a note whose Animation is already empty, unless it says "force": true (owner-approved removal, #1679).
+    soft_clear = set()
     for r in clear:
         if "Animation" in want.get(r["guid"], {}):
             print(f"GUID {r['guid']} ({r.get('lemma')}) is both replaced and cleared", file=sys.stderr)
             return 2
         want[r["guid"]]["Animation"] = ""
+        if not r.get("force"):
+            soft_clear.add(r["guid"])
     for g, fs in fields.items():
         want[g].update(fs)
     creates = {n["guid"]: n for n in new_notes}
@@ -132,6 +137,9 @@ def main(argv=None) -> int:
                 if k not in names:
                     print(f"unknown field {k}", file=sys.stderr)
                     return 2
+                if k == "Animation" and v == "" and g in soft_clear and n[k].strip():
+                    c["kept_existing_animation"] += 1
+                    continue
                 if n[k] != v:
                     n[k] = v
                     changed = True
@@ -141,6 +149,9 @@ def main(argv=None) -> int:
             else:
                 c["same"] += 1
         not_found = [g for g in want if g not in seen]
+        if not_found:
+            print(f"WARNING: {len(not_found)} guid(s) not in the deck (lemma used as guid? must be frt+sha1(lemma)[:12])",
+                  file=sys.stderr)
         did = col.decks.id(a.deck)
         for g, spec in creates.items():
             n = col.new_note(model)

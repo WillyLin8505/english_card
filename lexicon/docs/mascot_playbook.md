@@ -284,6 +284,11 @@
   - 用 GUID 更新，前後比對學習統計（卡片數、間隔、到期、複習次數、revlog），不能動到學習進度。
 - **坑 12：篩選牌組用牌組名稱搜尋找不到**（名稱裡有全形括號）。改用 note type 搜尋：`"note:French Top (layout A)" Animation:_*`。
 - 匯入之前一定要跑 `python lexicon/tools/deck/word_check.py --gate 90`。動畫通過率要算「需要動畫的字」。
+- **坑 13（12/22 基準測試）：重做沒過的字被 clear.json 清掉了原本合格的動畫**（ouvrir、donner），從備份還原才救回來。
+  規則就是上面第一條：不合格就保留舊的。現在 `batch.py` 的 clear 項目帶 `keep_existing: true`，`import_delivery.py` 遇到
+  卡上已有動畫就跳過（印 kept_existing_animation）；真的要清（像 #1679 人手）要在項目上寫 `"force": true`。
+- **坑 14（12/22）：guid 用 lemma 代替**（boire、prendre、courir 沒有 guid 就寫字本身），匯入時對不到卡、動畫沒進去。
+  guid 永遠是 `frt` + sha1(lemma)[:12]，`batch.py` 找不到就自己算；`import_delivery.py` 對不到會印 WARNING。
 
 ## 8. 給主人看的方式
 
