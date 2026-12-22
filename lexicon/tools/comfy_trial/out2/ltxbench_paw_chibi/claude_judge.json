@@ -1,12 +1,13 @@
 {
  "boire": {
-  "ok": false,
-  "why": "只碰杯子，沒有拿杯喝",
-  "seed": 1,
-  "q1": "no",
+  "ok": true,
+  "why": "拿著杯子喝水，水流有點怪",
+  "q1": "yes",
   "q6": "yes",
   "q7": "yes",
-  "q8": "no"
+  "q8": "no",
+  "seed": 2,
+  "by": "Claude Manager"
  },
  "manger": {
   "ok": true,
@@ -19,12 +20,13 @@
  },
  "prendre": {
   "ok": false,
-  "why": "只合掌後低頭，沒拿種子",
-  "seed": 1,
+  "why": "站在種子堆前舉爪，沒拿種子",
   "q1": "no",
   "q6": "no",
   "q7": "yes",
-  "q8": "no"
+  "q8": "no",
+  "seed": 2,
+  "by": "Claude Manager"
  },
  "crayon": {
   "ok": true,
@@ -56,38 +58,42 @@
  },
  "ouvrir": {
   "ok": false,
-  "why": "箱子擋住畫面，沒看到打開",
-  "seed": 1,
+  "why": "倉鼠跳進箱子裡，不是打開箱子",
   "q1": "no",
   "q6": "no",
   "q7": "yes",
-  "q8": "no"
+  "q8": "no",
+  "seed": 2,
+  "by": "Claude Manager"
  },
  "courir": {
   "ok": false,
-  "why": "只是低頭走動，不像奔跑",
-  "seed": 1,
+  "why": "只是坐著，末格糊掉，沒有跑",
   "q1": "no",
   "q6": "no",
   "q7": "yes",
-  "q8": "no"
+  "q8": "no",
+  "seed": 2,
+  "by": "Claude Manager"
  },
  "lampe": {
-  "ok": false,
-  "why": "沒有明顯發光檯燈，只是站著",
-  "seed": 1,
-  "q1": "no",
-  "q6": "no",
+  "ok": true,
+  "why": "發光檯燈清楚，倉鼠在燈下",
+  "q1": "yes",
+  "q6": "yes",
   "q7": "yes",
-  "q8": "no"
+  "q8": "no",
+  "seed": 2,
+  "by": "Claude Manager"
  },
  "donner": {
   "ok": false,
-  "why": "只抓著蝴蝶結，沒遞出禮物",
-  "seed": 1,
+  "why": "禮物在旁邊，張開雙臂沒遞出",
   "q1": "no",
   "q6": "no",
   "q7": "yes",
-  "q8": "no"
+  "q8": "no",
+  "seed": 2,
+  "by": "Claude Manager"
  }
 }
