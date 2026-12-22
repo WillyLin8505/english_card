@@ -11,7 +11,8 @@ def full_word(**over):
     ex = "".join(f'<li>phrase {i} <audio src="ex{i}.mp3"></audio></li>' for i in range(10))
     f = {"Word": "boire", "POS": "verbe", "IPA": "/bwaʁ/", "Meaning": "喝", "English": "to drink",
          "French": "avaler", "Examples": ex, "Etymology": "latin bibere", "Audio": "[sound:a.mp3]",
-         "Audio2": "[sound:b.mp3]", "Animation": '<img src="boire.webp">'}
+         "Audio2": "[sound:b.mp3]", "Animation": '<img src="boire.webp">',
+         "Conjugation": "je bois · tu bois", "Forms": ""}
     f.update(over)
     return f
 
@@ -84,3 +85,21 @@ def test_whitelisted_recording_passes_the_pron_check(tmp_path, monkeypatch):
 def test_every_whitelisted_file_has_a_reason():
     for f, v in wc.pron_whitelist().items():
         assert v.get("reason") and v.get("word"), f
+
+
+FOUR = ("masculin singulier : <b>bon</b> · masculin pluriel : <b>bons</b> · "
+        "féminin singulier : <b>bonne</b> · féminin pluriel : <b>bonnes</b>")
+
+
+def test_forms_must_be_complete_for_the_pos():
+    # owner 12/22「formes 形容詞變化都要完整」
+    assert kinds(full_word(Conjugation="")) == ["forms"]  # verb without conjugation
+    assert kinds(full_word(POS="adjectif", Conjugation="", Forms=FOUR)) == []
+    assert kinds(full_word(POS="adjectif", Conjugation="", Forms="pluriel : <b>bons</b>")) == ["forms"]
+    assert kinds(full_word(POS="déterminant", Conjugation="", Forms=FOUR)) == []
+    assert kinds(full_word(POS="nom · masculin", Conjugation="", Forms="singulier : <b>fil</b> · pluriel : <b>fils</b>")) == []
+    assert kinds(full_word(POS="nom · masculin", Conjugation="", Forms="pluriel : <b>fils</b>")) == ["forms"]
+    assert kinds(full_word(POS="nom · masculin", Conjugation="", Forms="pluriel : <b>gens</b> · toujours au pluriel")) == []
+    assert kinds(full_word(POS="numéral", Conjugation="", Forms="singulier : <b>million</b> · pluriel : <b>millions</b>")) == []
+    assert kinds(full_word(POS="adverbe", Conjugation="", Forms="invariable")) == []
+    assert kinds(full_word(POS="pronom", Conjugation="", Forms="")) == ["forms"]
