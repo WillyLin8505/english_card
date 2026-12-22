@@ -1,0 +1,8 @@
+[
+  {"dir": "t1_english_to_french", "name": "English → French",
+   "note": "owner 12/22: 看英文說明想法文字；背面兩段發音各唸兩次。原本的 French → English 卡改成這張，學習紀錄保留"},
+  {"dir": "t2_spelling", "name": "Spelling (type French)",
+   "note": "owner 12/22 拼字卡：只給英文，打出法文（{{type:Word}}）"},
+  {"dir": "t3_listening", "name": "Listening (audio only)",
+   "note": "owner 12/22 聽力卡：正面只有播放鍵，其他什麼都不放"}
+]

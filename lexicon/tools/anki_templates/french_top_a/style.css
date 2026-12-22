@@ -15,3 +15,11 @@
 .card .ex audio{height:26px;vertical-align:middle;max-width:100%}
 .card .play{display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;margin-left:6px;padding:0;vertical-align:-5px;border-radius:50%;border:1px solid #8f231c;background:#fbf6ea;color:#8f231c;font:11px/1 sans-serif;cursor:pointer;-webkit-tap-highlight-color:transparent}
 .card .play.on{background:#8f231c;color:#f6efe0}
+/* 12/22 three card types (owner): English→French, spelling, listening */
+.card .q{font:600 30px/1.3 Georgia,serif;text-align:center;color:#0b4f9c;margin:14px 0 4px}
+.card .hint{text-align:center;color:#7b6a4e;font-style:italic;font-size:15px;margin-bottom:6px}
+.card .anim{text-align:center;margin:8px 0}.card .anim img{max-width:260px;height:auto}
+.card .qen{border-top:1px solid #d9cdb0;margin-top:8px;font-size:16px}
+.card .big{margin:40px 0}.card .big .replay-button svg{width:72px;height:72px}
+.card input#typeans{font:20px Georgia,serif;text-align:center;width:90%;max-width:420px;padding:6px;border:1px solid #b9a780;border-radius:6px;background:#fbf6ea;color:#2b2218}
+.card code#typeans{font:22px Georgia,serif}
