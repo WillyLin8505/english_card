@@ -378,3 +378,5 @@
 - 推廣網站的主角在 `docs/deck_landing/config/site.js`，換動物只改設定。動畫牆改完要重跑 `lexicon/tools/promo/build_landing_samples.py`。
 - 發音：第二段錄音不一定都是真人錄音（12/14：611 Wikimedia、339 其他、50 Piper 合成）。對外說明要照實寫。
 - 發音檢查（`pron_check.py`）：先用 small 模型聽全部，有疑問的再用 large-v3-turbo 複聽。很短的字（à、en、on、ce）辨識本來就不準，不算錯。
+
+- **收尾（12/22 主人「清掉」）**：每批 delivery 匯入 Anki 之後，out2/<set>/start、clip 和頂層的舊 GIF/PNG 都是可重做的中間檔，可以刪；留 *.json、final/*.webp、delivery/。12/22 一次清了 4,067 檔 10.7 GB（11 GB → 447 MB）。先列清單（out2_cleanup_list 的方式）再刪，別直接刪整個資料夾。
