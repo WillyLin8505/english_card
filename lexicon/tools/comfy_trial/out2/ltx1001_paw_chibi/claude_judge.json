@@ -1,0 +1,162 @@
+{
+ "tableau": {
+  "ok": true,
+  "why": "身後有框起來的花畫",
+  "seed": 2,
+  "q1": "yes",
+  "q6": "yes",
+  "q7": "yes",
+  "q8": "no",
+  "by": "Claude Manager"
+ },
+ "bébé": {
+  "ok": true,
+  "why": "小倉鼠在粉紅小床上",
+  "seed": 1,
+  "q1": "yes",
+  "q6": "yes",
+  "q7": "yes",
+  "q8": "no",
+  "by": "Claude Manager"
+ },
+ "choisir": {
+  "ok": false,
+  "why": "蘋果和草莓中間沒有選的動作",
+  "seed": 2,
+  "q1": "no",
+  "q6": "no",
+  "q7": "yes",
+  "q8": "no",
+  "by": "Claude Manager"
+ },
+ "côte": {
+  "ok": true,
+  "why": "海邊沙灘、海浪和岩岸清楚",
+  "seed": 1,
+  "q1": "yes",
+  "q6": "yes",
+  "q7": "yes",
+  "q8": "no",
+  "by": "Claude Manager"
+ },
+ "vendre": {
+  "ok": false,
+  "why": "站在水果攤前，沒有賣的動作，末格走出畫面",
+  "seed": 2,
+  "q1": "no",
+  "q6": "no",
+  "q7": "yes",
+  "q8": "no",
+  "by": "Claude Manager"
+ },
+ "avocat": {
+  "ok": true,
+  "why": "穿律師袍站在法庭",
+  "seed": 1,
+  "q1": "yes",
+  "q6": "yes",
+  "q7": "yes",
+  "q8": "no",
+  "by": "Claude Manager"
+ },
+ "magnifique": {
+  "ok": true,
+  "why": "山上夕陽壯麗，倉鼠在看",
+  "seed": 1,
+  "q1": "yes",
+  "q6": "yes",
+  "q7": "yes",
+  "q8": "no",
+  "by": "Claude Manager"
+ },
+ "musée": {
+  "ok": true,
+  "why": "美術館長廊兩側有畫",
+  "seed": 1,
+  "q1": "yes",
+  "q6": "yes",
+  "q7": "yes",
+  "q8": "no",
+  "by": "Claude Manager"
+ },
+ "prince": {
+  "ok": true,
+  "why": "戴皇冠披紅斗篷在城堡",
+  "seed": 1,
+  "q1": "yes",
+  "q6": "yes",
+  "q7": "yes",
+  "q8": "no",
+  "by": "Claude Manager"
+ },
+ "rentrer": {
+  "ok": false,
+  "why": "在門口張望，沒看到走進屋",
+  "seed": 2,
+  "q1": "no",
+  "q6": "no",
+  "q7": "yes",
+  "q8": "no",
+  "by": "Claude Manager"
+ },
+ "sac": {
+  "ok": true,
+  "why": "大皮包在倉鼠旁邊",
+  "seed": 1,
+  "q1": "yes",
+  "q6": "yes",
+  "q7": "yes",
+  "q8": "no",
+  "by": "Claude Manager"
+ },
+ "secrétaire": {
+  "ok": true,
+  "why": "戴眼鏡坐在辦公桌，拿著電話線",
+  "seed": 1,
+  "q1": "yes",
+  "q6": "yes",
+  "q7": "yes",
+  "q8": "no",
+  "by": "Claude Manager"
+ },
+ "siège": {
+  "ok": false,
+  "why": "沙發在後面，倉鼠坐地上",
+  "seed": 2,
+  "q1": "no",
+  "q6": "no",
+  "q7": "yes",
+  "q8": "no",
+  "by": "Claude Manager"
+ },
+ "vent": {
+  "ok": false,
+  "why": "花樹下舉爪，看不出風",
+  "seed": 2,
+  "q1": "no",
+  "q6": "no",
+  "q7": "yes",
+  "q8": "no",
+  "by": "Claude Manager"
+ },
+ "bouche": {
+  "ok": true,
+  "why": "特寫張大嘴巴",
+  "seed": 1,
+  "q1": "yes",
+  "q6": "yes",
+  "q7": "yes",
+  "q8": "no",
+  "by": "Claude Manager"
+ },
+ "boucher": {
+  "ok": false,
+  "why": "在石頭間低頭，沒拿石頭塞洞",
+  "seed": 2,
+  "q1": "no",
+  "q6": "no",
+  "q7": "yes",
+  "q8": "no",
+  "by": "Claude Manager"
+ }
+}
