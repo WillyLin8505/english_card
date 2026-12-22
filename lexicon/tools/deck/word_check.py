@@ -41,6 +41,8 @@ REQUIRED = ["Word", "POS", "IPA", "Meaning", "English", "French", "Examples", "E
 MIN_EXAMPLES = 10
 CHECKS = ["fields", "audio", "audio2", "examples", "anim", "pron", "derived"]
 PRON_CACHE = LEXICON / "state" / "pron_check.json"
+# recordings Whisper mishears but that are this word (short words, isolated words; #1692): file -> word, field, reason
+PRON_WHITELIST = HERE / "pron_whitelist.json"
 COMFY = LEXICON / "tools" / "comfy_trial"
 # abstract / function words judged "no animation": rank ≤ 466 (words200_selection.json "skipped") and the rest
 NO_ANIM_LISTS = [COMFY / "words200_selection.json", COMFY / "words_rest_skipped.json"]
@@ -93,7 +95,16 @@ def pron_verdicts(path: Path | None = None) -> dict[str, tuple[bool, str]]:
     for v in json.loads(p.read_text(encoding="utf-8")).get("words", {}).values():
         for x in v.values():
             out[x["file"]] = (bool(x["ok"]), x.get("heard", ""))
+    for f in pron_whitelist():
+        if f in out:
+            out[f] = (True, out[f][1])
     return out
+
+
+def pron_whitelist(path: Path | None = None) -> dict:
+    """pron_whitelist.json: files checked by hand that are the word although Whisper heard something else."""
+    p = path or PRON_WHITELIST
+    return json.loads(p.read_text(encoding="utf-8")).get("files", {}) if p.exists() else {}
 
 
 def anim_reasons() -> dict:

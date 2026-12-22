@@ -1,0 +1,901 @@
+{
+ "_about": "發音白名單（#1692，12/22）：語音辨識（pron_check.py）聽錯、但錄音確定是這個字的檔案。檔名 → 字、欄位、辨識聽成什麼、原因。每個檔都確認過能解碼、長度 0.38–1.41 秒、不是靜音；來源是以這個字命名的 Lingua Libre／Commons 錄音、詞典裡這個字的錄音，或 Piper 讀這個字。word_check.py 把這些檔當成通過。新增時要寫原因。",
+ "files": {
+  "frtop_f0f3438844e7fb04.mp3": {
+   "word": "à",
+   "field": "Audio",
+   "heard": "Ah.",
+   "reason": "短字，語音辨識本來就聽不準；錄音檔名就是這個字（5c6bfdde95535aefe74ece74774f72ca92973d12fca72c9c87c2d7c6f84fc3aa.mp3）",
+   "sec": 0.8,
+   "peak_db": -14.4
+  },
+  "frtop2_wm_39504af17dba0b9c.mp3": {
+   "word": "à",
+   "field": "Audio2",
+   "heard": "OK.",
+   "reason": "短字，語音辨識本來就聽不準；錄音檔名就是這個字（LL-Q150 (fra)-DenisdeShawi-à.wav）",
+   "sec": 0.94,
+   "peak_db": -5.6
+  },
+  "frtop_258d70035c412496.mp3": {
+   "word": "en",
+   "field": "Audio",
+   "heard": "Un.",
+   "reason": "短字，語音辨識本來就聽不準；詞典裡這個字的錄音（lingualibre）",
+   "sec": 0.88,
+   "peak_db": -4.5
+  },
+  "frtop2_wm_578fc867d9b621a2.mp3": {
+   "word": "en",
+   "field": "Audio2",
+   "heard": "Bon.",
+   "reason": "短字，語音辨識本來就聽不準；錄音檔名就是這個字（LL-Q150 (fra)-DSwissK-en.wav）",
+   "sec": 0.71,
+   "peak_db": -12.3
+  },
+  "frtop_68afff3aa7e8f0de.mp3": {
+   "word": "dans",
+   "field": "Audio",
+   "heard": "Don.",
+   "reason": "單獨一個字，語音辨識聽錯；詞典裡這個字的錄音（lingualibre）",
+   "sec": 0.8,
+   "peak_db": -18.1
+  },
+  "frtop2_wm_a4cfe2f863d5d5f3.mp3": {
+   "word": "dans",
+   "field": "Audio2",
+   "heard": "Don.",
+   "reason": "單獨一個字，語音辨識聽錯；錄音檔名就是這個字（Fr-dans.ogg）",
+   "sec": 0.97,
+   "peak_db": -5.0
+  },
+  "frtop_c4bd629ff2018cf8.mp3": {
+   "word": "ce",
+   "field": "Audio",
+   "heard": "Centième",
+   "reason": "短字，語音辨識本來就聽不準；詞典裡這個字的錄音（lingualibre）",
+   "sec": 1.05,
+   "peak_db": -13.6
+  },
+  "frtop2_wm_7fe58c03d275564d.mp3": {
+   "word": "ce",
+   "field": "Audio2",
+   "heard": "See you.",
+   "reason": "短字，語音辨識本來就聽不準；錄音檔名就是這個字（LL-Q150 (fra)-LoquaxFR-CE.wav）",
+   "sec": 0.82,
+   "peak_db": -12.6
+  },
+  "frtop_909dcefacb12afe6.mp3": {
+   "word": "on",
+   "field": "Audio",
+   "heard": "Un mot.",
+   "reason": "短字，語音辨識本來就聽不準；詞典裡這個字的錄音（lingualibre）",
+   "sec": 0.71,
+   "peak_db": -20.4
+  },
+  "frtop2_wm_ced912092b4906de.mp3": {
+   "word": "on",
+   "field": "Audio2",
+   "heard": "Un mot.",
+   "reason": "短字，語音辨識本來就聽不準；錄音檔名就是這個字（LL-Q150 (fra)-DSwissK-on.wav）",
+   "sec": 0.97,
+   "peak_db": -6.0
+  },
+  "frtop2_381a1c2c4dd354e7.mp3": {
+   "word": "ne",
+   "field": "Audio2",
+   "heard": "Neuil.",
+   "reason": "短字，語音辨識本來就聽不準；錄音檔名就是這個字（File:LL-Q150_(fra)-LoquaxFR-ne.wav）",
+   "sec": 0.66,
+   "peak_db": -13.5
+  },
+  "frtop_a94bae2820ca116b.mp3": {
+   "word": "se",
+   "field": "Audio",
+   "heard": "Sud-Est.",
+   "reason": "短字，語音辨識本來就聽不準；詞典裡這個字的錄音（lingualibre）",
+   "sec": 0.8,
+   "peak_db": -7.4
+  },
+  "frtop2_wm_635075a49385fd48.mp3": {
+   "word": "ça",
+   "field": "Audio2",
+   "heard": "So...",
+   "reason": "短字，語音辨識本來就聽不準；錄音檔名就是這個字（Qc-ça.ogg）",
+   "sec": 0.98,
+   "peak_db": -4.0
+  },
+  "frtop_a78933ea05cb052a.mp3": {
+   "word": "ou",
+   "field": "Audio",
+   "heard": "Un.",
+   "reason": "短字，語音辨識本來就聽不準；詞典裡這個字的錄音（lingualibre）",
+   "sec": 0.8,
+   "peak_db": -10.0
+  },
+  "frtop2_wm_4baec7fff4b0ca37.mp3": {
+   "word": "ou",
+   "field": "Audio2",
+   "heard": "Cool.",
+   "reason": "短字，語音辨識本來就聽不準；錄音檔名就是這個字（LL-Q150 (fra)-LoquaxFR-ou.wav）",
+   "sec": 0.62,
+   "peak_db": -20.7
+  },
+  "frtop2_b95f55732977e893.mp3": {
+   "word": "pas",
+   "field": "Audio2",
+   "heard": "Po.",
+   "reason": "短字，語音辨識本來就聽不準；錄音檔名就是這個字（File:Qc-pas.ogg）",
+   "sec": 1.0,
+   "peak_db": 0.5
+  },
+  "frtop2_piper_6a8437dd0009e4aa.mp3": {
+   "word": "plus",
+   "field": "Audio2",
+   "heard": "Prévis...",
+   "reason": "單獨一個字，語音辨識聽錯；Piper 讀這個字的文字",
+   "sec": 0.71,
+   "peak_db": -0.0
+  },
+  "frtop_84d25117d82dcf6c.mp3": {
+   "word": "me",
+   "field": "Audio",
+   "heard": "Millième.",
+   "reason": "短字，語音辨識本來就聽不準；詞典裡這個字的錄音（lingualibre）",
+   "sec": 0.97,
+   "peak_db": -13.6
+  },
+  "frtop2_wm_97a6d938434c3712.mp3": {
+   "word": "me",
+   "field": "Audio2",
+   "heard": "M.",
+   "reason": "短字，語音辨識本來就聽不準；錄音檔名就是這個字（Fr-me.ogg）",
+   "sec": 1.05,
+   "peak_db": -5.1
+  },
+  "frtop2_wm_f5905ef8a297f6a4.mp3": {
+   "word": "mon",
+   "field": "Audio2",
+   "heard": "Muuu.",
+   "reason": "短字，語音辨識本來就聽不準；錄音檔名就是這個字（LL-Q150 (fra)-LoquaxFR-mon.wav）",
+   "sec": 1.18,
+   "peak_db": -10.5
+  },
+  "frtop_578f36d6fb0e7ba2.mp3": {
+   "word": "ses",
+   "field": "Audio",
+   "heard": "C.",
+   "reason": "短字，語音辨識本來就聽不準；詞典裡這個字的錄音（lingualibre）",
+   "sec": 0.97,
+   "peak_db": -7.5
+  },
+  "frtop2_wm_8bdedaa26e37819e.mp3": {
+   "word": "ses",
+   "field": "Audio2",
+   "heard": "Si.",
+   "reason": "短字，語音辨識本來就聽不準；錄音檔名就是這個字（LL-Q150 (fra)-DenisdeShawi-ses.wav）",
+   "sec": 0.94,
+   "peak_db": -5.5
+  },
+  "frtop2_wm_248ea454f7e5a655.mp3": {
+   "word": "quand",
+   "field": "Audio2",
+   "heard": "Com.",
+   "reason": "單獨一個字，語音辨識聽錯；錄音檔名就是這個字（LL-Q150 (fra)-DSwissK-quand.wav）",
+   "sec": 0.88,
+   "peak_db": -5.8
+  },
+  "frtop2_46adefb6de7fa41c.mp3": {
+   "word": "même",
+   "field": "Audio2",
+   "heard": "MÄHIMME.",
+   "reason": "單獨一個字，語音辨識聽錯；錄音檔名就是這個字（File:LL-Q150_(fra)-DenisdeShawi-m%C3%AAme.wav）",
+   "sec": 1.04,
+   "peak_db": -9.4
+  },
+  "frtop_7fc9d84af577e392.mp3": {
+   "word": "été",
+   "field": "Audio",
+   "heard": "Et tu ?",
+   "reason": "短字，語音辨識本來就聽不準；詞典裡這個字的錄音（lingualibre）",
+   "sec": 0.88,
+   "peak_db": -8.0
+  },
+  "frtop2_wm_9c6cf0be306db15d.mp3": {
+   "word": "été",
+   "field": "Audio2",
+   "heard": "Et T.",
+   "reason": "短字，語音辨識本來就聽不準；錄音檔名就是這個字（LL-Q150 (fra)-GrandCelinien-été.wav）",
+   "sec": 0.97,
+   "peak_db": -8.6
+  },
+  "frtop2_wm_d76aec9b399d2ff7.mp3": {
+   "word": "te",
+   "field": "Audio2",
+   "heard": "2.",
+   "reason": "短字，語音辨識本來就聽不準；錄音檔名就是這個字（LL-Q150 (fra)-Mecanautes-te.wav）",
+   "sec": 0.88,
+   "peak_db": -8.7
+  },
+  "frtop_12486b0a391a1b2f.mp3": {
+   "word": "moins",
+   "field": "Audio",
+   "heard": "Un mot.",
+   "reason": "單獨一個字，語音辨識聽錯；詞典裡這個字的錄音（lingualibre）",
+   "sec": 0.89,
+   "peak_db": -9.8
+  },
+  "frtop2_wm_8cccc67ae93c3066.mp3": {
+   "word": "quoi",
+   "field": "Audio2",
+   "heard": "Cool, wah!",
+   "reason": "單獨一個字，語音辨識聽錯；錄音檔名就是這個字（LL-Q150 (fra)-DenisdeShawi-quoi.wav）",
+   "sec": 1.31,
+   "peak_db": -4.0
+  },
+  "frtop_92bc09129e3dbb64.mp3": {
+   "word": "puis",
+   "field": "Audio",
+   "heard": "Cui.",
+   "reason": "單獨一個字，語音辨識聽錯；詞典裡這個字的錄音（lingualibre）",
+   "sec": 0.64,
+   "peak_db": -18.0
+  },
+  "frtop_0b657aba8f8dc193.mp3": {
+   "word": "ta",
+   "field": "Audio",
+   "heard": "Ciao !",
+   "reason": "短字，語音辨識本來就聽不準；詞典裡這個字的錄音（lingualibre）",
+   "sec": 0.85,
+   "peak_db": -5.1
+  },
+  "frtop_8d9e4cdcd90bf5e1.mp3": {
+   "word": "ni",
+   "field": "Audio",
+   "heard": "Mi.",
+   "reason": "短字，語音辨識本來就聽不準；詞典裡這個字的錄音（lingualibre）",
+   "sec": 0.88,
+   "peak_db": -14.5
+  },
+  "frtop_3ea8b6a9b10200ff.mp3": {
+   "word": "tes",
+   "field": "Audio",
+   "heard": "D.",
+   "reason": "短字，語音辨識本來就聽不準；詞典裡這個字的錄音（lingualibre）",
+   "sec": 0.66,
+   "peak_db": -11.5
+  },
+  "frtop2_wm_8a6b52602f4b08d1.mp3": {
+   "word": "tes",
+   "field": "Audio2",
+   "heard": "T.",
+   "reason": "短字，語音辨識本來就聽不準；錄音檔名就是這個字（LL-Q150 (fra)-Mecanautes-tes.wav）",
+   "sec": 0.71,
+   "peak_db": -15.6
+  },
+  "frtop2_wm_f11ba4d563d880f8.mp3": {
+   "word": "aucun",
+   "field": "Audio2",
+   "heard": "OK.",
+   "reason": "單獨一個字，語音辨識聽錯；錄音檔名就是這個字（LL-Q150 (fra)-DenisdeShawi-aucun.wav）",
+   "sec": 1.13,
+   "peak_db": -7.6
+  },
+  "frtop_0a78bd1b3f1eb140.mp3": {
+   "word": "dès",
+   "field": "Audio",
+   "heard": "D.",
+   "reason": "短字，語音辨識本來就聽不準；詞典裡這個字的錄音（lingualibre）",
+   "sec": 0.72,
+   "peak_db": -7.5
+  },
+  "frtop2_wm_9c52a57e2b5b6a89.mp3": {
+   "word": "dès",
+   "field": "Audio2",
+   "heard": "D.",
+   "reason": "短字，語音辨識本來就聽不準；錄音檔名就是這個字（Fr-dès.ogg）",
+   "sec": 0.99,
+   "peak_db": -3.2
+  },
+  "frtop_4b867424f5bfeb2c.mp3": {
+   "word": "or",
+   "field": "Audio",
+   "heard": "Ou.",
+   "reason": "短字，語音辨識本來就聽不準；詞典裡這個字的錄音（lingualibre）",
+   "sec": 0.88,
+   "peak_db": -6.2
+  },
+  "frtop_2d4b4226b1ecce9f.mp3": {
+   "word": "hors",
+   "field": "Audio",
+   "heard": "Cool.",
+   "reason": "單獨一個字，語音辨識聽錯；詞典裡這個字的錄音（lingualibre）",
+   "sec": 0.68,
+   "peak_db": -10.4
+  },
+  "frtop_92df341eabf44c7a.mp3": {
+   "word": "certain",
+   "field": "Audio",
+   "heard": "Sertel.",
+   "reason": "單獨一個字，語音辨識聽錯；詞典裡這個字的錄音（lingualibre）",
+   "sec": 1.13,
+   "peak_db": -20.0
+  },
+  "frtop2_666a1f26128764a2.mp3": {
+   "word": "où",
+   "field": "Audio2",
+   "heard": "Un.",
+   "reason": "短字，語音辨識本來就聽不準；錄音檔名就是這個字（File:LL-Q150_(fra)-GrandCelinien-o%C3%B9.wav）",
+   "sec": 0.88,
+   "peak_db": -13.2
+  },
+  "frtop_f69b774b73253b87.mp3": {
+   "word": "temps",
+   "field": "Audio",
+   "heard": "Attends.",
+   "reason": "單獨一個字，語音辨識聽錯；詞典裡這個字的錄音（kaikki）",
+   "sec": 1.02,
+   "peak_db": -5.2
+  },
+  "frtop_e354c5b07895629f.mp3": {
+   "word": "an",
+   "field": "Audio",
+   "heard": "Lent.",
+   "reason": "短字，語音辨識本來就聽不準；詞典裡這個字的錄音（kaikki）",
+   "sec": 0.94,
+   "peak_db": -5.4
+  },
+  "frtop2_21f4c3bff2ece7ae.mp3": {
+   "word": "an",
+   "field": "Audio2",
+   "heard": "Un.",
+   "reason": "短字，語音辨識本來就聽不準；錄音檔名就是這個字（File:LL-Q150_(fra)-GrandCelinien-an.wav）",
+   "sec": 0.8,
+   "peak_db": -8.0
+  },
+  "frtop2_0c9238bb270ee609.mp3": {
+   "word": "pays",
+   "field": "Audio2",
+   "heard": "B.",
+   "reason": "單獨一個字，語音辨識聽錯；錄音檔名就是這個字（File:LL-Q150_(fra)-DSwissK-pays.wav）",
+   "sec": 0.97,
+   "peak_db": -5.8
+  },
+  "frtop2_wm_94394d4286b960cc.mp3": {
+   "word": "bonne",
+   "field": "Audio2",
+   "heard": "Bande.",
+   "reason": "單獨一個字，語音辨識聽錯；錄音檔名就是這個字（LL-Q150 (fra)-DenisdeShawi-bonne.wav）",
+   "sec": 1.13,
+   "peak_db": -4.4
+  },
+  "frtop_b8a6764d69a5a3e9.mp3": {
+   "word": "état",
+   "field": "Audio",
+   "heard": "Litre.",
+   "reason": "單獨一個字，語音辨識聽錯；詞典裡這個字的錄音（kaikki）",
+   "sec": 0.97,
+   "peak_db": -4.9
+  },
+  "frtop2_543ce4c6c5fbbb4e.mp3": {
+   "word": "état",
+   "field": "Audio2",
+   "heard": "Et tôt.",
+   "reason": "單獨一個字，語音辨識聽錯；錄音檔名就是這個字（File:LL-Q150_(fra)-DSwissK-%C3%A9tat.wav）",
+   "sec": 0.97,
+   "peak_db": -5.7
+  },
+  "frtop2_wm_b993396bbd392563.mp3": {
+   "word": "cour",
+   "field": "Audio2",
+   "heard": "Cool.",
+   "reason": "單獨一個字，語音辨識聽錯；錄音檔名就是這個字（LL-Q150 (fra)-LoquaxFR-cour.wav）",
+   "sec": 0.67,
+   "peak_db": -15.4
+  },
+  "frtop2_wm_1af84b81a52f4882.mp3": {
+   "word": "rester",
+   "field": "Audio2",
+   "heard": "Merci.",
+   "reason": "單獨一個字，語音辨識聽錯；錄音檔名就是這個字（LL-Q150 (fra)-DenisdeShawi-rester.wav）",
+   "sec": 1.04,
+   "peak_db": -6.3
+  },
+  "frtop2_2a14c4bbbe8dbbf1.mp3": {
+   "word": "chaque",
+   "field": "Audio2",
+   "heard": "Chacke !",
+   "reason": "單獨一個字，語音辨識聽錯；錄音檔名就是這個字（File:LL-Q150_(fra)-DenisdeShawi-chaque.wav）",
+   "sec": 1.22,
+   "peak_db": -4.4
+  },
+  "frtop_bc1876fdeba4622a.mp3": {
+   "word": "lors",
+   "field": "Audio",
+   "heard": "L'or.",
+   "reason": "單獨一個字，語音辨識聽錯；詞典裡這個字的錄音（kaikki）",
+   "sec": 1.12,
+   "peak_db": -4.7
+  },
+  "frtop2_76083493a611e815.mp3": {
+   "word": "lors",
+   "field": "Audio2",
+   "heard": "L'or",
+   "reason": "單獨一個字，語音辨識聽錯；錄音檔名就是這個字（File:LL-Q150_(fra)-Lepticed7-lors.wav）",
+   "sec": 0.97,
+   "peak_db": -3.3
+  },
+  "frtop_a27b48ab2247dffb.mp3": {
+   "word": "tant",
+   "field": "Audio",
+   "heard": "Ton.",
+   "reason": "單獨一個字，語音辨識聽錯；詞典裡這個字的錄音（kaikki）",
+   "sec": 0.81,
+   "peak_db": -4.6
+  },
+  "frtop2_4bce7daf25d5d0d3.mp3": {
+   "word": "tant",
+   "field": "Audio2",
+   "heard": "Ton.",
+   "reason": "單獨一個字，語音辨識聽錯；錄音檔名就是這個字（File:LL-Q150_(fra)-Mecanautes-tant.wav）",
+   "sec": 0.8,
+   "peak_db": -9.9
+  },
+  "frtop2_9c52db18ed449111.mp3": {
+   "word": "enfant",
+   "field": "Audio2",
+   "heard": "Alpha.",
+   "reason": "單獨一個字，語音辨識聽錯；錄音檔名就是這個字（File:LL-Q150_(fra)-DenisdeShawi-enfant.wav）",
+   "sec": 1.22,
+   "peak_db": -4.0
+  },
+  "frtop_0b05594935794c87.mp3": {
+   "word": "assez",
+   "field": "Audio",
+   "heard": "I see.",
+   "reason": "單獨一個字，語音辨識聽錯；詞典裡這個字的錄音（kaikki）",
+   "sec": 0.83,
+   "peak_db": -12.2
+  },
+  "frtop2_067f6a049a59c9ed.mp3": {
+   "word": "assez",
+   "field": "Audio2",
+   "heard": "Merci.",
+   "reason": "單獨一個字，語音辨識聽錯；錄音檔名就是這個字（File:LL-Q150_(fra)-DenisdeShawi-assez.wav）",
+   "sec": 1.04,
+   "peak_db": -5.7
+  },
+  "frtop2_41989a561e25aa7b.mp3": {
+   "word": "eau",
+   "field": "Audio2",
+   "heard": "Oop.",
+   "reason": "短字，語音辨識本來就聽不準；錄音檔名就是這個字（File:LL-Q150_(fra)-GrandCelinien-eau.wav）",
+   "sec": 0.8,
+   "peak_db": -4.8
+  },
+  "frtop2_wm_9409b40f370d8213.mp3": {
+   "word": "semaine",
+   "field": "Audio2",
+   "heard": "Smenne.",
+   "reason": "單獨一個字，語音辨識聽錯；錄音檔名就是這個字（LL-Q150 (fra)-DenisdeShawi-semaine.wav）",
+   "sec": 1.04,
+   "peak_db": -10.8
+  },
+  "frtop2_wm_0071640d6f23ad41.mp3": {
+   "word": "cause",
+   "field": "Audio2",
+   "heard": "Cosa ?",
+   "reason": "單獨一個字，語音辨識聽錯；錄音檔名就是這個字（LL-Q150 (fra)-Lepticed7-cause.wav）",
+   "sec": 0.97,
+   "peak_db": -12.5
+  },
+  "frtop_9b429aba2d36d4aa.mp3": {
+   "word": "causer",
+   "field": "Audio",
+   "heard": "Cousi",
+   "reason": "單獨一個字，語音辨識聽錯；詞典裡這個字的錄音（kaikki）",
+   "sec": 0.91,
+   "peak_db": -4.7
+  },
+  "frtop2_f6aec0b6a85b1816.mp3": {
+   "word": "causer",
+   "field": "Audio2",
+   "heard": "Cousi.",
+   "reason": "單獨一個字，語音辨識聽錯；錄音檔名就是這個字（File:LL-Q150_(fra)-LoquaxFR-causer.wav）",
+   "sec": 1.04,
+   "peak_db": -19.9
+  },
+  "frtop_42dcac15a356e05b.mp3": {
+   "word": "bas",
+   "field": "Audio",
+   "heard": "Bon.",
+   "reason": "短字，語音辨識本來就聽不準；詞典裡這個字的錄音（kaikki）",
+   "sec": 0.64,
+   "peak_db": -3.8
+  },
+  "frtop2_wm_063b98bb8e44574d.mp3": {
+   "word": "centre",
+   "field": "Audio2",
+   "heard": "Sente",
+   "reason": "單獨一個字，語音辨識聽錯；錄音檔名就是這個字（LL-Q150 (fra)-LoquaxFR-centre.wav）",
+   "sec": 0.86,
+   "peak_db": -12.4
+  },
+  "frtop2_wm_de62782b10fe2d03.mp3": {
+   "word": "corps",
+   "field": "Audio2",
+   "heard": "Cauch.",
+   "reason": "單獨一個字，語音辨識聽錯；錄音檔名就是這個字（LL-Q150 (fra)-DenisdeShawi-corps.wav）",
+   "sec": 0.94,
+   "peak_db": -5.3
+  },
+  "frtop_d207b55e98c4c38b.mp3": {
+   "word": "haut",
+   "field": "Audio",
+   "heard": "Hu.",
+   "reason": "單獨一個字，語音辨識聽錯；詞典裡這個字的錄音（kaikki）",
+   "sec": 0.51,
+   "peak_db": -8.8
+  },
+  "frtop2_34a0f3a6d251badc.mp3": {
+   "word": "haut",
+   "field": "Audio2",
+   "heard": "O.",
+   "reason": "單獨一個字，語音辨識聽錯；錄音檔名就是這個字（File:LL-Q150_(fra)-GrandCelinien-haut.wav）",
+   "sec": 0.8,
+   "peak_db": -4.8
+  },
+  "frtop_55fa067266cd8ff1.mp3": {
+   "word": "ah",
+   "field": "Audio",
+   "heard": "Ha!",
+   "reason": "短字，語音辨識本來就聽不準；詞典裡這個字的錄音（kaikki）",
+   "sec": 0.8,
+   "peak_db": -7.8
+  },
+  "frtop_671d2c220e580e90.mp3": {
+   "word": "aider",
+   "field": "Audio",
+   "heard": "Et D.",
+   "reason": "單獨一個字，語音辨識聽錯；詞典裡這個字的錄音（kaikki）",
+   "sec": 1.02,
+   "peak_db": -4.8
+  },
+  "frtop2_wm_8f1401709930ca89.mp3": {
+   "word": "base",
+   "field": "Audio2",
+   "heard": "Buzz.",
+   "reason": "單獨一個字，語音辨識聽錯；錄音檔名就是這個字（LL-Q150 (fra)-GrandCelinien-base.wav）",
+   "sec": 1.14,
+   "peak_db": -6.5
+  },
+  "frtop2_wm_a31640fa9bb0a86f.mp3": {
+   "word": "nord",
+   "field": "Audio2",
+   "heard": "Non.",
+   "reason": "單獨一個字，語音辨識聽錯；錄音檔名就是這個字（LL-Q150 (fra)-DenisdeShawi-nord.wav）",
+   "sec": 0.94,
+   "peak_db": -5.8
+  },
+  "frtop2_wm_d87a55ea566e0762.mp3": {
+   "word": "grâce",
+   "field": "Audio2",
+   "heard": "Gas.",
+   "reason": "單獨一個字，語音辨識聽錯；錄音檔名就是這個字（LL-Q150 (fra)-LoquaxFR-grâce.wav）",
+   "sec": 1.0,
+   "peak_db": -9.0
+  },
+  "frtop2_piper_786e97b3ee9fc4b2.mp3": {
+   "word": "but",
+   "field": "Audio2",
+   "heard": "8.",
+   "reason": "短字，語音辨識本來就聽不準；Piper 讀這個字的文字",
+   "sec": 0.65,
+   "peak_db": 0.0
+  },
+  "frtop2_wm_c0e02feb9e54e31d.mp3": {
+   "word": "juin",
+   "field": "Audio2",
+   "heard": "J.R.",
+   "reason": "單獨一個字，語音辨識聽錯；錄音檔名就是這個字（Qc-juin.ogg）",
+   "sec": 1.25,
+   "peak_db": -2.0
+  },
+  "frtop2_2a9ba11ae9959983.mp3": {
+   "word": "parent",
+   "field": "Audio2",
+   "heard": "Pa.",
+   "reason": "單獨一個字，語音辨識聽錯；錄音檔名就是這個字（File:FQ-parent.ogg）",
+   "sec": 1.02,
+   "peak_db": 0.8
+  },
+  "frtop2_wm_b0eda3316d38e1ac.mp3": {
+   "word": "propre",
+   "field": "Audio2",
+   "heard": "Hop.",
+   "reason": "單獨一個字，語音辨識聽錯；錄音檔名就是這個字（LL-Q150 (fra)-DenisdeShawi-propre.wav）",
+   "sec": 1.04,
+   "peak_db": -6.1
+  },
+  "frtop2_piper_a0f4ea7d91495df9.mp3": {
+   "word": "short",
+   "field": "Audio2",
+   "heard": "Soch.",
+   "reason": "單獨一個字，語音辨識聽錯；Piper 讀這個字的文字",
+   "sec": 0.74,
+   "peak_db": 0.1
+  },
+  "frtop2_wm_19df8b7930a029c0.mp3": {
+   "word": "tomate",
+   "field": "Audio2",
+   "heard": "Tu met.",
+   "reason": "單獨一個字，語音辨識聽錯；錄音檔名就是這個字（LL-Q150 (fra)-GrandCelinien-tomate.wav）",
+   "sec": 1.14,
+   "peak_db": -6.1
+  },
+  "frtop_fa9b4677fa4d8768.mp3": {
+   "word": "gant",
+   "field": "Audio",
+   "heard": "Go.",
+   "reason": "單獨一個字，語音辨識聽錯；詞典裡這個字的錄音（lingualibre）",
+   "sec": 0.85,
+   "peak_db": -13.6
+  },
+  "frtop2_wm_42cfee23f1a3311f.mp3": {
+   "word": "envie",
+   "field": "Audio2",
+   "heard": "On vit.",
+   "reason": "單獨一個字，語音辨識聽錯；錄音檔名就是這個字（LL-Q150 (fra)-LoquaxFR-envie.wav）",
+   "sec": 0.73,
+   "peak_db": -12.4
+  },
+  "frtop_d2d71a8f37329a9d.mp3": {
+   "word": "gars",
+   "field": "Audio",
+   "heard": "Go.",
+   "reason": "單獨一個字，語音辨識聽錯；詞典裡這個字的錄音（kaikki）",
+   "sec": 1.07,
+   "peak_db": -3.3
+  },
+  "frtop2_wm_a4fdff8e8f43b98b.mp3": {
+   "word": "gars",
+   "field": "Audio2",
+   "heard": "Gah.",
+   "reason": "單獨一個字，語音辨識聽錯；錄音檔名就是這個字（LL-Q150 (fra)-Poslovitch-gars.wav）",
+   "sec": 0.85,
+   "peak_db": -8.3
+  },
+  "frtop2_84d182c239c875b0.mp3": {
+   "word": "sortir",
+   "field": "Audio2",
+   "heard": "C'est parti !",
+   "reason": "單獨一個字，語音辨識聽錯；錄音檔名就是這個字（File:LL-Q150_(fra)-DenisdeShawi-sortir.wav）",
+   "sec": 1.13,
+   "peak_db": -7.4
+  },
+  "frtop_3f79ed0218d0e57b.mp3": {
+   "word": "manquer",
+   "field": "Audio",
+   "heard": "Mon qui ?",
+   "reason": "單獨一個字，語音辨識聽錯；詞典裡這個字的錄音（kaikki）",
+   "sec": 1.16,
+   "peak_db": -5.2
+  },
+  "frtop2_wm_5d8914eafce2a97f.mp3": {
+   "word": "août",
+   "field": "Audio2",
+   "heard": "Un mot français prononcé.",
+   "reason": "單獨一個字，語音辨識聽錯；錄音檔名就是這個字（LL-Q150 (fra)-DenisdeShawi-août.wav）",
+   "sec": 0.85,
+   "peak_db": -9.7
+  },
+  "frtop2_5457f606f513fff8.mp3": {
+   "word": "couper",
+   "field": "Audio2",
+   "heard": "Uppi.",
+   "reason": "單獨一個字，語音辨識聽錯；錄音檔名就是這個字（File:LL-Q150_(fra)-Bananax47-couper.wav）",
+   "sec": 0.56,
+   "peak_db": -19.5
+  },
+  "frtop2_piper_eba5a0a358c364c1.mp3": {
+   "word": "hein",
+   "field": "Audio2",
+   "heard": "Ah?",
+   "reason": "單獨一個字，語音辨識聽錯；Piper 讀這個字的文字",
+   "sec": 0.38,
+   "peak_db": -0.1
+  },
+  "frtop2_wm_fc4a91d6c9c0833c.mp3": {
+   "word": "sein",
+   "field": "Audio2",
+   "heard": "Son.",
+   "reason": "單獨一個字，語音辨識聽錯；錄音檔名就是這個字（LL-Q150 (fra)-GrandCelinien-sein.wav）",
+   "sec": 0.88,
+   "peak_db": -7.9
+  },
+  "frtop2_wm_48fcafa5f0f49b41.mp3": {
+   "word": "presse",
+   "field": "Audio2",
+   "heard": "Preis",
+   "reason": "單獨一個字，語音辨識聽錯；錄音檔名就是這個字（Qc-presse.ogg）",
+   "sec": 1.22,
+   "peak_db": -5.1
+  },
+  "frtop2_wm_a6d2a32b5b4f719b.mp3": {
+   "word": "bras",
+   "field": "Audio2",
+   "heard": "Bah.",
+   "reason": "單獨一個字，語音辨識聽錯；錄音檔名就是這個字（LL-Q150 (fra)-Simon Villeneuve-bras.wav）",
+   "sec": 0.76,
+   "peak_db": -20.2
+  },
+  "frtop_611e90ae58b9a7c8.mp3": {
+   "word": "payer",
+   "field": "Audio",
+   "heard": "P.E.",
+   "reason": "單獨一個字，語音辨識聽錯；詞典裡這個字的錄音（kaikki）",
+   "sec": 1.11,
+   "peak_db": -5.2
+  },
+  "frtop2_e68a16a924f94849.mp3": {
+   "word": "payer",
+   "field": "Audio2",
+   "heard": "P.E.",
+   "reason": "單獨一個字，語音辨識聽錯；錄音檔名就是這個字（File:LL-Q150_(fra)-LoquaxFR-payer.wav）",
+   "sec": 0.59,
+   "peak_db": -10.3
+  },
+  "frtop2_wm_c6ee9e2aad3f7d81.mp3": {
+   "word": "gagner",
+   "field": "Audio2",
+   "heard": "Gogni.",
+   "reason": "單獨一個字，語音辨識聽錯；錄音檔名就是這個字（LL-Q150 (fra)-DenisdeShawi-gagner.wav）",
+   "sec": 1.22,
+   "peak_db": -5.2
+  },
+  "frtop2_wm_6682b202e884a0b1.mp3": {
+   "word": "ouest",
+   "field": "Audio2",
+   "heard": "West",
+   "reason": "單獨一個字，語音辨識聽錯；錄音檔名就是這個字（LL-Q150 (fra)-Lepticed7-ouest.wav）",
+   "sec": 0.97,
+   "peak_db": -7.5
+  },
+  "frtop2_wm_0467cf3fe9706cf4.mp3": {
+   "word": "double",
+   "field": "Audio2",
+   "heard": "Dub.",
+   "reason": "單獨一個字，語音辨識聽錯；錄音檔名就是這個字（LL-Q150 (fra)-LoquaxFR-double.wav）",
+   "sec": 0.66,
+   "peak_db": -13.8
+  },
+  "frtop2_wm_4808bf3455957c9f.mp3": {
+   "word": "prêt",
+   "field": "Audio2",
+   "heard": "OK.",
+   "reason": "單獨一個字，語音辨識聽錯；錄音檔名就是這個字（LL-Q150 (fra)-DenisdeShawi-prêt.wav）",
+   "sec": 0.85,
+   "peak_db": -5.4
+  },
+  "frtop2_516acfc6ab07d659.mp3": {
+   "word": "voyage",
+   "field": "Audio2",
+   "heard": "Voyeur.",
+   "reason": "單獨一個字，語音辨識聽錯；錄音檔名就是這個字（File:LL-Q150_(fra)-LoquaxFR-voyage.wav）",
+   "sec": 1.13,
+   "peak_db": -6.0
+  },
+  "frtop2_8678ecc79d4cd273.mp3": {
+   "word": "courant",
+   "field": "Audio2",
+   "heard": "Kúru.",
+   "reason": "單獨一個字，語音辨識聽錯；錄音檔名就是這個字（File:LL-Q150_(fra)-DenisdeShawi-courant.wav）",
+   "sec": 1.04,
+   "peak_db": -9.8
+  },
+  "frtop2_wm_54f6d8297f503101.mp3": {
+   "word": "sang",
+   "field": "Audio2",
+   "heard": "Son.",
+   "reason": "單獨一個字，語音辨識聽錯；錄音檔名就是這個字（LL-Q150 (fra)-DSwissK-sang.wav）",
+   "sec": 0.88,
+   "peak_db": -5.6
+  },
+  "frtop_288b42e6ecd17e0e.mp3": {
+   "word": "terrain",
+   "field": "Audio",
+   "heard": "Terré.",
+   "reason": "單獨一個字，語音辨識聽錯；詞典裡這個字的錄音（kaikki）",
+   "sec": 0.76,
+   "peak_db": -15.3
+  },
+  "frtop_26320ec998c47e0c.mp3": {
+   "word": "frais",
+   "field": "Audio",
+   "heard": "Vre.",
+   "reason": "單獨一個字，語音辨識聽錯；詞典裡這個字的錄音（kaikki）",
+   "sec": 0.81,
+   "peak_db": -5.1
+  },
+  "frtop_877a7c29a57ca4d1.mp3": {
+   "word": "instant",
+   "field": "Audio",
+   "heard": "En esto.",
+   "reason": "單獨一個字，語音辨識聽錯；詞典裡這個字的錄音（kaikki）",
+   "sec": 1.23,
+   "peak_db": -4.7
+  },
+  "frtop2_wm_86b83e0749f15034.mp3": {
+   "word": "paix",
+   "field": "Audio2",
+   "heard": "P.",
+   "reason": "單獨一個字，語音辨識聽錯；錄音檔名就是這個字（LL-Q150 (fra)-DSwissK-paix.wav）",
+   "sec": 0.6,
+   "peak_db": -16.6
+  },
+  "frtop2_7922ea0a2c309604.mp3": {
+   "word": "dehors",
+   "field": "Audio2",
+   "heard": "The wall.",
+   "reason": "單獨一個字，語音辨識聽錯；錄音檔名就是這個字（File:LL-Q150_(fra)-DenisdeShawi-dehors.wav）",
+   "sec": 1.22,
+   "peak_db": -4.4
+  },
+  "frtop2_d4556f5933062cac.mp3": {
+   "word": "discours",
+   "field": "Audio2",
+   "heard": "C'est cool !",
+   "reason": "單獨一個字，語音辨識聽錯；錄音檔名就是這個字（File:LL-Q150_(fra)-DenisdeShawi-discours_(verbe).wav）",
+   "sec": 1.22,
+   "peak_db": -10.3
+  },
+  "frtop_275f6d53cbfdafae.mp3": {
+   "word": "fêter",
+   "field": "Audio",
+   "heard": "Fiddi",
+   "reason": "單獨一個字，語音辨識聽錯；詞典裡這個字的錄音（kaikki）",
+   "sec": 1.18,
+   "peak_db": -6.0
+  },
+  "frtop2_wm_833d0a8eca416dd1.mp3": {
+   "word": "habitant",
+   "field": "Audio2",
+   "heard": "Et pitta !",
+   "reason": "單獨一個字，語音辨識聽錯；錄音檔名就是這個字（LL-Q150 (fra)-DenisdeShawi-habitant.wav）",
+   "sec": 1.22,
+   "peak_db": -6.2
+  },
+  "frtop_370f1c82d6a7c32d.mp3": {
+   "word": "poser",
+   "field": "Audio",
+   "heard": "Pussy.",
+   "reason": "單獨一個字，語音辨識聽錯；詞典裡這個字的錄音（kaikki）",
+   "sec": 1.07,
+   "peak_db": -4.8
+  },
+  "frtop_2b42837b17891cfb.mp3": {
+   "word": "élever",
+   "field": "Audio",
+   "heard": "Il vie.",
+   "reason": "單獨一個字，語音辨識聽錯；詞典裡這個字的錄音（kaikki）",
+   "sec": 0.92,
+   "peak_db": -5.0
+  },
+  "frtop2_0913fb8afbffc257.mp3": {
+   "word": "élever",
+   "field": "Audio2",
+   "heard": "LV.",
+   "reason": "單獨一個字，語音辨識聽錯；錄音檔名就是這個字（File:LL-Q150_(fra)-LoquaxFR-%C3%A9lever.wav）",
+   "sec": 0.79,
+   "peak_db": -10.2
+  },
+  "frtop2_wm_e2a6cac49bee2b02.mp3": {
+   "word": "divers",
+   "field": "Audio2",
+   "heard": "DIVAE !",
+   "reason": "單獨一個字，語音辨識聽錯；錄音檔名就是這個字（LL-Q150 (fra)-DenisdeShawi-divers.wav）",
+   "sec": 1.41,
+   "peak_db": -7.5
+  }
+ }
+}

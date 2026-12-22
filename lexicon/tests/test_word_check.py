@@ -1,4 +1,5 @@
 ﻿"""Card #1677: per-word quality check (lexicon/tools/deck/word_check.py)."""
+import json
 import sys
 from pathlib import Path
 
@@ -67,3 +68,19 @@ def test_derived_items_need_an_english_gloss():
     probs = wc.check_word(full_word(Derived=bad), set(MEDIA), set())
     assert [c for c, _ in probs] == ["derived"] and "2 個" in probs[0][1] and "avec ceinture et bretelles" in probs[0][1]
     assert wc.derived_without_gloss(bad) == ["avec ceinture et bretelles", "x —"]
+
+
+def test_whitelisted_recording_passes_the_pron_check(tmp_path, monkeypatch):
+    cache = tmp_path / "pron_check.json"
+    cache.write_text(json.dumps({"words": {"boire": {"Audio2": {"file": "b.mp3", "heard": "voir", "ok": False}}}}), encoding="utf-8")
+    wl = tmp_path / "pron_whitelist.json"
+    monkeypatch.setattr(wc, "PRON_WHITELIST", wl)
+    assert wc.pron_verdicts(cache)["b.mp3"] == (False, "voir")
+    wl.write_text(json.dumps({"files": {"b.mp3": {"word": "boire", "reason": "test"}}}), encoding="utf-8")
+    assert wc.pron_verdicts(cache)["b.mp3"] == (True, "voir")
+    assert not wc.check_word(full_word(), set(MEDIA), set(), wc.pron_verdicts(cache))
+
+
+def test_every_whitelisted_file_has_a_reason():
+    for f, v in wc.pron_whitelist().items():
+        assert v.get("reason") and v.get("word"), f

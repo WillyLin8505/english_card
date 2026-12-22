@@ -1,0 +1,176 @@
+{
+ "tableau": {
+  "pos": "noun",
+  "scene": "a hamster sitting on a wooden floor in front of a big framed painting of flowers standing on an easel",
+  "action": "The hamster looks up at the painting and tilts its head admiringly.",
+  "check": "a hamster looking at a big framed painting",
+  "guid": "frte4ff4ad07cfd",
+  "rank": 1001,
+  "by": "Claude 12/22 (#1693 recipe + drawable check)"
+ },
+ "bébé": {
+  "pos": "noun",
+  "scene": "close-up, a tiny newborn baby hamster sleeping curled up in a small soft cradle with a pastel blanket",
+  "action": "The baby hamster yawns and snuggles deeper into the blanket.",
+  "check": "a tiny baby hamster in a cradle",
+  "guid": "frtbf3ccfa1706b",
+  "rank": 1006,
+  "by": "Claude 12/22 (#1693 recipe + drawable check)"
+ },
+ "choisir": {
+  "pos": "verb",
+  "scene": "a hamster sitting on a table between a red apple and a big strawberry, looking from one to the other",
+  "action": "The hamster picks up the strawberry instead of the apple.",
+  "check": "a hamster choosing between two fruits",
+  "guid": "frtaa593702faae",
+  "rank": 1007,
+  "by": "Claude 12/22 (#1693 recipe + drawable check)"
+ },
+ "côte": {
+  "pos": "noun",
+  "scene": "wide view, a hamster sitting on a rock on a sunny seaside coast, blue sea waves rolling onto the sandy shore",
+  "action": "The waves roll gently onto the shore while the hamster gazes at the sea.",
+  "check": "a hamster on the seaside coast",
+  "guid": "frta8eaa3462615",
+  "rank": 1009,
+  "by": "Claude 12/22 (#1693 recipe + drawable check)"
+ },
+ "vendre": {
+  "pos": "verb",
+  "scene": "a hamster standing behind a small wooden market stall piled with red apples and oranges, an awning above",
+  "action": "The hamster pushes an apple forward on the stall and smiles at the viewer like a shopkeeper.",
+  "check": "a hamster selling fruit at a market stall",
+  "guid": "frt17b81955e0bb",
+  "rank": 1017,
+  "by": "Claude 12/22 (#1693 recipe + drawable check)"
+ },
+ "avocat": {
+  "pos": "noun",
+  "scene": "a hamster wearing a black lawyer robe with a white collar standing behind a wooden courtroom desk",
+  "action": "The hamster raises its head proudly and speaks, leaning forward over the desk.",
+  "check": "a hamster dressed as a lawyer in court",
+  "guid": "frt344343f2b41b",
+  "rank": 1023,
+  "by": "Claude 12/22 (#1693 recipe + drawable check)"
+ },
+ "magnifique": {
+  "pos": "adj",
+  "scene": "wide view, a hamster sitting on a hill looking at a magnificent golden sunset over mountains and a glowing sky",
+  "action": "The sky glows brighter and the hamster gazes at the splendid view in awe.",
+  "check": "a hamster admiring a splendid sunset",
+  "guid": "frt95079b91f688",
+  "rank": 1032,
+  "by": "Claude 12/22 (#1693 recipe + drawable check)"
+ },
+ "musée": {
+  "pos": "noun",
+  "scene": "a hamster walking through a grand museum hall with framed paintings on the walls and a marble statue",
+  "action": "The hamster walks slowly through the hall looking up at the paintings.",
+  "check": "a hamster in a museum hall",
+  "guid": "frtd778a4032647",
+  "rank": 1034,
+  "by": "Claude 12/22 (#1693 recipe + drawable check)"
+ },
+ "prince": {
+  "pos": "noun",
+  "scene": "a hamster wearing a small golden crown and a red velvet cape standing in a castle hall",
+  "action": "The hamster lifts its chin proudly and its cape sways.",
+  "check": "a hamster prince with a crown and cape",
+  "guid": "frta47b5cc8f061",
+  "rank": 1036,
+  "by": "Claude 12/22 (#1693 recipe + drawable check)"
+ },
+ "rentrer": {
+  "pos": "verb",
+  "scene": "a hamster walking on a garden path toward the open doorway of its small wooden house in the evening",
+  "action": "The hamster walks through the open doorway into the warm lit house.",
+  "check": "a hamster going back into its house",
+  "guid": "frtb5d8f4f6e013",
+  "rank": 1038,
+  "by": "Claude 12/22 (#1693 recipe + drawable check)"
+ },
+ "sac": {
+  "pos": "noun",
+  "scene": "a hamster standing next to a big brown leather bag on the floor, the bag almost as big as the hamster",
+  "action": "The hamster peeks into the open bag, poking its head inside.",
+  "check": "a hamster with a big bag",
+  "guid": "frt05297834ce7e",
+  "rank": 1041,
+  "by": "Claude 12/22 (#1693 recipe + drawable check)"
+ },
+ "secrétaire": {
+  "pos": "noun",
+  "scene": "a hamster wearing small glasses sitting at a tidy office desk with a telephone and neat stacks of paper",
+  "action": "The hamster picks up the telephone receiver and holds it to its ear.",
+  "check": "a hamster secretary at an office desk",
+  "guid": "frtc1dc9af27490",
+  "rank": 1042,
+  "by": "Claude 12/22 (#1693 recipe + drawable check)"
+ },
+ "siège": {
+  "pos": "noun",
+  "scene": "a hamster sitting on a small red cushioned chair in a cozy room, the chair big and clear",
+  "action": "The hamster settles comfortably into the seat and leans back.",
+  "check": "a hamster sitting on a chair",
+  "guid": "frtbb2434d2fd7d",
+  "rank": 1043,
+  "by": "Claude 12/22 (#1693 recipe + drawable check)"
+ },
+ "vent": {
+  "pos": "noun",
+  "scene": "a hamster standing on a grassy hill on a windy day, its fur blowing and leaves flying past",
+  "action": "The strong wind ripples the fur of the hamster while leaves swirl past.",
+  "check": "a hamster in strong wind",
+  "guid": "frtc916d4f70745",
+  "rank": 1046,
+  "by": "Claude 12/22 (#1693 recipe + drawable check)"
+ },
+ "bouche": {
+  "pos": "noun",
+  "scene": "close-up of a hamster face, front view, mouth closed",
+  "action": "The hamster opens its mouth wide, showing its little teeth, then closes it.",
+  "check": "a hamster opening its mouth",
+  "guid": "frt1af1b12c5e22",
+  "rank": 1048,
+  "by": "Claude 12/22 (#1693 recipe + drawable check)"
+ },
+ "boucher": {
+  "pos": "verb",
+  "scene": "a hamster next to a small hole in the ground, holding a round pebble in its paws above the hole",
+  "action": "The hamster pushes the pebble down into the hole and the hole is blocked.",
+  "check": "a hamster plugging a hole with a pebble",
+  "guid": "frt39dbc6ecbd36",
+  "rank": 1049,
+  "by": "Claude 12/22 (#1693 recipe + drawable check)"
+ },
+ "vingt": {
+  "pos": "num",
+  "scene": "",
+  "action": "",
+  "check": "twenty",
+  "guid": "frtae2b1a2bbb4f",
+  "rank": 1003,
+  "no_anim": "數字要靠寫字或數 20 個東西，LTX 畫不出也看不清（drawable：文字）",
+  "by": "Claude 12/22 (#1693 recipe + drawable check)"
+ },
+ "peau": {
+  "pos": "noun",
+  "scene": "",
+  "action": "",
+  "check": "skin",
+  "guid": "frte6d7a101e007",
+  "rank": 1014,
+  "no_anim": "皮膚在倉鼠身上被毛蓋住，畫不出「皮膚」這個意思",
+  "by": "Claude 12/22 (#1693 recipe + drawable check)"
+ },
+ "mari": {
+  "pos": "noun",
+  "scene": "",
+  "action": "",
+  "check": "husband",
+  "guid": "frt5d95cb27f49a",
+  "rank": 1033,
+  "no_anim": "「丈夫」要兩個角色和關係才看得懂（drawable：兩個角色互動）",
+  "by": "Claude 12/22 (#1693 recipe + drawable check)"
+ }
+}
