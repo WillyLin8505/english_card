@@ -1,0 +1,93 @@
+{
+ "boire": {
+  "ok": false,
+  "why": "只碰杯子，沒有拿杯喝",
+  "seed": 1,
+  "q1": "no",
+  "q6": "yes",
+  "q7": "yes",
+  "q8": "no"
+ },
+ "manger": {
+  "ok": true,
+  "why": "倉鼠雙爪捧著食物在吃",
+  "seed": 1,
+  "q1": "yes",
+  "q6": "yes",
+  "q7": "yes",
+  "q8": "no"
+ },
+ "prendre": {
+  "ok": false,
+  "why": "只合掌後低頭，沒拿種子",
+  "seed": 1,
+  "q1": "no",
+  "q6": "no",
+  "q7": "yes",
+  "q8": "no"
+ },
+ "crayon": {
+  "ok": true,
+  "why": "Claude 複看：名詞配方，大蠟筆清楚在旁邊",
+  "seed": 1,
+  "q1": "no",
+  "q6": "no",
+  "q7": "yes",
+  "q8": "no",
+  "by": "claude review"
+ },
+ "livre": {
+  "ok": true,
+  "why": "倉鼠趴在攤開的大書上看",
+  "seed": 1,
+  "q1": "yes",
+  "q6": "yes",
+  "q7": "yes",
+  "q8": "no"
+ },
+ "tasse": {
+  "ok": true,
+  "why": "倉鼠抱著白杯子在喝",
+  "seed": 1,
+  "q1": "yes",
+  "q6": "yes",
+  "q7": "yes",
+  "q8": "no"
+ },
+ "ouvrir": {
+  "ok": false,
+  "why": "箱子擋住畫面，沒看到打開",
+  "seed": 1,
+  "q1": "no",
+  "q6": "no",
+  "q7": "yes",
+  "q8": "no"
+ },
+ "courir": {
+  "ok": false,
+  "why": "只是低頭走動，不像奔跑",
+  "seed": 1,
+  "q1": "no",
+  "q6": "no",
+  "q7": "yes",
+  "q8": "no"
+ },
+ "lampe": {
+  "ok": false,
+  "why": "沒有明顯發光檯燈，只是站著",
+  "seed": 1,
+  "q1": "no",
+  "q6": "no",
+  "q7": "yes",
+  "q8": "no"
+ },
+ "donner": {
+  "ok": false,
+  "why": "只抓著蝴蝶結，沒遞出禮物",
+  "seed": 1,
+  "q1": "no",
+  "q6": "no",
+  "q7": "yes",
+  "q8": "no"
+ }
+}

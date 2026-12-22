@@ -349,7 +349,7 @@ def paw_stills(words):
     return chk
 
 
-def gen(words, seed=1):
+def gen(words, seed=1, new_still=False):
     """#1651 (owner 「再優化50% 但是品質不要掉」): stills and seed-`seed` clips in ONE ComfyUI session (was two 4B swaps),
     no 4B pick for single stills, and each clip's GIF/WebP is encoded on a CPU thread while the GPU draws the next clip
     (was a separate finals pass). Same models, steps, size and seeds as before, so the pictures are the same."""
@@ -357,7 +357,10 @@ def gen(words, seed=1):
     START.mkdir(parents=True, exist_ok=True); CLIP.mkdir(parents=True, exist_ok=True); FINAL.mkdir(parents=True, exist_ok=True)
     pf = D / 'pick.json'
     pick = json.loads(pf.read_text(encoding='utf-8')) if pf.exists() else {}
-    todo_s = [w for w in words if not (START / f'{w}_0.png').exists()]
+    # #1692 12/22: seed 2 gets a NEW start still (seed 302 -> <w>_1.png) - in the benchmark most seed-1 failures came from
+    # the still (paws clasped at the chest, object not in the paws), which another clip seed on the same still can't fix.
+    si = seed - 1 if new_still else 0
+    todo_s = [w for w in words if not (START / f'{w}_{si}.png').exists()]
     todo_v = [w for w in words if not (CLIP / f'{w}_{seed}.gif').exists()]
     if not (todo_s or todo_v):
         return
@@ -367,9 +370,9 @@ def gen(words, seed=1):
         import time
         for w in todo_s:
             t0 = time.time()
-            src, sec = run(still_graph(pair(w)[0], 301, w in CROWD), 'images')
-            shutil.copy(src, START / f'{w}_0.png')
-            p.n.log('ltx100 still', w, 0, sec, 's')
+            src, sec = run(still_graph(pair(w)[0], 300 + seed if new_still else 301, w in CROWD), 'images')
+            shutil.copy(src, START / f'{w}_{si}.png')
+            p.n.log('ltx100 still', w, si, sec, 's')
         try:  # SDXL out before LTX (8 GB card)
             p.rt.post('/free', {'unload_models': True, 'free_memory': True})
         except Exception:
@@ -377,6 +380,8 @@ def gen(words, seed=1):
         inp = p.rt.COMFY / 'ComfyUI' / 'input'
         for w in todo_v:
             pick.setdefault(w, {'still': 0, 'passed': None})
+            if new_still:
+                pick[w]['still'] = si
             name = 'ltx100_' + re.sub(r'[^a-z]', '', w.encode('ascii', 'ignore').decode()) + f'_{abs(hash(w)) % 9999}.png'
             Image.open(START / f"{w}_{pick[w]['still']}.png").convert('RGB').resize((VW, VH), Image.LANCZOS).save(inp / name)
             try:

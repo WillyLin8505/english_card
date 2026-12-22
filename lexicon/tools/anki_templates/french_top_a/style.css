@@ -8,8 +8,8 @@
 .card .ex{margin-bottom:9px}.card .src,.card .none{color:#6f6048}.card .src{font-size:12px;margin-top:12px}.card ol,.card ul{margin:0;padding-left:24px}.card .fr,.card .frs,.card .frs>h4,.card .frk{color:#1f1a12}.card .en,.card .en>h4,.card .tr,.card .gloss,.card .meaning,.card .enk{color:#0b4f9c}.card .tr,.card .gloss{font-size:16px}.card .frk,.card .enk{font-weight:700;margin-right:14px}.card .aib{color:#0b4f9c;border-color:#0b4f9c}.card .none{color:#6f6048}.card .en .lab,.card .en .also .lab{color:#0b4f9c}.card .also{color:#0b4f9c;font-size:15px;list-style:circle}.card .kv{font-size:16px;margin-top:4px}.card .scroll{overflow-x:auto}.card table{border-collapse:collapse;font-size:15px}.card th,.card td{border:1px solid #c9bb98;padding:2px 7px;text-align:left}.card th{color:#6b4f2a;font-weight:600}html,body{background:#f6efe0}.nightMode.card,.night_mode.card,.nightMode .card,.night_mode .card{background:#f6efe0;color:#2b2218}.card .ex,.card .rel>div{position:relative;padding-left:22px}.card .ex::before,.card .rel>div::before{content:"•";position:absolute;left:5px;top:-1px;color:#8f231c;font-weight:700;font-size:20px}.card .ex{margin-bottom:10px}
 .card details.sec>summary{margin:0 0 4px;font:600 13px Georgia,serif;font-variant:small-caps;letter-spacing:.12em;color:#8f231c;text-transform:lowercase;cursor:pointer;list-style:none;-webkit-user-select:none;user-select:none}
 .card details.sec>summary::-webkit-details-marker,.card details.more>summary::-webkit-details-marker{display:none}
-.card details.sec>summary::before{content:"▸";display:inline-block;width:1.1em;transition:transform .15s}
-.card details.sec[open]>summary::before{transform:rotate(90deg)}
+.card details.sec>summary::after{content:"▸";display:inline-block;margin-left:.5em;transition:transform .15s}
+.card details.sec[open]>summary::after{transform:rotate(90deg)}
 .card details.more>summary{cursor:pointer;color:#8f231c;font-size:15px;font-style:italic;padding:2px 0 4px;list-style:none}
 .card details.more>summary::before{content:"▸ "}.card details.more[open]>summary::before{content:"▾ "}
 .card .ex audio{height:26px;vertical-align:middle;max-width:100%}

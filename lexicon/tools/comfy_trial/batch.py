@@ -210,7 +210,7 @@ def main(L, words):
         if not preflight(L):
             return False
         t0 = time.time()
-        L.gen(ws, seed)  # stills (seed 1 only) + clips in ONE ComfyUI session; 4B back afterwards
+        L.gen(ws, seed, new_still=seed > 1)  # stills + clips in ONE ComfyUI session; seed 2 draws a new still too
         st['comfy_sessions'] = st.get('comfy_sessions', 0) + 1
         mark(key, t0)
         for w in ws:
