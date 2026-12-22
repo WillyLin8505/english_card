@@ -1,0 +1,5 @@
+# #1692 (Card Manager 12/22): out2/ is generated media - nothing goes into git except the verdict/selection json.
+out2/**
+!out2/**/
+!out2/**/finals.json
+!out2/**/claude_judge.json

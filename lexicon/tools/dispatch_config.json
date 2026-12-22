@@ -182,8 +182,8 @@
     "app_reports_to_mac": false
   },
   "_mac_sync_note": "owner 10/18：每張改到 App 的卡都要在 Mac 的 iPhone 模擬器／實機驗證。每輪巡檢後跑 mac_sync.py：flutter analyze＋test 過了才 commit/push，並在 docs/mac_inbox.md 加 M 項。",
-  "qwen_schedule": {
-    "enabled": true,
+  "qwen_gpu_guard": false, "qwen_schedule": {
+    "enabled": false,
     "windows": [
       "00:00-24:00"
     ]

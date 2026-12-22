@@ -160,9 +160,20 @@ def restart_comfy():
     return start_comfy('a')
 
 
+def paused_agents():
+    """Agents paused on the board before we touch anything (lexicon/state/paused_agents.json)."""
+    try:
+        return set(json.loads((n.ROOT / 'lexicon' / 'state' / 'paused_agents.json').read_text(encoding='utf-8')))
+    except Exception:
+        return set()
+
+
 def with_comfy(work):
     """Swap the 4B out, run ComfyUI, always restore (same steps as run_trial.main)."""
     proc = None
+    # #1692 12/22: put back only what was there before (Qwen was paused and 4B stopped by someone else on 12/19;
+    # the old code resumed Qwen and started 4B regardless).
+    was_4b, was_paused = n.healthy(8790), paused_agents()
     try:
         n.api('POST', '/api/agents/Grokbot/pause', {'by': 'comfy_pipeline'})
         n.api('POST', '/api/agents/Qwen/pause', {'by': 'comfy_pipeline'})
@@ -178,13 +189,15 @@ def with_comfy(work):
             proc.wait()
         PROC.pop('comfy', None)
         time.sleep(3)
-        if not n.healthy(8790):
+        if was_4b and not n.healthy(8790):
             n.start_4b()
-        ok = n.wait(8790, 600)
+        ok = n.wait(8790, 600) if was_4b else True
         n.guard(False)
-        n.api('POST', '/api/agents/Qwen/resume', {'by': 'comfy_pipeline'})
-        n.api('POST', '/api/agents/Grokbot/resume', {'by': 'comfy_pipeline'})
-        n.log('pipeline restored: 4B healthy' if ok else 'pipeline restored, BUT 4B NOT HEALTHY')
+        for a in ('Qwen', 'Grokbot'):
+            if a not in was_paused:
+                n.api('POST', f'/api/agents/{a}/resume', {'by': 'comfy_pipeline'})
+        n.log(('pipeline restored: 4B healthy' if ok else 'pipeline restored, BUT 4B NOT HEALTHY') if was_4b
+              else 'pipeline restored: 4B was off before, left off')
 
 
 def keys(words, seeds=(11, 22, 33, 44)):

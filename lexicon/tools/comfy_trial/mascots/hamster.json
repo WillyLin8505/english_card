@@ -7,18 +7,41 @@
  "_default_style": "owner 12/15 chose chibi (benchmark_old_current_chibi.jpg); --style current gives the look used up to 12/14; owner 12/15: no full redraw - old clips without human hands stay, chibi only for new words and words that must be redone",
  "body_type": "small_paws_hold",
  "look": "{cute} fluffy golden hamster with {coat} and long whiskers, big glossy black eyes, pink nose, {limbs} white belly",
- "coat": {"current": "realistic soft fur", "chibi": "soft fluffy fur"},
- "cute": {"current": "adorable",
-          "chibi": "adorable chibi, very big round head on a small round body, huge sparkling eyes with bright catchlights, rosy cheeks,"},
+ "coat": {
+  "current": "realistic soft fur",
+  "chibi": "soft fluffy fur"
+ },
+ "cute": {
+  "current": "adorable",
+  "chibi": "adorable chibi, very big round head on a small round body, huge sparkling eyes with bright catchlights, rosy cheeks,"
+ },
  "limbs_positive": "pink paws,",
- "limbs_positive_paw": "tiny round pink hamster paws held closed with no visible fingers, feet standing firmly on the ground, objects resting on surfaces, realistic gravity,",
+ "limbs_positive_paw": "small rounded pink hamster paws, the paws may hold or hug things with the paw closed around them, no spread fingers, no thumb, feet standing firmly on the ground, objects resting on surfaces, realistic gravity,",
  "contact_part": "paws",
  "limbs_negative": "open paws",
  "human_arms_negative": false,
  "_human_arms_negative": "false only so the hamster prompts stay identical to the 12/14 runs; new animals keep the default true (playbook 通則 3).",
  "negative_extra": "cat, dog, rat, mouse, long tail",
- "can_do": ["lean down and drink", "hold a small thing against its chest with both paws", "sit on something", "climb into something", "sniff", "nibble", "push with its nose or body", "lie down", "curl up", "run", "peek out"],
- "cannot_do": ["grip a tool in its paws (pencil, knife, phone, cup handle, steering wheel)", "wave", "stand still with arms open"],
+ "can_do": [
+  "hold or hug a thing in its small closed paws (food, cup, crayon, book, ball)",
+  "carry a thing in its mouth or in its paws",
+  "lean down and drink",
+  "sit on something",
+  "climb into something",
+  "sniff",
+  "nibble",
+  "push with its nose, paws or body",
+  "lie down",
+  "curl up",
+  "run",
+  "peek out"
+ ],
+ "cannot_do": [
+  "spread its fingers open like a human hand",
+  "show a thumb or long separate fingers",
+  "wave with an open palm",
+  "stand still with arms open"
+ ],
  "habitat": "ground",
  "ground_rule": "the feet stay on the ground",
  "judge_ground": "the hamster standing on the ground",
@@ -26,13 +49,51 @@
  "judge_species": "a cartoon hamster (long arms or legs or a big head are fine), not a cat, dog, rat or mouse",
  "judge_limbs": "the front paws of the hamster tiny, round and pink",
  "tone": "cute, warm, gentle",
- "judge_human_hands": "Do the front paws look like human hands in any way: separate fingers, palms facing the viewer, a thumb, or arms held open, raised or waving?",
- "_judge_human_hands": "Q8, yes = fail (Card Manager 12/15 after the owner saw ile: 「這個手看起來還是很詭異」). Asked on 3 frames in rejudge_q6.py.",
+ "judge_human_hands": "Are the front paws spread open like human hands: long separate fingers spread apart, a visible thumb, or an open human palm? Small hamster paws holding, gripping, carrying or hugging an object, paws reaching forward, tiny claws, or paws held at the chest are NOT human hands.",
+ "_judge_human_hands": "Q8, yes = fail (Card Manager 12/15 after the owner saw ile: 「這個手看起來還是很詭異」). Asked on 3 frames in rejudge_q6.py. Loosened later 12/15 (owner 「这两版其实都可以啊，是被判的太严了吧」): only obvious human fingers count; if unsure answer no. 12/16 owner 「仓鼠可以拿东西，只是手指不要张开太像人的手就好了」: only spread, human-like fingers count; a paw gripping or holding something is fine.",
  "limbs_positive_hidden": "front paws tucked under its round body and out of sight, a round loaf shape, feet standing firmly on the ground, objects resting on surfaces, realistic gravity,",
  "negative_hidden": "waving, arms outstretched, raised arms, arms open, visible fingers, palms, holding with hands",
- "_hidden": "--hidepaws (round 3, 12/15): the paws are not shown at all; the hamster uses its mouth or whole body (通則 2).",
+ "_hidden": "RETIRED 12/16 (owner: hamsters may hold things again). --hidepaws (round 3, 12/15) tucked the paws away; kept only to reproduce old runs.",
  "judge_action_verb": "Is the hamster actually doing something with an object or the place (drinking, holding, pressing, drawing, lifting...), not just standing, waving or holding its arms open? Be strict: if it only stands or waves, answer no.",
  "judge_action_other": "Does the scene itself show {c} clearly (the object, place or quality is big and easy to see), with the hamster taking part in it, not just standing in front of an unrelated background? Be strict: if the word is not clear from the scene, answer no.",
  "_judge_action": "Q6. Card Manager 12/15: verbs keep the action question; nouns, adjectives, places and other words get the scene question (63 of 68 failures in the 97-word run were nouns failing the action question).",
- "hero": "cute cartoon golden hamster with white belly and pink cheeks, "
+ "hero": "cute cartoon golden hamster with white belly and pink cheeks, ",
+ "_limbs_positive_paw": "owner 12/16 「仓鼠可以拿东西，只是手指不要张开太像人的手就好了」: holding, carrying and hugging with the paws is allowed again; only spread, human-like fingers are not. Replaces the round-3 hidden-paw rule (--hidepaws / limbs_positive_hidden, kept only for old runs).",
+ "storyboard_rule": "The hamster may hold, carry or hug the object with its small rounded paws (paws closed around it). Write it in the scene, e.g. \"holding the X in its small rounded paws, no spread fingers\". Never open palms, waving, or long separate fingers.",
+ "storyboard_recipes": {
+  "_doc": "#1692 (Card Manager 12/22): Claude writes every storyboard from these recipes by part of speech, then checks it against drawable before any GPU work.",
+  "verb": "The hamster is doing that action itself, the action big and clear (e.g. manger: the hamster holding an apple in its small rounded paws and biting it).",
+  "noun": "The object is big and obvious right next to the hamster or held in its small rounded paws; the hamster looks at it or holds it (e.g. tasse: the hamster holding a big white cup).",
+  "adjective": "One contrast picture: the hamster next to two things that differ only in that quality, the one with the quality big and clear (e.g. grand: a tiny hamster next to a huge pumpkin).",
+  "adverb": "One contrast picture like adjectives, showing the manner (e.g. vite: the hamster running fast with motion lines vs nothing else in the scene).",
+  "preposition": "The hamster and a plain wooden box placed to show the relation (sur: on top of the box; dans: inside the box; derrière: half hidden behind it; devant: in front of it).",
+  "other": "Only if one simple scene shows the word without text or gestures; otherwise no animation (write why)."
+ },
+ "drawable": {
+  "_doc": "#1692: what LTX/SDXL reliably draw with the hamster (can) and what failed in earlier rounds (cannot). Storyboards that need a \"cannot\" item are rewritten or the word gets no animation. Add new findings after every batch (batch.py learn).",
+  "can": [
+   "eating food held in its paws",
+   "drinking from a cup or glass held in its paws",
+   "holding or hugging an object in its small rounded paws",
+   "sitting on or lying on an object",
+   "sleeping or curled up",
+   "running or walking",
+   "sniffing an object",
+   "peeking out of something",
+   "sitting inside a cup, box or basket",
+   "wearing a hat, scarf or tie",
+   "an object big and visible next to the hamster",
+   "nibbling or biting an object"
+  ],
+  "cannot": [
+   "handing or giving an object to another character",
+   "pressing buttons or switches",
+   "fine finger work (writing, drawing, tying, pointing)",
+   "two characters interacting (hugging, handing, playing together)",
+   "text, letters, numbers or signs",
+   "opening doors (the door morphs)",
+   "gestures (waving, nodding yes, thumbs up)",
+   "abstract ideas with no object"
+  ]
+ }
 }

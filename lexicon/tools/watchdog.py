@@ -20,7 +20,6 @@ ROOT = Path(__file__).resolve().parents[2]
 LEX = ROOT / "lexicon"
 CLOUDFLARED = Path(r"C:\Program Files (x86)\cloudflared\cloudflared.exe")
 TUNNEL_CFG = Path.home() / ".cloudflared" / "english-card.yml"
-NEW_CONSOLE = getattr(subprocess, "CREATE_NEW_CONSOLE", 0)
 DETACHED = getattr(subprocess, "DETACHED_PROCESS", 0) | getattr(subprocess, "CREATE_NEW_PROCESS_GROUP", 0)
 NO_WINDOW = getattr(subprocess, "CREATE_NO_WINDOW", 0)
 
@@ -50,7 +49,22 @@ def running(procs: list[str], *needles: str) -> bool:
 def console(title: str, command: str, cwd: Path):
     # one raw command line: a list would escape the inner quotes as \" and cmd can't run them
     # (10/23: the worker windows opened but never started a worker)
-    subprocess.Popen(f'cmd.exe /k "title {title} & {command}"', cwd=cwd, creationflags=NEW_CONSOLE)
+    if command == "npm --prefix frontend run dev":
+        command += r" >> logs\ui.log 2>&1"
+    subprocess.Popen(f'cmd.exe /d /s /c "{command}"', cwd=cwd, env={**os.environ, "ENGLISH_CARD_HIDDEN": "1"}, creationflags=NO_WINDOW,
+                     stdin=subprocess.DEVNULL, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+
+
+def start_api_background():
+    # Keep cmd and its uvicorn child off the interactive desktop.
+    if not port_up(8770):
+        subprocess.Popen(["cmd.exe", "/d", "/c", "run_api.bat", "--background"],
+                         cwd=LEX, creationflags=NO_WINDOW, stdin=subprocess.DEVNULL,
+                         stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+
+
+def model_autostart():
+    return not (LEX / "state" / "disable_llama_autostart").exists()
 
 
 def ensure_all(log=print) -> list[str]:
@@ -68,10 +82,12 @@ def ensure_all(log=print) -> list[str]:
                          cwd=ROOT, creationflags=DETACHED | NO_WINDOW)
         started.append("cloudflared tunnel")
     if not port_up(8770) and not running(procs, "uvicorn", "app.main:app") and not running(procs, "run_api.bat"):
-        console("lexicon API", f'"{LEX / "run_api.bat"}"', LEX)
+        start_api_background()
         started.append("lexicon API")
     # the 9 lexicon workers (start_lexicon.bat's lanes): 4 text, 2 images, 3 picture labels
     for lane, want in (("text", 4), ("images", 2), ("tags", 3)):
+        if lane in ("text", "tags") and not model_autostart():
+            continue
         have = sum(1 for p in procs if p.startswith("cmd.exe") and "run_worker.bat" in p and p.rstrip().rstrip('"').endswith(" " + lane))
         for n in range(have, want):
             console(f"lexicon {lane} {n + 1}", rf'"{LEX / "worker" / "run_worker.bat"}" {lane}', LEX)
@@ -84,6 +100,8 @@ def ensure_all(log=print) -> list[str]:
                          stdin=subprocess.DEVNULL, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL,
                          creationflags=NO_WINDOW)
         started.append("App + studio")
+    if not model_autostart():
+        return started
     if (not port_up(8765) and not running(procs, "tagging_server.py")
             and not running(procs, "llama-server") and not running(procs, "start_llm.py")):
         console("tagger", r"tagger\start_tagger.bat", ROOT)
@@ -129,7 +147,7 @@ def restart_hung(log=print) -> list[str]:
     restarted = []
     if port_up(8770) and not http_ok("http://127.0.0.1:8770/health"):
         kill_matching(r"uvicorn app\.main:app|run_api\.bat")
-        console("lexicon API", f'"{LEX / "run_api.bat"}"', LEX)
+        start_api_background()
         restarted.append("lexicon API (8770 hung)")
     if port_up(5173) and not http_ok("http://127.0.0.1:5173/"):
         # only lexicon's UI: other projects run their own vite / npm run dev (photo_tidy_up on 5180)
@@ -182,6 +200,8 @@ def ensure_core(log=print, public_fails: int = 0, public_fail_limit: int = 2) ->
         started.append("cloudflared tunnel")
     else:
         for name, port in CORE_PORTS:
+            if name == "tagger" and not model_autostart():
+                continue
             if port_up(port):
                 continue
             if name == "serve_app" and not running(procs, "start_services.py"):
@@ -189,7 +209,7 @@ def ensure_core(log=print, public_fails: int = 0, public_fail_limit: int = 2) ->
                                  stdin=subprocess.DEVNULL, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL,
                                  creationflags=NO_WINDOW)
             elif name == "API" and not running(procs, "uvicorn", "app.main:app") and not running(procs, "run_api.bat"):
-                console("lexicon API", f'"{LEX / "run_api.bat"}"', LEX)
+                start_api_background()
             elif name == "admin UI" and not running(procs, "vite", "5173"):
                 console("lexicon UI", "npm --prefix frontend run dev", LEX)
             elif (name == "tagger" and not running(procs, "tagging_server.py")

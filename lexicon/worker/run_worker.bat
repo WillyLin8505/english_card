@@ -1,4 +1,12 @@
 @echo off
+if not defined ENGLISH_CARD_HIDDEN (
+  setlocal
+  set ENGLISH_CARD_HIDDEN=1
+  pushd "%~dp0"
+  start "" pythonw.exe -c "import subprocess,sys; subprocess.Popen(['cmd.exe','/d','/c',*sys.argv[1:]],creationflags=subprocess.CREATE_NO_WINDOW,stdin=subprocess.DEVNULL,stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL)" "%~nx0" %*
+  popd
+  exit /b
+)
 rem Runs one worker lane and starts it again when it exits (#285):
 rem   exit 3  = backend code changed on disk -> restart now with the new code
 rem   exit 0  = stopped on purpose (Ctrl+C) -> stay stopped
@@ -18,9 +26,9 @@ python worker\worker.py --lane %1 >> %LOG% 2>&1
 set code=%errorlevel%
 if "%code%"=="0" goto :eof
 if "%code%"=="3" (
-  timeout /t 2 /nobreak >nul
+  python -c "import time; time.sleep(2)"
   goto loop
 )
 echo Worker exited with code %code%; see %LOG%; restarting in 30 s (close this window to stop).
-timeout /t 30 /nobreak >nul
+python -c "import time; time.sleep(30)"
 goto loop

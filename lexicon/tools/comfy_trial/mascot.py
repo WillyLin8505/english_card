@@ -62,7 +62,7 @@ def physics_tail(hidden=False):
 # Judge wording (judge.py)
 Q3 = f'Q3: Is the main character {M["judge_species"]}?\n'
 Q4 = (f'Q4: Are {M["judge_limbs"]}, NOT human-like hands with separate long fingers or knuckles? '
-      'Be strict: if you see human-like fingers or spread-open paws, answer no.\n')
+      'Answer no only if you clearly see human-like fingers or a thumb.\n')  # loosened 12/15 with Q8
 Q5 = ('Q5: Does the picture obey real physics: nothing floating in the air, every object resting on something or '
       f'held in the {M["contact_part"]}, nothing passing through the body or the table, {M["judge_ground"]}? '
       'Be strict: if anything breaks physics, answer no.\n')
@@ -71,9 +71,14 @@ Q6 = 'Q6: ' + M['judge_action_verb'] + '\n'
 Q6_OTHER = 'Q6: ' + M['judge_action_other'] + '\n'  # contains {c}, filled by judge.score like Q1
 # Card Manager 12/15 (owner 「主要是為了讓角色看起來更可愛」, 通則 0): no = fail.
 Q7 = f'Q7: Does the {N} look cute and friendly (round, big eyes, soft), not scary, creepy or realistic-ugly?\n'
-Q8 = 'Q8: ' + M['judge_human_hands'] + ' Be strict: if unsure, answer yes.\n'  # yes = fail
-Q8_ONLY = ('Look only at the front paws of the ' + N + '. ' + M['judge_human_hands'] +
-           ' Be strict: if unsure, answer yes. Reply in JSON only: {"q8": "yes|no"}')
+# 12/15 owner 「是被判的太严了吧」: only clearly human fingers count, unsure -> no (was: unsure -> yes, 52 of 71 flagged).
+# 12/16 owner 「仓鼠可以拿东西，只是手指不要张开太像人的手就好了」: only spread human-like fingers -> yes; a paw holding something -> no.
+_Q8_RULE = (' Answer yes only if the fingers are clearly spread open like a human hand; a paw holding or hugging something '
+            'is fine; if unsure, answer no.')
+Q8 = 'Q8: ' + M['judge_human_hands'] + _Q8_RULE + '\n'  # yes = fail
+Q8_ONLY = ('Look only at the front paws of the ' + N + '. ' + M['judge_human_hands'] + _Q8_RULE +
+           ' Reply in JSON only: {"q8": "yes|no"}')
 S2 = f"S2: Are the {N}'s {M['contact_part']} actually touching the object it uses (not near it, not in the air)?\n"
 S4 = f'S4: Is the {N} only standing with its arms open, waving, or posing for the camera?\n'
-S5 = f'S5: Do the {M["contact_part"]} look like human hands with separate long fingers?\n'
+S5 = (f'S5: Are the {M["contact_part"]} spread open like human hands with separate long fingers '
+      '(paws closed around an object are fine)?\n')  # 12/16 owner: holding is allowed

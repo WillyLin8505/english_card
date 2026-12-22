@@ -1,0 +1,72 @@
+{
+ "boire": {
+  "pos": "verb",
+  "scene": "side view, a hamster standing on a kitchen table holding a small glass of water in its small rounded paws, the rim of the glass at its mouth",
+  "action": "The hamster drinks from the glass, tilting it a little, the water level dropping slowly.",
+  "check": "a hamster drinking from a glass it holds",
+  "by": "Claude 12/22 (#1692 recipe + drawable check)"
+ },
+ "manger": {
+  "pos": "verb",
+  "scene": "close-up, a hamster sitting on a wooden table holding a bright red apple in its small rounded paws, one bite already taken",
+  "action": "The hamster takes another big bite of the apple, its cheeks puffing out as it chews.",
+  "check": "a hamster eating an apple",
+  "by": "Claude 12/22 (#1692 recipe + drawable check)"
+ },
+ "prendre": {
+  "pos": "verb",
+  "scene": "close-up, a hamster on a kitchen table next to a small pile of sunflower seeds, reaching down to the pile with its small rounded paws",
+  "action": "The hamster picks up one seed from the pile and lifts it to its mouth.",
+  "check": "a hamster taking a seed from a pile",
+  "by": "Claude 12/22 (#1692 recipe + drawable check)"
+ },
+ "crayon": {
+  "pos": "noun",
+  "scene": "a hamster sitting on a sheet of white paper hugging a big yellow crayon upright in its small rounded paws, the crayon almost as tall as the hamster",
+  "action": "The hamster hugs the crayon and looks at it happily, wiggling its nose.",
+  "check": "a hamster holding a big yellow crayon",
+  "by": "Claude 12/22 (#1692 recipe + drawable check)"
+ },
+ "livre": {
+  "pos": "noun",
+  "scene": "a hamster sitting on a table in front of a big open book lying flat, its small rounded paws resting on the pages",
+  "action": "The hamster leans over the book and looks down at the pages, its head moving along the lines.",
+  "check": "a hamster with a big open book",
+  "by": "Claude 12/22 (#1692 recipe + drawable check)"
+ },
+ "tasse": {
+  "pos": "noun",
+  "scene": "close-up, a hamster sitting at a cafe table holding a big white cup in its small rounded paws, steam rising from the cup",
+  "action": "The hamster lifts the cup to its mouth and blows on it, the steam drifting away.",
+  "check": "a hamster holding a big white cup",
+  "by": "Claude 12/22 (#1692 recipe + drawable check)"
+ },
+ "ouvrir": {
+  "pos": "verb",
+  "scene": "a hamster sitting next to a small closed wooden box on a table, its head pushing up under the half-open lid",
+  "action": "The hamster pushes the lid up with its head and the box opens wide.",
+  "check": "a hamster opening a box",
+  "by": "Claude 12/22 (#1692 recipe + drawable check)"
+ },
+ "courir": {
+  "pos": "verb",
+  "scene": "side view, a small hamster running fast across a wooden floor, legs stretched mid-stride",
+  "action": "The hamster runs quickly forward across the floor, its body leaning ahead and ears flying back.",
+  "check": "a hamster running across the floor",
+  "by": "Claude 12/22 (#1692 recipe + drawable check)"
+ },
+ "lampe": {
+  "pos": "noun",
+  "scene": "a hamster sitting on a desk at night right under a big glowing desk lamp, a warm circle of light around it, the lamp big and clear",
+  "action": "The hamster looks up at the glowing lamp and its fur shines in the warm light.",
+  "check": "a hamster under a glowing desk lamp",
+  "by": "Claude 12/22 (#1692 recipe + drawable check)"
+ },
+ "donner": {
+  "pos": "verb",
+  "scene": "a hamster standing on a table holding a small wrapped gift box with a red ribbon in its small rounded paws, holding it out forward",
+  "action": "The hamster holds the gift box out forward toward the viewer and smiles happily.",
+  "check": "a hamster giving a gift box",
+  "by": "Claude 12/22 (#1692 recipe + drawable check)"
+ }
+}

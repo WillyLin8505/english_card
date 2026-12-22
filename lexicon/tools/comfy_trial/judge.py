@@ -20,6 +20,7 @@ def with_judge(work, model=None):
         return work(URLS['4b'])
     import pipeline as p
     n, srv = p.n, None
+    was_4b, was_paused = n.healthy(8790), p.paused_agents()  # #1692: restore only what was there before
     try:
         n.api('POST', '/api/agents/Grokbot/pause', {'by': 'judge35'})
         n.api('POST', '/api/agents/Qwen/pause', {'by': 'judge35'})
@@ -38,12 +39,13 @@ def with_judge(work, model=None):
             srv.kill()
             srv.wait()
         time.sleep(3)
-        if not n.healthy(8790):
+        if was_4b and not n.healthy(8790):
             n.start_4b()
-        ok = n.wait(8790, 600)
+        ok = n.wait(8790, 600) if was_4b else True
         n.guard(False)
-        n.api('POST', '/api/agents/Qwen/resume', {'by': 'judge35'})
-        n.api('POST', '/api/agents/Grokbot/resume', {'by': 'judge35'})
+        for a in ('Qwen', 'Grokbot'):
+            if a not in was_paused:
+                n.api('POST', f'/api/agents/{a}/resume', {'by': 'judge35'})
         n.log('judge35 restored: 4B healthy' if ok else 'judge35 restored, BUT 4B NOT HEALTHY')
 
 KEYS = Path(__file__).resolve().parent / 'out2' / 'keys'
@@ -116,6 +118,44 @@ def score(path, word, url='http://127.0.0.1:8790'):
         v['action'] = 0
     if PAW and not str(v.get('q8', 'yes')).lower().startswith('n'):  # Q8 human-like hands: yes (or missing) -> fail
         v['action'] = 0
+    return v
+
+
+STRIP_NOTE = ('This picture is three frames of one short animation placed side by side, left to right: early, middle, '
+              'late. Answer about the whole animation. For Q8 answer yes if the front paws are spread open like human '
+              'hands in ANY of the three frames.\n')
+
+
+def strip_image(frames, out):
+    """#1688: the 25/50/85 % frames side by side in one picture (one 35B call instead of up to three)."""
+    from PIL import Image
+    w, h = frames[0].size
+    im = Image.new('RGB', (w * len(frames) + 8 * (len(frames) - 1), h), 'white')
+    for i, f in enumerate(frames):
+        im.paste(f.convert('RGB').resize((w, h)), (i * (w + 8), 0))
+    im.save(out)
+    return out
+
+
+def score_strip(path, word, url, check=None):
+    """#1688 (Card Manager 12/16): Q1-Q8 once on a 3-frame strip (strip_image) instead of Q1-Q8 on 85 % + Q8 on 25/50 %."""
+    img = base64.b64encode(path.read_bytes()).decode()
+    body = {'messages': [{'role': 'user', 'content': [
+        {'type': 'image_url', 'image_url': {'url': 'data:image/png;base64,' + img}},
+        {'type': 'text', 'text': STRIP_NOTE + question(word).format(c=check or CHECK[word.split('~')[0]])}]}],
+        'temperature': 0, 'max_tokens': 200, 'chat_template_kwargs': {'enable_thinking': False}}
+    req = urllib.request.Request(url + '/v1/chat/completions', json.dumps(body).encode(),
+                                 {'Content-Type': 'application/json'})
+    t0 = time.time()
+    with urllib.request.urlopen(req, timeout=600) as r:
+        txt = json.load(r)['choices'][0]['message']['content']
+    time.sleep((time.time() - t0) * 0.25)  # GPU <= 80 %
+    m = re.search(r'\{.*\}', txt, re.S)
+    v = json.loads(m.group(0)) if m else {'what_it_shows': txt[:60]}
+    y = lambda k: str(v.get(k, '')).lower().startswith('y')
+    v['pass'] = (y('q1') and y('q3') and (not PAW or (all(y(q) for q in ('q4', 'q5', 'q6', 'q7'))
+                                                      and str(v.get('q8', 'yes')).lower().startswith('n'))))
+    v['action'] = 10 if v['pass'] else 0
     return v
 
 

@@ -1367,7 +1367,8 @@ class Tick:
             log(f"check_model_night: {e}")
 
     def run(self) -> int:
-        self.check_model_night()
+        if not (STATE_DIR / "disable_llama_autostart").exists():
+            self.check_model_night()
         if not self.dry and os.name == "nt":  # owner 10/31: AI work stays under 80 % of the PC
             try:
                 import ai_watch

@@ -170,6 +170,9 @@ SCN = json.loads((p.HERE / f'scenes{SET}.json').read_text(encoding='utf-8'))
 WORDS = list(SCN)
 OWN_SCENES = ('fix', 'rest', 'fix2', 'paw', 'paw3')  # paw: #1679 storyboards (scene + one action + what the paw touches)  # 12/13 #1676 owner 「繼續做完」: rest = the remaining drawable deck words, fix2 = the 19
 # that failed twice, drawn another way (meaning in the still, small motion) — see scenes_rest_src.py
+if SCN and all('action' in v and 'check' in v for v in SCN.values()):  # #1692: any Claude-written set (scenes<set>.json)
+    OWN_SCENES += (SET,)
+judge.POS.update({w: v['pos'] for w, v in SCN.items() if v.get('pos')})
 if SET in OWN_SCENES:  # 12/9 #1663 owner 「重劃並且併入到流程」: the judge checks each scene's own end state
     judge.CHECK.update({w: v['check'] for w, v in SCN.items()})
     CROWD |= {'merci', 'père', 'aider', 'ami', 'livrer'}
@@ -390,6 +393,12 @@ def gen(words, seed=1):
     pool.shutdown(wait=True)
 
 
+# #1688 (Card Manager 12/16): 35B judges one 3-frame strip (25/50/85 %) per clip instead of Q1-Q8 on 85 % + Q8 on
+# 25/50 %. strip_test.py on 111 clips Claude had decided: agreement with Claude 76 vs 75, 12.5 s vs 17.2 s per clip,
+# but 9 vs 6 clips passed that Claude rejected -> Claude still glances at the passes. --perframe brings back the old way.
+JUDGE_STRIP = '--perframe' not in sys.argv
+
+
 def judge_clips(model=None):
     """Judge looks at one late frame (85 %) of every clip not judged yet -> clipjudge.json {word_seed: 0|1}.
     Owner 12/8 「先換 35B 判斷」: default judge is 35B (judge.MODEL) -> clipjudge35.json, details in clipjudge35_detail.json;
@@ -409,8 +418,17 @@ def judge_clips(model=None):
         for g in todo:
             w = g.stem.rsplit('_', 1)[0]
             fr = [x.convert('RGB') for x in ImageSequence.Iterator(Image.open(g))]
-            fr[int(0.85 * (len(fr) - 1))].save(tmp)
             t0 = time.time()
+            if JUDGE_STRIP:  # #1688: one call on the 25/50/85 % strip
+                judge.strip_image([fr[int(c * (len(fr) - 1))] for c in (0.25, 0.5, 0.85)], tmp)
+                v = judge.score_strip(tmp, w, url)
+                v['sec'] = round(time.time() - t0, 1)
+                v['strip'] = True
+                res[g.stem], det[g.stem] = int(_yes(v)), v
+                f.write_text(json.dumps(res, ensure_ascii=False, indent=1), encoding='utf-8')
+                fd.write_text(json.dumps(det, ensure_ascii=False, indent=1), encoding='utf-8')
+                continue
+            fr[int(0.85 * (len(fr) - 1))].save(tmp)
             v = judge.score(tmp, w, url)
             if SET in ('paw', 'paw3') and _yes(v):  # 12/15 #1679: human hands show up mid-clip -> Q8 alone on 25/50 %
                 v['hands_25_50'] = []
@@ -438,15 +456,21 @@ def finals(words):
     j = judge_clips()
     fj = D / 'finals.json'
     out = json.loads(fj.read_text(encoding='utf-8')) if fj.exists() else {}  # keep words not in this run
+    cp = D / 'claude_pick.json'  # #1688: Claude's review after seed 1 (and seed 2) - {word: seed}, wins over the judge
+    pickc = json.loads(cp.read_text(encoding='utf-8')) if cp.exists() else {}
     for w in words:
         seeds = [s for s in (1, 2, 3) if (CLIP / f'{w}_{s}.gif').exists()]
         if not seeds:
             continue
         best = max(seeds, key=lambda s: (j.get(f'{w}_{s}', 0), -s))
+        if pickc.get(w) in seeds:
+            best = pickc[w]
         enc = json.loads(ENC.read_text(encoding='utf-8')) if ENC.exists() else {}
         if not (FINAL / f'{w}.webp').exists() or enc.get(w, out.get(w, {}).get('seed')) != best:
             _encode(w, best)
         out[w] = {'seed': best, 'passed': bool(j.get(f'{w}_{best}', 0))}
+        if pickc.get(w) == best:
+            out[w]['claude_pass'] = True
     for w in KEEP:
         if w in out:
             out[w]['claude_pass'] = True
@@ -464,13 +488,29 @@ if __name__ == '__main__':
     if '--benchmark' in sys.argv:  # playbook 通則 8: the same 10 words for every mascot / style (mascots/benchmark.json)
         args = [w for w in ms.BENCHMARK if w in SCN]
     ws = REDO2 if 'redo2' in sys.argv[2:] else list(REDO) if 'redo' in sys.argv[2:] else (args or WORDS)
-    if cmd == 'fast':  # #1651 flow: one ComfyUI session, 35B judge, seed 2 only where seed 1 failed, finals
-        if PAW:
-            paw_stills(ws)  # #1679: checked start stills first
+    if cmd == 'fast':
+        # #1688 (Card Manager 12/16, owner 「再優化五十趴」, A/B ab_speed.py): ONE start still (seed 301, no 4B ranking -
+        # 3 stills + ranking did not pick better clips), clip seed 1, 35B judge, finals. NO automatic seed 2: Claude
+        # reviews the 35B failures first (review.json, 25/50/85 % frames, loosened standard) and only the words Claude
+        # still rejects get `seed2 <words>`. --stills3 brings back the old 3 stills + 4B ranking.
+        if PAW and '--stills3' in sys.argv:
+            paw_stills(ws)
         gen(ws, 1)
-        gen(failed_first(ws), 2)
-        finals(ws)
-        p.n.log(f'ltx{SET} fast done')
+        j = judge_clips()
+        fin = finals(ws)
+        review = [w for w in ws if w in fin and not fin[w]['passed']]
+        (D / 'review.json').write_text(json.dumps({'for_claude': review, 'note': 'seed-1 clips 35B failed; Claude looks '
+                                       'at 25/50/85 %, writes usable ones to claude_pick.json {word: 1}, runs '
+                                       '`ltx100.py seed2 <rejected words>` for the rest'}, ensure_ascii=False, indent=1),
+                                       encoding='utf-8')
+        p.n.log(f'ltx{SET} fast done: {len(ws) - len(review)} passed 35B, {len(review)} for Claude review (review.json)')
+    if cmd == 'batch':  # #1692: whole batch in stages, Claude judges (see batch.py); rerun after each Claude verdict
+        import batch
+        sys.exit(batch.main(sys.modules[__name__], args or WORDS))
+    if cmd == 'seed2':  # #1688: only the words Claude rejected after the seed-1 review
+        gen(args, 2)
+        finals(args)
+        p.n.log(f'ltx{SET} seed2 done for', len(args), 'words; Claude reviews the seed-2 clips that 35B failed')
     if cmd in ('stills', 'all'):
         stills(ws)
     if cmd in ('pickstill', 'all'):

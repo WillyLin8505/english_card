@@ -1,4 +1,12 @@
 @echo off
+if not defined ENGLISH_CARD_HIDDEN (
+  setlocal
+  set ENGLISH_CARD_HIDDEN=1
+  pushd "%~dp0"
+  start "" pythonw.exe -c "import subprocess,sys; subprocess.Popen(['cmd.exe','/d','/c',*sys.argv[1:]],creationflags=subprocess.CREATE_NO_WINDOW,stdin=subprocess.DEVNULL,stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL)" "%~nx0" %*
+  popd
+  exit /b
+)
 rem Starts the 拍照學英文 photo-tagging API on http://127.0.0.1:8765/tag
 rem (Ollama must be installed with qwen3.5:4b pulled).
 rem The model runs in llama-server with 4 parallel slots (start_llm.py): Ollama
@@ -16,5 +24,5 @@ if not exist "%LOGDIR%" mkdir "%LOGDIR%"
 for %%F in ("%LOGDIR%\llm.log" "%LOGDIR%\tagger.log") do if %%~zF GTR 50000000 move /y "%%~F" "%%~F.1" >nul
 echo LLM output: %LOGDIR%\llm.log
 echo Tagger output: %LOGDIR%\tagger.log
-start "LLM server (llama-server, 4 slots)" cmd /k "python "%~dp0start_llm.py" >> "%LOGDIR%\llm.log" 2>&1"
+start /b "LLM server (llama-server, 4 slots)" cmd /d /c "python "%~dp0start_llm.py" >> "%LOGDIR%\llm.log" 2>&1"
 python "%~dp0tagging_server.py" %* >> "%LOGDIR%\tagger.log" 2>&1
