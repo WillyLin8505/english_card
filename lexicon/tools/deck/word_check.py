@@ -39,7 +39,11 @@ REPORT = LEXICON / "state" / "word_check.json"
 NOTETYPE = "French Top (layout A)"
 REQUIRED = ["Word", "POS", "IPA", "Meaning", "English", "French", "Examples", "Etymology"]
 MIN_EXAMPLES = 10
-CHECKS = ["fields", "audio", "audio2", "examples", "anim", "pron", "derived"]
+CHECKS = ["fields", "audio", "audio2", "examples", "anim", "pron", "derived", "forms"]
+# owner 12/22「formes 形容詞變化都要完整」: what the Forms / Conjugation field must hold, by POS (flow step 2)
+FOUR_CELLS = ["masculin singulier", "masculin pluriel", "féminin singulier", "féminin pluriel"]
+NOUN_CELLS = ["singulier", "pluriel"]
+NOUN_ONLY_ONE = ("pas de pluriel", "toujours au pluriel")  # plupart, gens
 PRON_CACHE = LEXICON / "state" / "pron_check.json"
 # recordings Whisper mishears but that are this word (short words, isolated words; #1692): file -> word, field, reason
 PRON_WHITELIST = HERE / "pron_whitelist.json"
@@ -220,6 +224,34 @@ def derived_without_gloss(html_: str) -> list[str]:
     return out
 
 
+def forms_problem(f: dict) -> str | None:
+    """Why the Forms / Conjugation field is incomplete for this word's POS, or None (owner 12/22).
+
+    verbe → Conjugation filled; nom → singulier + pluriel (or 「pas de pluriel」/「toujours au pluriel」);
+    adjectif / déterminant / numéral → the four cells masc./fém. × sing./plur., even when identical;
+    everything else (adverbe, pronom, préposition…) → Forms not empty (cells or 「invariable」).
+    """
+    pos = TAG.sub("", f.get("POS", "")).lower().strip()
+    head = re.split(r"[\s·,/(]+", pos)[0] if pos else ""
+    forms = TAG.sub("", f.get("Forms", ""))
+    conj = text(f.get("Conjugation", ""))
+    if head == "verbe":
+        return None if conj else "動詞沒有 Conjugation"
+    if not text(forms):
+        return "Forms 空白"
+    if head == "nom":
+        if any(x in forms for x in NOUN_ONLY_ONE):
+            return None
+        miss = [c for c in NOUN_CELLS if f"{c} :" not in forms]
+        return f"名詞缺 {'、'.join(miss)}" if miss else None
+    if head == "numéral" and all(f"{c} :" in forms for c in NOUN_CELLS):
+        return None  # million, milliard: nouns in all but name
+    if head in ("adjectif", "déterminant", "numéral"):
+        miss = [c for c in FOUR_CELLS if f"{c} :" not in forms]
+        return f"{head} 缺 {'、'.join(miss)}（要四格）" if miss else None
+    return None
+
+
 def check_word(f: dict, media: set[str], no_anim: set[str], pron: dict | None = None) -> list[tuple[str, str]]:
     probs: list[tuple[str, str]] = []
     for k in REQUIRED:
@@ -258,6 +290,9 @@ def check_word(f: dict, media: set[str], no_anim: set[str], pron: dict | None = 
     nog = derived_without_gloss(f.get("Derived", ""))
     if nog:
         probs.append(("derived", f"衍生詞 {len(nog)} 個沒有英文：{'、'.join(nog[:5])}{'…' if len(nog) > 5 else ''}"))
+    fp = forms_problem(f)
+    if fp:
+        probs.append(("forms", fp))
     for fld, label in (("Audio", "第一段"), ("Audio2", "第二段")):
         for s_ in SOUND.findall(f.get(fld, ""))[:1]:
             v = (pron or {}).get(s_)
