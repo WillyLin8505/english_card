@@ -152,7 +152,8 @@ def _wrap(text, n):
 
 def start_sheets(L, todo):
     """4 x 3 grid per sheet, each cell: still + word (try) + the storyboard sentence."""
-    d = L.D / 'judge_start'
+    # one folder per round (1201: round 1 sheets were overwritten by rounds 2-3, so the Manager could not spot-check them)
+    d = L.D / 'judge_start' / f'try{1 + max((t for _, t in todo), default=0)}'
     shutil.rmtree(d, ignore_errors=True)
     d.mkdir(parents=True)
     W, H, T = 384, 288, 78
