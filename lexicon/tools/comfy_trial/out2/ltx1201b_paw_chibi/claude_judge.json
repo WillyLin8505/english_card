@@ -1,0 +1,122 @@
+{
+ "joie": {
+  "ok": true,
+  "why": "舉手歡呼、看得出開心",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "danse": {
+  "ok": true,
+  "why": "扭動跳舞",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "danser": {
+  "ok": true,
+  "why": "手舞足蹈",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "baisser": {
+  "ok": true,
+  "why": "低頭到花",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "jardin": {
+  "ok": true,
+  "why": "背面沿小路走遠",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "salon": {
+  "ok": true,
+  "why": "走過客廳",
+  "seed": 2,
+  "by": "Claude · 影片 GIF"
+ },
+ "écran": {
+  "ok": false,
+  "why": "只轉身",
+  "seed": 2,
+  "by": "Claude · 影片 GIF"
+ },
+ "docteur": {
+  "ok": true,
+  "why": "醫生轉身走開",
+  "seed": 2,
+  "by": "Claude · 影片 GIF"
+ },
+ "reine": {
+  "ok": false,
+  "why": "幾乎不動",
+  "seed": 2,
+  "by": "Claude · 影片 GIF"
+ },
+ "palais": {
+  "ok": false,
+  "why": "倉鼠不見",
+  "seed": 2,
+  "by": "Claude · 影片 GIF"
+ },
+ "bâtiment": {
+  "ok": false,
+  "why": "只張手",
+  "seed": 2,
+  "by": "Claude · 影片 GIF"
+ },
+ "arme": {
+  "ok": false,
+  "why": "多一隻倉鼠",
+  "seed": 2,
+  "by": "Claude · 影片 GIF"
+ },
+ "lac": {
+  "ok": false,
+  "why": "不動",
+  "seed": 2,
+  "by": "Claude · 影片 GIF"
+ },
+ "tourner": {
+  "ok": false,
+  "why": "沒轉圈",
+  "seed": 2,
+  "by": "Claude · 影片 GIF"
+ },
+ "machine": {
+  "ok": false,
+  "why": "只轉頭",
+  "seed": 2,
+  "by": "Claude · 影片 GIF"
+ },
+ "acteur": {
+  "ok": true,
+  "why": "背面走向聚光燈",
+  "seed": 2,
+  "by": "Claude · 影片 GIF"
+ },
+ "monter": {
+  "ok": false,
+  "why": "跳樓梯糊掉",
+  "seed": 2,
+  "by": "Claude · 影片 GIF"
+ },
+ "moteur": {
+  "ok": false,
+  "why": "幾乎不動",
+  "seed": 2,
+  "by": "Claude · 影片 GIF"
+ },
+ "cerveau": {
+  "ok": false,
+  "why": "寫實白鼠",
+  "seed": 2,
+  "by": "Claude · 影片 GIF"
+ },
+ "auto": {
+  "ok": true,
+  "why": "紅車沿路開遠",
+  "seed": 2,
+  "by": "Claude · 影片 GIF"
+ }
+}
