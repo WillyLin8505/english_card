@@ -250,6 +250,14 @@
     - TAIL 改成 energetic, large clear movement（`hamster.json` 的 motion_tail）。起始圖的反向提示加上「置中、對稱、正面、吉祥物站姿」（`still_neg_extra`）。
     - 判圖加題：起始圖 D、影片 Q9，「是不是又是正面置中直立、只動一點」，是的話算不過。
   - 對照：`cmp_stiff.py` 拿 8 個字比舊和新（`out2/ltxcmp_paw_chibi/old_vs_new.jpg`）。
+  - 第 1 輪（只加構圖字）：SDXL 不理構圖字，動作變大約一半，位置幾乎沒變。
+  - 第 2 輪（1216 寬圖依位置裁成 832、姿勢字放前面、拿掉 full body 和大頭字）：位置變了，但倉鼠變大被裁（soldat 看不到制服），遠景不遠，Q 版感沒了（偏寫實），tirer／chaud／soldat 意思變弱。
+  - **第 3 輪（12/23，`cmp3.py`，主人選「繼續修第 2 輪」）有效寫法：**
+    - 只有 close 鏡位才裁切。其他鏡位整張寬圖縮小：wide 或 far_right 縮到寬 640，其他縮到寬 960，再依 place 裁兩側。空出來的上下（和兩側）用 SDXL 補背景（`ltx100._outpaint`：SetLatentNoiseMask，denoise 0.9，先用模糊拉伸的原圖當底）。保留區要內縮 16 px、羽化 10 px，內縮 6 px／羽化 4 px 會留下接縫。倉鼠真的變小，全身和制服都看得到。
+    - Q 版感靠的是「very big round head on a small round body」這句頭身比。同一個 seed 下，A（整串風格字放在姿勢字後面）和 B（只拿掉 full body）畫出來幾乎一樣，所以 full body 有沒有都沒差。頭身比那句不能拿掉。
+    - 只寫 `(side profile of:1.3)` 時，8 張全都轉向鏡頭。要再加身體方向的權重字（`VIEW_W`）：side 加 `(in profile facing right, body turned sideways:1.4)`，behind 加 `(back view, facing away from the camera, back of the head:1.5)`。加了以後 soldat、château、mur、approcher 都轉開了。three_quarter 和 low 還是常常正面，分鏡優先用 side 或 behind。
+    - 意思：tirer 要寫「繩子掛在肩上（`(pulling a rope over its shoulder:1.3)`）、拉在身後的車」，否則會畫成往前推小車或滑板。chaud 不要放冰淇淋（會變成在吃東西），要寫 `(dripping with sweat, big blue sweat drops:1.4)` 加紅臉、太陽。寫「躲在花盆後面」時，花盆會長出一張臉，改成空地或草地。cuisine 用 crouch 不用 climb，避免雙手張開。
+    - 起始圖第一張（seed 301）過 2/8，換 seed 加改分鏡後（302／303）8/8。
 
 ## 5. 檢查員（35B）的限制（坑 7、坑 8）
 

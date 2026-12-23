@@ -245,6 +245,31 @@ PLACE_X = {'left': 0.0, 'low_left': 0.0, 'entering': 0.0, 'center': 0.5, 'right'
 PLACE_Y = {'low_left': 1.0, 'far_right': 0.25}  # share of the empty height above the picture (default 0.6)
 
 
+# Round 3 clips (12/23): the stills were turned away from the camera but LTX turned soldat / château back to the camera,
+# spread soldat's arms and zoomed into chaud's face -> every composition clip says to keep the view, and the video
+# negative names those three faults (round 3b, Card Manager option 1).
+KEEP_VIEW = {'side': ' The hamster stays in profile facing the same direction the whole time and never turns toward the camera.',
+             'behind': ' The hamster keeps its back to the camera the whole time and never turns around.',
+             'three_quarter': ' The hamster keeps its body turned to the side and never turns toward the camera.'}
+KEEP_CAM = ' The camera stays wide and does not zoom in.'
+VNEG_VIEW = ', turning to face the camera, looking at the camera, arms spread wide, open arms raised, camera zoom in, close-up of the face'
+
+
+def _vneg(g):
+    for n in g.values():
+        t = n.get('inputs', {}).get('text')
+        if isinstance(t, str) and t.startswith(vt.NEG[:30]):
+            n['inputs']['text'] = t + VNEG_VIEW
+    return g
+
+
+def motion_text(w):
+    """Video prompt: storyboard action + keep-the-view sentence (composition storyboards) + TAIL."""
+    v = _composed(w)
+    extra = '' if (not v or R2CROP) else KEEP_VIEW.get(v['shot'], '') + KEEP_CAM
+    return pair(w)[1] + extra + TAIL
+
+
 def _shrink(v):
     return not R2CROP and v['shot'] != 'close'
 
@@ -262,7 +287,7 @@ def still_for(w, seed, qstyle=None):
         lead = f"{SHOT_FIRST[v['shot']]} a chibi hamster {pose}{far}, "
         style = STYLE.replace('full body, ', '').replace('very big round head on a small round body', 'round head')
     else:  # view words weighted: SDXL turned every hamster to the camera in round 2
-        lead = f"({SHOT_FIRST[v['shot']]}:1.3) a chibi hamster ({pose}:1.2), {VIEW_W.get(v['shot'], '')}"
+        lead = f"({SHOT_FIRST[v['shot']]}:1.3) a (cute chibi:1.3) hamster ({pose}:1.2), {VIEW_W.get(v['shot'], '')}"
         style = STYLE if q == 'A' else STYLE.replace('full body, ', '')
     g = still_graph(pair(w)[0], seed, w in CROWD)
     g['3']['inputs']['text'] = lead + pair(w)[0].replace(f'a cute {ms.N}', f'a {ms.N}') + \
@@ -388,7 +413,10 @@ def video(words, seed):
             name = name.replace('.png', f'_{abs(hash(w)) % 9999}.png')
             Image.open(START / f"{w}_{pick[w]['still']}.png").convert('RGB').resize((VW, VH), Image.LANCZOS).save(inp / name)
             try:
-                src, sec = run(vt.ltx_graph(name, pair(w)[1] + TAIL, seed, w=VW, h=VH, length=VLEN), 'gifs')
+                g = vt.ltx_graph(name, motion_text(w), seed, w=VW, h=VH, length=VLEN)
+                if _composed(w) and not R2CROP:
+                    g = _vneg(g)
+                src, sec = run(g, 'gifs')
             except Exception as e:
                 p.n.log('ltx100 video', w, seed, 'FAILED', str(e)[:300])
                 continue
@@ -500,7 +528,10 @@ def gen(words, seed=1, new_still=False):
             name = 'ltx100_' + re.sub(r'[^a-z]', '', w.encode('ascii', 'ignore').decode()) + f'_{abs(hash(w)) % 9999}.png'
             Image.open(START / f"{w}_{pick[w]['still']}.png").convert('RGB').resize((VW, VH), Image.LANCZOS).save(inp / name)
             try:
-                src, sec = run(vt.ltx_graph(name, pair(w)[1] + TAIL, seed, w=VW, h=VH, length=VLEN), 'gifs')
+                g = vt.ltx_graph(name, motion_text(w), seed, w=VW, h=VH, length=VLEN)
+                if _composed(w) and not R2CROP:
+                    g = _vneg(g)
+                src, sec = run(g, 'gifs')
             except Exception as e:
                 p.n.log('ltx100 video', w, seed, 'FAILED', str(e)[:300])
                 continue

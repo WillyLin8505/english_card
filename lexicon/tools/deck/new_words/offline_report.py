@@ -37,6 +37,7 @@ def cell(field, s, n=260):
     else:
         t = oc.txt(s)
     t = t.replace('|', '／')
+    n = 1100 if field == 'Etymology' else n      # the etymology is the judgement call: show (nearly) all of it
     return (t[:n] + '…' if len(t) > n else t) or '（空白）'
 
 
@@ -75,7 +76,9 @@ def main(argv=None):
                   s['downloads_planned'], s['piper_words'], s['piper_sentences']), '', table(c), '']
     # the five words
     words = [w for w in a.words.split(',') if w] or list(D)[:5]
-    L += ['## 五個字並排', '', '只列有差別的欄位。「只用字典檔」是結果一，「加已存頁面」是結果二。', '']
+    L += ['## 五個字並排', '', '只列有差別的欄位。「只用字典檔」是結果一，「加已存頁面」是結果二。',
+          '同義詞／衍生詞「比較少」多半是那些字在英文版字典查不到英文意思：本機版不放上卡片，列在 `ai_todo.json` 等 AI 補（補上後會標 AI）。',
+          '詞源那一格：已交付的是「法文原文＋AI 英譯（結尾有 AI）」；本機版的英文是英文版字典自己寫的，不是上面那段法文的翻譯。', '']
     for w in words:
         d = D[w]['fields']
         L += ['### %s（第 %s 名，%s）' % (w, d['Rank'], oc.txt(d['POS'])), '', '| 欄位 | 已交付的卡 | 只用字典檔 | 加已存頁面 |', '|---|---|---|---|']

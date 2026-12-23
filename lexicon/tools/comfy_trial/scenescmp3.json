@@ -1,27 +1,27 @@
 {
  "chaud": {
   "pos": "adj",
-  "shot": "side",
+  "shot": "low",
   "place": "low_left",
   "pose": "lie",
-  "scene": "side view, the hamster in the lower left foreground, a hamster lying flat on its belly on hot yellow sand, (dripping with sweat, big blue sweat drops:1.4), (bright red hot cheeks:1.2), tongue out panting, holding a big green leaf, a blazing orange sun in the sky with wavy heat shimmer",
-  "action": "The hamster pants with its tongue out, sweat drops fly off its head, it rolls over on the hot sand and fans itself wildly with a big green leaf while the ice cream melts into a puddle.",
-  "check": "a hamster sweating and panting in the blazing heat",
+  "scene": "low angle view, the hamster in the lower left foreground, a hamster lying flat on its belly melting in the heat on hot yellow sand, bright red cheeks, a big sweat drop on its forehead, fanning itself with a big green leaf, a big red thermometer stuck in the sand beside it, a blazing orange sun in the sky",
+  "action": "The hamster flops over on the hot sand and fans itself faster and faster with the big green leaf, a sweat drop rolls down its forehead, and the red line in the thermometer climbs to the very top.",
+  "check": "a hamster feeling very hot next to a thermometer at the top",
   "guid": "frt275006186105",
   "rank": 1052,
-  "by": "Claude 12/23 r3"
+  "by": "Claude 12/23 r3b"
  },
  "tribunal": {
   "pos": "noun",
   "shot": "wide",
   "place": "far_right",
   "pose": "sit",
-  "scene": "wide shot, the hamster small in the upper right background, a hamster sitting small on a wooden bench, a huge grand courtroom with a tall judge bench, a gavel and columns filling the frame",
-  "action": "The hamster hops off the bench and scurries across the courtroom toward the judge bench.",
-  "check": "a hamster in a big courtroom",
+  "scene": "wide shot, the hamster small in the upper right background, a hamster sitting on the tall wooden judge desk holding up a big wooden judge gavel hammer in both paws, a huge grand courtroom with columns filling the frame",
+  "action": "The hamster jumps up onto its feet on the judge bench, lifts the big wooden gavel high over its head with both paws and bangs it down on the bench three times.",
+  "check": "a hamster judge banging a gavel in a big courtroom",
   "guid": "frt774221031074",
   "rank": 1079,
-  "by": "Claude 12/23 r3"
+  "by": "Claude 12/23 r3b"
  },
  "mur": {
   "pos": "noun",

@@ -178,7 +178,9 @@ START_Q = ('For each cell (one French word, its start still and the storyboard s
            'hand (long separate fingers, thumb, open palm)? holding or hugging is fine. C mascot: exactly the cute chibi '
            'hamster (one hamster unless the storyboard names another animal), not a different animal or a human? '
            'D stiff: is it again the hamster standing upright facing the camera in the middle of the frame (stiff mascot pose)? '
-           'ok = A yes, B no, C yes, D no. Write claude_judge_start.json {word: {"ok": true|false, "why": "<= 20 字", "try": <try-1>}}. '
+           'E same mascot: same golden fur with white belly, very big round head, big glossy black eyes, small closed mouth '
+           '(no yellow spots or odd patterns, no huge open mouth, not a realistic hamster)? '  # 12/23 r3 chaud
+           'ok = A yes, B no, C yes, D no, E yes. Write claude_judge_start.json {word: {"ok": true|false, "why": "<= 20 字", "try": <try-1>}}. '
            'If a word shows two stills (try 1 and try 2), pick the better one and write its try-1; ok=false only if both fail.')
 
 
