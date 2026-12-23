@@ -256,8 +256,16 @@
     - 只有 close 鏡位才裁切。其他鏡位整張寬圖縮小：wide 或 far_right 縮到寬 640，其他縮到寬 960，再依 place 裁兩側。空出來的上下（和兩側）用 SDXL 補背景（`ltx100._outpaint`：SetLatentNoiseMask，denoise 0.9，先用模糊拉伸的原圖當底）。保留區要內縮 16 px、羽化 10 px，內縮 6 px／羽化 4 px 會留下接縫。倉鼠真的變小，全身和制服都看得到。
     - Q 版感靠的是「very big round head on a small round body」這句頭身比。同一個 seed 下，A（整串風格字放在姿勢字後面）和 B（只拿掉 full body）畫出來幾乎一樣，所以 full body 有沒有都沒差。頭身比那句不能拿掉。
     - 只寫 `(side profile of:1.3)` 時，8 張全都轉向鏡頭。要再加身體方向的權重字（`VIEW_W`）：side 加 `(in profile facing right, body turned sideways:1.4)`，behind 加 `(back view, facing away from the camera, back of the head:1.5)`。加了以後 soldat、château、mur、approcher 都轉開了。three_quarter 和 low 還是常常正面，分鏡優先用 side 或 behind。
-    - 意思：tirer 要寫「繩子掛在肩上（`(pulling a rope over its shoulder:1.3)`）、拉在身後的車」，否則會畫成往前推小車或滑板。chaud 不要放冰淇淋（會變成在吃東西），要寫 `(dripping with sweat, big blue sweat drops:1.4)` 加紅臉、太陽。寫「躲在花盆後面」時，花盆會長出一張臉，改成空地或草地。cuisine 用 crouch 不用 climb，避免雙手張開。
+    - 意思：tirer 要寫「繩子掛在肩上（`(pulling a rope over its shoulder:1.3)`）、拉在身後的車」，否則會畫成往前推小車或滑板。chaud 不要放冰淇淋（會變成在吃東西），寫紅臉、太陽、大葉子（汗珠權重寫太重會變黃斑，見下面 3b）。寫「躲在花盆後面」時，花盆會長出一張臉，改成空地或草地。cuisine 用 crouch 不用 climb，避免雙手張開。
     - 起始圖第一張（seed 301）過 2/8，換 seed 加改分鏡後（302／303）8/8。
+    - 影片可用 4/8：mur、cuisine、tirer、approcher 可用。LTX 會把起始圖轉回正面（soldat、château）、讓倉鼠張開雙手（soldat）、把鏡頭推成大頭特寫（chaud）。
+    - 3b（seed 2）：影片提示加 `KEEP_VIEW`（保持側面或背面、不轉向鏡頭）和 `KEEP_CAM`（不推近），反向提示加 `VNEG_VIEW`（轉正面、張手、推近）。
+      - 推近有效：chaud 不再變大頭。
+      - 背面保持住了：château 救回，不再多一隻倉鼠，但雙手舉起來。
+      - soldat 照樣轉正面張手。tribunal 寫「拿起法槌敲」時，雙手張開，法槌從旁邊飛進來。
+      - 結論：寫了保持朝向，LTX 2B 也只有一部分會聽。分鏡少用「雙爪舉東西」「行軍走過畫面」這種容易變成正面張手的動作；做不出來的就交給 seed 2 和判圖擋掉，不要硬救。
+    - 起始圖判圖加 E 題（`batch.START_Q`）：毛色和臉要像同一隻 Q 版吉祥物（金黃毛、白肚、大圓頭、大黑眼、閉嘴），不可以有黃斑或怪花紋、大張嘴、寫實倉鼠。chaud 的汗珠寫太重（`dripping with sweat:1.4`）會變成滿身黃斑、張大嘴。
+    - 側面 profile 容易畫成寫實倉鼠，所以 lead 寫成 `a (cute chibi:1.3) hamster`。chaud 改成低角度趴著、紅臉、太陽、大葉子，不寫汗珠；溫度計畫不出來。
 
 ## 5. 檢查員（35B）的限制（坑 7、坑 8）
 

@@ -339,6 +339,99 @@ def recordings(ents, pents, lemma):
     return out
 
 
+# ---------------------------------------------------------------- French Wiktionnaire extract (index from build_frwikt_index.py)
+FR_INDEX = os.path.join(RAW, 'kaikki-frwiktionary', 'frwiktionary-index.sqlite3')
+FR_LABELS = os.path.join(HERE, 'fr_label_map.json')   # dump tag -> the label the page shows (learn_fr_labels.py)
+FR_HEAD = {'noun': ('Nom commun',), 'verb': ('Verbe',), 'adj': ('Adjectif',), 'adv': ('Adverbe',), 'pron': ('Pronom',),
+           'prep': ('Préposition',), 'det': ('Article', 'Déterminant', 'Adjectif possessif', 'Adjectif démonstratif', 'Adjectif indéfini'),
+           'conj': ('Conjonction',), 'num': ('Adjectif numéral', 'Numéral'), 'intj': ('Interjection',), 'particle': ('Adverbe', 'Particule')}
+FR_OTHER = ('Particule', 'Locution', 'Nom propre')
+FR_OLD_TAGS = {'dated', 'obsolete', 'archaic', 'rare'}   # Vieilli, Désuet, Archaïsme, Rare: the senses build_1500 moves down
+UNSUP = str.maketrans({'ᵉ': 'e', 'ʳ': 'r', 'ᵈ': 'd', 'ˢ': 's', 'ᵗ': 't', 'ᵐ': 'm'})   # XIᵉ -> XIe, as the cards made from pages show it
+
+
+class FrWikt:
+    """Read-only view of the index. Everything in it is downloaded text: it is only ever json-decoded and html-escaped."""
+
+    def __init__(self, path=FR_INDEX):
+        self.c = sqlite3.connect('file:%s?mode=ro' % path.replace('\\', '/'), uri=True)
+        self.memo = {}
+        self.labels = json.load(open(FR_LABELS, encoding='utf-8')).get('map', {}) if os.path.exists(FR_LABELS) else {}
+
+    def entries(self, w):
+        if w not in self.memo:
+            self.memo[w] = [json.loads(p) for (p,) in self.c.execute('select payload from entries where word=? order by n', (w,))]
+        return self.memo[w]
+
+    def exists(self, w):
+        return bool(self.entries(w))
+
+    def block(self, lemma, pos):
+        """the entries of the card's part of speech, in page order (Nom commun 1, Nom commun 2 ...), as build_1500.frwikt picks"""
+        es = [x for x in self.entries(lemma) if x.get('senses') and not str(x.get('pos_title') or '').startswith('Forme')]
+        for pre in list(FR_HEAD.get(pos, ())) + list(FR_OTHER):
+            hit = [x for x in es if str(x.get('pos_title') or '').startswith(pre)]
+            if hit:
+                first = re.sub(r'\s*\d+$', '', hit[0]['pos_title'])
+                return [x for x in hit if re.sub(r'\s*\d+$', '', x['pos_title']) == first]
+        return []
+
+    def label(self, s):
+        out = [self.labels[t] for t in list(s.get('t') or []) + list(s.get('o') or []) if t in self.labels]
+        out += [r for r in s.get('r') or [] if isinstance(r, str) and len(r) < 40]
+        return ''.join('(%s) ' % x for x in dict.fromkeys(out))
+
+    def card(self, lemma, pos):
+        """(definitions, etymology, {Synonymes/Antonymes/Dérivés: [words]}) for the card's part of speech"""
+        blk = self.block(lemma, pos)
+        if not blk:
+            return [], '', {}
+        old = lambda s: bool(set(s.get('t') or []) & FR_OLD_TAGS or re.match(OLDRX, self.label(s)))
+        tops = lambda x: [s for s in x['senses'] if len(s['g']) == 1 and not s.get('f')] or [s for s in x['senses'] if len(s['g']) == 1]
+        use = blk[0]
+        senses = tops(use)
+        if senses and all(old(s) for s in senses):       # cravate: the first block is only dated senses
+            alt = [x for x in blk[1:] if tops(x) and not all(old(s) for s in tops(x))]
+            if alt:
+                senses = tops(alt[0]) + senses
+        senses = sorted(senses, key=old)
+        defs = [(self.label(s) + s['g'][0]).translate(UNSUP).strip() for s in senses]
+        ety = ' '.join(t for t in use.get('ety') or [] if isinstance(t, str)).translate(UNSUP)
+        ety = re.sub(r'\s+', ' ', ety).replace(' Si vous la connaissez, vous pouvez l’ajouter en cliquant ici.', '').strip()
+        if re.fullmatch(r'Étymologie manquante ou incomplète\.?', ety):
+            ety = ''
+        keep = lambda ws: [w for w in ws or [] if isinstance(w, str) and self.exists(w)]   # the page parser skipped red links too
+        return defs, ety, {'Synonymes': keep(use.get('syn')), 'Antonymes': keep(use.get('ant')), 'Dérivés': keep(use.get('der'))}
+
+    def en_gloss(self, w, n=50):
+        """English for a related word from Wiktionnaire's own translation table of that word (first entry that has one)"""
+        for x in self.entries(w):
+            if str(x.get('pos_title') or '').startswith('Forme'):
+                continue
+            ws = list(dict.fromkeys(t['w'].strip() for t in x.get('en') or [] if isinstance(t.get('w'), str) and t['w'].strip()))
+            out = ''
+            for t in ws[:3]:
+                if out and len(out) + len(t) + 2 > n:
+                    break
+                out = (out + ', ' if out else '') + t
+            if out and len(out) <= n + 10:
+                return out
+        return ''
+
+    def recordings(self, lemma, pos):
+        blk = self.block(lemma, pos)
+        out, seen = [], set()
+        for x in blk + [x for x in self.entries(lemma) if x not in blk]:
+            for s in x.get('sounds') or []:
+                f = s.get('audio')
+                if (isinstance(f, str) and f not in seen and isinstance(s.get('mp3_url'), str)
+                        and s['mp3_url'].startswith('https://upload.wikimedia.org/') and named_for(f, lemma)):
+                    seen.add(f)
+                    out.append({'commons_file': f, 'url': s['mp3_url'], 'speaker': speaker_of(f, lemma), 'tags': [],
+                                'source_page': 'https://commons.wikimedia.org/wiki/File:' + f.replace(' ', '_'), 'from': 'frwiktionary'})
+        return out
+
+
 # ---------------------------------------------------------------- Wiktionnaire pages already on disk (optional)
 HEAD = {'noun': ('Nom_commun',), 'verb': ('Verbe',), 'adj': ('Adjectif',), 'adv': ('Adverbe',), 'pron': ('Pronom',),
         'prep': ('Préposition',), 'det': ('Article', 'Déterminant', 'Adjectif_possessif', 'Adjectif_démonstratif', 'Adjectif_indéfini'),
@@ -504,7 +597,7 @@ def pick_examples(lemma, pos, forms, cands, extra):
 
 
 # ---------------------------------------------------------------- build
-def build(words, out_dir, frhtml=None, ai_done=None, tag=None):
+def build(words, out_dir, frhtml=None, ai_done=None, tag=None, use_frdump=True):
     t0 = time.time()
     T = {}
     os.makedirs(out_dir, exist_ok=True)
@@ -516,6 +609,7 @@ def build(words, out_dir, frhtml=None, ai_done=None, tag=None):
     done = dict(ai_done or {})
     forms_1692.AI.update({k[6:]: v for k, v in done.items() if k.startswith('forms:') and isinstance(v, dict)})
     K = Kaikki()
+    FR = FrWikt() if use_frdump and os.path.exists(FR_INDEX) else None
     info = {}
     for o in words:
         ents = K.entries(o['lemma'])
@@ -532,6 +626,11 @@ def build(words, out_dir, frhtml=None, ai_done=None, tag=None):
         out = []
         for w in ws:
             g, ai = kaikki_gloss(K, w), False
+            if not g and FR:
+                g = FR.en_gloss(w)          # Wiktionnaire's own English translation of that word
+                stats['rel_frwikt_translation'] += bool(g)
+            elif g:
+                stats['rel_kaikki_gloss'] += 1
             if not g:
                 k = 'gloss:%s:%s:%s' % (kind, lemma, w)
                 if k in done:
@@ -542,7 +641,7 @@ def build(words, out_dir, frhtml=None, ai_done=None, tag=None):
                     todo.append({'id': k, 'kind': 'gloss', 'word': w, 'of': lemma, 'field': field})
                     stats['rel_left_out'] += 1
                     continue
-            stats['rel_ai' if ai else 'rel_kaikki'] += 1
+            stats['rel_ai' if ai else 'rel_sourced'] += 1
             out.append('<div>%s <span class="gloss">— %s</span>%s</div>' % (e(w), e(g), AIB if ai else ''))
         return ''.join(out)
 
@@ -557,11 +656,17 @@ def build(words, out_dir, frhtml=None, ai_done=None, tag=None):
         posfr = POS_FR.get(pos, pos) + ({'m': ' · masculin', 'f': ' · féminin'}.get(gender, '') if pos == 'noun' else '')
         ipa = next((s['ipa'] for x in (pents or ents) for s in x.get('sounds', []) if s.get('ipa')), '')
         eng, meaning = english(ents, pos)
-        frdefs, frety, wrel = frwikt(os.path.join(frhtml, lemma + '.html') if frhtml else None, pos)
-        S['French'] = 'wiktionnaire page on disk' if frdefs else ''
+        if frhtml:
+            frdefs, frety, wrel = frwikt(os.path.join(frhtml, lemma + '.html'), pos)
+        elif FR:
+            frdefs, frety, wrel = FR.card(lemma, pos)
+        else:
+            frdefs, frety, wrel = [], '', {}
+        S['French'] = ('wiktionnaire page on disk' if frhtml else 'frwiktionary extract') if frdefs else ''
         if not frdefs:
             todo.append({'id': 'french:' + lemma, 'kind': 'needs_source', 'field': 'French',
-                         'why': 'no French-language definitions in any local file (kaikki is the English Wiktionary)'})
+                         'why': 'no entry of this part of speech in the French Wiktionnaire extract' if FR else
+                                'no French Wiktionnaire index (run build_frwikt_index.py) and no --frhtml'})
         # forms
         fh = forms_1692.forms_html(lemma, POS_FR.get(pos, pos), article)
         if isinstance(fh, dict):
@@ -584,6 +689,9 @@ def build(words, out_dir, frhtml=None, ai_done=None, tag=None):
         stats['examples_ai'] += sum(x['ai'] for x in used)
         # recordings
         rec = recordings(ents, pents, lemma)
+        if FR:   # the French edition lists more recordings of the same word (other speakers)
+            have = {nz(r['commons_file']) for r in rec}
+            rec += [r for r in FR.recordings(lemma, pos) if nz(r['commons_file']) not in have]
         a1 = rec[0] if rec else None
         a2 = next((r for r in rec[1:] if r['speaker'] != a1['speaker']), None) if a1 else None
         n1 = 'frtop_' + h16(a1['commons_file']) + '.mp3' if a1 else ''
@@ -601,20 +709,24 @@ def build(words, out_dir, frhtml=None, ai_done=None, tag=None):
         stats['audio1'] += bool(a1)
         stats['audio2_real'] += bool(a2)
         # etymology
+        # owner 12/23: the delivered format stays - French text, then its English translation. The translation is AI work
+        # (ai_todo 'ety', marked AI); English Wiktionary's own etymology is a different text and never goes in that slot.
+        # Only a word with no French etymology at all shows English Wiktionary's text, as the etymology itself (not marked AI).
         ety_en = clean_ety(next((x.get('etymology_text') for x in (pents or ents) if x.get('etymology_text')), ''))
-        ety_ai = False
-        if not ety_en and frety and done.get('ety:' + lemma):
-            ety_en, ety_ai = done['ety:' + lemma], True
-        fr_part = e(frety[:600] + ('…' if len(frety) > 600 else ''))
-        en_part = e(ety_en[:600] + ('…' if len(ety_en) > 600 else ''))
-        if fr_part and en_part:
-            ety = fr_part + '<div class="tr" style="margin-top:4px">%s%s</div>' % (en_part, AIB if ety_ai else '')
+        cut = lambda t: e(t[:600] + ('…' if len(t) > 600 else ''))
+        if frety:
+            tr = done.get('ety:' + lemma)
+            ety = cut(frety) + ('<div class="tr" style="margin-top:4px">%s%s</div>' % (e(tr), AIB) if tr else '')
+            if not tr:
+                todo.append({'id': 'ety:' + lemma, 'kind': 'ety', 'field': 'Etymology', 'word': lemma, 'french': frety[:600]})
+            S['Etymology'] = 'frwiktionary' + (' + AI translation' if tr else ' (translation waits in ai_todo)')
         else:
-            ety = fr_part or en_part
-        if not ety_en:
-            todo.append({'id': 'ety:' + lemma, 'kind': 'ety' if frety else 'needs_source', 'field': 'Etymology', 'word': lemma,
-                         'french': frety[:600], 'why': 'no English etymology in kaikki'})
-        S['Etymology'] = ('wiktionnaire page + ' if frety else '') + ('kaikki (English Wiktionary text)' if ety_en and not ety_ai else 'AI' if ety_ai else '')
+            ety = cut(ety_en)
+            S['Etymology'] = 'kaikki (English Wiktionary text)' if ety_en else ''
+            stats['ety_english_wiktionary_only'] += bool(ety_en)
+            if not ety_en:
+                todo.append({'id': 'ety:' + lemma, 'kind': 'needs_source', 'field': 'Etymology', 'word': lemma,
+                             'why': 'no etymology in either dump'})
         v = {
             'Rank': str(o['rank']), 'Word': e(lemma), 'Article': article, 'POS': posfr, 'IPA': e(ipa),
             'Audio': '[sound:%s]' % n1 if n1 else '', 'Audio2': '[sound:%s]' % n2, 'Animation': '', 'Meaning': e(meaning), 'English': eng,
@@ -650,7 +762,7 @@ def build(words, out_dir, frhtml=None, ai_done=None, tag=None):
           'note': 'everything from ai_done.json is marked AI on the card. needs_source items cannot be written by AI: they need a source file.',
           'items': ai, 'needs_source': [x for x in todo if x['kind'] == 'needs_source']}, 'ai_todo.json')
     res = {'range': tag, 'words': len(words), 'seconds': T, 'network_requests': 0, 'ai_calls': 0, 'tatoeba_snapshot': snap,
-           'frhtml': frhtml, 'counts': dict(stats), 'ai_todo': dict(Counter(x['kind'] for x in todo)),
+           'frhtml': frhtml, 'frdump': bool(FR), 'fr_labels': len(FR.labels) if FR else 0, 'counts': dict(stats), 'ai_todo': dict(Counter(x['kind'] for x in todo)),
            'downloads_planned': sum(1 for x in plan.values() if x['kind'] == 'download'), 'piper_sentences': len(piper),
            'piper_words': sum(1 for x in plan.values() if x['kind'] == 'piper')}
     dump(res, 'offline_stats_%s.json' % tag)
@@ -663,6 +775,7 @@ def main(argv=None):
     ap.add_argument('--range', required=True)
     ap.add_argument('--out', required=True)
     ap.add_argument('--frhtml', help='folder of fr.wiktionary pages already on disk (<lemma>.html); never fetched')
+    ap.add_argument('--no-frdump', action='store_true', help='ignore the French Wiktionnaire index (to measure what it adds)')
     a = ap.parse_args(argv)
     lo, hi = map(int, a.range.split('-'))
     words = sorted((o for o in json.load(open(a.words, encoding='utf-8')) if lo <= o['rank'] <= hi), key=lambda o: o['rank'])
@@ -672,7 +785,8 @@ def main(argv=None):
     out = os.path.abspath(a.out)
     dp = os.path.join(out, 'ai_done.json')
     done = json.load(open(dp, encoding='utf-8')) if os.path.exists(dp) else {}
-    res = build(words, out, frhtml=os.path.abspath(a.frhtml) if a.frhtml else None, ai_done=done, tag='%d_%d' % (lo, hi))
+    res = build(words, out, frhtml=os.path.abspath(a.frhtml) if a.frhtml else None, ai_done=done, tag='%d_%d' % (lo, hi),
+                use_frdump=not a.no_frdump)
     print(json.dumps(res, ensure_ascii=False))
     return 0
 
