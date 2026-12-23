@@ -49,15 +49,15 @@
  },
  "acteur": {
   "pos": "noun",
-  "scene": "low angle view, the hamster in the center of the frame, a hamster standing upright in a costume with a small crown on a theatre stage, red curtains and a spotlight",
-  "action": "The hamster spreads its cape and takes a big sweeping bow, then twirls in the spotlight.",
+  "scene": "low angle view, the hamster in the left third of the frame, a hamster mid-stride walking onto a theatre stage in a costume with a small crown, red curtains and a bright spotlight on the right",
+  "action": "The hamster walks into the bright spotlight in the middle of the stage as the red curtains open wide, and it turns around once.",
   "check": "a hamster actor on stage",
   "guid": "frt411208530fff",
   "rank": 1221,
-  "by": "Claude 12/23 composition recipe (owner 「略顯呆板」)",
+  "by": "Claude 12/23 r3 動作重寫",
   "shot": "low",
-  "place": "center",
-  "pose": "stand"
+  "place": "left",
+  "pose": "stride"
  },
  "bruit": {
   "pos": "noun",
@@ -74,11 +74,11 @@
  "docteur": {
   "pos": "noun",
   "scene": "three-quarter view, the hamster in the left third of the frame, a hamster sitting in a white doctor coat with a stethoscope at a clinic desk, a teddy bear patient on the right",
-  "action": "The hamster hops off the chair and listens to the teddy bear with the stethoscope.",
+  "action": "The hamster hops off the chair, walks over to the teddy bear and presses its ear against the bear's tummy, the stethoscope around its neck.",
   "check": "a hamster doctor",
   "guid": "frt4679c499769b",
   "rank": 1226,
-  "by": "Claude 12/23 composition recipe (owner 「略顯呆板」)",
+  "by": "Claude 12/23 r3 動作重寫",
   "shot": "three_quarter",
   "place": "left",
   "pose": "sit"
@@ -86,11 +86,11 @@
  "héros": {
   "pos": "noun",
   "scene": "low angle view, the hamster in the right third of the frame, a hamster in mid-jump wearing a red superhero cape and a mask leaping off a rooftop, city behind",
-  "action": "The hamster flies across the sky with its cape streaming behind.",
+  "action": "The hamster leaps from the rooftop across the gap to the next roof, its red cape streaming behind, and lands running.",
   "check": "a hamster superhero",
   "guid": "frt76e66b9dc15a",
   "rank": 1229,
-  "by": "Claude 12/23 composition recipe (owner 「略顯呆板」)",
+  "by": "Claude 12/23 r3 動作重寫",
   "shot": "low",
   "place": "right",
   "pose": "jump"
@@ -98,11 +98,11 @@
  "reine": {
   "pos": "noun",
   "scene": "three-quarter view, the hamster in the left third of the frame, a hamster sitting on a big golden throne wearing a crown and a long royal gown in a palace hall",
-  "action": "The hamster rises from the throne and walks forward with its long gown trailing.",
+  "action": "The hamster steps down from the throne and walks across the hall with its long gown trailing behind.",
   "check": "a hamster queen",
   "guid": "frtc05ea4b77663",
   "rank": 1231,
-  "by": "Claude 12/23 composition recipe (owner 「略顯呆板」)",
+  "by": "Claude 12/23 r3 動作重寫",
   "shot": "three_quarter",
   "place": "left",
   "pose": "sit"
@@ -110,26 +110,26 @@
  "star": {
   "pos": "noun",
   "scene": "wide shot, the hamster entering the frame from the side, a hamster mid-stride on a long red carpet with spotlights and flashing cameras",
-  "action": "The hamster struts down the whole red carpet as cameras flash all around.",
+  "action": "The hamster runs down the whole red carpet as cameras flash all around.",
   "check": "a famous hamster star on a red carpet",
   "guid": "frt4e3e01b9af84",
   "rank": 1236,
-  "by": "Claude 12/23 composition recipe (owner 「略顯呆板」)",
+  "by": "Claude 12/23 r3 動作重寫",
   "shot": "wide",
   "place": "entering",
   "pose": "stride"
  },
  "ajouter": {
   "pos": "verb",
-  "scene": "close-up, the hamster in the right third of the frame, a hamster standing upright holding a big strawberry in its small rounded paws above a bowl full of strawberries on the left",
-  "action": "The hamster stretches up and drops the strawberry on top of the pile in the bowl.",
+  "scene": "close-up, the hamster in the right third of the frame, a hamster crouching next to one big strawberry on the table, a bowl full of strawberries on the left",
+  "action": "The hamster pushes the big strawberry with its nose and it rolls across the table into the bowl on top of the pile.",
   "check": "a hamster adding a strawberry to a bowl",
   "guid": "frt037b71794587",
   "rank": 1240,
-  "by": "Claude 12/23 composition recipe (owner 「略顯呆板」)",
+  "by": "Claude 12/23 r3 動作重寫",
   "shot": "close",
   "place": "right",
-  "pose": "stand"
+  "pose": "crouch"
  },
  "boîte": {
   "pos": "noun",
@@ -157,24 +157,24 @@
  },
  "danse": {
   "pos": "noun",
-  "scene": "front view, the hamster in the center of the frame, a hamster in mid-jump in mid-jump on a small stage with colorful spotlights",
-  "action": "The hamster spins, hops and twirls across the stage.",
+  "scene": "low angle view, the hamster in the left third of the frame, a hamster in mid-jump on a small stage with colorful spotlights",
+  "action": "The hamster hops across the stage in little jumps and spins round once as the colored spotlights swirl.",
   "check": "a hamster dancing",
   "guid": "frt3785ba87d2d4",
   "rank": 1248,
-  "by": "Claude 12/23 composition recipe (owner 「略顯呆板」)",
-  "shot": "front",
-  "place": "center",
+  "by": "Claude 12/23 r3 動作重寫",
+  "shot": "low",
+  "place": "left",
   "pose": "jump"
  },
  "danser": {
   "pos": "verb",
   "scene": "side view, the hamster in the left third of the frame, a hamster mid-stride on a wooden floor with music notes floating around",
-  "action": "The hamster dances across the floor with big hops and spins.",
+  "action": "The hamster hops from side to side across the floor in a happy little dance as the music notes float.",
   "check": "a hamster dancing",
   "guid": "frt8b03b1b6c634",
   "rank": 1249,
-  "by": "Claude 12/23 composition recipe (owner 「略顯呆板」)",
+  "by": "Claude 12/23 r3 動作重寫",
   "shot": "side",
   "place": "left",
   "pose": "stride"
@@ -205,15 +205,15 @@
  },
  "baisser": {
   "pos": "verb",
-  "scene": "side view, the hamster in the right third of the frame, a hamster standing upright on a windowsill holding the cord of a big window blind in its small rounded paws",
-  "action": "The hamster pulls the cord down with its whole weight and the blind slides down.",
+  "scene": "side view, the hamster in the right third of the frame, a hamster crouching on a windowsill next to a big round red button, a big window blind rolled up above the window",
+  "action": "The hamster hops onto the big red button, it clicks, and the window blind slides all the way down.",
   "check": "a hamster lowering a window blind",
   "guid": "frt23f864179191",
   "rank": 1271,
-  "by": "Claude 12/23 composition recipe (owner 「略顯呆板」)",
+  "by": "Claude 12/23 r3 動作重寫",
   "shot": "side",
   "place": "right",
-  "pose": "stand"
+  "pose": "crouch"
  },
  "collège": {
   "pos": "noun",
@@ -229,12 +229,12 @@
  },
  "construire": {
   "pos": "verb",
-  "scene": "three-quarter view, the hamster in the right third of the frame, a hamster crouching holding a wooden toy block in its small rounded paws next to a tall tower of blocks on the left",
-  "action": "The hamster stretches up on its toes and puts the block on top of the tall tower.",
+  "scene": "three-quarter view, the hamster in the right third of the frame, a hamster crouching behind a big wooden toy block on the floor, a tall tower of blocks on the left",
+  "action": "The hamster pushes the wooden block across the floor with its whole body until it bumps against the tower, then hops up onto it.",
   "check": "a hamster building a tower of blocks",
   "guid": "frt1a62cad3f5af",
   "rank": 1273,
-  "by": "Claude 12/23 composition recipe (owner 「略顯呆板」)",
+  "by": "Claude 12/23 r3 動作重寫",
   "shot": "three_quarter",
   "place": "right",
   "pose": "crouch"
@@ -277,7 +277,7 @@
  },
  "sourire": {
   "pos": "verb",
-  "scene": "close-up, the hamster in the left third of the frame, a hamster lying on its belly on its belly on a soft pillow, face turned to the camera",
+  "scene": "close-up, the hamster in the left third of the frame, a hamster lying on its belly on a soft pillow, face turned to the camera",
   "action": "The hamster lifts its head and breaks into a huge happy smile.",
   "check": "a hamster smiling",
   "guid": "frt9ca730e711e0",
@@ -313,12 +313,12 @@
  },
  "fleur": {
   "pos": "noun",
-  "scene": "low angle view, the hamster in the right third of the frame, a hamster lying on its belly on its belly in the grass under a big bright yellow flower",
-  "action": "The hamster rolls over and reaches up to the flower as it sways.",
+  "scene": "low angle view, the hamster in the right third of the frame, a hamster lying on its belly in the grass under a big bright yellow flower",
+  "action": "The hamster rolls over onto its back under the flower and sniffs it as it sways in the breeze.",
   "check": "a hamster with a flower",
   "guid": "frt71891a7c7c2e",
   "rank": 1317,
-  "by": "Claude 12/23 composition recipe (owner 「略顯呆板」)",
+  "by": "Claude 12/23 r3 動作重寫",
   "shot": "low",
   "place": "right",
   "pose": "lie"
@@ -385,7 +385,7 @@
  },
  "joie": {
   "pos": "noun",
-  "scene": "low angle view, the hamster in the left third of the frame, a hamster in mid-jump in mid-jump in a sunny meadow with a big smile",
+  "scene": "low angle view, the hamster in the left third of the frame, a hamster in mid-jump in a sunny meadow with a big smile",
   "action": "The hamster leaps high again and again and spins in the air.",
   "check": "a joyful hamster",
   "guid": "frt7a07e5e4dca9",
