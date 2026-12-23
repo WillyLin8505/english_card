@@ -1,0 +1,62 @@
+{
+ "cadeau": {
+  "ok": true,
+  "why": "湊近聞禮物",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "colère": {
+  "ok": true,
+  "why": "生氣揮拳",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "jaune": {
+  "ok": true,
+  "why": "聞黃花",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "joli": {
+  "ok": true,
+  "why": "花叢裡轉頭點頭",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "bar": {
+  "ok": true,
+  "why": "吧台低頭喝杯子",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "sommet": {
+  "ok": true,
+  "why": "雪山頂上轉身揮手",
+  "seed": 2,
+  "by": "Claude · 影片 GIF"
+ },
+ "champion": {
+  "ok": false,
+  "why": "正面張手、跟 seed1 一樣",
+  "seed": 2,
+  "by": "Claude · 影片 GIF"
+ },
+ "chute": {
+  "ok": false,
+  "why": "沒倒下",
+  "seed": 2,
+  "by": "Claude · 影片 GIF"
+ },
+ "chuter": {
+  "ok": false,
+  "why": "香蕉飄起、沒滑倒",
+  "seed": 2,
+  "by": "Claude · 影片 GIF"
+ },
+ "croix": {
+  "ok": true,
+  "why": "站在十字架旁",
+  "seed": 2,
+  "by": "Claude · 影片 GIF"
+ }
+}
