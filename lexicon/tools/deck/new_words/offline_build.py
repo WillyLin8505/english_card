@@ -396,10 +396,20 @@ class FrWikt:
                 senses = tops(alt[0]) + senses
         senses = sorted(senses, key=old)
         defs = [(self.label(s) + s['g'][0]).translate(UNSUP).strip() for s in senses]
-        ety = ' '.join(t for t in use.get('ety') or [] if isinstance(t, str)).translate(UNSUP)
-        ety = re.sub(r'\s+', ' ', ety).replace(' Si vous la connaissez, vous pouvez l’ajouter en cliquant ici.', '').strip()
-        if re.fullmatch(r'Étymologie manquante ou incomplète\.?', ety):
-            ety = ''
+        def ety_of(x):
+            t = ' '.join(t for t in x.get('ety') or [] if isinstance(t, str)).translate(UNSUP)
+            t = re.sub(r'\s+', ' ', t).replace(' Si vous la connaissez, vous pouvez l’ajouter en cliquant ici.', '').strip()
+            return '' if re.fullmatch(r'Étymologie manquante ou incomplète\.?', t) else t
+        ety = ety_of(use)
+        # a page with several origins (mine: Nom commun 1-4) shows them all under their headings; so did the delivered cards
+        parts = []
+        for x in self.entries(lemma):
+            t = ety_of(x)
+            if t and not str(x.get('pos_title') or '').startswith('Forme') and t not in [b for _, b in parts]:
+                parts.append((x['pos_title'], t))
+        if ety and len(parts) > 1 and not ety.startswith('('):
+            parts.sort(key=lambda ab: ab[1] != ety)          # the card's own part of speech first
+            ety = ' '.join('(%s) %s' % ab for ab in parts)
         keep = lambda ws: [w for w in ws or [] if isinstance(w, str) and self.exists(w)]   # the page parser skipped red links too
         return defs, ety, {'Synonymes': keep(use.get('syn')), 'Antonymes': keep(use.get('ant')), 'Dérivés': keep(use.get('der'))}
 
