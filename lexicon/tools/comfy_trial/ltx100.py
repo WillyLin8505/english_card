@@ -273,8 +273,13 @@ def motion_text(w):
     return pair(w)[1] + extra + TAIL
 
 
+# 12/23 1201/1201b: shrunk, off-centre stills gave ~40 % usable clips (LTX 2B) -> --noshrink crops every shot like a
+# close-up (hamster stays big, position still varies by place). Card Manager option-1 test on 1351's first 12 words.
+NOSHRINK = '--noshrink' in sys.argv
+
+
 def _shrink(v):
-    return not R2CROP and v['shot'] != 'close'
+    return not R2CROP and not NOSHRINK and v['shot'] != 'close'
 
 
 def still_for(w, seed, qstyle=None):

@@ -239,7 +239,8 @@ Q6 {q6}
 Q7 cute: does the hamster look cute and friendly, not scary or creepy?
 Q8 human hands: {hands} Answer yes only if the fingers are clearly spread open like a human hand in ANY frame; a paw holding or hugging something is fine; if unsure answer no.
 Q9 stiff: Is the hamster again standing upright facing the camera in the middle of the frame and only moving a little (mouth or one paw), with no big whole-body movement?
-The clip is OK when Q1 yes, Q6 yes, Q7 yes, Q8 no and Q9 no. Be fair, not strict: small imperfections are fine if the meaning is clear and there are no spread human fingers.
+Q10 in frame: Is the whole hamster inside the frame and clearly visible in all three frames (not walking out, not hidden, not too tiny to see)?
+The clip is OK when Q1 yes, Q6 yes, Q7 yes, Q8 no, Q9 no and Q10 yes. Be fair, not strict: small imperfections are fine if the meaning is clear and there are no spread human fingers.
 Reply with ONLY one line of JSON: {{"q1":"yes|no","q6":"yes|no","q7":"yes|no","q8":"yes|no","q9":"yes|no","ok":true|false,"why":"<= 20 Chinese characters (Traditional, Taiwan) saying what is shown or what is wrong"}}"""
 
 
@@ -340,7 +341,7 @@ def main(L, words):
     v1 = '--v1' in sys.argv
     st = _rd(sf, {}) or {'words': words, 'stage': 'start' if v1 else 'stills', 't': {}, 'per_word': {},
                          'flow': 'v1' if v1 else 'v2', 'still_try': {}, 'still_ok': {}, 'still_first': {}, 'still_drop': {},
-                         'two_stills': '--two-stills' in sys.argv}
+                         'two_stills': '--one-still' not in sys.argv}  # 12/23 1201b: two stills per round passed 80 % vs 41 % -> default
     v2 = st.get('flow') == 'v2'
     words = st['words']
     no_anim = {w: L.SCN[w]['no_anim'] for w in words if L.SCN[w].get('no_anim')}
