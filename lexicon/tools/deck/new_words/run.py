@@ -30,7 +30,7 @@ ap.add_argument('--deliver', required=True); ap.add_argument('--batch', type=int
 ap.add_argument('--ai', choices=['claude', 'qwen'], default='claude'); ap.add_argument('--accept', action='store_true')
 ap.add_argument('--skip-audio2', action='store_true', help='do not wait for the Commons search: Piper stands in, --supplement swaps later')
 ap.add_argument('--supplement', action='store_true', help='only: real recordings found since delivery -> guid_fields_<a>_<b>.json + media_<a>_<b>_audio2/')
-ap.add_argument('--usage', help='plan usage now as "5h%,weekly%" (Claude reads get_usage); first run = before, last run = after')
+ap.add_argument('--usage', help='plan usage now as "5h%%,weekly%%" (Claude reads get_usage); first run = before, last run = after')
 a = ap.parse_args()
 LO, HI = map(int, a.range.split('-'))
 W = os.path.abspath(a.work); os.makedirs(W, exist_ok=True); os.chdir(W)
