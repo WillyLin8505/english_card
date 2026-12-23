@@ -1,0 +1,382 @@
+{
+ "chaud": {
+  "ok": true,
+  "why": "沙灘大太陽下瞇眼",
+  "seed": 1,
+  "q1": "yes",
+  "q6": "yes",
+  "q7": "yes",
+  "q8": "no",
+  "by": "Claude Manager"
+ },
+ "gueule": {
+  "ok": true,
+  "why": "特寫張大嘴",
+  "seed": 1,
+  "q1": "yes",
+  "q6": "yes",
+  "q7": "yes",
+  "q8": "no",
+  "by": "Claude Manager"
+ },
+ "vin": {
+  "ok": true,
+  "why": "旁邊紅酒杯和酒瓶",
+  "seed": 1,
+  "q1": "yes",
+  "q6": "yes",
+  "q7": "yes",
+  "q8": "no",
+  "by": "Claude Manager"
+ },
+ "approcher": {
+  "ok": true,
+  "why": "走向草莓",
+  "seed": 1,
+  "q1": "yes",
+  "q6": "yes",
+  "q7": "yes",
+  "q8": "no",
+  "by": "Claude Manager"
+ },
+ "capitaine": {
+  "ok": true,
+  "why": "船長帽握舵輪",
+  "seed": 1,
+  "q1": "yes",
+  "q6": "yes",
+  "q7": "yes",
+  "q8": "no",
+  "by": "Claude Manager"
+ },
+ "tribunal": {
+  "ok": true,
+  "why": "法庭場景",
+  "seed": 1,
+  "q1": "yes",
+  "q6": "yes",
+  "q7": "yes",
+  "q8": "no",
+  "by": "Claude Manager"
+ },
+ "entrer": {
+  "ok": true,
+  "why": "從門口走進屋裡消失",
+  "seed": 1,
+  "q1": "yes",
+  "q6": "yes",
+  "q7": "yes",
+  "q8": "no",
+  "by": "Claude Manager"
+ },
+ "festival": {
+  "ok": true,
+  "why": "燈籠彩燈慶典",
+  "seed": 1,
+  "q1": "yes",
+  "q6": "yes",
+  "q7": "yes",
+  "q8": "no",
+  "by": "Claude Manager"
+ },
+ "journaliste": {
+  "ok": true,
+  "why": "拿麥克風街頭採訪",
+  "seed": 1,
+  "q1": "yes",
+  "q6": "yes",
+  "q7": "yes",
+  "q8": "no",
+  "by": "Claude Manager"
+ },
+ "anniversaire": {
+  "ok": true,
+  "why": "生日帽、蠟燭蛋糕",
+  "seed": 1,
+  "q1": "yes",
+  "q6": "yes",
+  "q7": "yes",
+  "q8": "no",
+  "by": "Claude Manager"
+ },
+ "café": {
+  "ok": true,
+  "why": "捧咖啡杯喝",
+  "seed": 1,
+  "q1": "yes",
+  "q6": "yes",
+  "q7": "yes",
+  "q8": "no",
+  "by": "Claude Manager"
+ },
+ "chat": {
+  "ok": true,
+  "why": "是一隻貓",
+  "seed": 1,
+  "q1": "yes",
+  "q6": "yes",
+  "q7": "yes",
+  "q8": "no",
+  "by": "Claude Manager"
+ },
+ "pont": {
+  "ok": true,
+  "why": "站在小溪木橋上",
+  "seed": 1,
+  "q1": "yes",
+  "q6": "yes",
+  "q7": "yes",
+  "q8": "no",
+  "by": "Claude Manager"
+ },
+ "tirer": {
+  "ok": true,
+  "why": "握著小拉車把手拉",
+  "seed": 1,
+  "q1": "yes",
+  "q6": "yes",
+  "q7": "yes",
+  "q8": "no",
+  "by": "Claude Manager"
+ },
+ "bleu": {
+  "ok": true,
+  "why": "藍色氣球圍繞",
+  "seed": 1,
+  "q1": "yes",
+  "q6": "yes",
+  "q7": "yes",
+  "q8": "no",
+  "by": "Claude Manager"
+ },
+ "cuisine": {
+  "ok": true,
+  "why": "廚房場景",
+  "seed": 1,
+  "q1": "yes",
+  "q6": "yes",
+  "q7": "yes",
+  "q8": "no",
+  "by": "Claude Manager"
+ },
+ "cuisiner": {
+  "ok": true,
+  "why": "廚師帽、鍋裡煮東西",
+  "seed": 1,
+  "q1": "yes",
+  "q6": "yes",
+  "q7": "yes",
+  "q8": "no",
+  "by": "Claude Manager"
+ },
+ "football": {
+  "ok": true,
+  "why": "草地上足球",
+  "seed": 1,
+  "q1": "yes",
+  "q6": "yes",
+  "q7": "yes",
+  "q8": "no",
+  "by": "Claude Manager"
+ },
+ "lycée": {
+  "ok": true,
+  "why": "背書包在校門前",
+  "seed": 1,
+  "q1": "yes",
+  "q6": "yes",
+  "q7": "yes",
+  "q8": "no",
+  "by": "Claude Manager"
+ },
+ "planète": {
+  "ok": true,
+  "why": "太空中行星",
+  "seed": 1,
+  "q1": "yes",
+  "q6": "yes",
+  "q7": "yes",
+  "q8": "no",
+  "by": "Claude Manager"
+ },
+ "verre": {
+  "ok": true,
+  "why": "旁邊有水杯",
+  "seed": 1,
+  "q1": "yes",
+  "q6": "yes",
+  "q7": "yes",
+  "q8": "no",
+  "by": "Claude Manager"
+ },
+ "artiste": {
+  "ok": true,
+  "why": "畫家帽、畫作和畫筆",
+  "seed": 1,
+  "q1": "yes",
+  "q6": "yes",
+  "q7": "yes",
+  "q8": "no",
+  "by": "Claude Manager"
+ },
+ "célébrer": {
+  "ok": true,
+  "why": "派對帽和彩紙",
+  "seed": 1,
+  "q1": "yes",
+  "q6": "yes",
+  "q7": "yes",
+  "q8": "no",
+  "by": "Claude Manager"
+ },
+ "mur": {
+  "ok": true,
+  "why": "紅磚牆前",
+  "seed": 1,
+  "q1": "yes",
+  "q6": "yes",
+  "q7": "yes",
+  "q8": "no",
+  "by": "Claude Manager"
+ },
+ "quitter": {
+  "ok": true,
+  "why": "離開房子走出畫面",
+  "seed": 1,
+  "q1": "yes",
+  "q6": "yes",
+  "q7": "yes",
+  "q8": "no",
+  "by": "Claude Manager"
+ },
+ "soldat": {
+  "ok": true,
+  "why": "軍盔",
+  "seed": 1,
+  "q1": "yes",
+  "q6": "yes",
+  "q7": "yes",
+  "q8": "no",
+  "by": "Claude Manager"
+ },
+ "triste": {
+  "ok": true,
+  "why": "長椅上一臉難過",
+  "seed": 1,
+  "q1": "yes",
+  "q6": "yes",
+  "q7": "yes",
+  "q8": "no",
+  "by": "Claude Manager"
+ },
+ "vider": {
+  "ok": true,
+  "why": "拿杯子倒空",
+  "seed": 1,
+  "q1": "yes",
+  "q6": "yes",
+  "q7": "yes",
+  "q8": "no",
+  "by": "Claude Manager"
+ },
+ "énorme": {
+  "ok": true,
+  "why": "旁邊超大西瓜",
+  "seed": 1,
+  "q1": "yes",
+  "q6": "yes",
+  "q7": "yes",
+  "q8": "no",
+  "by": "Claude Manager"
+ },
+ "château": {
+  "ok": true,
+  "why": "城堡前",
+  "seed": 1,
+  "q1": "yes",
+  "q6": "yes",
+  "q7": "yes",
+  "q8": "no",
+  "by": "Claude Manager"
+ },
+ "rire": {
+  "ok": false,
+  "why": "表情像驚嚇不像笑",
+  "seed": 1,
+  "q1": "no",
+  "q6": "no",
+  "q7": "yes",
+  "q8": "no",
+  "by": "Claude Manager"
+ },
+ "front": {
+  "ok": false,
+  "why": "出現人手摸額頭",
+  "seed": 1,
+  "q1": "no",
+  "q6": "no",
+  "q7": "yes",
+  "q8": "yes",
+  "by": "Claude Manager"
+ },
+ "papier": {
+  "ok": false,
+  "why": "沒有紙，只舉手",
+  "seed": 1,
+  "q1": "no",
+  "q6": "no",
+  "q7": "yes",
+  "q8": "no",
+  "by": "Claude Manager"
+ },
+ "télé": {
+  "ok": false,
+  "why": "畫面裡沒有電視",
+  "seed": 1,
+  "q1": "no",
+  "q6": "no",
+  "q7": "yes",
+  "q8": "no",
+  "by": "Claude Manager"
+ },
+ "accident": {
+  "ok": false,
+  "why": "沒有撞壞的玩具車",
+  "seed": 1,
+  "q1": "no",
+  "q6": "no",
+  "q7": "yes",
+  "q8": "no",
+  "by": "Claude Manager"
+ },
+ "coin": {
+  "ok": false,
+  "why": "站在房間中央看不出角落",
+  "seed": 1,
+  "q1": "no",
+  "q6": "no",
+  "q7": "yes",
+  "q8": "no",
+  "by": "Claude Manager"
+ },
+ "lancer": {
+  "ok": false,
+  "why": "末格糊成一團，看不出丟球",
+  "seed": 1,
+  "q1": "no",
+  "q6": "no",
+  "q7": "yes",
+  "q8": "no",
+  "by": "Claude Manager"
+ },
+ "vert": {
+  "ok": false,
+  "why": "出現人手",
+  "seed": 1,
+  "q1": "no",
+  "q6": "no",
+  "q7": "yes",
+  "q8": "yes",
+  "by": "Claude Manager"
+ }
+}
