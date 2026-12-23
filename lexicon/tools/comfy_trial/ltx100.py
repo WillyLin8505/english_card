@@ -242,7 +242,10 @@ MID_W, FAR_W = 960, 640
 VIEW_W = {'side': '(in profile facing right, body turned sideways:1.4), ', 'behind': '(back view, facing away from the camera, back of the head:1.5), ',
           'three_quarter': '(body turned to the side:1.3), ', 'low': '', 'wide': '', 'close': '', 'front': ''}
 PLACE_X = {'left': 0.0, 'low_left': 0.0, 'entering': 0.0, 'center': 0.5, 'right': 1.0, 'far_right': 1.0}
-PLACE_Y = {'low_left': 1.0, 'far_right': 0.25}  # share of the empty height above the picture (default 0.6)
+# share of the empty height above the picture. 1201 try 2: any empty band BELOW the shrunk picture was outpainted as
+# the rest of the hamster's body - human legs in shoes, a dress, a doll under the machine -> always bottom-aligned.
+PLACE_Y = {}
+PLACE_Y_DEFAULT = 1.0
 
 
 # Round 3 clips (12/23): the stills were turned away from the camera but LTX turned soldat / château back to the camera,
@@ -309,9 +312,13 @@ def _outpaint(w, canvas, keep, seed):
     rgba.putalpha(keep)
     rgba.save(p.rt.COMFY / 'ComfyUI' / 'input' / name)
     g = still_graph(pair(w)[0], seed, w in CROWD)
-    g['3']['inputs']['text'] = 'softly blurred background, ' + _paws(SCN[w]['scene']).split(', a ' + ms.N)[-1] + '. ' + \
-        STYLE.split('fluffy')[0]
-    g['4']['inputs']['text'] += f', {ms.N}, animal, second {ms.N}, extra {ms.N}, character, border, frame, seam'
+    # 1201 try 3: with the chibi style words ('adorable chibi, very big round head, huge sparkling eyes') in this prompt
+    # the outpaint drew a new character - a chibi girl's face above the hamster (machine, jardin). Background words only.
+    bg = re.sub(r'\b(?:the |a )?(?:small |cute |chibi )*' + ms.N + r'\b[^,]*,?', '', _paws(SCN[w]['scene']))
+    g['3']['inputs']['text'] = 'empty background scenery, no characters, ' + bg + \
+        '. 3D animated film still, soft rounded shapes, warm soft light, gentle colors, softly blurred simple background'
+    g['4']['inputs']['text'] += (f', {ms.N}, animal, second {ms.N}, extra {ms.N}, character, girl, boy, child, face, head, eyes, '
+                                 'doll, person, border, frame, seam, horizontal line')
     del g['5']
     g['10'] = {'class_type': 'LoadImage', 'inputs': {'image': name}}
     g['11'] = {'class_type': 'VAEEncode', 'inputs': {'pixels': ['10', 0], 'vae': ['1', 2]}}
@@ -346,7 +353,7 @@ def save_still(w, src, dst, seed=301):
         small, sw, xo = small.crop((x0, 0, x0 + 832, sh)), 832, 0
     else:
         xo = round((832 - sw) * PLACE_X.get(v['place'], 0.5))
-    yo = round((H - sh) * PLACE_Y.get(v['place'], 0.6))
+    yo = round((H - sh) * PLACE_Y.get(v['place'], PLACE_Y_DEFAULT))
     # first guess for the border: the picture stretched and blurred, so the outpaint continues its colours
     canvas = im.resize((832, H), Image.LANCZOS).filter(ImageFilter.GaussianBlur(24))
     canvas.paste(small, (xo, yo))
