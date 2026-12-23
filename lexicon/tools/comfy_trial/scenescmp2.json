@@ -1,0 +1,98 @@
+{
+ "chaud": {
+  "pos": "adj",
+  "shot": "low",
+  "place": "low_left",
+  "pose": "lie",
+  "scene": "low angle view, the hamster in the lower left foreground, a hamster lying on its belly flat on hot sand on a sunny beach, cheeks red, a blazing sun filling the upper right of the sky with heat waves",
+  "action": "The hamster rolls over on the hot sand and fans itself wildly with a big leaf, panting.",
+  "check": "a hamster feeling very hot in the sun",
+  "guid": "frt275006186105",
+  "rank": 1052,
+  "by": "Claude 12/23 composition recipe (owner 「略顯呆板」)"
+ },
+ "tribunal": {
+  "pos": "noun",
+  "shot": "wide",
+  "place": "far_right",
+  "pose": "sit",
+  "scene": "wide shot, the hamster small in the upper right background, a hamster sitting small on a wooden bench, a huge grand courtroom with a tall judge bench, a gavel and columns filling the frame",
+  "action": "The hamster hops off the bench and scurries across the courtroom toward the judge bench.",
+  "check": "a hamster in a big courtroom",
+  "guid": "frt774221031074",
+  "rank": 1079,
+  "by": "Claude 12/23 composition recipe (owner 「略顯呆板」)"
+ },
+ "mur": {
+  "pos": "noun",
+  "shot": "three_quarter",
+  "place": "entering",
+  "pose": "stride",
+  "scene": "three-quarter view, the hamster entering the frame from the side, a hamster mid-stride running toward a tall red brick wall that fills most of the frame",
+  "action": "The hamster runs up to the wall, jumps and scrambles up onto the top of the brick wall.",
+  "check": "a hamster climbing a brick wall",
+  "guid": "frt119f494d5dbb",
+  "rank": 1163,
+  "by": "Claude 12/23 composition recipe (owner 「略顯呆板」)"
+ },
+ "cuisine": {
+  "pos": "noun",
+  "shot": "wide",
+  "place": "left",
+  "pose": "climb",
+  "scene": "wide shot, the hamster in the left third of the frame, a hamster climbing on the object on a kitchen counter next to a stove with steaming pots, pans hanging, a cozy kitchen filling the frame",
+  "action": "The hamster climbs over a pot handle and slides across the counter to the stove.",
+  "check": "a hamster exploring a kitchen",
+  "guid": "frta791b41bda44",
+  "rank": 1119,
+  "by": "Claude 12/23 composition recipe (owner 「略顯呆板」)"
+ },
+ "soldat": {
+  "pos": "noun",
+  "shot": "side",
+  "place": "entering",
+  "pose": "stride",
+  "scene": "side view, the hamster entering the frame from the side, a hamster mid-stride wearing a green soldier helmet and uniform, marching along a path",
+  "action": "The soldier hamster marches across the whole frame with big proud steps.",
+  "check": "a hamster soldier marching",
+  "guid": "frt1e8ef17c4365",
+  "rank": 1170,
+  "by": "Claude 12/23 composition recipe (owner 「略顯呆板」)"
+ },
+ "château": {
+  "pos": "noun",
+  "shot": "behind",
+  "place": "low_left",
+  "pose": "sit",
+  "scene": "view from behind, the hamster in the lower left foreground, a hamster sitting on a grassy hill, a huge fairy tale castle with tall towers filling the background",
+  "action": "The hamster jumps up and runs down the hill toward the castle as the flags wave.",
+  "check": "a hamster running toward a castle",
+  "guid": "frt85146a59c7c6",
+  "rank": 1199,
+  "by": "Claude 12/23 composition recipe (owner 「略顯呆板」)"
+ },
+ "tirer": {
+  "pos": "verb",
+  "shot": "side",
+  "place": "right",
+  "pose": "crouch",
+  "scene": "side view, the hamster in the right third of the frame, a hamster crouching leaning back holding the rope of a big wooden wagon full of apples in its small rounded paws, the wagon on the left",
+  "action": "The hamster pulls the rope with its whole body and drags the heavy wagon across the frame.",
+  "check": "a hamster pulling a wagon",
+  "guid": "frtf9ef01092635",
+  "rank": 1112,
+  "by": "Claude 12/23 composition recipe (owner 「略顯呆板」)"
+ },
+ "approcher": {
+  "pos": "verb",
+  "shot": "low",
+  "place": "far_right",
+  "pose": "peek",
+  "scene": "low angle view, the hamster small in the upper right background, a hamster peeking out from behind a flower pot, a big red strawberry in the lower left foreground",
+  "action": "The hamster creeps out and scurries all the way across the frame to the strawberry.",
+  "check": "a hamster coming close to a strawberry",
+  "guid": "frt14c6328c9486",
+  "rank": 1067,
+  "by": "Claude 12/23 composition recipe (owner 「略顯呆板」)"
+ }
+}

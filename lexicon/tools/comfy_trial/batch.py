@@ -132,8 +132,8 @@ def draw_stills(L, todo):
 
     def work():
         for w, t in need:
-            src, sec = L.run(L.still_graph(L.pair(w)[0], 301 + t, w in L.CROWD), 'images')
-            shutil.copy(src, L.START / f'{w}_s{t}.png')
+            src, sec = L.run(L.still_for(w, 301 + t), 'images')
+            L.save_still(w, src, L.START / f'{w}_s{t}.png')
             L.p.n.log('batch still', w, t, sec, 's')
     if need:
         L.p.with_comfy(work)
@@ -320,6 +320,10 @@ def delivery(L, words, verdicts, st, no_anim):
              'total_minutes': round(total / 60, 2), 'seconds_per_word': round(total / max(n, 1), 1),
              'comfy_sessions': st.get('comfy_sessions', 0),
              'per_word_seconds': st.get('per_word', {}),
+             'judge_sheets': {'start': st.get('sheets_start', 0), 'video': st.get('sheets_video', 0)},
+             # owner 12/23: plan usage before/after each batch (5-hour / weekly %), written by the session into
+             # <D>/usage.json; account-wide numbers, so the split per step is marked 估 (estimate)
+             'usage': _rd(L.D / 'usage.json', {}),
              'note': 'judge_* = wall time from judge_todo.json to the verdicts (Claude sub-agents); no 35B'}
     _wr(dd / 'stats.json', stats)
     L.p.n.log(f"batch delivery {L.D.name}: {len(ga)}/{n} usable, {stats['total_minutes']} min")
@@ -383,6 +387,7 @@ def main(L, words):
             shutil.rmtree(d, ignore_errors=True)
             d.mkdir()
             sheets = [str(sheet(L, ws[k:k + 6], {}, d / f'judge_sheet_{k // 6 + 1:02d}.jpg')) for k in range(0, len(ws), 6)]
+            st['sheets_video'] = st.get('sheets_video', 0) + len(sheets)
             todo['_meta'] = {'stage': f'video{seed}', 'sheets': sheets, 'verdicts': str(cj),
                              'note': 'one row per word: early / middle / late frame; questions as in each word prompt'}
         _wr(L.D / 'judge_todo.json', todo)
@@ -405,6 +410,7 @@ def main(L, words):
                                      **{w: {'try': tries(w), 'img': [str(L.START / f'{w}_s{t}.png') for t in tries(w)],
                                             'storyboard': L.judge.CHECK.get(w), 'scene': L.pair(w)[0]}
                                         for w in dict.fromkeys(w for w, _ in todo)}})
+        st['sheets_start'] = st.get('sheets_start', 0) + len(sheets)
         mark('still_sheets', t0)
         st['asked_at'] = time.time()
         save()

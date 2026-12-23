@@ -22,10 +22,13 @@ def main():
     finally:
         lock.unlink(missing_ok=True)
     W, H, lab, gap = 220, 165, 150, 24
-    im = Image.new('RGB', (lab + 6 * (W + 4) + gap, 44 + len(words) * (H + 10)), 'white')
+    r1 = L.p.OUT / 'ltxcmp_paw_chibi' / 'clip' if L.SET == 'cmp2' else None  # round 2: old / round 1 / round 2
+    cols = 9 if r1 else 6
+    im = Image.new('RGB', (lab + cols * (W + 4) + gap * (cols // 3 - 1), 44 + len(words) * (H + 10)), 'white')
     dr = ImageDraw.Draw(im)
-    dr.text((lab, 8), '舊（1051 批）25 / 50 / 85 %', fill='black', font=batch._font(20))
-    dr.text((lab + 3 * (W + 4) + gap, 8), '新（構圖配方＋大動作）25 / 50 / 85 %', fill=(0, 110, 0), font=batch._font(20))
+    heads = ['舊（1051 批）', '第 1 輪（構圖字＋大動作）'] + (['第 2 輪（寬圖裁切＋姿勢優先）'] if r1 else [])
+    for k, h in enumerate(heads):
+        dr.text((lab + k * (3 * (W + 4) + gap), 8), h + ' 25/50/85 %', fill=(0, 110, 0) if k else 'black', font=batch._font(20))
     for r, w in enumerate(words):
         y = 44 + r * (H + 10)
         v = L.SCN[w]
@@ -37,8 +40,10 @@ def main():
             oi = Image.open(o)
             for i in range(3):
                 im.paste(oi.crop((i * 392, 0, i * 392 + 384, 288)).resize((W, H)), (lab + i * (W + 4), y))
-        for i, f in enumerate(batch.frames3(L.CLIP / f'{w}_1.gif')):
-            im.paste(f.resize((W, H)), (lab + (3 + i) * (W + 4) + gap, y))
+        srcs = ([r1 / f'{w}_1.gif'] if r1 else []) + [L.CLIP / f'{w}_1.gif']
+        for k, g in enumerate(srcs, start=1):
+            for i, f in enumerate(batch.frames3(g)):
+                im.paste(f.resize((W, H)), (lab + k * (3 * (W + 4) + gap) + i * (W + 4), y))
     out = L.D / 'old_vs_new.jpg'
     im.save(out, quality=85)
     print(out)

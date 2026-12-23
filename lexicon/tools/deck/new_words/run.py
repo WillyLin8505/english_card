@@ -1,6 +1,8 @@
 """New French Top words, one command: word list -> delivery folders (owner 12/23, #1692/#1693).
 
-    python lexicon/tools/deck/new_words/run.py --work <dir> --words <words_A_B.json> --range 1651-2000 --deliver <folder>
+    python lexicon/tools/deck/new_words/run.py --work <dir> --words <words_A_B.json> --range 1651-2000 --deliver <folder> [--usage "5h%,weekly%"]
+Time / tokens (owner 12/23): every step's seconds go to <work>/timing_<range>.json; each batch gets stats_<a>_<b>.json in
+--deliver (step seconds, seconds per word, AI subagents + tokens from ai_done/_usage.json, plan usage before/after from --usage).
 
 <words_A_B.json> comes from pick2.py + finish2.py (lemma, pos, rank, guid, meaning_en, concrete). The work dir keeps every
 intermediate file, so a rerun skips what is done. Steps (no AI budget unless marked):
@@ -28,6 +30,7 @@ ap.add_argument('--deliver', required=True); ap.add_argument('--batch', type=int
 ap.add_argument('--ai', choices=['claude', 'qwen'], default='claude'); ap.add_argument('--accept', action='store_true')
 ap.add_argument('--skip-audio2', action='store_true', help='do not wait for the Commons search: Piper stands in, --supplement swaps later')
 ap.add_argument('--supplement', action='store_true', help='only: real recordings found since delivery -> guid_fields_<a>_<b>.json + media_<a>_<b>_audio2/')
+ap.add_argument('--usage', help='plan usage now as "5h%,weekly%" (Claude reads get_usage); first run = before, last run = after')
 a = ap.parse_args()
 LO, HI = map(int, a.range.split('-'))
 W = os.path.abspath(a.work); os.makedirs(W, exist_ok=True); os.chdir(W)
@@ -37,6 +40,22 @@ words = [o for o in json.load(open(WORDS, encoding='utf-8')) if LO <= o['rank'] 
 j = lambda p, d=None: json.load(open(p, encoding='utf-8')) if os.path.exists(p) else d
 dump = lambda o, p: json.dump(o, open(p, 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
 h16 = lambda t: hashlib.sha1(t.encode()).hexdigest()[:16]
+# owner 12/23: time and token use per step. timing_<range>.json in the work dir adds up across reruns (the AI step exits
+# and Claude reruns); each delivered batch gets stats_<a>_<b>.json. AI tokens: Claude writes ai_done/_usage.json
+# {file: {"agents": n, "tokens": n, "model": "sonnet"}} from the subagents' reported usage.
+TIMING = os.path.join(os.path.abspath(a.work), 'timing_%s.json' % a.range.replace('-', '_'))
+os.makedirs(os.path.abspath(a.work), exist_ok=True)
+TM = json.load(open(TIMING, encoding='utf-8')) if os.path.exists(TIMING) else {'steps': {}, 'usage': {}}
+if a.usage:
+    TM['usage'].setdefault('before', a.usage); TM['usage']['after'] = a.usage
+
+
+class T:
+    def __init__(s, name): s.n = name
+    def __enter__(s): s.t = time.time()
+    def __exit__(s, *e):
+        TM['steps'][s.n] = round(TM['steps'].get(s.n, 0) + time.time() - s.t, 1)
+        json.dump(TM, open(TIMING, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 
 
 def run(script, *args, env=None, cwd=None):
@@ -57,7 +76,8 @@ t0 = time.time()
 # 1-3 downloads (each script skips what it already has)
 have = j('words.json', {})
 if any(o['lemma'] not in have for o in words):
-    run('fetch_words.py')
+    with T('1 字典'):
+        run('fetch_words.py')
 # the word list is the truth for rank / pos / guid: a word swapped out of the list shifts every later rank (12/23,
 # micro-ordinateur -> alimentation left words.json one rank off), so sync it and drop words no longer listed
 have, allw = j('words.json', {}), {o['lemma']: o for o in json.load(open(WORDS, encoding='utf-8'))}
@@ -69,10 +89,12 @@ for l, o in allw.items():
         have[l].update({k: o[k] for k in ('rank', 'pos', 'guid') if k in o})
 dump(have, 'words.json')
 if any(not os.path.exists('frhtml/%s.html' % o['lemma']) for o in words):
-    run('fetch_frwik.py')
+    with T('2 Wiktionnaire'):
+        run('fetch_frwik.py')
 a2 = j('audio2.json', {})
 if any(o['lemma'] not in a2 for o in words) and not a.skip_audio2 and not a.supplement:
-    run('find_audio2_fast.py', env={'RANGE': a.range})
+    with T('3 第二段發音'):
+        run('find_audio2_fast.py', env={'RANGE': a.range})
 if a.supplement:  # Piper stand-ins delivered earlier -> real recordings found since
     sent = j('delivered_audio2.json', {})
     for blo in range(LO, HI + 1, a.batch):
@@ -88,15 +110,18 @@ if a.supplement:  # Piper stand-ins delivered earlier -> real recordings found s
 # 4 prep
 PREP = 'prep_%d_%d.json' % (LO, HI)
 if not os.path.exists(PREP):
-    run('build_1500.py', '.', 'x.apkg', env={'RANGE': a.range, 'PREP': '1'})
+    with T('4 例句準備'):
+        run('build_1500.py', '.', 'x.apkg', env={'RANGE': a.range, 'PREP': '1'})
     shutil.copy('prep.json', PREP)
 P = j(PREP)
 # 5 Piper for sentences
-piper([{'text_hash': h16(x['text']), 'text': x['text']} for xs in P['ex'].values() for x in xs if not x['audio']])
+with T('5 Piper'):
+    piper([{'text_hash': h16(x['text']), 'text': x['text']} for xs in P['ex'].values() for x in xs if not x['audio']])
 # 6 kaikki English
 shutil.copy(PREP, 'prep.json')
 if not os.path.exists('gloss_todo_%d_%d.json' % (LO, HI)):
-    run('gloss_kaikki.py')
+    with T('6 kaikki'):
+        run('gloss_kaikki.py')
     shutil.copy('gloss_todo.json', 'gloss_todo_%d_%d.json' % (LO, HI))
 # 7 AI text
 tag = '%d_%d' % (LO, HI)
@@ -141,6 +166,7 @@ def qwen(prompt, data):
     return json.loads(txt[txt.find('[' if txt.lstrip().startswith('[') else '{'):])
 
 
+_tq = time.time()
 if open_jobs and a.ai == 'qwen':
     for n, v in open_jobs.items():
         kind = n.split('_')[0]
@@ -169,13 +195,18 @@ if open_jobs and a.ai == 'qwen':
 if open_jobs:
     open('ai_todo/README.md', 'w', encoding='utf-8').write(
         '# AI text for ranks %s — one Sonnet subagent per file\n\nFor each file below, read ai_todo/<file>, do the task, write ai_done/<file> '
-        '(same name), then rerun run.py. Mark nothing yourself: the merge marks it AI.\n\n' % a.range +
+        '(same name), then rerun run.py. Mark nothing yourself: the merge marks it AI. Then write ai_done/_usage.json '
+        '{file: {"agents": 1, "tokens": <total_tokens the subagent reported>, "model": "sonnet"}} so stats count the cost.\n\n' % a.range +
         '\n'.join('- %s: %s' % (n, PROMPTS[n.split('_')[0]]) for n in open_jobs))
     print('AI step: %d files in %s\\ai_todo (see README.md). Run one Sonnet subagent per file, then rerun.' % (len(open_jobs), W))
+    TM.setdefault('ai_wait_from', time.time()); json.dump(TM, open(TIMING, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     sys.exit(10)
 if a.ai == 'qwen' and not a.accept and not os.path.exists('ai_accepted'):
     sys.exit('Qwen drafts not accepted yet: check ai_review.json, then rerun with --accept')
 open('ai_accepted', 'w').write(time.ctime())
+if 'ai_wait_from' in TM:  # Claude's subagents ran between the exit 10 and this rerun (wall time, other work included)
+    TM['steps']['7 AI 文字（牆鐘，含等待）'] = round(time.time() - TM.pop('ai_wait_from'), 1)
+TM['ai_usage'] = j(os.path.join('ai_done', '_usage.json'), TM.get('ai_usage', {}))
 for n in jobs:
     d = j(os.path.join('ai_done', n))
     if n.startswith('gloss'):
@@ -194,21 +225,27 @@ for blo in range(LO, HI + 1, a.batch):
     if os.path.exists(os.path.join(a.deliver, 'notes_%s.json' % t)):
         continue
     bw = [o for o in words if blo <= o['rank'] <= bhi]
+    bt = {}
     a2 = j('audio2.json', {}); a2p = j('audio2_piper.json', {})
     miss = [o['lemma'] for o in bw if not a2.get(o['lemma'], {}).get('file') and o['lemma'] not in a2p]
     if miss:  # Piper word recording, a different source from Audio; replaced later when a real one turns up
         todo = [{'text_hash': 'w2_' + h16(l), 'text': l} for l in miss]
         dump(todo, 'piper_a2.json')
+        _t = time.time()
         subprocess.run([PIPER_PY, os.path.join(HERE, 'piper_run.py'), 'piper_a2.json', 'audio2_pp', PIPER_MODEL], check=True)
+        bt['8a Piper 第二段'] = round(time.time() - _t, 1)
         for r in todo:
             f = 'frtop2_pp_' + r['text_hash'][3:] + '.mp3'
             shutil.copy('audio2_pp/%s.mp3' % r['text_hash'], 'audio2/' + f)
             a2p[r['text']] = {'file': f, 'from': 'piper', 'source_page': None, 'license': 'Piper fr_FR-siwis (synthetic)', 'artist': 'Piper TTS'}
         dump(a2p, 'audio2_piper.json')
+    _t = time.time()
     run('build_1500.py', '.', 'out_%s.apkg' % t, env={'RANGE': '%d-%d' % (blo, bhi)})
+    bt['8b 建卡'] = round(time.time() - _t, 1); _t = time.time()
     rep = os.path.join(W, 'wc_%s.json' % t)
     subprocess.run([sys.executable, os.path.join(ROOT, 'lexicon', 'tools', 'deck', 'word_check.py'), '--apkg', os.path.join(W, 'out_%s.apkg' % t),
                     '--pending', 'anim', '--report', rep, '--quiet'], env=ENV, cwd=ROOT)
+    bt['8c word_check'] = round(time.time() - _t, 1)
     r = j(rep)
     bad = [x for x in r.get('for_owner', []) if any('動畫' not in p for p in x['problems'])]
     if bad:
@@ -225,5 +262,12 @@ for blo in range(LO, HI + 1, a.batch):
         sent[n['guid']] = mm.group(1) if mm else ''
     dump(sent, 'delivered_audio2.json')
     shutil.copy('notes_%s.json' % t, a.deliver)  # last: its presence marks the batch delivered
+    rs = TM['steps']; n_all = len(words)
+    ai = TM.get('ai_usage', {})
+    dump({'batch': t, 'words': len(bw), 'range_steps_s': rs, 'range_words': n_all, 'batch_steps_s': bt,
+          'sec_per_word': round(sum(v for k, v in rs.items() if '牆鐘' not in k) / max(n_all, 1) + sum(bt.values()) / max(len(bw), 1), 2),
+          'ai_subagents': sum(v.get('agents', 0) for v in ai.values()), 'ai_tokens': sum(v.get('tokens', 0) for v in ai.values()),
+          'ai_usage_by_file': ai, 'plan_usage': TM['usage'], 'note': 'range_steps_s 為整段（%s）共用步驟；牆鐘含 Claude 其他工作' % a.range},
+         os.path.join(a.deliver, 'stats_%s.json' % t))
     print('delivered', t, len(bw), 'words', len(m), 'media', flush=True)
 print('all delivered in %.0f min' % ((time.time() - t0) / 60))

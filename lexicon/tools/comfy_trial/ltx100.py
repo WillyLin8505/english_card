@@ -215,6 +215,52 @@ def run(graph, kind, tries=3):
             p.restart_comfy()
 
 
+# Owner 12/23 「直溜溜地站在畫面正中間」 round 2 (Card Manager): for storyboards with shot/place/pose the still is drawn
+# 1216x624 and cropped to 832x624 at the storyboard's place (SDXL centres the subject, so cropping moves it to a third);
+# the pose and view go first, the chibi 'full body / very big round head' words are dropped, and 'front view, facing
+# camera' goes into the negative unless the shot is a front view.
+WIDE_W = 1216
+SHOT_FIRST = {'side': 'side profile of', 'behind': 'seen from behind,', 'three_quarter': 'three-quarter view of',
+              'low': 'low angle view of', 'wide': 'wide shot of', 'close': 'close-up of', 'front': 'front view of'}
+CROP_X = {'left': 384, 'low_left': 384, 'right': 0, 'far_right': 0, 'center': 192, 'entering': 384}
+
+
+def _composed(w):
+    v = SCN.get(w) or {}
+    return v if v.get('shot') and ms.M.get('compose_wide', True) else None
+
+
+def still_for(w, seed):
+    """Start-still graph for word w (composition storyboards: wide canvas, pose first)."""
+    v = _composed(w)
+    if not v:
+        return still_graph(pair(w)[0], seed, w in CROWD)
+    C = ms.M['composition']
+    pose = C['pose'][v['pose']]
+    far = ', a small hamster in the distance' if v['place'] == 'far_right' else ''
+    lead = f"{SHOT_FIRST[v['shot']]} a chibi hamster {pose}{far}, "
+    style = STYLE.replace('full body, ', '').replace('very big round head on a small round body', 'round head')
+    g = still_graph(pair(w)[0], seed, w in CROWD)
+    g['3']['inputs']['text'] = lead + pair(w)[0].replace(f'a cute {ms.N}', f'a {ms.N}') + \
+        ', the objects big and clearly visible. ' + style
+    if v['shot'] != 'front':
+        g['4']['inputs']['text'] += ', front view, facing camera, looking at viewer'
+    g['5']['inputs']['width'] = WIDE_W
+    return g
+
+
+def save_still(w, src, dst):
+    """Copy a drawn still; composition stills are cropped from the wide canvas to the storyboard's place."""
+    v = _composed(w)
+    im = Image.open(src)
+    if v and im.width > VW * 2 and im.width == WIDE_W:
+        x0 = CROP_X.get(v['place'], 192)
+        im = im.crop((x0, 0, x0 + 832, im.height))
+        im.save(dst)
+    else:
+        shutil.copy(src, dst)
+
+
 def still_graph(text, seed, crowd=False):
     g = p.key_graph('', seed)
     # scene first: with the style first SDXL drew a front-facing mascot and dropped the props (12/8 style_test.png)
@@ -373,8 +419,8 @@ def gen(words, seed=1, new_still=False):
         import time
         for w in todo_s:
             t0 = time.time()
-            src, sec = run(still_graph(pair(w)[0], 300 + seed if new_still else 301, w in CROWD), 'images')
-            shutil.copy(src, START / f'{w}_{si}.png')
+            src, sec = run(still_for(w, 300 + seed if new_still else 301), 'images')
+            save_still(w, src, START / f'{w}_{si}.png')
             p.n.log('ltx100 still', w, si, sec, 's')
         try:  # SDXL out before LTX (8 GB card)
             p.rt.post('/free', {'unload_models': True, 'free_memory': True})
