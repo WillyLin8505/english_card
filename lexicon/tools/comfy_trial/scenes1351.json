@@ -1,0 +1,422 @@
+{
+ "cadeau": {
+  "pos": "noun",
+  "scene": "a hamster sitting next to a big wrapped gift box with a red ribbon and bow, the gift big and clear",
+  "action": "The hamster pulls the ribbon and the bow comes loose.",
+  "check": "a hamster with a gift box",
+  "guid": "frt89be1a53b3a2",
+  "rank": 1362,
+  "by": "Claude 12/23 (#1693 recipe v2: verbs start already holding the object; drawable check)"
+ },
+ "colère": {
+  "pos": "noun",
+  "scene": "close-up, an angry hamster with a red face, puffed cheeks and furrowed brows, little steam puffs above its head",
+  "action": "The hamster stomps its foot angrily as steam puffs rise.",
+  "check": "an angry hamster",
+  "guid": "frtbfb76de744ca",
+  "rank": 1364,
+  "by": "Claude 12/23 (#1693 recipe v2: verbs start already holding the object; drawable check)"
+ },
+ "conduire": {
+  "pos": "verb",
+  "scene": "a hamster sitting in the driver seat of a small red toy car with its small rounded paws on the steering wheel, a road ahead",
+  "action": "The car drives forward along the road as the hamster steers.",
+  "check": "a hamster driving a car",
+  "guid": "frtfd16e17d0186",
+  "rank": 1365,
+  "by": "Claude 12/23 (#1693 recipe v2: verbs start already holding the object; drawable check)"
+ },
+ "dormir": {
+  "pos": "verb",
+  "scene": "a hamster sleeping curled up in a small bed with a blanket, eyes closed, night light",
+  "action": "The hamster breathes slowly in its sleep, the blanket rising and falling.",
+  "check": "a hamster sleeping in bed",
+  "guid": "frtfc5ed9f5c6ff",
+  "rank": 1366,
+  "by": "Claude 12/23 (#1693 recipe v2: verbs start already holding the object; drawable check)"
+ },
+ "jaune": {
+  "pos": "adj",
+  "scene": "a hamster sitting among bright yellow things: a yellow ball, a yellow duck toy and yellow flowers, everything clearly yellow",
+  "action": "The yellow flowers sway gently around the hamster.",
+  "check": "a hamster among yellow things",
+  "guid": "frt2aefe5a2ce5b",
+  "rank": 1371,
+  "by": "Claude 12/23 (#1693 recipe v2: verbs start already holding the object; drawable check)"
+ },
+ "joli": {
+  "pos": "adj",
+  "scene": "a hamster wearing a small pink bow sitting in a pretty flower garden full of pastel flowers and butterflies",
+  "action": "Butterflies flutter around the pretty garden.",
+  "check": "a pretty scene with a hamster",
+  "guid": "frtdc834764705d",
+  "rank": 1372,
+  "by": "Claude 12/23 (#1693 recipe v2: verbs start already holding the object; drawable check)"
+ },
+ "sommet": {
+  "pos": "noun",
+  "scene": "wide view, a small hamster standing on the very top of a snowy mountain peak, clouds below",
+  "action": "The clouds drift below the summit while the hamster looks out.",
+  "check": "a hamster on a mountain summit",
+  "guid": "frtb30a1860418b",
+  "rank": 1383,
+  "by": "Claude 12/23 (#1693 recipe v2: verbs start already holding the object; drawable check)"
+ },
+ "bar": {
+  "pos": "noun",
+  "scene": "a hamster sitting on a tall stool at a wooden bar counter with bottles on shelves behind and a drink on the counter",
+  "action": "The hamster sips the drink at the bar counter.",
+  "check": "a hamster at a bar",
+  "guid": "frt62cdb7020ff9",
+  "rank": 1387,
+  "by": "Claude 12/23 (#1693 recipe v2: verbs start already holding the object; drawable check)"
+ },
+ "champion": {
+  "pos": "noun",
+  "scene": "a hamster standing on a winner podium holding a big golden trophy in its small rounded paws, confetti falling",
+  "action": "The hamster lifts the golden trophy high as confetti falls.",
+  "check": "a hamster champion with a trophy",
+  "guid": "frte79efc4520fb",
+  "rank": 1389,
+  "by": "Claude 12/23 (#1693 recipe v2: verbs start already holding the object; drawable check)"
+ },
+ "chute": {
+  "pos": "noun",
+  "scene": "a hamster tumbling off the edge of a pile of cushions, mid-fall in the air",
+  "action": "The hamster falls down onto the soft floor cushion.",
+  "check": "a hamster falling",
+  "guid": "frta68c5d844151",
+  "rank": 1390,
+  "by": "Claude 12/23 (#1693 recipe v2: verbs start already holding the object; drawable check)"
+ },
+ "chuter": {
+  "pos": "verb",
+  "scene": "a hamster slipping off the edge of a table, mid-fall in the air, a soft cushion on the floor below",
+  "action": "The hamster falls down onto the soft cushion.",
+  "check": "a hamster falling down",
+  "guid": "frtd87e9d626aa5",
+  "rank": 1391,
+  "by": "Claude 12/23 (#1693 recipe v2: verbs start already holding the object; drawable check)"
+ },
+ "croix": {
+  "pos": "noun",
+  "scene": "a hamster sitting next to a big wooden cross made of two planks standing in the grass",
+  "action": "The hamster looks up at the big wooden cross.",
+  "check": "a hamster next to a wooden cross",
+  "guid": "frt3a42798848b3",
+  "rank": 1395,
+  "by": "Claude 12/23 (#1693 recipe v2: verbs start already holding the object; drawable check)"
+ },
+ "pain": {
+  "pos": "noun",
+  "scene": "a hamster sitting on a kitchen table next to a big golden loaf of bread",
+  "action": "The hamster sniffs the bread and nibbles the crust.",
+  "check": "a hamster with a loaf of bread",
+  "guid": "frt4582cd02ee9f",
+  "rank": 1408,
+  "by": "Claude 12/23 (#1693 recipe v2: verbs start already holding the object; drawable check)"
+ },
+ "repas": {
+  "pos": "noun",
+  "scene": "a hamster sitting at a small dining table with a full meal: a plate of food, a glass and cutlery",
+  "action": "The hamster leans over the plate and starts to eat the meal.",
+  "check": "a hamster having a meal",
+  "guid": "frte8a02f4da922",
+  "rank": 1410,
+  "by": "Claude 12/23 (#1693 recipe v2: verbs start already holding the object; drawable check)"
+ },
+ "vêtement": {
+  "pos": "noun",
+  "scene": "a hamster standing in front of a small clothes rack with tiny shirts, a scarf and a jacket hanging on it",
+  "action": "The clothes sway gently on the rack while the hamster looks at them.",
+  "check": "a hamster with clothes on a rack",
+  "guid": "frt7d7341ecefbf",
+  "rank": 1414,
+  "by": "Claude 12/23 (#1693 recipe v2: verbs start already holding the object; drawable check)"
+ },
+ "échelle": {
+  "pos": "noun",
+  "scene": "a hamster at the bottom of a wooden ladder leaning against a wall, one foot on the first rung",
+  "action": "The hamster climbs up the ladder rung by rung.",
+  "check": "a hamster climbing a ladder",
+  "guid": "frtb6f8470d9cee",
+  "rank": 1415,
+  "by": "Claude 12/23 (#1693 recipe v2: verbs start already holding the object; drawable check)"
+ },
+ "aéroport": {
+  "pos": "noun",
+  "scene": "a hamster with a small suitcase at an airport window, a big airplane on the runway outside",
+  "action": "The airplane outside rolls along the runway while the hamster watches.",
+  "check": "a hamster at an airport",
+  "guid": "frt2af8948f25e1",
+  "rank": 1417,
+  "by": "Claude 12/23 (#1693 recipe v2: verbs start already holding the object; drawable check)"
+ },
+ "canal": {
+  "pos": "noun",
+  "scene": "a hamster in a small boat on a narrow canal between old houses, calm water",
+  "action": "The boat glides slowly along the canal.",
+  "check": "a hamster on a canal",
+  "guid": "frtbdc7b3f63327",
+  "rank": 1418,
+  "by": "Claude 12/23 (#1693 recipe v2: verbs start already holding the object; drawable check)"
+ },
+ "garer": {
+  "pos": "verb",
+  "scene": "a hamster driving a small red toy car into an empty parking space with white lines",
+  "action": "The car rolls into the parking space and stops.",
+  "check": "a hamster parking a car",
+  "guid": "frtdb8952e6f6c5",
+  "rank": 1425,
+  "by": "Claude 12/23 (#1693 recipe v2: verbs start already holding the object; drawable check)"
+ },
+ "gare": {
+  "pos": "noun",
+  "scene": "a hamster with a small suitcase standing on a train station platform, a train waiting beside it",
+  "action": "The train doors slide and the hamster looks at the train.",
+  "check": "a hamster at a train station",
+  "guid": "frt6de535fecbba",
+  "rank": 1426,
+  "by": "Claude 12/23 (#1693 recipe v2: verbs start already holding the object; drawable check)"
+ },
+ "glace": {
+  "pos": "noun",
+  "scene": "a hamster holding a big ice cream cone with pink and white scoops in its small rounded paws",
+  "action": "The hamster licks the ice cream.",
+  "check": "a hamster eating an ice cream cone",
+  "guid": "frtc24e7ba8de52",
+  "rank": 1427,
+  "by": "Claude 12/23 (#1693 recipe v2: verbs start already holding the object; drawable check)"
+ },
+ "piste": {
+  "pos": "noun",
+  "scene": "a hamster on a red running track with white lane lines in a stadium",
+  "action": "The hamster runs along the running track.",
+  "check": "a hamster on a running track",
+  "guid": "frt23a3fd04bd56",
+  "rank": 1433,
+  "by": "Claude 12/23 (#1693 recipe v2: verbs start already holding the object; drawable check)"
+ },
+ "plage": {
+  "pos": "noun",
+  "scene": "a hamster sitting on a sandy beach next to a beach umbrella and a bucket, the sea behind",
+  "action": "The waves roll onto the beach while the hamster sits in the sun.",
+  "check": "a hamster at the beach",
+  "guid": "frta2ef2bf0efb2",
+  "rank": 1434,
+  "by": "Claude 12/23 (#1693 recipe v2: verbs start already holding the object; drawable check)"
+ },
+ "station": {
+  "pos": "noun",
+  "scene": "a hamster standing on a subway station platform with tiled walls and a train arriving",
+  "action": "The train pulls into the station.",
+  "check": "a hamster at a subway station",
+  "guid": "frt2da36ff30a38",
+  "rank": 1440,
+  "by": "Claude 12/23 (#1693 recipe v2: verbs start already holding the object; drawable check)"
+ },
+ "clé": {
+  "pos": "noun",
+  "scene": "a hamster holding a big golden key in its small rounded paws",
+  "action": "The hamster lifts the key and it shines.",
+  "check": "a hamster holding a big key",
+  "guid": "frtfb910ef7d45d",
+  "rank": 1446,
+  "by": "Claude 12/23 (#1693 recipe v2: verbs start already holding the object; drawable check)"
+ },
+ "montagne": {
+  "pos": "noun",
+  "scene": "wide view, a hamster standing in a meadow in front of big snowy mountains",
+  "action": "Clouds drift past the mountain peaks.",
+  "check": "a hamster in front of mountains",
+  "guid": "frt49b916e84a62",
+  "rank": 1455,
+  "by": "Claude 12/23 (#1693 recipe v2: verbs start already holding the object; drawable check)"
+ },
+ "nourriture": {
+  "pos": "noun",
+  "scene": "a hamster sitting in front of a big pile of food: fruits, nuts, bread and vegetables",
+  "action": "The hamster picks up a nut from the pile and nibbles it.",
+  "check": "a hamster with a pile of food",
+  "guid": "frtb8ed63867a0b",
+  "rank": 1458,
+  "by": "Claude 12/23 (#1693 recipe v2: verbs start already holding the object; drawable check)"
+ },
+ "sale": {
+  "pos": "adj",
+  "scene": "a hamster covered in brown mud splashes sitting in a muddy puddle",
+  "action": "Mud drips from the fur of the dirty hamster.",
+  "check": "a dirty muddy hamster",
+  "guid": "frt5b8a763b5451",
+  "rank": 1466,
+  "by": "Claude 12/23 (#1693 recipe v2: verbs start already holding the object; drawable check)"
+ },
+ "appartement": {
+  "pos": "noun",
+  "scene": "a hamster in a cozy small apartment with a sofa, a kitchen corner and a window over the city",
+  "action": "The hamster walks across the cozy apartment.",
+  "check": "a hamster in an apartment",
+  "guid": "frt5d615639e84e",
+  "rank": 1469,
+  "by": "Claude 12/23 (#1693 recipe v2: verbs start already holding the object; drawable check)"
+ },
+ "bateau": {
+  "pos": "noun",
+  "scene": "a hamster sitting in a small wooden sailboat on a calm blue sea",
+  "action": "The sailboat rocks gently on the waves.",
+  "check": "a hamster in a boat",
+  "guid": "frt8dc091bec6a6",
+  "rank": 1470,
+  "by": "Claude 12/23 (#1693 recipe v2: verbs start already holding the object; drawable check)"
+ },
+ "douleur": {
+  "pos": "noun",
+  "scene": "a hamster with a white bandage wrapped around one paw, a pained face with a small tear",
+  "action": "The hamster winces and blows on its bandaged paw.",
+  "check": "a hamster in pain",
+  "guid": "frtc6d76e31d9dd",
+  "rank": 1477,
+  "by": "Claude 12/23 (#1693 recipe v2: verbs start already holding the object; drawable check)"
+ },
+ "faim": {
+  "pos": "noun",
+  "scene": "a hungry hamster looking down at an empty food bowl, a small growling stomach symbol",
+  "action": "The hamster pushes the empty bowl and looks sad.",
+  "check": "a hungry hamster with an empty bowl",
+  "guid": "frtad5a0d717ced",
+  "rank": 1481,
+  "by": "Claude 12/23 (#1693 recipe v2: verbs start already holding the object; drawable check)"
+ },
+ "lait": {
+  "pos": "noun",
+  "scene": "a hamster sitting next to a big glass of white milk and a milk carton, the milk clear",
+  "action": "The hamster drinks from the glass of milk.",
+  "check": "a hamster with a glass of milk",
+  "guid": "frt906e82256aa4",
+  "rank": 1483,
+  "by": "Claude 12/23 (#1693 recipe v2: verbs start already holding the object; drawable check)"
+ },
+ "lune": {
+  "pos": "noun",
+  "scene": "a hamster sitting on a rooftop at night looking up at a big bright full moon",
+  "action": "The moon glows and the hamster gazes up at it.",
+  "check": "a hamster looking at the moon",
+  "guid": "frt2f7d415329bf",
+  "rank": 1484,
+  "by": "Claude 12/23 (#1693 recipe v2: verbs start already holding the object; drawable check)"
+ },
+ "peinture": {
+  "pos": "noun",
+  "scene": "a hamster next to open cans of colorful paint and a paint roller, a freshly painted blue wall",
+  "action": "Drops of paint drip from the roller as the hamster looks at the wall.",
+  "check": "a hamster with cans of paint",
+  "guid": "frt039f1e29fcf7",
+  "rank": 1486,
+  "by": "Claude 12/23 (#1693 recipe v2: verbs start already holding the object; drawable check)"
+ },
+ "printemps": {
+  "pos": "noun",
+  "scene": "a hamster in a meadow full of blooming cherry blossoms, tulips and butterflies in spring",
+  "action": "Pink petals fall from the blossoming trees.",
+  "check": "a hamster in spring blossoms",
+  "guid": "frte2ac42cf6f46",
+  "rank": 1487,
+  "by": "Claude 12/23 (#1693 recipe v2: verbs start already holding the object; drawable check)"
+ },
+ "restaurant": {
+  "pos": "noun",
+  "scene": "a hamster sitting at a table in a cozy restaurant with a white tablecloth, a menu and a candle",
+  "action": "A plate of food is set on the table in front of the hamster.",
+  "check": "a hamster in a restaurant",
+  "guid": "frt32ac991d88d6",
+  "rank": 1491,
+  "by": "Claude 12/23 (#1693 recipe v2: verbs start already holding the object; drawable check)"
+ },
+ "balle": {
+  "pos": "noun",
+  "scene": "a hamster on grass next to a yellow tennis ball",
+  "action": "The hamster pushes the ball and it rolls away.",
+  "check": "a hamster with a ball",
+  "guid": "frt7b698e78f022",
+  "rank": 1496,
+  "by": "Claude 12/23 (#1693 recipe v2: verbs start already holding the object; drawable check)"
+ },
+ "barre": {
+  "pos": "noun",
+  "scene": "a hamster holding a long wooden rod across its body in its small rounded paws",
+  "action": "The hamster lifts the rod up.",
+  "check": "a hamster holding a long rod",
+  "guid": "frtaa8f353fada3",
+  "rank": 1497,
+  "by": "Claude 12/23 (#1693 recipe v2: verbs start already holding the object; drawable check)"
+ },
+ "bibliothèque": {
+  "pos": "noun",
+  "scene": "a hamster in a library between tall bookshelves full of books",
+  "action": "The hamster walks slowly along the tall bookshelves.",
+  "check": "a hamster in a library",
+  "guid": "frt48551530887c",
+  "rank": 1498,
+  "by": "Claude 12/23 (#1693 recipe v2: verbs start already holding the object; drawable check)"
+ },
+ "cent": {
+  "pos": "num",
+  "scene": "",
+  "action": "",
+  "check": "hundred",
+  "guid": "frtdb9149cb38bc",
+  "rank": 1363,
+  "no_anim": "數字要寫字（drawable：文字）",
+  "by": "Claude 12/23 (#1693 recipe v2: verbs start already holding the object; drawable check)"
+ },
+ "mille": {
+  "pos": "num",
+  "scene": "",
+  "action": "",
+  "check": "thousand",
+  "guid": "frtef8d6da63b84",
+  "rank": 1407,
+  "no_anim": "數字要寫字（drawable：文字）",
+  "by": "Claude 12/23 (#1693 recipe v2: verbs start already holding the object; drawable check)"
+ },
+ "pointer": {
+  "pos": "verb",
+  "scene": "",
+  "action": "",
+  "check": "to point",
+  "guid": "frtb35bb38df960",
+  "rank": 1378,
+  "no_anim": "指東西是手勢（drawable：手勢、細手部動作）",
+  "by": "Claude 12/23 (#1693 recipe v2: verbs start already holding the object; drawable check)"
+ },
+ "dépenser": {
+  "pos": "verb",
+  "scene": "",
+  "action": "",
+  "check": "to spend",
+  "guid": "frt56c62e007c4a",
+  "rank": 1399,
+  "no_anim": "花錢要買賣雙方和錢（drawable：兩個角色互動）",
+  "by": "Claude 12/23 (#1693 recipe v2: verbs start already holding the object; drawable check)"
+ },
+ "garçon": {
+  "pos": "noun",
+  "scene": "",
+  "action": "",
+  "check": "boy",
+  "guid": "frt442edb21c491",
+  "rank": 1403,
+  "no_anim": "「男孩」是人，主角是倉鼠畫不出",
+  "by": "Claude 12/23 (#1693 recipe v2: verbs start already holding the object; drawable check)"
+ },
+ "terminer": {
+  "pos": "verb",
+  "scene": "",
+  "action": "",
+  "check": "to end; to finish; to terminate",
+  "guid": "frtad37562a36c6",
+  "rank": 1413,
+  "no_anim": "「結束」抽象（drawable：抽象）",
+  "by": "Claude 12/23 (#1693 recipe v2: verbs start already holding the object; drawable check)"
+ }
+}

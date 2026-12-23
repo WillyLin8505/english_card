@@ -29,7 +29,7 @@ START, CLIP, FINAL = D / 'start', D / 'clip', D / 'final'
 # (--mascot hamster, --style current|chibi, see mascot.py); hamster/current gives the same strings as before.
 STYLE = ms.style()
 NEG = ms.neg()
-TAIL = ' The camera is static. Soft 3D animation, smooth natural motion.'
+TAIL = ms.M.get('motion_tail', ' The camera is static. Soft 3D animation, smooth natural motion.')  # 12/23 owner: bigger moves
 # Owner 12/14 #1679 「倉鼠的手指太像人類…包含之前的也改掉」: --paw draws tiny round pink paws, no separate fingers,
 # objects hugged with both front paws; outputs go to out2/ltx<SET>_paw/ so the old clips stay until the new ones pass.
 PAW = '--paw' in sys.argv
@@ -181,7 +181,10 @@ if SET in OWN_SCENES:  # 12/9 #1663 owner 「重劃並且併入到流程」: the
 
 def pair(w):
     sc, act = (_paws(x) for x in _pair(w))
-    return sc, (act if SET in ('paw', 'paw3') else _one_action(act))  # hand-written storyboards are already one action
+    # hand-written storyboards are already one action; 12/23 composition storyboards (shot/place/pose) keep their whole
+    # big movement ("runs up to the wall, jumps and scrambles onto it") - owner: movements were too small
+    keep = SET in ('paw', 'paw3') or (SCN.get(w) or {}).get('shot')
+    return sc, (act if keep else _one_action(act))
 
 
 def _pair(w):
@@ -216,7 +219,7 @@ def still_graph(text, seed, crowd=False):
     g = p.key_graph('', seed)
     # scene first: with the style first SDXL drew a front-facing mascot and dropped the props (12/8 style_test.png)
     g['3']['inputs']['text'] = text.replace(f'a cute {ms.N}', f'a {ms.N}') + ', the objects big and clearly visible. ' + STYLE
-    g['4']['inputs']['text'] = NEG.replace(f', extra {ms.N}', '') if crowd else NEG
+    g['4']['inputs']['text'] = (NEG.replace(f', extra {ms.N}', '') if crowd else NEG) + ms.M.get('still_neg_extra', '')
     return g
 
 

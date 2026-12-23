@@ -95,5 +95,44 @@
    "gestures (waving, nodding yes, thumbs up)",
    "abstract ideas with no object"
   ]
- }
+ },
+ "composition": {
+  "_doc": "owner 12/23 「老鼠都直溜溜地站在畫面正中間…略顯呆板」: every storyboard picks one shot, one place and one pose and writes them at the front of scene (fields shot/place/pose in scenes<set>.json). In one batch no shot+place+pose combination may exceed 20 %, and front-view centre standing at most 10 %; batch.py checks before drawing (composition_check).",
+  "shot": {
+   "side": "side view",
+   "three_quarter": "three-quarter view",
+   "low": "low angle view",
+   "wide": "wide shot",
+   "close": "close-up",
+   "behind": "view from behind",
+   "front": "front view"
+  },
+  "place": {
+   "left": "the hamster in the left third of the frame",
+   "right": "the hamster in the right third of the frame",
+   "low_left": "the hamster in the lower left foreground",
+   "far_right": "the hamster small in the upper right background",
+   "entering": "the hamster entering the frame from the side",
+   "center": "the hamster in the center of the frame"
+  },
+  "pose": {
+   "sit": "sitting",
+   "lie": "lying on its belly",
+   "crouch": "crouching",
+   "stride": "mid-stride",
+   "climb": "climbing on the object",
+   "peek": "peeking out",
+   "recline": "lying on its back",
+   "jump": "in mid-jump",
+   "stand": "standing upright"
+  },
+  "max_combo_share": 0.2,
+  "max_front_center_stand": 0.1,
+  "action_rule": "Actions are big, whole-body movements that cross the frame or use the whole body (runs across, jumps onto, rolls over, throws itself onto, lifts the thing over its head), not only a mouth or paw moving. The object may fill the frame and the hamster may be small."
+ },
+ "motion_tail": " The camera is static. Soft 3D animation, energetic, large clear movement.",
+ "_motion_tail": "12/23 owner: movements were too small with \"smooth natural motion\". Slow pan / follow only if a test shows it does not blur.",
+ "judge_stiff": "Is the hamster again standing upright, facing the camera, in the middle of the frame, and only moving a little (a stiff mascot pose)?",
+ "still_neg_extra": ", centered symmetrical composition, mascot pose standing upright facing the camera, stiff pose",
+ "_still_neg_extra": "12/23 owner 「直溜溜地站在畫面正中間」: pushes SDXL away from the front-centre mascot still."
 }

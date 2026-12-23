@@ -19,12 +19,12 @@
  },
  "rire": {
   "pos": "verb",
-  "scene": "close-up, a hamster sitting on a table, eyes squeezed shut and mouth open in a big laugh",
-  "action": "The hamster laughs, its body shaking and its head tipping back.",
-  "check": "a hamster laughing",
+  "scene": "close-up, a happy hamster sitting on a table, eyes curved shut in a happy smile and mouth open in a cheerful laugh",
+  "action": "The hamster giggles, its round body bouncing happily.",
+  "check": "a hamster laughing happily",
   "guid": "frtb6222ec88669",
   "rank": 1061,
-  "by": "Claude 12/23 (#1693 recipe v2: verbs start already holding the object; drawable check)"
+  "by": "Claude 12/23 (#1693 recipe v2: verbs start already holding the object; drawable check); seed-2 rewrite after Card Manager review 12/23"
  },
  "vin": {
   "pos": "noun",
@@ -55,21 +55,21 @@
  },
  "front": {
   "pos": "noun",
-  "scene": "close-up of a hamster face, a small white bandage on its forehead, its small rounded paws touching the bandage",
-  "action": "The hamster rubs its forehead gently.",
-  "check": "a hamster touching its forehead",
+  "scene": "close-up of a hamster face, front view, a small white adhesive bandage stuck on its forehead, both paws down at its sides out of view",
+  "action": "The hamster blinks and wrinkles its forehead under the bandage.",
+  "check": "a hamster with a bandage on its forehead",
   "guid": "frt1b78eb3be0ae",
   "rank": 1073,
-  "by": "Claude 12/23 (#1693 recipe v2: verbs start already holding the object; drawable check)"
+  "by": "Claude 12/23 (#1693 recipe v2: verbs start already holding the object; drawable check); seed-2 rewrite after Card Manager review 12/23"
  },
  "papier": {
   "pos": "noun",
-  "scene": "a hamster sitting on a desk holding a big blank white sheet of paper in its small rounded paws",
-  "action": "The hamster lifts the sheet of paper and looks at it.",
-  "check": "a hamster holding a sheet of paper",
+  "scene": "a hamster sitting on a desk next to a big stack of white paper sheets, one big white sheet lying flat in front of it",
+  "action": "The hamster looks down at the big white sheet of paper.",
+  "check": "a hamster with sheets of paper",
   "guid": "frtcd6c3926e166",
   "rank": 1077,
-  "by": "Claude 12/23 (#1693 recipe v2: verbs start already holding the object; drawable check)"
+  "by": "Claude 12/23 (#1693 recipe v2: verbs start already holding the object; drawable check); seed-2 rewrite after Card Manager review 12/23"
  },
  "tribunal": {
   "pos": "noun",
@@ -82,21 +82,21 @@
  },
  "télé": {
   "pos": "noun",
-  "scene": "a hamster sitting on a small sofa watching a glowing television screen showing colorful cartoons",
-  "action": "The hamster watches the TV, its face lit by the screen.",
-  "check": "a hamster watching TV",
+  "scene": "a hamster sitting on a small sofa in front of a big old television set on a low table, the TV screen glowing with colorful cartoons, the TV big and clear",
+  "action": "The colors on the TV screen change while the hamster watches.",
+  "check": "a hamster watching a big TV",
   "guid": "frt69e880938ef6",
   "rank": 1080,
-  "by": "Claude 12/23 (#1693 recipe v2: verbs start already holding the object; drawable check)"
+  "by": "Claude 12/23 (#1693 recipe v2: verbs start already holding the object; drawable check); seed-2 rewrite after Card Manager review 12/23"
  },
  "accident": {
   "pos": "noun",
-  "scene": "a small red toy car crashed into a tree, the hood bent and a little smoke rising, a hamster standing beside it",
-  "action": "The smoke rises from the crashed car and the hamster stares at it in shock.",
+  "scene": "a small red toy car crashed into a tree trunk, its front crumpled and bent, a little smoke rising, a hamster standing beside the car",
+  "action": "Smoke rises from the crumpled car while the hamster stares at it.",
   "check": "a hamster beside a crashed toy car",
   "guid": "frtf2b195dcacba",
   "rank": 1081,
-  "by": "Claude 12/23 (#1693 recipe v2: verbs start already holding the object; drawable check)"
+  "by": "Claude 12/23 (#1693 recipe v2: verbs start already holding the object; drawable check); seed-2 rewrite after Card Manager review 12/23"
  },
  "entrer": {
   "pos": "verb",
@@ -154,21 +154,21 @@
  },
  "coin": {
   "pos": "noun",
-  "scene": "a hamster sitting in the corner of an empty room where two walls meet",
-  "action": "The hamster curls up into the corner.",
+  "scene": "a hamster sitting tucked in the corner of an empty room, two plain walls meeting right behind it at a sharp corner, the floor corner clearly visible",
+  "action": "The hamster curls up snugly in the corner.",
   "check": "a hamster in the corner of a room",
   "guid": "frt3478fe69c7dc",
   "rank": 1098,
-  "by": "Claude 12/23 (#1693 recipe v2: verbs start already holding the object; drawable check)"
+  "by": "Claude 12/23 (#1693 recipe v2: verbs start already holding the object; drawable check); seed-2 rewrite after Card Manager review 12/23"
  },
  "lancer": {
   "pos": "verb",
-  "scene": "a hamster standing on grass holding a small red ball above its head in its small rounded paws",
-  "action": "The hamster throws the ball forward and it flies away.",
+  "scene": "a hamster standing on grass holding a small red ball up in its small rounded paws, a blue sky behind",
+  "action": "The hamster tosses the ball up and forward into the air.",
   "check": "a hamster throwing a ball",
   "guid": "frt67b8b6dda184",
   "rank": 1101,
-  "by": "Claude 12/23 (#1693 recipe v2: verbs start already holding the object; drawable check)"
+  "by": "Claude 12/23 (#1693 recipe v2: verbs start already holding the object; drawable check); seed-2 rewrite after Card Manager review 12/23"
  },
  "pont": {
   "pos": "noun",
@@ -307,12 +307,12 @@
  },
  "vert": {
   "pos": "noun",
-  "scene": "a hamster sitting on a big green leaf in bright green grass, everything around clearly green",
-  "action": "The green leaves sway gently in the breeze.",
+  "scene": "a hamster sitting on a big bright green leaf in tall green grass, paws resting on the leaf, everything around clearly green",
+  "action": "The green grass and leaves sway gently in the breeze.",
   "check": "a hamster among green things",
   "guid": "frta0d6b8b8b6ff",
   "rank": 1172,
-  "by": "Claude 12/23 (#1693 recipe v2: verbs start already holding the object; drawable check)"
+  "by": "Claude 12/23 (#1693 recipe v2: verbs start already holding the object; drawable check); seed-2 rewrite after Card Manager review 12/23"
  },
  "vider": {
   "pos": "verb",

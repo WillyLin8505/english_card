@@ -12,13 +12,25 @@ Run it again after each Claude verdict; it continues where it stopped (state in 
   4. words Claude rejected: ONE more ComfyUI session for seed 2 -> 3-frame images -> judge_todo.json -> exit 10.
   5. encode winners, write <D>/delivery/ (guid_animation.json, media/, clear.json, review_sheet.jpg, stats.json) -> exit 0.
 --judge35b: the old 35B judge instead of Claude (no exit 10).
-Exit codes: 0 done, 10 waiting for Claude's verdicts, 11 preflight gave up (resources stayed short for 60 min).
+Exit codes: 0 done, 10 waiting for Claude's verdicts, 11 preflight gave up (resources stayed short for 60 min),
+12 waiting for Claude's verdicts on the start stills (flow v2).
+
+Flow v2 (owner 12/23 via Card Manager 「流程再優化」; every new batch, old batch_state.json files keep v1):
+  a. ONE ComfyUI session draws only the start stills -> <D>/judge_start/judge_sheet_NN.jpg (4x3, word + storyboard)
+     and judge_todo.json (_meta.stage = 'start') -> exit 12. Claude writes <D>/claude_judge_start.json
+     {word: {ok, why, try}}: object drawn? human hands? right mascot?
+  b. rejected stills are redrawn with the next seed (301 -> 302 -> 303, at most 2 redraws); still rejected -> no_anim.
+  c. only when every still is decided: ONE ComfyUI session for the seed-1 clips of the passed stills, then video sheets
+     <D>/judge_video1/judge_sheet_NN.jpg (6 words per sheet, 3 frames each) -> exit 10, claude_judge.json as before.
+  d. seed 2 (same approved still) only for rejected clips, judge again, encode, delivery.
+  A ComfyUI lock (out2/comfy.lock) lets the next batch draw its stills while this one waits for Claude, never both at once.
 """
 import hashlib, json, shutil, sys, time
 from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont, ImageSequence
 
-NEED_JUDGE, NO_RESOURCES = 10, 11
+NEED_JUDGE, NO_RESOURCES, NEED_JUDGE_START, BAD_COMPOSITION = 10, 11, 12, 13
+MAX_STILL_TRIES = 3  # seeds 301, 302, 303
 NOTES = Path(r'C:\Users\USER\AppData\Roaming\Claude\side-session-notes\local_00e626ee-15b6-451b-8a08-619a0f5661be\paw_1679')
 AIB = '<span class="aib">AI</span>'
 
@@ -66,6 +78,110 @@ def preflight(L, max_wait_min=60):
         time.sleep(60)
 
 
+# ---------------------------------------------------------------- ComfyUI lock (two batches, one GPU)
+def comfy_lock(L):
+    import os, psutil
+    lf = L.p.OUT / 'comfy.lock'
+    while True:
+        try:
+            fd = os.open(lf, os.O_CREAT | os.O_EXCL | os.O_WRONLY)
+            os.write(fd, str(os.getpid()).encode())
+            os.close(fd)
+            return lf
+        except FileExistsError:
+            try:
+                pid = int(lf.read_text() or 0)
+            except Exception:
+                pid = 0
+            if not pid or not psutil.pid_exists(pid):
+                lf.unlink(missing_ok=True)
+                continue
+            L.p.n.log(f'batch {L.D.name}: ComfyUI busy (pid {pid}), waiting')
+            time.sleep(30)
+
+
+# ---------------------------------------------------------------- composition check (owner 12/23 「略顯呆板」)
+def composition_check(L, words):
+    """Every storyboard has shot/place/pose (hamster.json composition); one combination <= 20 % of the batch,
+    front view + centre + standing <= 10 %. Returns a list of problems (empty = ok)."""
+    from collections import Counter
+    C = L.ms.M['composition']
+    bad, combos = [], Counter()
+    for w in words:
+        v = L.SCN[w]
+        miss = [k for k in ('shot', 'place', 'pose') if v.get(k) not in C[k]]
+        if miss:
+            bad.append(f'{w}: missing/unknown {",".join(miss)}')
+            continue
+        combos[(v['shot'], v['place'], v['pose'])] += 1
+    n = max(len(words), 1)
+    for c, k in combos.items():
+        if k / n > C['max_combo_share'] and k > 1:
+            bad.append(f'combination {"+".join(c)} used {k}/{n} (> {C["max_combo_share"]:.0%})')
+    fcs = sum(k for c, k in combos.items() if c == ('front', 'center', 'stand'))
+    if fcs / n > C['max_front_center_stand']:
+        bad.append(f'front+center+stand {fcs}/{n} (> {C["max_front_center_stand"]:.0%})')
+    return bad
+
+
+# ---------------------------------------------------------------- v2 start stills
+def draw_stills(L, todo):
+    """todo = [(word, try)]: still seed 301+try -> START/<w>_s<try>.png, all in ONE ComfyUI session."""
+    L.START.mkdir(parents=True, exist_ok=True)
+    need = [(w, t) for w, t in todo if not (L.START / f'{w}_s{t}.png').exists()]
+
+    def work():
+        for w, t in need:
+            src, sec = L.run(L.still_graph(L.pair(w)[0], 301 + t, w in L.CROWD), 'images')
+            shutil.copy(src, L.START / f'{w}_s{t}.png')
+            L.p.n.log('batch still', w, t, sec, 's')
+    if need:
+        L.p.with_comfy(work)
+
+
+def _wrap(text, n):
+    out, line = [], ''
+    for word in text.split():
+        if len(line) + len(word) + 1 > n:
+            out.append(line)
+            line = word
+        else:
+            line = (line + ' ' + word).strip()
+    return out + [line]
+
+
+def start_sheets(L, todo):
+    """4 x 3 grid per sheet, each cell: still + word (try) + the storyboard sentence."""
+    d = L.D / 'judge_start'
+    shutil.rmtree(d, ignore_errors=True)
+    d.mkdir(parents=True)
+    W, H, T = 384, 288, 78
+    out = []
+    for k in range(0, len(todo), 12):
+        part = todo[k:k + 12]
+        im = Image.new('RGB', (4 * W + 5 * 8, 3 * (H + T) + 4 * 8), 'white')
+        dr = ImageDraw.Draw(im)
+        for i, (w, t) in enumerate(part):
+            x, y = 8 + (i % 4) * (W + 8), 8 + (i // 4) * (H + T + 8)
+            im.paste(Image.open(L.START / f'{w}_s{t}.png').convert('RGB').resize((W, H)), (x, y))
+            dr.text((x, y + H + 2), f'{w}  ({L.judge.POS.get(w, "?")}, try {t + 1})', fill='black', font=_font(20))
+            for j, ln in enumerate(_wrap(L.judge.CHECK.get(w, ''), 52)[:2]):
+                dr.text((x, y + H + 28 + j * 22), ln, fill=(90, 90, 90), font=_font(16))
+        p = d / f'judge_sheet_{k // 12 + 1:02d}.jpg'
+        im.save(p, quality=85)
+        out.append(str(p))
+    return out
+
+
+START_Q = ('For each cell (one French word, its start still and the storyboard sentence under it) answer: '
+           'A object: is the thing the storyboard needs drawn big and clear? B hands: any paw spread open like a human '
+           'hand (long separate fingers, thumb, open palm)? holding or hugging is fine. C mascot: exactly the cute chibi '
+           'hamster (one hamster unless the storyboard names another animal), not a different animal or a human? '
+           'D stiff: is it again the hamster standing upright facing the camera in the middle of the frame (stiff mascot pose)? '
+           'ok = A yes, B no, C yes, D no. Write claude_judge_start.json {word: {"ok": true|false, "why": "<= 20 字", "try": <try-1>}}. '
+           'If a word shows two stills (try 1 and try 2), pick the better one and write its try-1; ok=false only if both fail.')
+
+
 # ---------------------------------------------------------------- 3. 3-frame images and the review sheet
 def frames3(gif):
     fr = [x.convert('RGB') for x in ImageSequence.Iterator(Image.open(gif))]
@@ -98,6 +214,9 @@ def sheet(L, words, verdicts, out):
         g = L.CLIP / f'{w}_{seed}.gif'
         dr.text((6, y + 6), w, fill='black', font=_font(22))
         dr.text((6, y + 36), L.judge.POS.get(w, '?'), fill='gray', font=_font(16))
+        if 'ok' not in v:
+            for j, ln in enumerate(_wrap(L.judge.CHECK.get(w, ''), 22)[:4]):
+                dr.text((6, y + 62 + j * 18), ln, fill=(90, 90, 90), font=_font(14))
         if 'ok' in v:
             dr.text((6, y + 60), ('OK' if v['ok'] else 'NG') + f'  seed {seed}', fill=(0, 140, 0) if v['ok'] else (200, 0, 0),
                     font=_font(20))
@@ -116,8 +235,9 @@ Q1 meaning: would a learner see "{check}" (the meaning of {w}) from these frames
 Q6 {q6}
 Q7 cute: does the hamster look cute and friendly, not scary or creepy?
 Q8 human hands: {hands} Answer yes only if the fingers are clearly spread open like a human hand in ANY frame; a paw holding or hugging something is fine; if unsure answer no.
-The clip is OK when Q1 yes, Q6 yes, Q7 yes and Q8 no. Be fair, not strict: small imperfections are fine if the meaning is clear and there are no spread human fingers.
-Reply with ONLY one line of JSON: {{"q1":"yes|no","q6":"yes|no","q7":"yes|no","q8":"yes|no","ok":true|false,"why":"<= 20 Chinese characters (Traditional, Taiwan) saying what is shown or what is wrong"}}"""
+Q9 stiff: Is the hamster again standing upright facing the camera in the middle of the frame and only moving a little (mouth or one paw), with no big whole-body movement?
+The clip is OK when Q1 yes, Q6 yes, Q7 yes, Q8 no and Q9 no. Be fair, not strict: small imperfections are fine if the meaning is clear and there are no spread human fingers.
+Reply with ONLY one line of JSON: {{"q1":"yes|no","q6":"yes|no","q7":"yes|no","q8":"yes|no","q9":"yes|no","ok":true|false,"why":"<= 20 Chinese characters (Traditional, Taiwan) saying what is shown or what is wrong"}}"""
 
 
 def judge_prompts(L, words, seed):
@@ -181,7 +301,16 @@ def delivery(L, words, verdicts, st, no_anim):
     T = st['t']
     total = sum(T.values())
     n = len(words)
-    stats = {'set': L.D.name, 'words': n, 'no_anim_precheck': len(no_anim),
+    still_words = list(st.get('still_try', {}))
+    sfp = [w for w in still_words if st.get('still_first', {}).get(w)]
+    v1w = [w for w in words if verdicts.get(w)]
+    stats = {'set': L.D.name, 'flow': st.get('flow', 'v1'), 'words': n, 'no_anim_precheck': len(no_anim),
+             'still_words': len(still_words), 'still_first_pass': len(sfp),
+             'still_first_pass_rate': round(len(sfp) / max(len(still_words), 1), 3),
+             'still_redraws': sum(st.get('still_try', {}).values()), 'still_dropped': len(st.get('still_drop', {})),
+             'video_words': len(v1w),
+             'video_first_pass_rate': round(sum(1 for w in v1w if verdicts[w].get('seed') == 1 and verdicts[w].get('ok'))
+                                            / max(len(v1w), 1), 3),
              'usable': len(ga), 'usable_rate': round(len(ga) / max(n, 1), 3),
              'seed1_ok': sum(1 for w in words if verdicts.get(w, {}).get('seed') == 1 and verdicts[w].get('ok')),
              'seed2_words': len(st.get('seed2', [])),
@@ -201,10 +330,20 @@ def delivery(L, words, verdicts, st, no_anim):
 def main(L, words):
     sf = L.D / 'batch_state.json'
     L.D.mkdir(parents=True, exist_ok=True)
-    st = _rd(sf, {}) or {'words': words, 'stage': 'start', 't': {}, 'per_word': {}}
+    v1 = '--v1' in sys.argv
+    st = _rd(sf, {}) or {'words': words, 'stage': 'start' if v1 else 'stills', 't': {}, 'per_word': {},
+                         'flow': 'v1' if v1 else 'v2', 'still_try': {}, 'still_ok': {}, 'still_first': {}, 'still_drop': {},
+                         'two_stills': '--two-stills' in sys.argv}
+    v2 = st.get('flow') == 'v2'
     words = st['words']
     no_anim = {w: L.SCN[w]['no_anim'] for w in words if L.SCN[w].get('no_anim')}
     words = [w for w in words if w not in no_anim]
+    if v2:  # stills Claude rejected 3 times: no animation, reason kept for anim_fail_reasons
+        no_anim.update({w: '起始圖 3 次都沒過：' + why for w, why in st['still_drop'].items()})
+        still_words = [w for w in words if w not in st['still_drop']]
+        if st['stage'] not in ('stills', 'wait_stills'):
+            words = [w for w in words if w in st['still_ok']]
+    cjs = L.D / 'claude_judge_start.json'
     cj = L.D / 'claude_judge.json'
     j35 = '--judge35b' in sys.argv
 
@@ -215,11 +354,18 @@ def main(L, words):
         st['t'][k] = st['t'].get(k, 0) + time.time() - t0
         save()
 
-    def comfy_stage(ws, seed, key):
+    def comfy_stage(ws, seed, key, fn=None):
         if not preflight(L):
             return False
+        lock = comfy_lock(L)
         t0 = time.time()
-        L.gen(ws, seed, new_still=seed > 1)  # stills + clips in ONE ComfyUI session; seed 2 draws a new still too
+        try:
+            if fn:
+                fn()
+            else:  # v1: seed 2 draws a new still too; v2: the still is already approved
+                L.gen(ws, seed, new_still=seed > 1 and not v2)
+        finally:
+            lock.unlink(missing_ok=True)
         st['comfy_sessions'] = st.get('comfy_sessions', 0) + 1
         mark(key, t0)
         for w in ws:
@@ -231,8 +377,35 @@ def main(L, words):
         for w in ws:
             strip(L, w, seed)
         sheet(L, words, _rd(cj, {}), L.D / 'review_sheet.jpg')
-        _wr(L.D / 'judge_todo.json', judge_prompts(L, ws, seed))
+        todo = judge_prompts(L, ws, seed)
+        if v2:  # 6 words per sheet, Claude reads a few sheets instead of one image per word
+            d = L.D / f'judge_video{seed}'
+            shutil.rmtree(d, ignore_errors=True)
+            d.mkdir()
+            sheets = [str(sheet(L, ws[k:k + 6], {}, d / f'judge_sheet_{k // 6 + 1:02d}.jpg')) for k in range(0, len(ws), 6)]
+            todo['_meta'] = {'stage': f'video{seed}', 'sheets': sheets, 'verdicts': str(cj),
+                             'note': 'one row per word: early / middle / late frame; questions as in each word prompt'}
+        _wr(L.D / 'judge_todo.json', todo)
         mark(f'strips{seed}', t0)
+        st['asked_at'] = time.time()
+        save()
+
+    def tries(w):  # --two-stills (Card Manager 12/23 test a): two stills per word at once, Claude picks one
+        t = st['still_try'].setdefault(w, 0)
+        return [t, t + 1] if st.get('two_stills') and t + 1 < MAX_STILL_TRIES else [t]
+
+    def still_todo():
+        return [(w, t) for w in still_words if w not in st['still_ok'] for t in tries(w)]
+
+    def ask_stills():
+        todo = still_todo()
+        t0 = time.time()
+        sheets = start_sheets(L, todo)
+        _wr(L.D / 'judge_todo.json', {'_meta': {'stage': 'start', 'sheets': sheets, 'verdicts': str(cjs), 'question': START_Q},
+                                     **{w: {'try': tries(w), 'img': [str(L.START / f'{w}_s{t}.png') for t in tries(w)],
+                                            'storyboard': L.judge.CHECK.get(w), 'scene': L.pair(w)[0]}
+                                        for w in dict.fromkeys(w for w, _ in todo)}})
+        mark('still_sheets', t0)
         st['asked_at'] = time.time()
         save()
 
@@ -251,7 +424,48 @@ def main(L, words):
 
     while True:
         s = st['stage']
-        if s == 'start':
+        if s == 'stills':
+            if not st.get('composition_ok'):
+                bad = composition_check(L, still_words)
+                if bad:
+                    print('BAD_COMPOSITION\n' + '\n'.join(bad))
+                    L.p.n.log(f'batch {L.D.name}: storyboards rejected by composition_check: {len(bad)} problems')
+                    return BAD_COMPOSITION
+                st['composition_ok'] = True
+            todo = still_todo()
+            if not comfy_stage([w for w, _ in todo], 0, 'comfy_stills', fn=lambda: draw_stills(L, todo)):
+                return NO_RESOURCES
+            ask_stills()
+            st['stage'] = 'wait_stills'
+        elif s == 'wait_stills':
+            v = _rd(cjs, {})
+            pend = [w for w in still_words if w not in st['still_ok']]
+            if not all(v.get(w, {}).get('try') in tries(w) and 'ok' in v[w] for w in pend):
+                print(f'NEED_JUDGE_START {L.D / "judge_todo.json"}')
+                return NEED_JUDGE_START
+            if 'asked_at' in st:
+                st['t']['judge_stills'] = st['t'].get('judge_stills', 0) + time.time() - st.pop('asked_at')
+            again = False
+            for w in pend:
+                t, last = st['still_try'][w], tries(w)[-1]
+                if v[w]['ok']:
+                    st['still_ok'][w] = v[w]['try']
+                    st['still_first'][w] = t == 0
+                elif last + 1 < MAX_STILL_TRIES:
+                    st['still_try'][w] = last + 1
+                    again = True
+                else:
+                    st['still_drop'][w] = v[w].get('why') or ''
+            save()
+            if again:
+                st['stage'] = 'stills'
+            else:
+                for w, t in st['still_ok'].items():
+                    shutil.copy(L.START / f'{w}_s{t}.png', L.START / f'{w}_0.png')
+                st['stage'] = 'start'
+                save()
+                return main(L, st['words'])  # re-read the word lists (approved stills only)
+        elif s == 'start':
             if not comfy_stage(words, 1, 'comfy1'):
                 return NO_RESOURCES
             st['stage'] = 'ask1'

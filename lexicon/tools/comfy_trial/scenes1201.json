@@ -1,309 +1,411 @@
 {
  "machine": {
   "pos": "noun",
-  "scene": "a hamster standing next to a big shiny machine with turning gears and blinking lights",
-  "action": "The gears of the machine turn and the lights blink while the hamster watches.",
+  "scene": "wide shot, the hamster small in the upper right background, a hamster climbing on the object on top of a huge shiny machine with big turning gears and blinking lights filling the frame",
+  "action": "The hamster scrambles across the top of the machine as the big gears turn and lights flash.",
   "check": "a hamster next to a big machine",
   "guid": "frt7817c52b2560",
   "rank": 1207,
-  "by": "Claude 12/23 (#1693 recipe v2: verbs start already holding the object; drawable check)"
+  "by": "Claude 12/23 composition recipe (owner 「略顯呆板」)",
+  "shot": "wide",
+  "place": "far_right",
+  "pose": "climb"
  },
  "rose": {
   "pos": "noun",
-  "scene": "a hamster sitting next to a big red rose in a vase, the rose large and clear",
-  "action": "The hamster sniffs the red rose.",
+  "scene": "close-up, the hamster in the right third of the frame, a hamster crouching beside a huge red rose that fills the left of the frame",
+  "action": "The hamster stretches its whole body up and buries its face in the rose petals.",
   "check": "a hamster with a red rose",
   "guid": "frt7b7074fca36f",
   "rank": 1211,
-  "by": "Claude 12/23 (#1693 recipe v2: verbs start already holding the object; drawable check)"
+  "by": "Claude 12/23 composition recipe (owner 「略顯呆板」)",
+  "shot": "close",
+  "place": "right",
+  "pose": "crouch"
  },
  "salon": {
   "pos": "noun",
-  "scene": "a hamster sitting on a sofa in a cozy living room with a rug, a lamp and a coffee table",
-  "action": "The hamster leans back comfortably on the sofa.",
+  "scene": "three-quarter view, the hamster entering the frame from the side, a hamster in mid-jump toward a big sofa in a cozy living room with a rug and a lamp",
+  "action": "The hamster leaps onto the sofa and bounces on the cushions.",
   "check": "a hamster in a living room",
   "guid": "frta00d35d67f39",
   "rank": 1213,
-  "by": "Claude 12/23 (#1693 recipe v2: verbs start already holding the object; drawable check)"
+  "by": "Claude 12/23 composition recipe (owner 「略顯呆板」)",
+  "shot": "three_quarter",
+  "place": "entering",
+  "pose": "jump"
  },
  "écran": {
   "pos": "noun",
-  "scene": "a hamster sitting in front of a big glowing computer screen on a desk",
-  "action": "The screen glows and changes colors on the face of the hamster.",
+  "scene": "view from behind, the hamster in the lower left foreground, a hamster sitting in front of a huge glowing computer screen that fills the frame",
+  "action": "The screen flashes bright colors and the hamster leans in close with its whole body.",
   "check": "a hamster looking at a screen",
   "guid": "frt32ad662ee53a",
   "rank": 1220,
-  "by": "Claude 12/23 (#1693 recipe v2: verbs start already holding the object; drawable check)"
+  "by": "Claude 12/23 composition recipe (owner 「略顯呆板」)",
+  "shot": "behind",
+  "place": "low_left",
+  "pose": "sit"
  },
  "acteur": {
   "pos": "noun",
-  "scene": "a hamster wearing a costume and a small crown standing on a theatre stage with red curtains and a spotlight",
-  "action": "The hamster bows to the audience in the spotlight.",
+  "scene": "low angle view, the hamster in the center of the frame, a hamster standing upright in a costume with a small crown on a theatre stage, red curtains and a spotlight",
+  "action": "The hamster spreads its cape and takes a big sweeping bow, then twirls in the spotlight.",
   "check": "a hamster actor on stage",
   "guid": "frt411208530fff",
   "rank": 1221,
-  "by": "Claude 12/23 (#1693 recipe v2: verbs start already holding the object; drawable check)"
+  "by": "Claude 12/23 composition recipe (owner 「略顯呆板」)",
+  "shot": "low",
+  "place": "center",
+  "pose": "stand"
  },
  "bruit": {
   "pos": "noun",
-  "scene": "a hamster next to a loudly ringing alarm clock, its ears flattened, sound waves around the clock",
-  "action": "The alarm clock shakes and rings while the hamster flinches.",
+  "scene": "side view, the hamster in the left third of the frame, a hamster lying on its back napping next to a big alarm clock on the right that rings loudly with sound waves",
+  "action": "The alarm clock rings and shakes and the hamster jumps up in surprise, fur standing on end.",
   "check": "a hamster bothered by a loud noise",
   "guid": "frtb6b1e8ccfbd1",
   "rank": 1223,
-  "by": "Claude 12/23 (#1693 recipe v2: verbs start already holding the object; drawable check)"
+  "by": "Claude 12/23 composition recipe (owner 「略顯呆板」)",
+  "shot": "side",
+  "place": "left",
+  "pose": "recline"
  },
  "docteur": {
   "pos": "noun",
-  "scene": "a hamster wearing a white doctor coat with a stethoscope around its neck in a clinic",
-  "action": "The hamster lifts the stethoscope and listens.",
+  "scene": "three-quarter view, the hamster in the left third of the frame, a hamster sitting in a white doctor coat with a stethoscope at a clinic desk, a teddy bear patient on the right",
+  "action": "The hamster hops off the chair and listens to the teddy bear with the stethoscope.",
   "check": "a hamster doctor",
   "guid": "frt4679c499769b",
   "rank": 1226,
-  "by": "Claude 12/23 (#1693 recipe v2: verbs start already holding the object; drawable check)"
+  "by": "Claude 12/23 composition recipe (owner 「略顯呆板」)",
+  "shot": "three_quarter",
+  "place": "left",
+  "pose": "sit"
  },
  "héros": {
   "pos": "noun",
-  "scene": "a hamster wearing a red superhero cape and a mask standing on a rooftop, cape flowing",
-  "action": "The cape flutters in the wind as the hamster stands bravely.",
+  "scene": "low angle view, the hamster in the right third of the frame, a hamster in mid-jump wearing a red superhero cape and a mask leaping off a rooftop, city behind",
+  "action": "The hamster flies across the sky with its cape streaming behind.",
   "check": "a hamster superhero",
   "guid": "frt76e66b9dc15a",
   "rank": 1229,
-  "by": "Claude 12/23 (#1693 recipe v2: verbs start already holding the object; drawable check)"
+  "by": "Claude 12/23 composition recipe (owner 「略顯呆板」)",
+  "shot": "low",
+  "place": "right",
+  "pose": "jump"
  },
  "reine": {
   "pos": "noun",
-  "scene": "a hamster wearing a golden crown and a long royal gown sitting on a throne",
-  "action": "The hamster lifts its chin proudly on the throne.",
+  "scene": "three-quarter view, the hamster in the left third of the frame, a hamster sitting on a big golden throne wearing a crown and a long royal gown in a palace hall",
+  "action": "The hamster rises from the throne and walks forward with its long gown trailing.",
   "check": "a hamster queen",
   "guid": "frtc05ea4b77663",
   "rank": 1231,
-  "by": "Claude 12/23 (#1693 recipe v2: verbs start already holding the object; drawable check)"
+  "by": "Claude 12/23 composition recipe (owner 「略顯呆板」)",
+  "shot": "three_quarter",
+  "place": "left",
+  "pose": "sit"
  },
  "star": {
   "pos": "noun",
-  "scene": "a hamster in sunglasses on a red carpet with spotlights and flashing cameras behind",
-  "action": "The camera flashes sparkle and the hamster poses.",
+  "scene": "wide shot, the hamster entering the frame from the side, a hamster mid-stride on a long red carpet with spotlights and flashing cameras",
+  "action": "The hamster struts down the whole red carpet as cameras flash all around.",
   "check": "a famous hamster star on a red carpet",
   "guid": "frt4e3e01b9af84",
   "rank": 1236,
-  "by": "Claude 12/23 (#1693 recipe v2: verbs start already holding the object; drawable check)"
+  "by": "Claude 12/23 composition recipe (owner 「略顯呆板」)",
+  "shot": "wide",
+  "place": "entering",
+  "pose": "stride"
  },
  "ajouter": {
   "pos": "verb",
-  "scene": "a hamster holding a strawberry in its small rounded paws above a bowl already full of strawberries",
-  "action": "The hamster puts the strawberry on top of the others in the bowl.",
+  "scene": "close-up, the hamster in the right third of the frame, a hamster standing upright holding a big strawberry in its small rounded paws above a bowl full of strawberries on the left",
+  "action": "The hamster stretches up and drops the strawberry on top of the pile in the bowl.",
   "check": "a hamster adding a strawberry to a bowl",
   "guid": "frt037b71794587",
   "rank": 1240,
-  "by": "Claude 12/23 (#1693 recipe v2: verbs start already holding the object; drawable check)"
+  "by": "Claude 12/23 composition recipe (owner 「略顯呆板」)",
+  "shot": "close",
+  "place": "right",
+  "pose": "stand"
  },
  "boîte": {
   "pos": "noun",
-  "scene": "a hamster sitting next to a big brown cardboard box, the box big and clear",
-  "action": "The hamster peeks into the open box.",
+  "scene": "three-quarter view, the hamster in the lower left foreground, a hamster peeking out peeking out of a big open cardboard box",
+  "action": "The hamster pops out of the box, jumps out and tumbles onto the floor.",
   "check": "a hamster with a big box",
   "guid": "frte728c56e2863",
   "rank": 1243,
-  "by": "Claude 12/23 (#1693 recipe v2: verbs start already holding the object; drawable check)"
+  "by": "Claude 12/23 composition recipe (owner 「略顯呆板」)",
+  "shot": "three_quarter",
+  "place": "low_left",
+  "pose": "peek"
  },
  "cheval": {
   "pos": "noun",
-  "scene": "a hamster standing in a meadow next to a big brown horse, the horse big and clear",
-  "action": "The horse lowers its head and the hamster looks up at it.",
+  "scene": "wide shot, the hamster in the lower left foreground, a hamster sitting in the grass, a big brown horse galloping across the meadow behind",
+  "action": "The horse gallops across the meadow while the hamster turns to watch it.",
   "check": "a horse",
   "guid": "frt042ebebbb4bb",
   "rank": 1245,
-  "by": "Claude 12/23 (#1693 recipe v2: verbs start already holding the object; drawable check)"
+  "by": "Claude 12/23 composition recipe (owner 「略顯呆板」)",
+  "shot": "wide",
+  "place": "low_left",
+  "pose": "sit"
  },
  "danse": {
   "pos": "noun",
-  "scene": "a hamster dancing on a small stage with colorful lights, one foot lifted",
-  "action": "The hamster spins and dances happily.",
+  "scene": "front view, the hamster in the center of the frame, a hamster in mid-jump in mid-jump on a small stage with colorful spotlights",
+  "action": "The hamster spins, hops and twirls across the stage.",
   "check": "a hamster dancing",
   "guid": "frt3785ba87d2d4",
   "rank": 1248,
-  "by": "Claude 12/23 (#1693 recipe v2: verbs start already holding the object; drawable check)"
+  "by": "Claude 12/23 composition recipe (owner 「略顯呆板」)",
+  "shot": "front",
+  "place": "center",
+  "pose": "jump"
  },
  "danser": {
   "pos": "verb",
-  "scene": "a hamster dancing on a wooden floor with music notes floating around, one foot lifted",
-  "action": "The hamster sways and twirls to the music.",
+  "scene": "side view, the hamster in the left third of the frame, a hamster mid-stride on a wooden floor with music notes floating around",
+  "action": "The hamster dances across the floor with big hops and spins.",
   "check": "a hamster dancing",
   "guid": "frt8b03b1b6c634",
   "rank": 1249,
-  "by": "Claude 12/23 (#1693 recipe v2: verbs start already holding the object; drawable check)"
+  "by": "Claude 12/23 composition recipe (owner 「略顯呆板」)",
+  "shot": "side",
+  "place": "left",
+  "pose": "stride"
  },
  "monter": {
   "pos": "verb",
-  "scene": "a hamster at the bottom of a wooden staircase, one foot on the first step",
-  "action": "The hamster climbs up the stairs step by step.",
+  "scene": "low angle view, the hamster in the lower left foreground, a hamster climbing on the object on the first steps of a tall wooden staircase going up to the right",
+  "action": "The hamster hops up the stairs step by step all the way to the top.",
   "check": "a hamster climbing stairs",
   "guid": "frt8ef603665929",
   "rank": 1258,
-  "by": "Claude 12/23 (#1693 recipe v2: verbs start already holding the object; drawable check)"
+  "by": "Claude 12/23 composition recipe (owner 「略顯呆板」)",
+  "shot": "low",
+  "place": "low_left",
+  "pose": "climb"
  },
  "palais": {
   "pos": "noun",
-  "scene": "a hamster standing in front of a grand white palace with columns and golden domes",
-  "action": "The hamster gazes up at the grand palace.",
+  "scene": "wide shot, the hamster small in the upper right background, a hamster mid-stride small on a path in front of a huge grand white palace with columns and golden domes",
+  "action": "The hamster runs along the path toward the palace gates.",
   "check": "a hamster in front of a palace",
   "guid": "frt2409a7396e57",
   "rank": 1259,
-  "by": "Claude 12/23 (#1693 recipe v2: verbs start already holding the object; drawable check)"
+  "by": "Claude 12/23 composition recipe (owner 「略顯呆板」)",
+  "shot": "wide",
+  "place": "far_right",
+  "pose": "stride"
  },
  "baisser": {
   "pos": "verb",
-  "scene": "a hamster at a window holding the cord of a window blind in its small rounded paws, the blind up",
-  "action": "The hamster pulls the cord and the blind comes down.",
+  "scene": "side view, the hamster in the right third of the frame, a hamster standing upright on a windowsill holding the cord of a big window blind in its small rounded paws",
+  "action": "The hamster pulls the cord down with its whole weight and the blind slides down.",
   "check": "a hamster lowering a window blind",
   "guid": "frt23f864179191",
   "rank": 1271,
-  "by": "Claude 12/23 (#1693 recipe v2: verbs start already holding the object; drawable check)"
+  "by": "Claude 12/23 composition recipe (owner 「略顯呆板」)",
+  "shot": "side",
+  "place": "right",
+  "pose": "stand"
  },
  "collège": {
   "pos": "noun",
-  "scene": "a hamster wearing a small backpack in front of a school building with a playground and a big clock",
-  "action": "The hamster walks toward the school door.",
+  "scene": "view from behind, the hamster in the lower left foreground, a hamster mid-stride wearing a small backpack, a big school building with a playground ahead",
+  "action": "The hamster runs across the playground toward the school door.",
   "check": "a hamster going to school",
   "guid": "frtb7acba3bf7de",
   "rank": 1272,
-  "by": "Claude 12/23 (#1693 recipe v2: verbs start already holding the object; drawable check)"
+  "by": "Claude 12/23 composition recipe (owner 「略顯呆板」)",
+  "shot": "behind",
+  "place": "low_left",
+  "pose": "stride"
  },
  "construire": {
   "pos": "verb",
-  "scene": "a hamster holding a wooden toy block in its small rounded paws next to a small tower of blocks",
-  "action": "The hamster puts the block on top and the tower grows taller.",
+  "scene": "three-quarter view, the hamster in the right third of the frame, a hamster crouching holding a wooden toy block in its small rounded paws next to a tall tower of blocks on the left",
+  "action": "The hamster stretches up on its toes and puts the block on top of the tall tower.",
   "check": "a hamster building a tower of blocks",
   "guid": "frt1a62cad3f5af",
   "rank": 1273,
-  "by": "Claude 12/23 (#1693 recipe v2: verbs start already holding the object; drawable check)"
+  "by": "Claude 12/23 composition recipe (owner 「略顯呆板」)",
+  "shot": "three_quarter",
+  "place": "right",
+  "pose": "crouch"
  },
  "moteur": {
   "pos": "noun",
-  "scene": "a hamster standing beside the open hood of a car looking at the shiny engine inside",
-  "action": "The engine parts move and vibrate as the hamster watches.",
+  "scene": "close-up, the hamster in the left third of the frame, a hamster climbing on the object on the edge of an open car hood above a shiny engine with moving parts",
+  "action": "The engine parts shake and spin and the hamster leans in over the engine.",
   "check": "a hamster looking at a car engine",
   "guid": "frt9a72a2ae58be",
   "rank": 1278,
-  "by": "Claude 12/23 (#1693 recipe v2: verbs start already holding the object; drawable check)"
+  "by": "Claude 12/23 composition recipe (owner 「略顯呆板」)",
+  "shot": "close",
+  "place": "left",
+  "pose": "climb"
  },
  "bâtiment": {
   "pos": "noun",
-  "scene": "a hamster on a sidewalk looking up at a tall modern building with many windows",
-  "action": "The hamster tilts its head back to look up at the tall building.",
+  "scene": "low angle view, the hamster in the lower left foreground, a hamster sitting looking up at a very tall modern building that rises across the whole frame",
+  "action": "The hamster leans back further and further to look up at the top of the building.",
   "check": "a hamster in front of a tall building",
   "guid": "frt198656c25bbe",
   "rank": 1293,
-  "by": "Claude 12/23 (#1693 recipe v2: verbs start already holding the object; drawable check)"
+  "by": "Claude 12/23 composition recipe (owner 「略顯呆板」)",
+  "shot": "low",
+  "place": "low_left",
+  "pose": "sit"
  },
  "cerveau": {
   "pos": "noun",
-  "scene": "a hamster sitting on a table next to a big pink brain model",
-  "action": "The hamster looks at the brain model and tilts its head.",
+  "scene": "three-quarter view, the hamster in the right third of the frame, a hamster crouching next to a big pink brain model on a table",
+  "action": "The hamster circles around the brain model, sniffing it from all sides.",
   "check": "a hamster next to a brain model",
   "guid": "frt7cf16a96277a",
   "rank": 1294,
-  "by": "Claude 12/23 (#1693 recipe v2: verbs start already holding the object; drawable check)"
+  "by": "Claude 12/23 composition recipe (owner 「略顯呆板」)",
+  "shot": "three_quarter",
+  "place": "right",
+  "pose": "crouch"
  },
  "sourire": {
   "pos": "verb",
-  "scene": "close-up of a hamster face, front view, a calm face",
-  "action": "The hamster breaks into a big warm smile.",
+  "scene": "close-up, the hamster in the left third of the frame, a hamster lying on its belly on its belly on a soft pillow, face turned to the camera",
+  "action": "The hamster lifts its head and breaks into a huge happy smile.",
   "check": "a hamster smiling",
   "guid": "frt9ca730e711e0",
   "rank": 1309,
-  "by": "Claude 12/23 (#1693 recipe v2: verbs start already holding the object; drawable check)"
+  "by": "Claude 12/23 composition recipe (owner 「略顯呆板」)",
+  "shot": "close",
+  "place": "left",
+  "pose": "lie"
  },
  "tourner": {
   "pos": "verb",
-  "scene": "a hamster inside a hamster wheel in a cage",
-  "action": "The hamster runs and the wheel turns round and round.",
+  "scene": "side view, the hamster in the center of the frame, a hamster mid-stride inside a big hamster wheel in a cage",
+  "action": "The hamster runs fast and the wheel spins round and round.",
   "check": "a hamster turning a wheel",
   "guid": "frt639cb145f813",
   "rank": 1310,
-  "by": "Claude 12/23 (#1693 recipe v2: verbs start already holding the object; drawable check)"
+  "by": "Claude 12/23 composition recipe (owner 「略顯呆板」)",
+  "shot": "side",
+  "place": "center",
+  "pose": "stride"
  },
  "arme": {
   "pos": "noun",
-  "scene": "an old knight sword resting against a stone wall, a hamster standing next to it looking at it",
-  "action": "The sword shines in the light as the hamster looks at it.",
+  "scene": "wide shot, the hamster in the left third of the frame, a hamster peeking out peeking out from behind a stone, an old knight sword stuck in a rock on the right",
+  "action": "The hamster creeps out and walks up to the sword in the rock.",
   "check": "a sword next to a hamster",
   "guid": "frtb2f9e473ef73",
   "rank": 1312,
-  "by": "Claude 12/23 (#1693 recipe v2: verbs start already holding the object; drawable check)"
+  "by": "Claude 12/23 composition recipe (owner 「略顯呆板」)",
+  "shot": "wide",
+  "place": "left",
+  "pose": "peek"
  },
  "fleur": {
   "pos": "noun",
-  "scene": "a hamster sitting in a garden next to a big bright yellow flower",
-  "action": "The flower sways and the hamster sniffs it.",
+  "scene": "low angle view, the hamster in the right third of the frame, a hamster lying on its belly on its belly in the grass under a big bright yellow flower",
+  "action": "The hamster rolls over and reaches up to the flower as it sways.",
   "check": "a hamster with a flower",
   "guid": "frt71891a7c7c2e",
   "rank": 1317,
-  "by": "Claude 12/23 (#1693 recipe v2: verbs start already holding the object; drawable check)"
+  "by": "Claude 12/23 composition recipe (owner 「略顯呆板」)",
+  "shot": "low",
+  "place": "right",
+  "pose": "lie"
  },
  "jardin": {
   "pos": "noun",
-  "scene": "a hamster in a sunny garden with flower beds, a watering can and green bushes",
-  "action": "The flowers sway and the hamster walks along the garden path.",
+  "scene": "wide shot, the hamster entering the frame from the side, a hamster mid-stride into a sunny garden with flower beds and green bushes",
+  "action": "The hamster scampers along the garden path between the flowers.",
   "check": "a hamster in a garden",
   "guid": "frtc006359ca3b1",
   "rank": 1320,
-  "by": "Claude 12/23 (#1693 recipe v2: verbs start already holding the object; drawable check)"
+  "by": "Claude 12/23 composition recipe (owner 「略顯呆板」)",
+  "shot": "wide",
+  "place": "entering",
+  "pose": "stride"
  },
  "lac": {
   "pos": "noun",
-  "scene": "a hamster sitting on the shore of a calm blue lake with mountains behind",
-  "action": "Gentle ripples move across the lake while the hamster gazes at it.",
+  "scene": "view from behind, the hamster in the lower left foreground, a hamster sitting on a rock at the shore of a big calm lake with mountains",
+  "action": "The hamster hops from the rock into a small boat on the lake.",
   "check": "a hamster by a lake",
   "guid": "frt8aa70f72a966",
   "rank": 1321,
-  "by": "Claude 12/23 (#1693 recipe v2: verbs start already holding the object; drawable check)"
+  "by": "Claude 12/23 composition recipe (owner 「略顯呆板」)",
+  "shot": "behind",
+  "place": "low_left",
+  "pose": "sit"
  },
  "agriculture": {
   "pos": "noun",
-  "scene": "a hamster on a farm field with rows of crops and a small red tractor",
-  "action": "The tractor moves slowly along the rows of crops.",
+  "scene": "wide shot, the hamster small in the upper right background, a hamster sitting on top of a small red tractor driving through a farm field of crops",
+  "action": "The tractor drives across the field, leaving neat rows behind.",
   "check": "a hamster on a farm field",
   "guid": "frt96c842e9da8f",
   "rank": 1330,
-  "by": "Claude 12/23 (#1693 recipe v2: verbs start already holding the object; drawable check)"
+  "by": "Claude 12/23 composition recipe (owner 「略顯呆板」)",
+  "shot": "wide",
+  "place": "far_right",
+  "pose": "sit"
  },
  "auto": {
   "pos": "noun",
-  "scene": "a hamster sitting in a small red car on a road",
-  "action": "The car drives forward along the road.",
+  "scene": "side view, the hamster entering the frame from the side, a hamster sitting in a small red car driving along a road",
+  "action": "The car speeds across the whole frame with the hamster at the wheel.",
   "check": "a hamster driving a car",
   "guid": "frt0d612c12d2ac",
   "rank": 1332,
-  "by": "Claude 12/23 (#1693 recipe v2: verbs start already holding the object; drawable check)"
+  "by": "Claude 12/23 composition recipe (owner 「略顯呆板」)",
+  "shot": "side",
+  "place": "entering",
+  "pose": "sit"
  },
  "concert": {
   "pos": "noun",
-  "scene": "a hamster in a crowd watching a bright concert stage with lights and musicians",
-  "action": "The stage lights flash and the hamster bounces to the music.",
+  "scene": "view from behind, the hamster in the lower left foreground, a hamster in mid-jump in a crowd in front of a bright concert stage with lights",
+  "action": "The hamster jumps up and down to the music as the lights flash.",
   "check": "a hamster at a concert",
   "guid": "frt9ff2adb3c790",
   "rank": 1338,
-  "by": "Claude 12/23 (#1693 recipe v2: verbs start already holding the object; drawable check)"
+  "by": "Claude 12/23 composition recipe (owner 「略顯呆板」)",
+  "shot": "behind",
+  "place": "low_left",
+  "pose": "jump"
  },
  "joie": {
   "pos": "noun",
-  "scene": "a hamster jumping in the air with joy in a sunny meadow, a big smile",
-  "action": "The hamster jumps up happily again and again.",
+  "scene": "low angle view, the hamster in the left third of the frame, a hamster in mid-jump in mid-jump in a sunny meadow with a big smile",
+  "action": "The hamster leaps high again and again and spins in the air.",
   "check": "a joyful hamster",
   "guid": "frt7a07e5e4dca9",
   "rank": 1347,
-  "by": "Claude 12/23 (#1693 recipe v2: verbs start already holding the object; drawable check)"
+  "by": "Claude 12/23 composition recipe (owner 「略顯呆板」)",
+  "shot": "low",
+  "place": "left",
+  "pose": "jump"
  },
  "nez": {
   "pos": "noun",
-  "scene": "close-up of a hamster face with its pink nose big and clear",
-  "action": "The pink nose of the hamster twitches and sniffs.",
+  "scene": "close-up, the hamster in the right third of the frame, a hamster crouching sniffing a big flower on the left, its pink nose big and clear",
+  "action": "The hamster pushes its nose deep into the flower and sniffs hard, nose twitching.",
   "check": "a hamster nose twitching",
   "guid": "frt953bd24ca8ae",
   "rank": 1350,
-  "by": "Claude 12/23 (#1693 recipe v2: verbs start already holding the object; drawable check)"
+  "by": "Claude 12/23 composition recipe (owner 「略顯呆板」)",
+  "shot": "close",
+  "place": "right",
+  "pose": "crouch"
  },
  "revoir": {
   "pos": "verb",
