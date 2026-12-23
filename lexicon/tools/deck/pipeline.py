@@ -1,25 +1,46 @@
 """One command for a batch of new French words, with no memory of its own (card #1701, owner 12/23, P1).
 
     python lexicon/tools/deck/pipeline.py --words <words_A_B.json> --range 2001-2150 --work <dir> [--set 2001]
-                                          [--frhtml <dir>] [--stop-before import] [--dry-run]
+                                          [--text-source web|offline] [--stop-before import] [--dry-run]
 
 Run it again and again: everything it knows is in <work>/batch_state.json, so any session (or none) can continue it.
-It does every step it can, then stops with its own exit code and a short message that names the file to write:
+It does every step it can, then stops with its own exit code and a short message that names the file to write.
+
+--text-source web (default; owner 12/23: Verification A reached 89.2 %, the offline build is not adopted, new words keep
+the web flow and the etymology stays French text + AI English translation):
 
   step        what runs                                                             stops with
-  text        new_words/offline_build.py (local files only, no network, no AI)      -
+  text        new_words/run.py --work <work> --words .. --range .. --deliver <work>/web_deliv --batch <all>
+              (lexicon data, Wiktionnaire pages, second recording, Piper, AI text, build, word_check, delivery; it
+              skips what it has done, so every rerun of the pipeline simply runs it again). Its exit codes:
+                10 AI todo      -> 20 NEED_AI (ai_todo/*.json -> ai_done/<same name>; the same stop asks for the storyboards)
+                11 Qwen drafts  -> 23 NEED_SPOT_CHECK (only with --ai qwen: check ai_review.json, rerun with --accept)
+                12 word_check   -> 22 WORD_CHECK_FAILED
+              --skip-audio2, --usage, --ai, --accept are handed to run.py as they are. Real second recordings found after a
+              --skip-audio2 delivery: run.py --supplement by hand (not a pipeline step).
+  ai          only checks comfy_trial/scenes<set>.json (storyboards) when run.py had no AI todo   20 NEED_AI
+  anim, import, dashboard   as below (import: import_batch.py --words <work>/web_deliv --tag <a>_<b> <animation delivery>)
+
+--text-source offline (kept as an option; local files only, no network, no AI in the text step):
+
+  step        what runs                                                             stops with
+  text        new_words/offline_build.py (--frhtml <dir>: saved pages instead of the French extract)   -
   audio       new_words/fetch_audio.py (the planned Commons mp3 files, 1 request/s) -
   piper       new_words/piper_run.py (example sentences, stand-in second recording) -
   ai          needs <work>/ai_done.json for ai_todo.json and comfy_trial/scenes<set>.json (storyboards)   20 NEED_AI
   source      a field no local file has (ai_todo.json "needs_source")                21 NEED_SOURCE
   deliver     <work>/deliv_<a>_<b>/ = notes_<a>_<b>.json + media/                     -
   word_check  word_check.check_word on every note (animation still pending)         22 WORD_CHECK_FAILED
+
+Both:
   anim        comfy_trial/ltx100.py batch --set <set> --paw --style chibi (flow v2)  24 NEED_JUDGE_START, 25 NEED_JUDGE,
                                                                                     26 BAD_COMPOSITION, 27 NO_RESOURCES
   import      deck/import_batch.py <text delivery> <animation delivery>             30 STOP_BEFORE (default: only Manager imports)
   dashboard   deck/dashboard.py
-Exit 0 = every step done. 40 = a step's command failed (see the message). 2 = bad arguments.
-Seconds per step add up in batch_state.json ("steps": {name: {status, seconds, runs, exit, at}}).
+Exit 0 = every step done. 40 = a step's command failed (see the message). 2 = bad arguments (also: a work folder started
+with the other --text-source).
+Seconds per step add up in batch_state.json ("steps": {name: {status, seconds, runs, exit, at}}); in web mode run.py also
+keeps its own per-step seconds in <work>/timing_<a>_<b>.json and stats_<a>_<b>.json in the delivery.
 --dry-run prints each step, its state and the command it would run; it writes nothing and starts nothing.
 --stop-before <step> stops before that step (default import; "none" runs everything, which closes and reopens Anki).
 """
@@ -42,11 +63,14 @@ COMFY = ROOT / "lexicon" / "tools" / "comfy_trial"
 PIPER = ROOT / "lexicon" / "raw-data" / "card879_piper"
 PIPER_PY, PIPER_MODEL = PIPER / "ttsenv" / "Scripts" / "python.exe", PIPER / "fr_FR-siwis-medium.onnx"
 
-OK, NEED_AI, NEED_SOURCE, WORD_CHECK_FAILED = 0, 20, 21, 22
+OK, NEED_AI, NEED_SOURCE, WORD_CHECK_FAILED, NEED_SPOT_CHECK = 0, 20, 21, 22, 23
 NEED_JUDGE_START, NEED_JUDGE, BAD_COMPOSITION, NO_RESOURCES, STOP_BEFORE, STEP_FAILED = 24, 25, 26, 27, 30, 40
 # ltx100.py batch (comfy_trial/batch.py): 0 done, 10 NEED_JUDGE, 11 NO_RESOURCES, 12 NEED_JUDGE_START, 13 BAD_COMPOSITION
 LTX_EXIT = {10: NEED_JUDGE, 11: NO_RESOURCES, 12: NEED_JUDGE_START, 13: BAD_COMPOSITION}
 STEPS = ["text", "audio", "piper", "ai", "source", "deliver", "word_check", "anim", "import", "dashboard"]
+WEB_STEPS = ["text", "ai", "anim", "import", "dashboard"]   # run.py does text .. word_check in one command
+# new_words/run.py: 0 all delivered, 10 AI todo written, 11 Qwen drafts wait for the spot check, 12 word_check failed
+RUN_EXIT = {10: NEED_AI, 11: NEED_SPOT_CHECK, 12: WORD_CHECK_FAILED}
 
 
 class Stop(Exception):
@@ -121,13 +145,14 @@ def run_steps(steps, state_path, stop_before=None, dry_run=False, out=print, clo
     return OK
 
 
-EXIT_NAME = {NEED_AI: "NEED_AI", NEED_SOURCE: "NEED_SOURCE", WORD_CHECK_FAILED: "WORD_CHECK_FAILED", NEED_JUDGE_START: "NEED_JUDGE_START",
+EXIT_NAME = {NEED_SPOT_CHECK: "NEED_SPOT_CHECK", NEED_AI: "NEED_AI", NEED_SOURCE: "NEED_SOURCE", WORD_CHECK_FAILED: "WORD_CHECK_FAILED", NEED_JUDGE_START: "NEED_JUDGE_START",
              NEED_JUDGE: "NEED_JUDGE", BAD_COMPOSITION: "BAD_COMPOSITION", NO_RESOURCES: "NO_RESOURCES", STEP_FAILED: "STEP_FAILED"}
 
 
 # ---------------------------------------------------------------- the steps
 class Batch:
-    def __init__(self, words, rng, work, set_name=None, frhtml=None, runner=run_cmd):
+    def __init__(self, words, rng, work, set_name=None, frhtml=None, runner=run_cmd, text_source="web", run_args=()):
+        self.text_source, self.run_args = text_source, list(run_args)
         self.words, self.range = Path(words).resolve(), rng
         self.lo, self.hi = map(int, rng.split("-"))
         self.tag = "%d_%d" % (self.lo, self.hi)
@@ -136,6 +161,7 @@ class Batch:
         self.frhtml = Path(frhtml).resolve() if frhtml else None
         self.run = runner
         self.deliv = self.work / ("deliv_" + self.tag)
+        self.web_deliv = self.work / "web_deliv"
         self.scenes = COMFY / ("scenes%s.json" % self.set)
         self.ltx_dir = COMFY / "out2" / ("ltx%s_paw_chibi" % self.set)
 
@@ -277,6 +303,63 @@ class Batch:
                        "see ai_todo.json; a missing form -> answer it in ai_done.json), then rerun with --redo text."
                        % (len(bad), len(notes), rep, "\n".join(lines), "\n  …" if len(bad) > 12 else ""))
 
+    # -- web mode: new_words/run.py is the whole text part (owner 12/23: the default)
+    def cmd_web_text(self):
+        return [sys.executable, NEW / "run.py", "--work", self.work, "--words", self.words, "--range", self.range,
+                "--deliver", self.web_deliv, "--batch", self.hi - self.lo + 1] + self.run_args
+
+    def storyboards_line(self, n):
+        return ("%d. %s  <- storyboards {word: {pos, shot, place, pose, scene, action, check, guid, rank}} for the words that can "
+                "be drawn, {word: {\"no_anim\": \"reason\"}} for the others. The words: ranks %s of %s (after delivery also %s). "
+                "Recipes: lexicon/docs/mascot_playbook.md, mascots/hamster.json storyboard_recipes."
+                % (n, self.scenes, self.range, self.words, self.web_deliv / ("list_%s.json" % self.tag)))
+
+    def web_text(self):
+        self.work.mkdir(parents=True, exist_ok=True)
+        code = self.run(self.cmd_web_text())
+        if code == 0:
+            return
+        if code == 10:
+            todo, done = self.work / "ai_todo", self.work / "ai_done"
+            files = sorted(f.name for f in todo.glob("*.json") if not (done / f.name).exists()) if todo.is_dir() else []
+            need = ["1. %s\\<same name> for each of: %s  <- one Sonnet sub-agent per file; the prompts are in %s. Then %s = "
+                    "{file: {\"agents\": 1, \"tokens\": n, \"model\": \"sonnet\"}}. Spot-check 50 items before the rerun; "
+                    "everything written here is marked AI on the card."
+                    % (done, ", ".join(files) or "(see the folder)", todo / "README.md", done / "_usage.json")]
+            if not self.scenes.exists():   # same round trip: the storyboards need only the word list
+                need.append(self.storyboards_line(2))
+            raise Stop(NEED_AI, "Write:\n" + "\n".join(need))
+        if code == 11:
+            raise Stop(NEED_SPOT_CHECK, "Qwen drafted the AI text into %s. Check the 50 items in %s:\n  fewer than 10 %% wrong -> rerun "
+                       "this command with --accept;\n  otherwise delete %s and rerun with --ai claude."
+                       % (self.work / "ai_done", self.work / "ai_review.json", self.work / "ai_done"))
+        if code == 12:
+            raise Stop(WORD_CHECK_FAILED, "A batch fails word_check (report: %s; run.py printed the words above).\nFix the cause "
+                       "(forms: new_words/forms_1692.py MANUAL, or manual.json in %s), then rerun."
+                       % (self.work / ("wc_%s.json" % self.tag), self.work))
+        raise Stop(STEP_FAILED, "run.py failed (exit %d); the failing step is in its output above. Fix it, then rerun "
+                   "(it skips what is done)." % code)
+
+    def web_ai(self):
+        if not self.scenes.exists():
+            raise Stop(NEED_AI, "Write:\n" + self.storyboards_line(1))
+
+    def cmd_web_import(self):
+        return [sys.executable, HERE / "import_batch.py", "--words", self.web_deliv, "--tag", self.tag, self.ltx_dir / "delivery"]
+
+    def web_import(self):
+        self.must(self.run(self.cmd_web_import()), "import_batch.py")
+
+    def web_steps(self):
+        show = lambda c: " ".join(str(x) for x in c)
+        return [
+            ("text", self.web_text, lambda: show(self.cmd_web_text())),
+            ("ai", self.web_ai, lambda: "(checks the storyboards %s)" % self.scenes),
+            ("anim", self.anim, lambda: "cd %s && %s" % (COMFY, show(self.cmd_anim()))),
+            ("import", self.web_import, lambda: show(self.cmd_web_import())),
+            ("dashboard", self.dashboard, lambda: show(self.cmd_dashboard())),
+        ]
+
     # -- animation
     def cmd_anim(self):
         return [sys.executable, "ltx100.py", "batch", "--set", self.set, "--paw", "--style", "chibi"]
@@ -314,6 +397,8 @@ class Batch:
         self.must(self.run(self.cmd_dashboard()), "dashboard.py")
 
     def steps(self):
+        if self.text_source == "web":
+            return self.web_steps()
         show = lambda c: " ".join(str(x) for x in c)
         return [
             ("text", self.text, lambda: show(self.cmd_text())),
@@ -340,19 +425,39 @@ def main(argv=None) -> int:
     ap.add_argument("--range", required=True, help="ranks, e.g. 2001-2150")
     ap.add_argument("--work", required=True, help="work folder; holds batch_state.json and every intermediate file")
     ap.add_argument("--set", help="animation set name (scenes<set>.json, out2/ltx<set>_paw_chibi); default: the first rank")
-    ap.add_argument("--frhtml", help="folder of fr.wiktionary pages already on disk (<lemma>.html)")
+    ap.add_argument("--text-source", choices=["web", "offline"], default="web",
+                    help="web = new_words/run.py (default, owner 12/23); offline = offline_build.py, local files only")
+    ap.add_argument("--frhtml", help="offline only: folder of fr.wiktionary pages already on disk (<lemma>.html)")
+    ap.add_argument("--skip-audio2", action="store_true", help="web only, handed to run.py: Piper stands in for the second recording")
+    ap.add_argument("--usage", help='web only, handed to run.py: plan usage now as "5h%%,weekly%%"')
+    ap.add_argument("--ai", choices=["claude", "qwen"], help="web only, handed to run.py (default there: claude)")
+    ap.add_argument("--accept", action="store_true", help="web only, handed to run.py: the Qwen spot check passed")
     ap.add_argument("--stop-before", default="import", choices=STEPS + ["none"])
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--redo", choices=STEPS, help="do this step and every later one again (their seconds are kept and added to)")
     a = ap.parse_args(argv)
     if not re.fullmatch(r"\d+-\d+", a.range):
         ap.error("--range looks like 2001-2150")
-    b = Batch(a.words, a.range, a.work, a.set, a.frhtml)
+    web = a.text_source == "web"
+    if web and a.frhtml:
+        ap.error("--frhtml belongs to --text-source offline")
+    if not web and (a.skip_audio2 or a.usage or a.ai or a.accept):
+        ap.error("--skip-audio2 / --usage / --ai / --accept belong to --text-source web")
+    names = WEB_STEPS if web else STEPS
+    for opt, v in (("--stop-before", a.stop_before), ("--redo", a.redo)):
+        if v and v != "none" and v not in names:
+            ap.error("%s %s: --text-source %s has the steps %s" % (opt, v, a.text_source, ", ".join(names)))
+    run_args = (["--skip-audio2"] if a.skip_audio2 else []) + (["--usage", a.usage] if a.usage else []) + (
+        ["--ai", a.ai] if a.ai else []) + (["--accept"] if a.accept else [])
+    b = Batch(a.words, a.range, a.work, a.set, a.frhtml, text_source=a.text_source, run_args=run_args)
     sp = b.work / "batch_state.json"
+    was = ((rd(sp, None) or {}).get("batch") or {}).get("text_source", a.text_source if not sp.exists() else "offline")
+    if was != a.text_source:
+        ap.error("%s was started with --text-source %s; use that, or another --work folder" % (b.work, was))
     if not a.dry_run:
         b.work.mkdir(parents=True, exist_ok=True)
         st = rd(sp, None) or {"version": 1, "steps": {}}
-        st["batch"] = {"words": str(b.words), "range": a.range, "set": b.set, "frhtml": str(b.frhtml) if b.frhtml else None}
+        st["batch"] = {"words": str(b.words), "range": a.range, "set": b.set, "text_source": a.text_source, "frhtml": str(b.frhtml) if b.frhtml else None}
         redo(st, a.redo)
         wr(sp, st)
     return run_steps(b.steps(), sp, None if a.stop_before == "none" else a.stop_before, a.dry_run)

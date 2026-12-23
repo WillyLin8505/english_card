@@ -13,6 +13,15 @@ import batch
 WORDS = ['glace', 'échelle', 'champion', 'balle', 'lait']
 LENS = (73, 49)
 D = L.p.OUT / 'test_frames'
+# Card Manager 12/23 (owner approved): 8 words of a running batch, its APPROVED start stills (start/<w>_0.png), the
+# batch's own video prompt (keep-view + no zoom). --words a,b,c or the first 8 approved in claude_judge_start.json.
+if (L.START / '..' / 'claude_judge_start.json').exists() or '--words' in sys.argv:
+    if '--words' in sys.argv:
+        WORDS = sys.argv[sys.argv.index('--words') + 1].split(',')
+    else:
+        _j = json.loads((L.D / 'claude_judge_start.json').read_text(encoding='utf-8'))
+        WORDS = [w for w, v in _j.items() if v.get('ok') and (L.START / f'{w}_0.png').exists()][:8]
+    D = L.p.OUT / f'test_frames_{L.SET}'
 
 
 def main():
@@ -26,6 +35,8 @@ def main():
         def work():
             for w in WORDS:
                 st = D / f'{w}_still.png'
+                if not st.exists() and (L.START / f'{w}_0.png').exists():
+                    shutil.copy(L.START / f'{w}_0.png', st)
                 if not st.exists():
                     src, sec = L.run(L.still_graph(L.pair(w)[0], 301, w in L.CROWD), 'images')
                     shutil.copy(src, st)
@@ -42,7 +53,8 @@ def main():
                     if out.exists():
                         continue
                     t0 = time.time()
-                    src, sec = L.run(L.vt.ltx_graph(name, L.pair(w)[1] + L.TAIL, 1, w=L.VW, h=L.VH, length=n), 'gifs')
+                    g = L.vt.ltx_graph(name, L.motion_text(w), 1, w=L.VW, h=L.VH, length=n)
+                    src, sec = L.run(L._vneg(g) if L._composed(w) else g, 'gifs')
                     shutil.copy(src, out)
                     times[f'{w}_{n}'] = round(sec if isinstance(sec, (int, float)) else time.time() - t0, 1)
                     batch._wr(tf, times)

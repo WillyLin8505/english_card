@@ -121,3 +121,76 @@ def test_source_step_stops_until_accepted(tmp_path):
     assert e.value.code == pl.NEED_SOURCE and "French: 1 words (chat)" in e.value.message
     pl.wr(work / "needs_source_ok.json", ["french:chat"])
     b.source()
+
+
+# ---------------------------------------------------------------- --text-source web (default, owner 12/23): run.py is the text part
+def web_batch(tmp_path, codes, calls):
+    """a web-mode batch whose runner answers with `codes` one after another (then 0); never the real comfy_trial folder"""
+    work = tmp_path / "work"
+    b = pl.Batch(tmp_path / "w.json", "2001-2010", work, runner=lambda cmd, cwd=None: calls.append([str(c) for c in cmd]) or (codes.pop(0) if codes else 0))
+    b.scenes = tmp_path / "scenes2001.json"
+    return b, work
+
+
+def test_web_is_the_default_and_text_is_one_run_py_command(tmp_path):
+    calls = []
+    b, work = web_batch(tmp_path, [], calls)
+    assert b.text_source == "web" and [n for n, _, _ in b.steps()] == pl.WEB_STEPS
+    b.web_text()
+    cmd = calls[0]
+    assert cmd[1].endswith("run.py") and cmd[2:] == ["--work", str(work), "--words", str(tmp_path / "w.json"), "--range", "2001-2010",
+                                                     "--deliver", str(work / "web_deliv"), "--batch", "10"]
+    off = pl.Batch(tmp_path / "w.json", "2001-2010", work, text_source="offline")
+    assert [n for n, _, _ in off.steps()] == pl.STEPS and "offline_build.py" in str(off.cmd_text()[1])
+
+
+@pytest.mark.parametrize("run_exit,code,names", [
+    (10, pl.NEED_AI, ["gloss_2001_2010_0.json", "ai_done", "README.md", "scenes2001.json"]),
+    (11, pl.NEED_SPOT_CHECK, ["ai_review.json", "--accept"]),
+    (12, pl.WORD_CHECK_FAILED, ["wc_2001_2010.json"]),
+    (1, pl.STEP_FAILED, ["exit 1"])])
+def test_web_run_py_exit_codes_become_pipeline_stops(tmp_path, run_exit, code, names):
+    b, work = web_batch(tmp_path, [run_exit], [])
+    (work / "ai_todo").mkdir(parents=True)
+    (work / "ai_done").mkdir()
+    for n in ("gloss_2001_2010_0.json", "ety_2001_2010_0.json"):
+        (work / "ai_todo" / n).write_text("[]", encoding="utf-8")
+    (work / "ai_done" / "ety_2001_2010_0.json").write_text("{}", encoding="utf-8")      # already answered: not asked again
+    with pytest.raises(pl.Stop) as e:
+        b.web_text()
+    assert e.value.code == code and all(n in e.value.message for n in names)
+    assert "ety_2001_2010_0.json" not in e.value.message
+
+
+def test_web_resume_reruns_run_py_until_it_delivers_then_asks_only_for_missing_storyboards(tmp_path):
+    calls, out = [], []
+    b, work = web_batch(tmp_path, [10, 12], calls)
+    sp = work / "batch_state.json"
+    go = lambda: pl.run_steps(b.steps(), sp, stop_before="import", out=out.append)
+    assert go() == pl.NEED_AI and "scenes2001.json" in out[-1]          # AI text and storyboards in one stop
+    assert go() == pl.WORD_CHECK_FAILED
+    assert go() == pl.NEED_AI and "ai_done" not in out[-1]              # text delivered; only the storyboards are open (step ai)
+    st = json.loads(sp.read_text(encoding="utf-8"))["steps"]
+    assert st["text"]["status"] == "done" and st["text"]["runs"] == 3 and st["text"]["seconds"] >= 0 and st["ai"]["exit"] == pl.NEED_AI
+    b.scenes.write_text("{}", encoding="utf-8")
+    assert go() == pl.STOP_BEFORE                                       # anim ran (fake), import is Manager's
+    assert sum(c[1].endswith("run.py") for c in calls) == 3 and calls[-1][1] == "ltx100.py"
+    assert "import_batch.py --words" in b.steps()[3][2]() and "--tag 2001_2010" in b.steps()[3][2]()
+
+
+def test_web_flags_go_to_run_py_and_modes_do_not_mix(tmp_path, capsys):
+    b = pl.Batch(tmp_path / "w.json", "2001-2010", tmp_path / "work", run_args=["--skip-audio2", "--usage", "40,12"])
+    assert [str(c) for c in b.cmd_web_text()][-3:] == ["--skip-audio2", "--usage", "40,12"]
+    base = ["--words", str(tmp_path / "w.json"), "--range", "2001-2010", "--work", str(tmp_path / "work"), "--dry-run"]
+    assert pl.main(base) == pl.OK and "run.py" in capsys.readouterr().out
+    assert pl.main(base + ["--text-source", "offline"]) == pl.OK and "offline_build.py" in capsys.readouterr().out
+    for bad in (["--frhtml", "x"], ["--stop-before", "piper"], ["--text-source", "offline", "--skip-audio2"]):
+        with pytest.raises(SystemExit) as e:
+            pl.main(base + bad)
+        assert e.value.code == 2
+    assert not (tmp_path / "work").exists()                             # dry runs wrote nothing
+    (tmp_path / "work").mkdir()
+    pl.wr(tmp_path / "work" / "batch_state.json", {"version": 1, "steps": {}, "batch": {"text_source": "offline"}})
+    with pytest.raises(SystemExit):                                     # a folder started offline is not continued as web
+        pl.main(base)
+

@@ -294,6 +294,10 @@ def still_for(w, seed, qstyle=None):
         ', the objects big and clearly visible. ' + style
     if v['shot'] != 'front':
         g['4']['inputs']['text'] += ', front view, facing camera, looking at viewer'
+    if not R2CROP:  # 1201 try 1: 'mid-stride' grew human legs in shoes / a dress (palais, jardin, arme)
+        g['4']['inputs']['text'] += ', human legs, shoes, boots, dress, skirt, person, human body'
+        if v['shot'] != 'front':
+            g['3']['inputs']['text'] = g['3']['inputs']['text'].replace(lead, lead + '(looking away from the viewer:1.2), ', 1)
     g['5']['inputs']['width'] = WIDE_W
     return g
 

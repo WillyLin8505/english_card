@@ -1,5 +1,7 @@
 # 驗證 A：只用本機檔案重做 1951–2000 這 50 個字（2026-12-23，卡 #1701）
 
+> **主人 12/23 的決定：不採用。** 新的字照舊用抓網頁的流程（`new_words/run.py`），詞源維持「法文原文＋AI 英譯」。本機做卡保留為備用，不是預設：`pipeline.py --text-source offline`（預設是 `web`）。下面是當時的量測結果，留作紀錄。
+
 方案來源：`lexicon/docs/flow_first_principles_1223.md` 的 P2。這份文件只有量測結果，沒有動 Anki、沒有上網、沒有叫 AI。
 程式：`lexicon/tools/deck/new_words/offline_build.py`（做卡）、`build_frwikt_index.py`（把法文版字典檔整理成索引）、`offline_compare.py`（逐欄比對）、`offline_report.py`（產生這份文件；最前面這段手寫說明放在 `offline_verify_A_head.md`，重跑不會被蓋掉）。
 
@@ -42,7 +44,7 @@
 
 解釋前面括號裡的標籤，字典檔存的是英文代號（figuratively、music…），卡片要顯示法文（Sens figuré、Musique…）。對照表 `fr_label_map.json` 是用 `learn_fr_labels.py` 從之前存的 948 個網頁數出來的（133 個標籤，1951–2000 這 50 個字沒有拿來數），不是人編的；對照表裡沒有的代號，卡片上就不顯示那個標籤。
 
-## 我的建議（選項，建議的放第一個）
+## 當時的建議（主人選了 3：維持原流程）
 
 1. **（建議）新的字改用本機版做文字**，AI 只補 `ai_todo.json` 列的三種東西，流程用 `lexicon/tools/deck/pipeline.py` 串起來。跟現在的卡相比，看得到的差別只有：部分詞源開頭少了年代、少數解釋的標籤順序不同、衍生詞挑到的字有些不同。
 2. 如果年代一定要有：只有詞源那一欄繼續抓網頁（每個字一頁），其他欄位用本機版。

@@ -61,24 +61,24 @@
  },
  "bruit": {
   "pos": "noun",
-  "scene": "side view, the hamster in the left third of the frame, a hamster lying on its back napping next to a big alarm clock on the right that rings loudly with sound waves",
+  "scene": "side view, the hamster in the left third of the frame, a hamster lying on its back napping, (a big red ringing alarm clock:1.3) on the right with sound waves around it",
   "action": "The alarm clock rings and shakes and the hamster jumps up in surprise, fur standing on end.",
   "check": "a hamster bothered by a loud noise",
   "guid": "frtb6b1e8ccfbd1",
   "rank": 1223,
-  "by": "Claude 12/23 composition recipe (owner 「略顯呆板」)",
+  "by": "Claude 12/23 1201 try2",
   "shot": "side",
   "place": "left",
   "pose": "recline"
  },
  "docteur": {
   "pos": "noun",
-  "scene": "three-quarter view, the hamster in the left third of the frame, a hamster sitting in a white doctor coat with a stethoscope at a clinic desk, a teddy bear patient on the right",
+  "scene": "three-quarter view, the hamster in the left third of the frame, a hamster sitting in a white doctor coat with a stethoscope at a clinic desk, (a teddy bear patient sitting on the desk on the right:1.3)",
   "action": "The hamster hops off the chair, walks over to the teddy bear and presses its ear against the bear's tummy, the stethoscope around its neck.",
   "check": "a hamster doctor",
   "guid": "frt4679c499769b",
   "rank": 1226,
-  "by": "Claude 12/23 r3 動作重寫",
+  "by": "Claude 12/23 1201 try2",
   "shot": "three_quarter",
   "place": "left",
   "pose": "sit"
@@ -145,12 +145,12 @@
  },
  "cheval": {
   "pos": "noun",
-  "scene": "wide shot, the hamster in the lower left foreground, a hamster sitting in the grass, a big brown horse galloping across the meadow behind",
+  "scene": "wide shot, the hamster in the lower left foreground, a hamster sitting in the grass, (a whole big brown horse with four legs:1.3) galloping across the meadow in the background",
   "action": "The horse gallops across the meadow while the hamster turns to watch it.",
   "check": "a horse",
   "guid": "frt042ebebbb4bb",
   "rank": 1245,
-  "by": "Claude 12/23 composition recipe (owner 「略顯呆板」)",
+  "by": "Claude 12/23 1201 try2",
   "shot": "wide",
   "place": "low_left",
   "pose": "sit"
@@ -241,12 +241,12 @@
  },
  "moteur": {
   "pos": "noun",
-  "scene": "close-up, the hamster in the left third of the frame, a hamster climbing on the object on the edge of an open car hood above a shiny engine with moving parts",
+  "scene": "close-up, the hamster in the left third of the frame, a hamster climbing on the edge of an open car hood, (a big shiny silver engine with pipes and belts:1.3) filling the lower half of the frame",
   "action": "The engine parts shake and spin and the hamster leans in over the engine.",
   "check": "a hamster looking at a car engine",
   "guid": "frt9a72a2ae58be",
   "rank": 1278,
-  "by": "Claude 12/23 composition recipe (owner 「略顯呆板」)",
+  "by": "Claude 12/23 1201 try2",
   "shot": "close",
   "place": "left",
   "pose": "climb"
@@ -301,12 +301,12 @@
  },
  "arme": {
   "pos": "noun",
-  "scene": "wide shot, the hamster in the left third of the frame, a hamster peeking out peeking out from behind a stone, an old knight sword stuck in a rock on the right",
+  "scene": "wide shot, the hamster in the left third of the frame, a hamster peeking out from behind a stone, an old knight sword stuck in a rock on the right",
   "action": "The hamster creeps out and walks up to the sword in the rock.",
   "check": "a sword next to a hamster",
   "guid": "frtb2f9e473ef73",
   "rank": 1312,
-  "by": "Claude 12/23 composition recipe (owner 「略顯呆板」)",
+  "by": "Claude 12/23 1201 try2",
   "shot": "wide",
   "place": "left",
   "pose": "peek"
@@ -337,12 +337,12 @@
  },
  "lac": {
   "pos": "noun",
-  "scene": "view from behind, the hamster in the lower left foreground, a hamster sitting on a rock at the shore of a big calm lake with mountains",
+  "scene": "view from behind, the hamster in the lower left foreground, a hamster sitting on a rock at the shore of a big calm lake with mountains, (a small wooden rowboat floating next to the rock:1.3)",
   "action": "The hamster hops from the rock into a small boat on the lake.",
   "check": "a hamster by a lake",
   "guid": "frt8aa70f72a966",
   "rank": 1321,
-  "by": "Claude 12/23 composition recipe (owner 「略顯呆板」)",
+  "by": "Claude 12/23 1201 try2",
   "shot": "behind",
   "place": "low_left",
   "pose": "sit"
@@ -361,12 +361,12 @@
  },
  "auto": {
   "pos": "noun",
-  "scene": "side view, the hamster entering the frame from the side, a hamster sitting in a small red car driving along a road",
+  "scene": "side view, the hamster entering the frame from the side, a hamster sitting inside a small red car behind the steering wheel, (the whole car with four wheels:1.2) driving along a road",
   "action": "The car speeds across the whole frame with the hamster at the wheel.",
   "check": "a hamster driving a car",
   "guid": "frt0d612c12d2ac",
   "rank": 1332,
-  "by": "Claude 12/23 composition recipe (owner 「略顯呆板」)",
+  "by": "Claude 12/23 1201 try2",
   "shot": "side",
   "place": "entering",
   "pose": "sit"
