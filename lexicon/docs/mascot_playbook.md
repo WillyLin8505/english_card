@@ -265,6 +265,16 @@
       - soldat 照樣轉正面張手。tribunal 寫「拿起法槌敲」時，雙手張開，法槌從旁邊飛進來。
       - 結論：寫了保持朝向，LTX 2B 也只有一部分會聽。分鏡少用「雙爪舉東西」「行軍走過畫面」這種容易變成正面張手的動作；做不出來的就交給 seed 2 和判圖擋掉，不要硬救。
     - 起始圖判圖加 E 題（`batch.START_Q`）：毛色和臉要像同一隻 Q 版吉祥物（金黃毛、白肚、大圓頭、大黑眼、閉嘴），不可以有黃斑或怪花紋、大張嘴、寫實倉鼠。chaud 的汗珠寫太重（`dripping with sweat:1.4`）會變成滿身黃斑、張大嘴。
+    - **1201 批（12/23）補背景的坑：**
+      - 縮小的圖下面留空白時，補背景會把倉鼠下半身補成人腿穿鞋、裙子，或機器下面多一個娃娃（palais、jardin、arme、machine）。現在縮小圖一律貼齊底部（`PLACE_Y_DEFAULT = 1.0`），只補上方。
+      - 補背景的提示詞帶著 Q 版角色字（adorable chibi、big round head、huge eyes）時，上方會補出一張 Q 版女孩臉（machine、jardin）。補背景只寫背景字，反向提示加 girl／face／head／doll／person。
+      - 這兩個都是程式的錯，害 machine、jardin、palais 多畫了 1～2 次。machine 和 jardin 仍然在 3 次內沒過，算 no_anim。
+    - 1201 批起始圖一次過只有 14/34（41 %）。最常見的失敗：
+      - three_quarter、low 鏡位還是正面置中（acteur、danse、monter、cerveau）。改成 side 或 behind 才轉開。
+      - 道具沒畫出來（鬧鐘、小船、引擎、腦模型、窗簾按鈕）。道具要加權重，例如 `(a big red alarm clock:1.3)`。
+      - 動物配角畫成一顆卡通馬頭（cheval）。
+      - 寫「開車」會畫成大倉鼠配小玩具車（auto）。
+    - 寫分鏡時鏡位優先用 side 或 behind。three_quarter、low 只留給一定要正面才看得懂的字。
     - 側面 profile 容易畫成寫實倉鼠，所以 lead 寫成 `a (cute chibi:1.3) hamster`。chaud 改成低角度趴著、紅臉、太陽、大葉子，不寫汗珠；溫度計畫不出來。
 
 ## 5. 檢查員（35B）的限制（坑 7、坑 8）

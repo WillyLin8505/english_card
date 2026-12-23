@@ -314,7 +314,7 @@ def _outpaint(w, canvas, keep, seed):
     g = still_graph(pair(w)[0], seed, w in CROWD)
     # 1201 try 3: with the chibi style words ('adorable chibi, very big round head, huge sparkling eyes') in this prompt
     # the outpaint drew a new character - a chibi girl's face above the hamster (machine, jardin). Background words only.
-    bg = re.sub(r'\b(?:the |a )?(?:small |cute |chibi )*' + ms.N + r'\b[^,]*,?', '', _paws(SCN[w]['scene']))
+    bg = re.sub(r'\b(?:the|a) (?:small |cute |chibi )*' + ms.N + r'\b', '', _paws(SCN[w]['scene']))
     g['3']['inputs']['text'] = 'empty background scenery, no characters, ' + bg + \
         '. 3D animated film still, soft rounded shapes, warm soft light, gentle colors, softly blurred simple background'
     g['4']['inputs']['text'] += (f', {ms.N}, animal, second {ms.N}, extra {ms.N}, character, girl, boy, child, face, head, eyes, '

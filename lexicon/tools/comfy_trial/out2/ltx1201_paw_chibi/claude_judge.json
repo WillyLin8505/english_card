@@ -1,0 +1,146 @@
+{
+ "rose": {
+  "ok": true,
+  "why": "把臉埋進玫瑰",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "bruit": {
+  "ok": true,
+  "why": "鬧鐘響、嚇一跳",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "héros": {
+  "ok": true,
+  "why": "披風飛過城市",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "star": {
+  "ok": true,
+  "why": "走紅毯、閃光燈",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "boîte": {
+  "ok": true,
+  "why": "從盒子爬出去",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "collège": {
+  "ok": true,
+  "why": "背書包走向學校",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "fleur": {
+  "ok": true,
+  "why": "轉身聞花",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "concert": {
+  "ok": true,
+  "why": "背面隨音樂跳",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "nez": {
+  "ok": true,
+  "why": "湊近聞花",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "salon": {
+  "ok": false,
+  "why": "沒跳上沙發",
+  "seed": 2,
+  "by": "Claude · 影片 GIF"
+ },
+ "écran": {
+  "ok": false,
+  "why": "只轉一點",
+  "seed": 2,
+  "by": "Claude · 影片 GIF"
+ },
+ "docteur": {
+  "ok": false,
+  "why": "熊憑空出現",
+  "seed": 2,
+  "by": "Claude · 影片 GIF"
+ },
+ "reine": {
+  "ok": false,
+  "why": "沒走、偏寫實",
+  "seed": 2,
+  "by": "Claude · 影片 GIF"
+ },
+ "ajouter": {
+  "ok": false,
+  "why": "草莓沒進碗、推近",
+  "seed": 2,
+  "by": "Claude · 影片 GIF"
+ },
+ "danser": {
+  "ok": false,
+  "why": "動作小",
+  "seed": 2,
+  "by": "Claude · 影片 GIF"
+ },
+ "palais": {
+  "ok": false,
+  "why": "推近變大頭",
+  "seed": 2,
+  "by": "Claude · 影片 GIF"
+ },
+ "construire": {
+  "ok": false,
+  "why": "沒推積木",
+  "seed": 2,
+  "by": "Claude · 影片 GIF"
+ },
+ "bâtiment": {
+  "ok": false,
+  "why": "幾乎不動",
+  "seed": 2,
+  "by": "Claude · 影片 GIF"
+ },
+ "sourire": {
+  "ok": true,
+  "why": "大笑張嘴，看得出笑",
+  "seed": 2,
+  "by": "Claude · 影片 GIF"
+ },
+ "tourner": {
+  "ok": false,
+  "why": "滾輪不轉",
+  "seed": 2,
+  "by": "Claude · 影片 GIF"
+ },
+ "arme": {
+  "ok": false,
+  "why": "看不到劍、走向鏡頭",
+  "seed": 2,
+  "by": "Claude · 影片 GIF"
+ },
+ "lac": {
+  "ok": false,
+  "why": "沒跳上船",
+  "seed": 2,
+  "by": "Claude · 影片 GIF"
+ },
+ "agriculture": {
+  "ok": true,
+  "why": "拖拉機揚塵前進",
+  "seed": 2,
+  "by": "Claude · 影片 GIF"
+ },
+ "joie": {
+  "ok": false,
+  "why": "只抬手不跳",
+  "seed": 2,
+  "by": "Claude · 影片 GIF"
+ }
+}
