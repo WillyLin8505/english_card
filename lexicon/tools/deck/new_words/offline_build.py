@@ -7,16 +7,23 @@ run.py's default path is untouched; this is a second way to make the same notes_
   Rank Word                      the word list
   Article POS IPA English Meaning Conjugation Forms Homophones   kaikki (English Wiktionary's French entries,
                                  raw-data/kaikki-index.fr.sqlite3 = an index of kaikki-fr/kaikki.org-dictionary-French.jsonl)
-  Synonyms Antonyms Derived      kaikki lists (+ the Wiktionnaire page's lists with --frhtml); English gloss = first sense of
-                                 the related word's own kaikki entry. No entry -> the item is left out and goes to ai_todo.json
-  Etymology                      kaikki's English etymology (Wiktionary's own text, not AI); with --frhtml the French text first
+  French                         the French Wiktionnaire extract (kaikki.org, raw-data/kaikki-frwiktionary/, read through
+                                 frwiktionary-index.sqlite3 = build_frwikt_index.py, 67 s once): the definitions of the card's
+                                 part of speech, labels via fr_label_map.json (learn_fr_labels.py). No index and no --frhtml ->
+                                 empty and listed in ai_todo "needs_source"; never written by AI.
+  Synonyms Antonyms Derived      the French extract's lists + kaikki's; English gloss = first sense of the related word's own
+                                 kaikki entry, else the English translations the French extract gives for that word.
+                                 Neither -> the item is left out and goes to ai_todo.json
+  Etymology                      French text from the French extract; its English translation is an ai_todo item ("ety",
+                                 marked AI when answered). English Wiktionary's etymology is used only when there is no
+                                 French text at all, as the text itself (owner 12/23: never in the translation slot)
   Examples                       Tatoeba export in raw-data/tatoeba/fr-en/<snapshot>/ (sentence + its English translation);
-                                 recordings are Piper (local): piper_todo_<a>_<b>.json lists what to synthesise
-  French                         ONLY with --frhtml (a local folder of fr.wiktionary pages, <lemma>.html). No local dump of the
-                                 French Wiktionnaire exists (checked 12/23), so without it French is empty and listed in ai_todo
-                                 "needs_source" — never written by AI.
-  Audio Audio2                   not downloaded here: audio_plan_<a>_<b>.json lists the Commons mp3 URL of the first recording
-                                 and of a second one by another speaker (file names as on the cards). No second speaker ->
+                                 recordings are Piper (local): piper_todo_<a>_<b>.json lists what to synthesise. The French
+                                 extract's quotations have no English translation, so they are not used.
+  --frhtml <dir>                 saved fr.wiktionary pages instead of the French extract (comparison only); --no-frdump
+                                 ignores the extract.
+  Audio Audio2                   not downloaded here: audio_plan_<a>_<b>.json lists the Commons mp3 URL (from either dump)
+                                 of the first recording and of a second one by another speaker (file names as on the cards). No second speaker ->
                                  Piper stand-in, as run.py does.
 Files written to --out: notes_<a>_<b>.json, audio_plan_<a>_<b>.json, piper_todo_<a>_<b>.json, list_<a>_<b>.json, ai_todo.json
 (what only AI or a person can add; answers go to ai_done.json {id: value}, a rerun merges them marked AI),
