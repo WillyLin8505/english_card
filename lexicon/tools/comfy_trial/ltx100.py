@@ -230,16 +230,40 @@ def _composed(w):
     return v if v.get('shot') and ms.M.get('compose_wide', True) else None
 
 
-def still_for(w, seed):
+# Round 3 (owner 12/23 「繼續修第 2 輪」): round 2 cropped every still, so the hamster got big and was cut (soldat) and far
+# shots never looked far. Now only close-ups are cropped; every other shot keeps the WHOLE wide still, scaled down
+# (FAR_W for wide / far_right shots, MID_W otherwise) and the missing top/bottom (and sides) painted by an SDXL outpaint
+# pass. --r2crop brings back round 2. QSTYLE picks how the chibi head-to-body words come back (round 2 dropped them and
+# the hamster turned realistic): 'A' = the full style after the pose words, 'B' = head ratio kept, 'full body' dropped.
+R2CROP = '--r2crop' in sys.argv
+QSTYLE = sys.argv[sys.argv.index('--qstyle') + 1] if '--qstyle' in sys.argv else 'B'
+MID_W, FAR_W = 960, 640
+# round 3 seed 301: '(side profile of:1.3)' alone still gave 8/8 hamsters facing the camera -> a strong body-direction tag
+VIEW_W = {'side': '(in profile facing right, body turned sideways:1.4), ', 'behind': '(back view, facing away from the camera, back of the head:1.5), ',
+          'three_quarter': '(body turned to the side:1.3), ', 'low': '', 'wide': '', 'close': '', 'front': ''}
+PLACE_X = {'left': 0.0, 'low_left': 0.0, 'entering': 0.0, 'center': 0.5, 'right': 1.0, 'far_right': 1.0}
+PLACE_Y = {'low_left': 1.0, 'far_right': 0.25}  # share of the empty height above the picture (default 0.6)
+
+
+def _shrink(v):
+    return not R2CROP and v['shot'] != 'close'
+
+
+def still_for(w, seed, qstyle=None):
     """Start-still graph for word w (composition storyboards: wide canvas, pose first)."""
     v = _composed(w)
     if not v:
         return still_graph(pair(w)[0], seed, w in CROWD)
     C = ms.M['composition']
     pose = C['pose'][v['pose']]
-    far = ', a small hamster in the distance' if v['place'] == 'far_right' else ''
-    lead = f"{SHOT_FIRST[v['shot']]} a chibi hamster {pose}{far}, "
-    style = STYLE.replace('full body, ', '').replace('very big round head on a small round body', 'round head')
+    q = qstyle or QSTYLE
+    if R2CROP:
+        far = ', a small hamster in the distance' if v['place'] == 'far_right' else ''
+        lead = f"{SHOT_FIRST[v['shot']]} a chibi hamster {pose}{far}, "
+        style = STYLE.replace('full body, ', '').replace('very big round head on a small round body', 'round head')
+    else:  # view words weighted: SDXL turned every hamster to the camera in round 2
+        lead = f"({SHOT_FIRST[v['shot']]}:1.3) a chibi hamster ({pose}:1.2), {VIEW_W.get(v['shot'], '')}"
+        style = STYLE if q == 'A' else STYLE.replace('full body, ', '')
     g = still_graph(pair(w)[0], seed, w in CROWD)
     g['3']['inputs']['text'] = lead + pair(w)[0].replace(f'a cute {ms.N}', f'a {ms.N}') + \
         ', the objects big and clearly visible. ' + style
@@ -249,16 +273,58 @@ def still_for(w, seed):
     return g
 
 
-def save_still(w, src, dst):
-    """Copy a drawn still; composition stills are cropped from the wide canvas to the storyboard's place."""
+def _outpaint(w, canvas, keep, seed):
+    """Paint the empty part of `canvas` (alpha 0 = paint) with SDXL, the kept picture as context. Call inside ComfyUI."""
+    name = 'r3pad_' + re.sub(r'[^a-z]', '', w.encode('ascii', 'ignore').decode()) + f'_{seed}.png'
+    rgba = canvas.copy()
+    rgba.putalpha(keep)
+    rgba.save(p.rt.COMFY / 'ComfyUI' / 'input' / name)
+    g = still_graph(pair(w)[0], seed, w in CROWD)
+    g['3']['inputs']['text'] = 'softly blurred background, ' + _paws(SCN[w]['scene']).split(', a ' + ms.N)[-1] + '. ' + \
+        STYLE.split('fluffy')[0]
+    g['4']['inputs']['text'] += f', {ms.N}, animal, second {ms.N}, extra {ms.N}, character, border, frame, seam'
+    del g['5']
+    g['10'] = {'class_type': 'LoadImage', 'inputs': {'image': name}}
+    g['11'] = {'class_type': 'VAEEncode', 'inputs': {'pixels': ['10', 0], 'vae': ['1', 2]}}
+    g['12'] = {'class_type': 'SetLatentNoiseMask', 'inputs': {'samples': ['11', 0], 'mask': ['10', 1]}}
+    g['6']['inputs']['latent_image'] = ['12', 0]
+    g['6']['inputs']['denoise'] = 0.9
+    src, _ = run(g, 'images')
+    out = Image.open(src).convert('RGB')
+    return Image.composite(canvas, out, keep)  # the kept picture stays pixel-exact
+
+
+def save_still(w, src, dst, seed=301):
+    """Copy a drawn still; composition stills: close-ups cropped at the place, other shots scaled down whole and the
+    empty border outpainted (round 3; needs ComfyUI running for the outpaint)."""
+    from PIL import ImageFilter
     v = _composed(w)
-    im = Image.open(src)
-    if v and im.width > VW * 2 and im.width == WIDE_W:
-        x0 = CROP_X.get(v['place'], 192)
-        im = im.crop((x0, 0, x0 + 832, im.height))
-        im.save(dst)
-    else:
+    im = Image.open(src).convert('RGB')
+    if not (v and im.width == WIDE_W):
         shutil.copy(src, dst)
+        return
+    if not _shrink(v):
+        x0 = CROP_X.get(v['place'], 192)
+        im.crop((x0, 0, x0 + 832, im.height)).save(dst)
+        return
+    far = v['shot'] == 'wide' or v['place'] == 'far_right'
+    sw = FAR_W if far else MID_W
+    sh = round(im.height * sw / im.width)
+    small = im.resize((sw, sh), Image.LANCZOS)
+    H = 624
+    if sw > 832:  # mid shot: crop the sides at the place, pad top/bottom
+        x0 = round((sw - 832) * (1 - PLACE_X.get(v['place'], 0.5)))
+        small, sw, xo = small.crop((x0, 0, x0 + 832, sh)), 832, 0
+    else:
+        xo = round((832 - sw) * PLACE_X.get(v['place'], 0.5))
+    yo = round((H - sh) * PLACE_Y.get(v['place'], 0.6))
+    # first guess for the border: the picture stretched and blurred, so the outpaint continues its colours
+    canvas = im.resize((832, H), Image.LANCZOS).filter(ImageFilter.GaussianBlur(24))
+    canvas.paste(small, (xo, yo))
+    keep = Image.new('L', (832, H), 0)
+    keep.paste(255, (xo + 16, yo + 16, xo + sw - 16, yo + sh - 16))  # wider feather: seed 301 left seams
+    keep = keep.filter(ImageFilter.GaussianBlur(10))
+    _outpaint(w, canvas, keep, seed).save(dst)
 
 
 def still_graph(text, seed, crowd=False):
