@@ -1,0 +1,122 @@
+{
+ "couverture": {
+  "ok": true,
+  "why": "裹在毯子裡轉頭",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "empereur": {
+  "ok": true,
+  "why": "皇冠披風轉頭",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "plante": {
+  "ok": true,
+  "why": "盆栽旁抬頭",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "trou": {
+  "ok": false,
+  "why": "倉鼠最後消失",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "cacher": {
+  "ok": true,
+  "why": "貼著樹幹探頭",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "caisse": {
+  "ok": true,
+  "why": "木箱裡張望",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "casser": {
+  "ok": true,
+  "why": "聞盤子碎片",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "princesse": {
+  "ok": false,
+  "why": "滑到畫面邊被裁",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "cercle": {
+  "ok": true,
+  "why": "鑽進紅圓環",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "fenêtre": {
+  "ok": true,
+  "why": "背面看窗外",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "chaussure": {
+  "ok": true,
+  "why": "踩著紅球鞋",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "cible": {
+  "ok": true,
+  "why": "箭靶前轉頭",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "magazine": {
+  "ok": true,
+  "why": "趴著看雜誌",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "portable": {
+  "ok": false,
+  "why": "手機上方冒出白柱",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "portrait": {
+  "ok": true,
+  "why": "背面看肖像畫",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "viande": {
+  "ok": true,
+  "why": "聞烤肉",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "batterie": {
+  "ok": true,
+  "why": "鼓組前搖擺",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "automne": {
+  "ok": true,
+  "why": "秋葉中低頭聞",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "bloc": {
+  "ok": false,
+  "why": "憑空出現一根白柱",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "chocolat": {
+  "ok": true,
+  "why": "抱著巧克力吃",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ }
+}

@@ -19,8 +19,8 @@
  },
  "aventure": {
   "ok": false,
-  "why": "走出畫面被裁掉",
-  "seed": 1,
+  "why": "又走到畫面邊被裁",
+  "seed": 2,
   "by": "Claude · 影片 GIF"
  },
  "dessin": {
@@ -54,9 +54,9 @@
   "by": "Claude · 影片 GIF"
  },
  "chaleur": {
-  "ok": false,
-  "why": "推近、頭被裁、看不出熱",
-  "seed": 1,
+  "ok": true,
+  "why": "烈日下張嘴喘氣",
+  "seed": 2,
   "by": "Claude · 影片 GIF"
  },
  "fruit": {
@@ -66,15 +66,15 @@
   "by": "Claude · 影片 GIF"
  },
  "magasin": {
-  "ok": false,
-  "why": "轉過來臉變形",
-  "seed": 1,
+  "ok": true,
+  "why": "背面站在商店前",
+  "seed": 2,
   "by": "Claude · 影片 GIF"
  },
  "arbre": {
-  "ok": false,
-  "why": "最後衝向樹洞糊掉",
-  "seed": 1,
+  "ok": true,
+  "why": "大樹下轉頭",
+  "seed": 2,
   "by": "Claude · 影片 GIF"
  },
  "monnaie": {
@@ -103,8 +103,8 @@
  },
  "bain": {
   "ok": false,
-  "why": "看不出浴缸、只有粉紅球",
-  "seed": 1,
+  "why": "看不出浴缸、舉雙手",
+  "seed": 2,
   "by": "Claude · 影片 GIF"
  }
 }
