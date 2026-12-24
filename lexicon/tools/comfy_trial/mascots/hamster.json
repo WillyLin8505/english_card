@@ -93,7 +93,12 @@
    "text, letters, numbers or signs",
    "opening doors (the door morphs)",
    "gestures (waving, nodding yes, thumbs up)",
-   "abstract ideas with no object"
+   "abstract ideas with no object",
+   "faces that must show sleep or pain (eyes stay open: dormir, sommeil, douleur)",
+   "a visible shadow of the hamster (ombre)",
+   "a heap of small things (tas: they scatter on the floor)",
+   "another small animal in a container next to the hamster (poisson: they swap places)",
+   "peeking out of a hole and ducking back (trou: the hamster leaves the frame)"
   ]
  },
  "composition": {

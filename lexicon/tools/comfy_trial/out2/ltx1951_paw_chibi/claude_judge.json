@@ -1,0 +1,44 @@
+{
+ "lunettes": {
+  "ok": true,
+  "why": "戴大圓眼鏡低頭",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "sec": {
+  "ok": true,
+  "why": "乾燥沙漠地上張望",
+  "seed": 2,
+  "by": "Claude · 影片 GIF"
+ },
+ "trésor": {
+  "ok": true,
+  "why": "看寶箱金幣",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "douche": {
+  "ok": true,
+  "why": "蓮蓬頭下沖水",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "doucher": {
+  "ok": true,
+  "why": "戴浴帽沖水",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "oiseau": {
+  "ok": true,
+  "why": "看藍鳥拍翅膀",
+  "seed": 2,
+  "by": "Claude · 影片 GIF"
+ },
+ "oreille": {
+  "ok": true,
+  "why": "大耳朵轉頭",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ }
+}

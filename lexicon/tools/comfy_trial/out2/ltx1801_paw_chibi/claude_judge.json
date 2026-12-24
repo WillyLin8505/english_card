@@ -1,0 +1,170 @@
+{
+ "foule": {
+  "ok": true,
+  "why": "背面看一大群倉鼠",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "immeuble": {
+  "ok": true,
+  "why": "背面抬頭看大樓",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "léger": {
+  "ok": true,
+  "why": "聞大羽毛",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "ordinateur": {
+  "ok": true,
+  "why": "筆電前轉頭",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "os": {
+  "ok": true,
+  "why": "頂大骨頭",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "outil": {
+  "ok": true,
+  "why": "抱鐵鎚、工具",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "pêche": {
+  "ok": true,
+  "why": "桃子旁轉頭",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "billet": {
+  "ok": true,
+  "why": "抱鈔票、鈔票堆",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "disque": {
+  "ok": true,
+  "why": "看唱片轉",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "lourd": {
+  "ok": false,
+  "why": "憑空冒出藍色柱子",
+  "seed": 2,
+  "by": "Claude · 影片 GIF"
+ },
+ "microscope": {
+  "ok": true,
+  "why": "湊近顯微鏡",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "mont": {
+  "ok": true,
+  "why": "背面看山峰",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "poche": {
+  "ok": true,
+  "why": "口袋裡探頭張望",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "vallée": {
+  "ok": true,
+  "why": "背面俯瞰山谷",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "déjeuner": {
+  "ok": true,
+  "why": "吃三明治",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "feuille": {
+  "ok": true,
+  "why": "抱葉子啃",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "pause": {
+  "ok": true,
+  "why": "咖啡杯旁低頭聞",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "studio": {
+  "ok": true,
+  "why": "對著麥克風",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "sucre": {
+  "ok": true,
+  "why": "方糖堆中",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "bière": {
+  "ok": true,
+  "why": "啤酒杯旁抬頭（上方倒酒）",
+  "seed": 2,
+  "by": "Claude · 影片 GIF"
+ },
+ "debout": {
+  "ok": true,
+  "why": "側身後腳站直",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "gardien": {
+  "ok": true,
+  "why": "警衛在鐵門前轉頭",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "atelier": {
+  "ok": true,
+  "why": "工作坊裡低頭看",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "foot": {
+  "ok": true,
+  "why": "抱著足球",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "incendie": {
+  "ok": false,
+  "why": "帽子蓋住臉、走出畫面",
+  "seed": 2,
+  "by": "Claude · 影片 GIF"
+ },
+ "pré": {
+  "ok": true,
+  "why": "草原上聞花",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "vague": {
+  "ok": true,
+  "why": "背面看大浪",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "drapeau": {
+  "ok": true,
+  "why": "抬頭看旗子",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ }
+}

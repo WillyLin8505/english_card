@@ -19,8 +19,8 @@
  },
  "trou": {
   "ok": false,
-  "why": "倉鼠最後消失",
-  "seed": 1,
+  "why": "倉鼠跑出畫面",
+  "seed": 2,
   "by": "Claude · 影片 GIF"
  },
  "cacher": {
@@ -43,8 +43,8 @@
  },
  "princesse": {
   "ok": false,
-  "why": "滑到畫面邊被裁",
-  "seed": 1,
+  "why": "正面張手、憑空出現藍布",
+  "seed": 2,
   "by": "Claude · 影片 GIF"
  },
  "cercle": {
@@ -79,8 +79,8 @@
  },
  "portable": {
   "ok": false,
-  "why": "手機上方冒出白柱",
-  "seed": 1,
+  "why": "多一隻倉鼠冒出來",
+  "seed": 2,
   "by": "Claude · 影片 GIF"
  },
  "portrait": {
@@ -109,8 +109,8 @@
  },
  "bloc": {
   "ok": false,
-  "why": "憑空出現一根白柱",
-  "seed": 1,
+  "why": "倉鼠最後歪倒變形",
+  "seed": 2,
   "by": "Claude · 影片 GIF"
  },
  "chocolat": {

@@ -294,6 +294,25 @@
       - 影片判圖加 Q10：倉鼠全程要在畫面裡，而且看得清楚（Manager 抽查 1201b 時發現 auto 看不到倉鼠、salon 快走出畫面）。
     - 73 格對 49 格（12/23，1201 已過的 8 字，同一張起始圖、同一個 seed）：49 格每支 10.8 秒、73 格 16.7 秒，省 35 %；但可用數 49 格 2/8、73 格 5/8（héros 飛出畫面、star 不動、collège 書包消失）。維持 73 格。
     - 側面 profile 容易畫成寫實倉鼠，所以 lead 寫成 `a (cute chibi:1.3) hamster`。chaud 改成低角度趴著、紅臉、太陽、大葉子，不寫汗珠；溫度計畫不出來。
+    - **12/24 用 1351t 寫法跑完 1351～2000（`scenes_noshrink_src.py`，五批：1351r、1501、1651、1801、1951）：**
+      - 指令固定是 `ltx100.py batch --set <批> --paw --style chibi --noshrink`，判完再跑同一行。判定用 `judge_write.py <批> start|video <檔>` 寫入。
+      - 可以同時開兩三批：一批等 Claude 判圖時，下一批用 `out2/comfy.lock` 排隊畫圖，GPU 不會空著。
+      - 結果（做了影片的字裡可用的比例）：1351r 24/27、1501 16/18、1651 16/20、1801 26/28、1951 7/7，合計 89/100，每批都在 80 % 以上；起始圖第一輪就過約 85 %。
+      - 鏡位只用 side、behind、close 三種，沒有再出現「正面置中」被退的情形。
+      - 起始圖三次都畫不出來的類型，下次直接列 no_anim 或換畫法：
+        - 「痛、睡著」這種要靠表情的（douleur、sommeil、之前的 dormir）：眼睛永遠睜開。
+        - 影子（ombre）、一堆東西（tas：只會散在地上）。
+        - 倉鼠旁邊放「裝著另一隻動物的容器」（poisson：倉鼠跑進魚缸，魚在外面）。
+        - 提示詞裡有 crown（樹冠）會在頭上畫皇冠（arbre）；有 tooth model 會畫出有臉的牙齒角色（dent）。
+        - 小物件配「next to」容易多畫一隻倉鼠（huile、portable）。
+        - 「另一隻小動物」和倉鼠同框時，倉鼠會被畫成那隻動物（oiseau 第一輪變成鳥）。要寫 `a furry golden hamster without wings` 並把動物放在地上。
+      - 影片兩支都沒過的類型：
+        - 道具要被「拿著吃」的近景（glace）：冰淇淋飄在身前、張手。
+        - 從洞裡探頭（trou）：倉鼠整隻跑出畫面。動作不要寫「縮回去再出來」。
+        - 站姿加華麗衣服（princesse、aventure）：會張手或走出畫面。
+        - 單一小道具站在桌上（portable、bloc）：LTX 會憑空多畫東西（白柱、第二隻倉鼠）。
+      - 軍階（commandant、lieutenant、colonel）、要兩個角色的字（voisin、copain、pote、invité、épouser、baiser）、人的身體部位（doigt、jambe、lèvre）在分鏡階段就列 no_anim。
+      - D 槽當天只剩 4～7 GB；一批約用 0.3～0.7 GB，ComfyUI 的 output 資料夾已累積 12 GB 舊檔沒清（坑 10）。
 
 ## 5. 檢查員（35B）的限制（坑 7、坑 8）
 
