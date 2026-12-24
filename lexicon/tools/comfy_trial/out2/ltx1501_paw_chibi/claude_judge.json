@@ -1,0 +1,110 @@
+{
+ "forêt": {
+  "ok": true,
+  "why": "背面看森林",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "orange": {
+  "ok": true,
+  "why": "抱著柳橙吃",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "usine": {
+  "ok": true,
+  "why": "背面看工廠",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "aventure": {
+  "ok": false,
+  "why": "走出畫面被裁掉",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "dessin": {
+  "ok": true,
+  "why": "趴在蠟筆畫上轉頭",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "métro": {
+  "ok": true,
+  "why": "地鐵車廂裡側身",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "rivière": {
+  "ok": true,
+  "why": "河邊低頭聞",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "robe": {
+  "ok": true,
+  "why": "穿洋裝轉身",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "étoile": {
+  "ok": true,
+  "why": "背面看星空",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "chaleur": {
+  "ok": false,
+  "why": "推近、頭被裁、看不出熱",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "fruit": {
+  "ok": true,
+  "why": "水果籃旁",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "magasin": {
+  "ok": false,
+  "why": "轉過來臉變形",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "arbre": {
+  "ok": false,
+  "why": "最後衝向樹洞糊掉",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "monnaie": {
+  "ok": true,
+  "why": "聞硬幣堆",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "neige": {
+  "ok": true,
+  "why": "雪中抬頭接雪",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "pluie": {
+  "ok": true,
+  "why": "紅傘下看雨",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "vélo": {
+  "ok": true,
+  "why": "腳踏車旁",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "bain": {
+  "ok": false,
+  "why": "看不出浴缸、只有粉紅球",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ }
+}
