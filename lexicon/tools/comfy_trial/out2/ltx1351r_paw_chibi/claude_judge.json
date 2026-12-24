@@ -1,0 +1,164 @@
+{
+ "pain": {
+  "ok": true,
+  "why": "站在麵包旁轉頭",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "repas": {
+  "ok": true,
+  "why": "低頭吃盤裡的菜",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "vêtement": {
+  "ok": true,
+  "why": "轉身看衣架",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "échelle": {
+  "ok": true,
+  "why": "爪子搭梯子往上看",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "aéroport": {
+  "ok": true,
+  "why": "背面看飛機",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "canal": {
+  "ok": true,
+  "why": "運河邊低頭",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "garer": {
+  "ok": false,
+  "why": "車只露一角、看不出停車",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "gare": {
+  "ok": false,
+  "why": "背面張開雙臂",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "glace": {
+  "ok": false,
+  "why": "正面張手張嘴、沒吃",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "piste": {
+  "ok": true,
+  "why": "跑道上小跳",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "plage": {
+  "ok": true,
+  "why": "沙灘轉頭看海",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "station": {
+  "ok": false,
+  "why": "正面置中、只動嘴",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "clé": {
+  "ok": true,
+  "why": "用鼻子頂鑰匙",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "montagne": {
+  "ok": true,
+  "why": "背面看雪山",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "nourriture": {
+  "ok": true,
+  "why": "食物堆旁吃",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "sale": {
+  "ok": true,
+  "why": "滿身泥巴甩頭",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "appartement": {
+  "ok": true,
+  "why": "公寓裡轉頭看",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "bateau": {
+  "ok": true,
+  "why": "帆船旁轉頭",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "faim": {
+  "ok": true,
+  "why": "低頭看空碗",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "lait": {
+  "ok": true,
+  "why": "牛奶杯旁轉頭",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "lune": {
+  "ok": true,
+  "why": "背面看月亮站起",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "peinture": {
+  "ok": true,
+  "why": "側身看畫",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "printemps": {
+  "ok": true,
+  "why": "櫻花下聞花",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "restaurant": {
+  "ok": true,
+  "why": "餐桌邊轉頭",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "balle": {
+  "ok": true,
+  "why": "頂網球",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "barre": {
+  "ok": true,
+  "why": "抱著鐵桿",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "bibliothèque": {
+  "ok": true,
+  "why": "背面看書架",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ }
+}

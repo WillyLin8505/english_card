@@ -1,0 +1,116 @@
+{
+ "baiser": {
+  "pos": "verb",
+  "guid": "frtead1ed4cf697",
+  "rank": 1968,
+  "by": "Claude 12/24 近中景、原地小動作（1351t 寫法）",
+  "scene": "",
+  "action": "",
+  "check": "kiss",
+  "no_anim": "「親吻」要兩個角色（drawable：兩個角色互動）"
+ },
+ "lèvre": {
+  "pos": "noun",
+  "guid": "frt1b532e008086",
+  "rank": 1980,
+  "by": "Claude 12/24 近中景、原地小動作（1351t 寫法）",
+  "scene": "",
+  "action": "",
+  "check": "lip",
+  "no_anim": "「嘴唇」是人的身體部位，倉鼠畫不出"
+ },
+ "queue": {
+  "pos": "noun",
+  "guid": "frt1038345ecc52",
+  "rank": 1989,
+  "by": "Claude 12/24 近中景、原地小動作（1351t 寫法）",
+  "scene": "",
+  "action": "",
+  "check": "tail",
+  "no_anim": "倉鼠尾巴太短（反向提示還排除長尾巴）；「排隊」要一群角色"
+ },
+ "lunettes": {
+  "pos": "noun",
+  "guid": "frtad1c3cc3c899",
+  "rank": 1952,
+  "by": "Claude 12/24 近中景、原地小動作（1351t 寫法）",
+  "scene": "close-up, the hamster in the left third of the frame, a hamster (wearing big round glasses:1.4), an open book in front of it",
+  "action": "The hamster tilts its head, looks down at the book through its glasses and nods.",
+  "check": "a hamster wearing glasses",
+  "shot": "close",
+  "place": "left",
+  "pose": "sit"
+ },
+ "sec": {
+  "pos": "adj",
+  "guid": "frt920a25ef686c",
+  "rank": 1959,
+  "by": "Claude 12/24 近中景、原地小動作（1351t 寫法）",
+  "scene": "side view, the hamster in the right third of the frame, a hamster on (dry cracked desert ground:1.4), a dry dead tree and an empty bowl beside it, bright sun",
+  "action": "The hamster sniffs the dry cracked ground and looks into the empty bowl.",
+  "check": "a hamster on dry cracked ground",
+  "shot": "side",
+  "place": "right",
+  "pose": "sit"
+ },
+ "trésor": {
+  "pos": "noun",
+  "guid": "frt6d9347ae30e4",
+  "rank": 1962,
+  "by": "Claude 12/24 近中景、原地小動作（1351t 寫法）",
+  "scene": "close-up, the hamster in the right third of the frame, a hamster next to (an open wooden treasure chest full of gold coins and jewels:1.4)",
+  "action": "The hamster sniffs the gold coins in the chest and nods happily.",
+  "check": "a hamster with a treasure chest",
+  "shot": "close",
+  "place": "right",
+  "pose": "crouch"
+ },
+ "douche": {
+  "pos": "noun",
+  "guid": "frt379e0f698d41",
+  "rank": 1974,
+  "by": "Claude 12/24 近中景、原地小動作（1351t 寫法）",
+  "scene": "side view, the hamster in the left third of the frame, a hamster under (a shower head with water falling down:1.4) in a tiled bathroom, wet fur",
+  "action": "The hamster shakes its wet head under the falling water.",
+  "check": "a hamster in the shower",
+  "shot": "side",
+  "place": "left",
+  "pose": "stand"
+ },
+ "doucher": {
+  "pos": "verb",
+  "guid": "frt3788faa4ab49",
+  "rank": 1975,
+  "by": "Claude 12/24 近中景、原地小動作（1351t 寫法）",
+  "scene": "close-up, the hamster in the lower left foreground, a hamster (wearing a shower cap:1.3) under (a shower head with water falling down:1.4), foam on its fur, a bottle of soap",
+  "action": "The hamster wiggles under the falling water and shakes the foam off its head.",
+  "check": "a hamster taking a shower",
+  "shot": "close",
+  "place": "low_left",
+  "pose": "sit"
+ },
+ "oiseau": {
+  "pos": "noun",
+  "guid": "frt5ace7a530d46",
+  "rank": 1983,
+  "by": "Claude 12/24 近中景、原地小動作（1351t 寫法）",
+  "scene": "side view, the hamster in the left third of the frame, a hamster sitting on a branch next to (a small blue bird perched on the branch:1.4)",
+  "action": "The hamster turns its head to watch the little bird, which flaps its wings.",
+  "check": "a hamster with a bird",
+  "shot": "side",
+  "place": "left",
+  "pose": "sit"
+ },
+ "oreille": {
+  "pos": "noun",
+  "guid": "frt9c3fdd470cac",
+  "rank": 1984,
+  "by": "Claude 12/24 近中景、原地小動作（1351t 寫法）",
+  "scene": "close-up, the hamster in the right third of the frame, a hamster with (very big round pink ears:1.4), one ear turned toward a ringing little bell",
+  "action": "The hamster twitches its big ears and turns one ear toward the bell.",
+  "check": "a hamster's big ears",
+  "shot": "close",
+  "place": "right",
+  "pose": "stand"
+ }
+}
