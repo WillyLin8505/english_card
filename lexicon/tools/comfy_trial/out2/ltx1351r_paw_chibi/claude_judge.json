@@ -38,19 +38,19 @@
  "garer": {
   "ok": false,
   "why": "車只露一角、看不出停車",
-  "seed": 1,
+  "seed": 2,
   "by": "Claude · 影片 GIF"
  },
  "gare": {
-  "ok": false,
-  "why": "背面張開雙臂",
-  "seed": 1,
+  "ok": true,
+  "why": "背面沿月台走、火車",
+  "seed": 2,
   "by": "Claude · 影片 GIF"
  },
  "glace": {
   "ok": false,
-  "why": "正面張手張嘴、沒吃",
-  "seed": 1,
+  "why": "冰淇淋飄在身前、張手",
+  "seed": 2,
   "by": "Claude · 影片 GIF"
  },
  "piste": {
@@ -67,8 +67,8 @@
  },
  "station": {
   "ok": false,
-  "why": "正面置中、只動嘴",
-  "seed": 1,
+  "why": "推成大特寫、身體被裁",
+  "seed": 2,
   "by": "Claude · 影片 GIF"
  },
  "clé": {
