@@ -9337,3 +9337,10 @@ commit `52c5630c`（Windows：flutter analyze 無 error、03:16 +1124 ~2: All te
   結果：本輪不做：依問題回報 #1915 的決定（不做，與 #1912 同一件事，留 #1912 給主人），詞庫資料沒有改動。
 - 卡 #1661：問題回報 #1525：[owner] [owner] Google 登入需要你建立 OAuth Client ID（Go
   結果：本輪無法完成：Google OAuth Client ID 只能由 owner 本人登入 Google Cloud Console 建立，AI 無法代做；repo 內只有範例佔位字串，沒有真的 Client ID。；需要你做的事（問題回報 #1525，你之前的決定是 A）：
+
+## M1176（2026-12-25 01:04）狀態：待做
+commit `9ad4bd2f`（Windows：flutter analyze 無 error、03:16 +1124 ~2: All tests passed!）。`git pull` 後在 iPhone 模擬器逐張驗證下面的卡（owner 10/28：用 owner 的 iPad 驗證，模擬器只做快速檢查；不用 owner 的 iPhone）：照卡上的結果實際操作一次、截圖，結果寫進 docs/mac_verify_results.md（每張卡一列：通過／不通過／注意＋原因；第一欄寫卡號 #N，表格加「裝置」欄寫 iPad 或 模擬器，階段依這些欄位自動前進）。不通過的開 `[Mac]` 問題回報，標題寫卡號。
+- 卡 #1618：問題回報 #1937：法語關聯詞英文釋義被截成 often, fre…／rarely, se…，短釋義也不完整
+  結果：本輪：修正可完整顯示 12,721 筆短英文釋義，1,127 測試通過；golden/QC 尚未完成。
+- 卡 #1660：問題回報 #1962：照片辨識：標籤詞義要依照片場景選（mount 被標成騎／掛載）
+  結果：第 2 輪：全庫量測完成——詞庫 8433 字中 4472 個多義，其中 3098 個有多個詞性、3097 個的義項隨詞性而不同（mount 這類）；對應機制（#1434 詞義回報＋上輪 link() 換詞性）涵蓋它們，flutter test 14 全過、analyze 無問題。
