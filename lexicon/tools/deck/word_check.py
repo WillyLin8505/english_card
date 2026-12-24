@@ -315,10 +315,13 @@ def run(db: Path, media: set[str], pending: set[str]) -> dict:
     words: dict[str, list[str]] = {}
     fail, pend, skipped_anim = Counter(), Counter(), 0
     failed_any, needs_anim = Counter(), 0
+    anim_marked = 0  # owner 12/25: animations that failed review are shown anyway, marked on the card (class anim-fail)
     for (flds,) in rows:
         f = dict(zip(names, flds.split("\x1f")))
         w = TAG.sub("", f.get("Word", "")).strip()
         probs = check_word(f, media, no_anim, pron)
+        if "anim-fail" in f.get("Animation", ""):
+            anim_marked += 1
         if not SRC.findall(f.get("Animation", "")) and w.lower() in no_anim:
             skipped_anim += 1
         else:
@@ -334,7 +337,7 @@ def run(db: Path, media: set[str], pending: set[str]) -> dict:
     applies["anim"] = needs_anim
     rates = {k: round(100 * (1 - failed_any[k] / applies[k]), 1) if applies[k] else 100.0 for k in CHECKS}
     return {"notes": len(rows), "pass": ok, "rates": rates, "fail_by_check": dict(fail), "pending_by_check": dict(pend),
-            "anim_not_needed": skipped_anim, "pending": sorted(pending), "words": words}
+            "anim_not_needed": skipped_anim, "anim_marked": anim_marked, "pending": sorted(pending), "words": words}
 
 
 def main(argv=None) -> int:

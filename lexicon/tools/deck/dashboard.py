@@ -78,7 +78,7 @@ def build(rep: dict, when: str) -> str:
 <section class="tiles">
 <div class="tile"><b>{notes}</b><span>個字</span></div>
 <div class="tile"><b>{ok}</b><span>全部通過</span></div>
-<div class="tile"><b>{anim_have} / {anim_needed}</b><span>有動畫（另 {rep.get('anim_not_needed', 0)} 字不做動畫）</span></div>
+<div class="tile"><b>{anim_have} / {anim_needed}</b><span>有動畫（另 {rep.get('anim_not_needed', 0)} 字不做動畫{f"；其中 {rep['anim_marked']} 個沒過審、先放進去並標示「未過審」" if rep.get('anim_marked') else ''}）</span></div>
 <div class="tile"><b>{len(rep.get('words', {}))}</b><span>個字還有問題</span></div>
 </section>
 <section><h2>每項檢查的通過率</h2><div class="bars">{"".join(bars)}</div></section>
