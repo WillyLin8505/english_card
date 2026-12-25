@@ -2,7 +2,7 @@
  "boîte": {
   "pos": "noun",
   "scene": "a hamster sitting next to an open cardboard box on a wooden floor",
-  "action": "The hamster sniffs the edge of the box.",
+  "action": "The hamster blinks and tilts its head a little.",
   "check": "a hamster next to a box",
   "guid": "frte728c56e2863",
   "rank": 1243,
@@ -20,7 +20,7 @@
  "fleur": {
   "pos": "noun",
   "scene": "a hamster sitting in a garden next to a big red flower",
-  "action": "The hamster leans toward the flower and sniffs it.",
+  "action": "The hamster blinks and tilts its head a little.",
   "check": "a hamster next to a flower",
   "guid": "frt71891a7c7c2e",
   "rank": 1317,
@@ -56,7 +56,7 @@
  "acteur": {
   "pos": "noun",
   "scene": "a hamster wearing a small bow tie sitting on a theatre stage with red curtains and a spotlight",
-  "action": "The hamster bows its head a little.",
+  "action": "The hamster waves one paw a little.",
   "check": "a hamster actor on a stage",
   "guid": "frt411208530fff",
   "rank": 1221,
@@ -65,7 +65,7 @@
  "baisser": {
   "pos": "verb",
   "scene": "a hamster sitting on a table with its head held up",
-  "action": "The hamster slowly lowers its head.",
+  "action": "The hamster slowly crouches down a little.",
   "check": "a hamster lowering its head",
   "guid": "frt23f864179191",
   "rank": 1271,
@@ -74,7 +74,7 @@
  "auto": {
   "pos": "noun",
   "scene": "a golden orange hamster sitting next to (a small red toy car:1.4) on a wooden floor",
-  "action": "The hamster pats the toy car with one paw.",
+  "action": "The hamster blinks and tilts its head a little.",
   "check": "a hamster next to a car",
   "guid": "frt0d612c12d2ac",
   "rank": 1332,
@@ -110,7 +110,7 @@
  "bar": {
   "pos": "noun",
   "scene": "a hamster sitting on a wooden bar counter with bottles on shelves behind it",
-  "action": "The hamster looks left and right along the bar.",
+  "action": "The hamster blinks and tilts its head a little.",
   "check": "a hamster at a bar",
   "guid": "frt62cdb7020ff9",
   "rank": 1387,
@@ -128,7 +128,7 @@
  "repas": {
   "pos": "noun",
   "scene": "a hamster sitting at a small table with a plate of food, bread and a bowl of soup",
-  "action": "The hamster nibbles a small piece of bread.",
+  "action": "The hamster blinks and tilts its head a little.",
   "check": "a hamster with a meal",
   "guid": "frte8a02f4da922",
   "rank": 1410,
@@ -146,7 +146,7 @@
  "piste": {
   "pos": "noun",
   "scene": "a hamster sitting on a red running track with white lane lines",
-  "action": "The hamster looks along the track.",
+  "action": "The hamster blinks and tilts its head a little.",
   "check": "a hamster on a track",
   "guid": "frt23a3fd04bd56",
   "rank": 1433,
@@ -200,7 +200,7 @@
  "forêt": {
   "pos": "noun",
   "scene": "a hamster sitting on moss in a green forest with tall trees",
-  "action": "The hamster looks up at the tall trees.",
+  "action": "The hamster blinks and twitches its nose.",
   "check": "a hamster in a forest",
   "guid": "frta0f7077cfd4e",
   "rank": 1504,
@@ -218,7 +218,7 @@
  "dessin": {
   "pos": "noun",
   "scene": "a hamster sitting next to a sheet of paper with a colourful drawing and some crayons",
-  "action": "The hamster looks down at the drawing.",
+  "action": "The hamster blinks and tilts its head a little.",
   "check": "a hamster next to a drawing",
   "guid": "frt1e7dbf7a26a2",
   "rank": 1526,
@@ -236,7 +236,7 @@
  "chaleur": {
   "pos": "noun",
   "scene": "a hamster sitting on hot sand under a blazing sun, cheeks red",
-  "action": "The hamster pants a little in the heat.",
+  "action": "The hamster blinks and tilts its head a little.",
   "check": "a hamster feeling the heat",
   "guid": "frt83cd2ecdfcd8",
   "rank": 1552,
@@ -254,7 +254,7 @@
  "pluie": {
   "pos": "noun",
   "scene": "a hamster sitting under a big green leaf while rain falls around it",
-  "action": "The hamster watches the rain fall.",
+  "action": "The hamster blinks and tilts its head a little.",
   "check": "a hamster in the rain",
   "guid": "frt622c995322e7",
   "rank": 1624,
@@ -263,7 +263,7 @@
  "caisse": {
   "pos": "noun",
   "scene": "a hamster sitting next to a wooden crate",
-  "action": "The hamster sniffs the wooden crate.",
+  "action": "The hamster blinks and tilts its head a little.",
   "check": "a hamster next to a crate",
   "guid": "frtabecdd24c34f",
   "rank": 1684,
@@ -272,7 +272,7 @@
  "casser": {
   "pos": "verb",
   "scene": "a hamster sitting next to a broken plate in pieces on the floor",
-  "action": "The hamster looks down at the broken pieces.",
+  "action": "The hamster blinks and tilts its head a little.",
   "check": "a hamster next to a broken plate",
   "guid": "frta7e02ae67e3d",
   "rank": 1685,
@@ -308,7 +308,7 @@
  "pause": {
   "pos": "noun",
   "scene": "a hamster sitting back in a tiny armchair next to a cup of tea",
-  "action": "The hamster relaxes and blinks slowly.",
+  "action": "The hamster blinks and tilts its head a little.",
   "check": "a hamster taking a break",
   "guid": "frtef8d29955a72",
   "rank": 1870,
@@ -317,7 +317,7 @@
  "foot": {
   "pos": "noun",
   "scene": "a hamster sitting next to a football on green grass",
-  "action": "The hamster nudges the football with its nose.",
+  "action": "The hamster blinks and tilts its head a little.",
   "check": "a hamster next to a football",
   "guid": "frt32cb9138ce24",
   "rank": 1920,

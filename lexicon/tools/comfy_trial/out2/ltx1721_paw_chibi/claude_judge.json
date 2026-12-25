@@ -1,0 +1,212 @@
+{
+ "appartement": {
+  "ok": true,
+  "why": "6格同一隻",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "arbre": {
+  "ok": true,
+  "why": "抬頭張手，同一隻",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "balle": {
+  "ok": true,
+  "why": "同一隻",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "bibliothèque": {
+  "ok": true,
+  "why": "同一隻",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "cadeau": {
+  "ok": true,
+  "why": "同一隻",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "chocolat": {
+  "ok": true,
+  "why": "同一隻，手到嘴邊",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "croix": {
+  "ok": true,
+  "why": "抬頭看十字架",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "docteur": {
+  "ok": true,
+  "why": "同一隻，聽診器後段不見",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "jaune": {
+  "ok": true,
+  "why": "同一隻",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "nez": {
+  "ok": true,
+  "why": "同一隻",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "orange": {
+  "ok": true,
+  "why": "同一隻",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "oreille": {
+  "ok": true,
+  "why": "同一隻",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "plage": {
+  "ok": true,
+  "why": "同一隻",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "portrait": {
+  "ok": true,
+  "why": "同一隻",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "sale": {
+  "ok": true,
+  "why": "同一隻，抖泥",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "salon": {
+  "ok": true,
+  "why": "同一隻",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "sommet": {
+  "ok": true,
+  "why": "同一隻",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "sourire": {
+  "ok": true,
+  "why": "同一隻",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "vêtement": {
+  "ok": true,
+  "why": "同一隻",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "acteur": {
+  "ok": true,
+  "why": "同一隻，張手；領結第2格後不見（偏弱）",
+  "seed": 2,
+  "by": "Claude · 影片 GIF"
+ },
+ "auto": {
+  "ok": false,
+  "why": "兩版都中途變另一隻",
+  "seed": 2,
+  "by": "Claude · 影片 GIF"
+ },
+ "baisser": {
+  "ok": false,
+  "why": "低頭動作兩版都變寫實",
+  "seed": 2,
+  "by": "Claude · 影片 GIF"
+ },
+ "bar": {
+  "ok": false,
+  "why": "第2格起變另一隻",
+  "seed": 2,
+  "by": "Claude · 影片 GIF"
+ },
+ "boîte": {
+  "ok": true,
+  "why": "同一隻，張手（偏弱）",
+  "seed": 2,
+  "by": "Claude · 影片 GIF"
+ },
+ "caisse": {
+  "ok": false,
+  "why": "中段變寫實",
+  "seed": 2,
+  "by": "Claude · 影片 GIF"
+ },
+ "casser": {
+  "ok": false,
+  "why": "後2格臉變了",
+  "seed": 2,
+  "by": "Claude · 影片 GIF"
+ },
+ "chaleur": {
+  "ok": false,
+  "why": "第3格起花紋變了",
+  "seed": 2,
+  "by": "Claude · 影片 GIF"
+ },
+ "dessin": {
+  "ok": false,
+  "why": "兩版第2格起都變另一隻",
+  "seed": 2,
+  "by": "Claude · 影片 GIF"
+ },
+ "fleur": {
+  "ok": false,
+  "why": "後段變形",
+  "seed": 2,
+  "by": "Claude · 影片 GIF"
+ },
+ "foot": {
+  "ok": false,
+  "why": "臉變寫實",
+  "seed": 2,
+  "by": "Claude · 影片 GIF"
+ },
+ "forêt": {
+  "ok": true,
+  "why": "同一隻，手摸臉（偏弱）",
+  "seed": 2,
+  "by": "Claude · 影片 GIF"
+ },
+ "pause": {
+  "ok": true,
+  "why": "同一隻，閉眼休息（偏弱）",
+  "seed": 2,
+  "by": "Claude · 影片 GIF"
+ },
+ "piste": {
+  "ok": true,
+  "why": "同一隻",
+  "seed": 2,
+  "by": "Claude · 影片 GIF"
+ },
+ "pluie": {
+  "ok": true,
+  "why": "同一隻",
+  "seed": 2,
+  "by": "Claude · 影片 GIF"
+ },
+ "repas": {
+  "ok": true,
+  "why": "同一隻；手上的麵包後段不見（偏弱）",
+  "seed": 2,
+  "by": "Claude · 影片 GIF"
+ }
+}

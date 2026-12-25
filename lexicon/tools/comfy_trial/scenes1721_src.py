@@ -51,5 +51,13 @@ for ln in S.strip().splitlines():
     w, pos, scene, action, check = [x.strip() for x in ln.split(' | ')]
     out[w] = {'pos': pos, 'scene': scene, 'action': action, 'check': check, 'guid': N[w]['guid'], 'rank': int(N[w]['rank']),
               'by': 'Claude 12/25 (#1721: recipe from before 12/23, in-place small actions)'}
+# seed 2 (12/25): "sniffs / looks down / lowers / bows" made LTX redraw the hamster as a realistic one in the last frames
+# (16 of 35 clips). The second seed keeps the head up.
+CALM = 'The hamster blinks and tilts its head a little.'
+for w in 'auto bar boîte caisse casser chaleur dessin fleur foot pause piste pluie repas'.split():
+    out[w]['action'] = CALM
+out['acteur']['action'] = 'The hamster waves one paw a little.'
+out['forêt']['action'] = 'The hamster blinks and twitches its nose.'
+out['baisser']['action'] = 'The hamster slowly crouches down a little.'
 json.dump(out, open(HERE / 'scenes1721.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 print(len(out))
