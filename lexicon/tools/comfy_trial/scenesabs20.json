@@ -28,9 +28,9 @@
  },
  "quatre": {
   "pos": "noun",
-  "scene": "close-up, the hamster in the right third of the frame, a hamster next to (exactly four red apples in a row:1.4) on a table",
+  "scene": "close-up, the hamster in the right third of the frame, one hamster next to (four red apples in a neat row, 4 apples:1.4) on an empty table, plain background, solo",
   "action": "The hamster stays still.",
-  "check": "a hamster next to (exactly four red apples in a row:1.4) on a table",
+  "check": "one hamster next to (four red apples in a neat row, 4 apples:1.4) on an empty table, plain background, solo",
   "shot": "close",
   "place": "right",
   "pose": "sit"
@@ -64,11 +64,11 @@
  },
  "confiance": {
   "pos": "noun",
-  "scene": "side view, the hamster in the left third of the frame, a small hamster leaning peacefully against (a big gentle golden retriever dog lying down:1.4), both calm and relaxed",
+  "scene": "close-up, the hamster in the center of the frame, (a human hand holding a small hamster, the hamster sits on the open palm of the hand:1.5), plain background",
   "action": "The hamster stays still.",
-  "check": "a small hamster leaning peacefully against (a big gentle golden retriever dog lying down:1.4), both calm and relaxed",
-  "shot": "side",
-  "place": "left",
+  "check": "(a human hand holding a small hamster, the hamster sits on the open palm of the hand:1.5), plain background",
+  "shot": "close",
+  "place": "center",
   "pose": "sit"
  },
  "danger": {
@@ -100,27 +100,27 @@
  },
  "aider": {
   "pos": "noun",
-  "scene": "side view, the hamster in the center of the frame, (two hamsters carrying a long wooden log together, one at each end:1.4)",
+  "scene": "side view, the hamster in the center of the frame, (two hamsters lifting one big wooden crate together, one hamster on each side of the crate:1.4)",
   "action": "The hamster stays still.",
-  "check": "(two hamsters carrying a long wooden log together, one at each end:1.4)",
+  "check": "(two hamsters lifting one big wooden crate together, one hamster on each side of the crate:1.4)",
   "shot": "side",
   "place": "center",
   "pose": "stand"
  },
  "paix": {
   "pos": "noun",
-  "scene": "side view, the hamster in the left third of the frame, a furry golden hamster without wings sitting calmly in a sunny meadow next to (a white dove holding a green olive branch in its beak:1.4)",
+  "scene": "side view, the hamster in the center of the frame, (a golden hamster and a tiny grey kitten of the same size sitting side by side, touching:1.4), in a sunny meadow, both fully visible",
   "action": "The hamster stays still.",
-  "check": "a furry golden hamster without wings sitting calmly in a sunny meadow next to (a white dove holding a green olive branch in its beak:1.4)",
+  "check": "(a golden hamster and a tiny grey kitten of the same size sitting side by side, touching:1.4), in a sunny meadow, both fully visible",
   "shot": "side",
-  "place": "left",
+  "place": "center",
   "pose": "sit"
  },
  "probleme": {
   "pos": "noun",
-  "scene": "side view, the hamster in the right third of the frame, a worried hamster looking at (a small red toy car with a flat tire and grey smoke coming from its engine:1.4)",
+  "scene": "side view, the hamster in the right third of the frame, a sad worried hamster looking down at (an overturned glass with a big puddle of spilled milk on the floor:1.4)",
   "action": "The hamster stays still.",
-  "check": "a worried hamster looking at (a small red toy car with a flat tire and grey smoke coming from its engine:1.4)",
+  "check": "a sad worried hamster looking down at (an overturned glass with a big puddle of spilled milk on the floor:1.4)",
   "shot": "side",
   "place": "right",
   "pose": "sit"
@@ -181,9 +181,9 @@
  },
  "c_need": {
   "pos": "noun",
-  "scene": "close-up, the hamster in the center of the frame, a hamster next to (a big bowl of clear water and a piece of bread:1.4)",
+  "scene": "close-up, the hamster in the center of the frame, a hamster sitting on a plain wooden table next to (a slice of bread and a glass of water:1.4)",
   "action": "The hamster stays still.",
-  "check": "a hamster next to (a big bowl of clear water and a piece of bread:1.4)",
+  "check": "a hamster sitting on a plain wooden table next to (a slice of bread and a glass of water:1.4)",
   "shot": "close",
   "place": "center",
   "pose": "sit"
