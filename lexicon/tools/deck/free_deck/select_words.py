@@ -72,7 +72,7 @@ def main():
     cand = []
     for nid, guid, fl in db.execute('select id, guid, flds from notes where mid=?', (MID,)):
         f = dict(zip(F, fl.split('\x1f')))
-        if 'src=' in f['Animation'] and 'anim-fail' not in f['Animation']:
+        if 'src=' in f['Animation'] and 'anim-fail' not in f['Animation'] and '_s.webp' not in f['Animation']:  # animated only: static pictures (12/25) stay out of the free deck
             cand.append((int(f['Rank']), nid, guid, f))
     cand.sort()
 
