@@ -1,0 +1,344 @@
+{
+ "boîte": {
+  "pos": "noun",
+  "scene": "a hamster sitting next to an open cardboard box on a wooden floor",
+  "action": "The hamster sniffs the edge of the box.",
+  "check": "a hamster next to a box",
+  "guid": "frte728c56e2863",
+  "rank": 1243,
+  "by": "Claude 12/25 (#1721: recipe from before 12/23, in-place small actions)"
+ },
+ "sourire": {
+  "pos": "verb",
+  "scene": "a hamster sitting on a table with a big happy smile",
+  "action": "The hamster smiles and tilts its head a little.",
+  "check": "a hamster smiling",
+  "guid": "frt9ca730e711e0",
+  "rank": 1309,
+  "by": "Claude 12/25 (#1721: recipe from before 12/23, in-place small actions)"
+ },
+ "fleur": {
+  "pos": "noun",
+  "scene": "a hamster sitting in a garden next to a big red flower",
+  "action": "The hamster leans toward the flower and sniffs it.",
+  "check": "a hamster next to a flower",
+  "guid": "frt71891a7c7c2e",
+  "rank": 1317,
+  "by": "Claude 12/25 (#1721: recipe from before 12/23, in-place small actions)"
+ },
+ "nez": {
+  "pos": "noun",
+  "scene": "a hamster sitting on a table, its pink nose big and clear",
+  "action": "The hamster twitches its pink nose.",
+  "check": "a hamster twitching its nose",
+  "guid": "frt953bd24ca8ae",
+  "rank": 1350,
+  "by": "Claude 12/25 (#1721: recipe from before 12/23, in-place small actions)"
+ },
+ "salon": {
+  "pos": "noun",
+  "scene": "a hamster sitting on a sofa in a cosy living room with a lamp and a rug",
+  "action": "The hamster looks around the living room.",
+  "check": "a hamster in a living room",
+  "guid": "frta00d35d67f39",
+  "rank": 1213,
+  "by": "Claude 12/25 (#1721: recipe from before 12/23, in-place small actions)"
+ },
+ "docteur": {
+  "pos": "noun",
+  "scene": "a hamster wearing a white doctor coat with a stethoscope around its neck, sitting on a desk",
+  "action": "The hamster nods gently.",
+  "check": "a hamster doctor",
+  "guid": "frt4679c499769b",
+  "rank": 1226,
+  "by": "Claude 12/25 (#1721: recipe from before 12/23, in-place small actions)"
+ },
+ "acteur": {
+  "pos": "noun",
+  "scene": "a hamster wearing a small bow tie sitting on a theatre stage with red curtains and a spotlight",
+  "action": "The hamster bows its head a little.",
+  "check": "a hamster actor on a stage",
+  "guid": "frt411208530fff",
+  "rank": 1221,
+  "by": "Claude 12/25 (#1721: recipe from before 12/23, in-place small actions)"
+ },
+ "baisser": {
+  "pos": "verb",
+  "scene": "a hamster sitting on a table with its head held up",
+  "action": "The hamster slowly lowers its head.",
+  "check": "a hamster lowering its head",
+  "guid": "frt23f864179191",
+  "rank": 1271,
+  "by": "Claude 12/25 (#1721: recipe from before 12/23, in-place small actions)"
+ },
+ "auto": {
+  "pos": "noun",
+  "scene": "a hamster sitting next to a small red toy car on a wooden floor",
+  "action": "The hamster pats the toy car with one paw.",
+  "check": "a hamster next to a car",
+  "guid": "frt0d612c12d2ac",
+  "rank": 1332,
+  "by": "Claude 12/25 (#1721: recipe from before 12/23, in-place small actions)"
+ },
+ "cadeau": {
+  "pos": "noun",
+  "scene": "a hamster sitting next to a wrapped present with a red bow",
+  "action": "The hamster sniffs the ribbon of the present.",
+  "check": "a hamster next to a present",
+  "guid": "frt89be1a53b3a2",
+  "rank": 1362,
+  "by": "Claude 12/25 (#1721: recipe from before 12/23, in-place small actions)"
+ },
+ "jaune": {
+  "pos": "adj",
+  "scene": "a hamster sitting next to a big yellow lemon and a yellow banana on a yellow cloth",
+  "action": "The hamster looks at the yellow lemon.",
+  "check": "a hamster next to yellow things",
+  "guid": "frt2aefe5a2ce5b",
+  "rank": 1371,
+  "by": "Claude 12/25 (#1721: recipe from before 12/23, in-place small actions)"
+ },
+ "sommet": {
+  "pos": "noun",
+  "scene": "a hamster sitting on the rocky top of a mountain with clouds below and blue sky",
+  "action": "The hamster looks around from the mountain top.",
+  "check": "a hamster on a mountain top",
+  "guid": "frtb30a1860418b",
+  "rank": 1383,
+  "by": "Claude 12/25 (#1721: recipe from before 12/23, in-place small actions)"
+ },
+ "bar": {
+  "pos": "noun",
+  "scene": "a hamster sitting on a wooden bar counter with bottles on shelves behind it",
+  "action": "The hamster looks left and right along the bar.",
+  "check": "a hamster at a bar",
+  "guid": "frt62cdb7020ff9",
+  "rank": 1387,
+  "by": "Claude 12/25 (#1721: recipe from before 12/23, in-place small actions)"
+ },
+ "croix": {
+  "pos": "noun",
+  "scene": "a hamster sitting next to a small wooden cross standing on a table",
+  "action": "The hamster looks up at the wooden cross.",
+  "check": "a hamster next to a cross",
+  "guid": "frt3a42798848b3",
+  "rank": 1395,
+  "by": "Claude 12/25 (#1721: recipe from before 12/23, in-place small actions)"
+ },
+ "repas": {
+  "pos": "noun",
+  "scene": "a hamster sitting at a small table with a plate of food, bread and a bowl of soup",
+  "action": "The hamster nibbles a small piece of bread.",
+  "check": "a hamster with a meal",
+  "guid": "frte8a02f4da922",
+  "rank": 1410,
+  "by": "Claude 12/25 (#1721: recipe from before 12/23, in-place small actions)"
+ },
+ "vêtement": {
+  "pos": "noun",
+  "scene": "a hamster wearing a tiny blue knitted sweater, sitting on a table",
+  "action": "The hamster looks down at its sweater.",
+  "check": "a hamster wearing clothes",
+  "guid": "frt7d7341ecefbf",
+  "rank": 1414,
+  "by": "Claude 12/25 (#1721: recipe from before 12/23, in-place small actions)"
+ },
+ "piste": {
+  "pos": "noun",
+  "scene": "a hamster sitting on a red running track with white lane lines",
+  "action": "The hamster looks along the track.",
+  "check": "a hamster on a track",
+  "guid": "frt23a3fd04bd56",
+  "rank": 1433,
+  "by": "Claude 12/25 (#1721: recipe from before 12/23, in-place small actions)"
+ },
+ "plage": {
+  "pos": "noun",
+  "scene": "a hamster sitting on a sandy beach with blue sea and a small shell",
+  "action": "The hamster looks at the sea.",
+  "check": "a hamster on a beach",
+  "guid": "frta2ef2bf0efb2",
+  "rank": 1434,
+  "by": "Claude 12/25 (#1721: recipe from before 12/23, in-place small actions)"
+ },
+ "sale": {
+  "pos": "adj",
+  "scene": "a hamster covered in brown mud sitting in a muddy puddle",
+  "action": "The hamster shakes a little, mud dripping.",
+  "check": "a dirty hamster",
+  "guid": "frt5b8a763b5451",
+  "rank": 1466,
+  "by": "Claude 12/25 (#1721: recipe from before 12/23, in-place small actions)"
+ },
+ "appartement": {
+  "pos": "noun",
+  "scene": "a hamster sitting on the floor of a small apartment room with a sofa, a window and a door",
+  "action": "The hamster looks around the room.",
+  "check": "a hamster in an apartment",
+  "guid": "frt5d615639e84e",
+  "rank": 1469,
+  "by": "Claude 12/25 (#1721: recipe from before 12/23, in-place small actions)"
+ },
+ "balle": {
+  "pos": "noun",
+  "scene": "a hamster sitting next to a small red ball on a wooden floor",
+  "action": "The hamster nudges the ball with its nose.",
+  "check": "a hamster next to a ball",
+  "guid": "frt7b698e78f022",
+  "rank": 1496,
+  "by": "Claude 12/25 (#1721: recipe from before 12/23, in-place small actions)"
+ },
+ "bibliothèque": {
+  "pos": "noun",
+  "scene": "a hamster sitting in front of tall wooden bookshelves full of books",
+  "action": "The hamster looks up at the books.",
+  "check": "a hamster in a library",
+  "guid": "frt48551530887c",
+  "rank": 1498,
+  "by": "Claude 12/25 (#1721: recipe from before 12/23, in-place small actions)"
+ },
+ "forêt": {
+  "pos": "noun",
+  "scene": "a hamster sitting on moss in a green forest with tall trees",
+  "action": "The hamster looks up at the tall trees.",
+  "check": "a hamster in a forest",
+  "guid": "frta0f7077cfd4e",
+  "rank": 1504,
+  "by": "Claude 12/25 (#1721: recipe from before 12/23, in-place small actions)"
+ },
+ "orange": {
+  "pos": "noun",
+  "scene": "a hamster sitting next to one big orange fruit on a table",
+  "action": "The hamster sniffs the orange.",
+  "check": "a hamster next to an orange",
+  "guid": "frtef0ebbb77298",
+  "rank": 1514,
+  "by": "Claude 12/25 (#1721: recipe from before 12/23, in-place small actions)"
+ },
+ "dessin": {
+  "pos": "noun",
+  "scene": "a hamster sitting next to a sheet of paper with a colourful drawing and some crayons",
+  "action": "The hamster looks down at the drawing.",
+  "check": "a hamster next to a drawing",
+  "guid": "frt1e7dbf7a26a2",
+  "rank": 1526,
+  "by": "Claude 12/25 (#1721: recipe from before 12/23, in-place small actions)"
+ },
+ "étoile": {
+  "pos": "noun",
+  "scene": "a hamster sitting on a hill at night under a big bright star in the dark sky",
+  "action": "The hamster looks up at the star.",
+  "check": "a hamster looking at a star",
+  "guid": "frt36a0f3a5f185",
+  "rank": 1549,
+  "by": "Claude 12/25 (#1721: recipe from before 12/23, in-place small actions)"
+ },
+ "chaleur": {
+  "pos": "noun",
+  "scene": "a hamster sitting on hot sand under a blazing sun, cheeks red",
+  "action": "The hamster pants a little in the heat.",
+  "check": "a hamster feeling the heat",
+  "guid": "frt83cd2ecdfcd8",
+  "rank": 1552,
+  "by": "Claude 12/25 (#1721: recipe from before 12/23, in-place small actions)"
+ },
+ "arbre": {
+  "pos": "noun",
+  "scene": "a hamster sitting at the foot of a big tree with a thick trunk",
+  "action": "The hamster looks up at the tree.",
+  "check": "a hamster next to a tree",
+  "guid": "frt0d359deb804f",
+  "rank": 1577,
+  "by": "Claude 12/25 (#1721: recipe from before 12/23, in-place small actions)"
+ },
+ "pluie": {
+  "pos": "noun",
+  "scene": "a hamster sitting under a big green leaf while rain falls around it",
+  "action": "The hamster watches the rain fall.",
+  "check": "a hamster in the rain",
+  "guid": "frt622c995322e7",
+  "rank": 1624,
+  "by": "Claude 12/25 (#1721: recipe from before 12/23, in-place small actions)"
+ },
+ "caisse": {
+  "pos": "noun",
+  "scene": "a hamster sitting next to a wooden crate",
+  "action": "The hamster sniffs the wooden crate.",
+  "check": "a hamster next to a crate",
+  "guid": "frtabecdd24c34f",
+  "rank": 1684,
+  "by": "Claude 12/25 (#1721: recipe from before 12/23, in-place small actions)"
+ },
+ "casser": {
+  "pos": "verb",
+  "scene": "a hamster sitting next to a broken plate in pieces on the floor",
+  "action": "The hamster looks down at the broken pieces.",
+  "check": "a hamster next to a broken plate",
+  "guid": "frta7e02ae67e3d",
+  "rank": 1685,
+  "by": "Claude 12/25 (#1721: recipe from before 12/23, in-place small actions)"
+ },
+ "portrait": {
+  "pos": "noun",
+  "scene": "a hamster sitting next to a framed portrait painting of a hamster on a wall",
+  "action": "The hamster looks up at the portrait.",
+  "check": "a hamster next to a portrait",
+  "guid": "frt25c604887316",
+  "rank": 1758,
+  "by": "Claude 12/25 (#1721: recipe from before 12/23, in-place small actions)"
+ },
+ "chocolat": {
+  "pos": "noun",
+  "scene": "a hamster sitting next to a big bar of chocolate on a table",
+  "action": "The hamster sniffs the chocolate bar.",
+  "check": "a hamster next to chocolate",
+  "guid": "frt14b10468a32d",
+  "rank": 1796,
+  "by": "Claude 12/25 (#1721: recipe from before 12/23, in-place small actions)"
+ },
+ "os": {
+  "pos": "noun",
+  "scene": "a hamster sitting next to a big white bone on the ground",
+  "action": "The hamster sniffs the bone.",
+  "check": "a hamster next to a bone",
+  "guid": "frt999a3419d995",
+  "rank": 1812,
+  "by": "Claude 12/25 (#1721: recipe from before 12/23, in-place small actions)"
+ },
+ "pause": {
+  "pos": "noun",
+  "scene": "a hamster sitting back in a tiny armchair next to a cup of tea",
+  "action": "The hamster relaxes and blinks slowly.",
+  "check": "a hamster taking a break",
+  "guid": "frtef8d29955a72",
+  "rank": 1870,
+  "by": "Claude 12/25 (#1721: recipe from before 12/23, in-place small actions)"
+ },
+ "foot": {
+  "pos": "noun",
+  "scene": "a hamster sitting next to a football on green grass",
+  "action": "The hamster nudges the football with its nose.",
+  "check": "a hamster next to a football",
+  "guid": "frt32cb9138ce24",
+  "rank": 1920,
+  "by": "Claude 12/25 (#1721: recipe from before 12/23, in-place small actions)"
+ },
+ "oiseau": {
+  "pos": "noun",
+  "scene": "a hamster sitting on the ground looking at a small bird perched on a branch above",
+  "action": "The hamster looks up at the bird.",
+  "check": "a hamster looking at a bird",
+  "guid": "frt5ace7a530d46",
+  "rank": 1983,
+  "by": "Claude 12/25 (#1721: recipe from before 12/23, in-place small actions)"
+ },
+ "oreille": {
+  "pos": "noun",
+  "scene": "a hamster sitting on a table, its round ears big and clear",
+  "action": "The hamster wiggles its round ears.",
+  "check": "a hamster wiggling its ears",
+  "guid": "frt9c3fdd470cac",
+  "rank": 1984,
+  "by": "Claude 12/25 (#1721: recipe from before 12/23, in-place small actions)"
+ }
+}
