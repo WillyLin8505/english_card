@@ -519,3 +519,6 @@ A 疊字 151 張可用 150；B 情境圖 189 張第一輪約 77 % 過關。新�
 - `batch.py` 的構圖檢查（shot / place / pose）只在 `--noshrink` 時才跑；舊畫法分鏡沒有這三個欄位。
 - 重做的檔名不能和卡片上的舊檔同名（Anki 用檔名快取）：這批用 `_q2.webp`，`replaces` 填舊的 `_q.webp`。
 - `batch.py` 產生的 review_sheet 只有 3 格；交付前用 `python strip6.py <set> review` 換成每支 6 格。
+- **判定標準（Manager 12/25 驗收 #1721 後）**：「東西中途消失」（領結、聽診器、麵包）、「畫面裡看不出字義」（boîte 沒有盒子）、
+  「毛色中途變深或變淺」都算不過，不能列成「偏弱」放行。26 支裡因此被擋 6 支（`delivery_mgr/held_by_manager.json`）。
+  沒有「可用但偏弱」這一級：拿不準就判不過。

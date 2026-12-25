@@ -48,7 +48,7 @@ window.SITE_CONFIG = {
         native: "en",
         words: 2000,
         examplesPerWord: 10,
-        animations: 424,          // words that already have a mascot animation (more every month)
+        animations: 444,          // words that already have a mascot animation (more every month)
         sampleWords: 200,
         demoWords: ["manger", "boire", "lire"],   // real cards in samples/cards.js
         stores: ["sample", "patreon"]   // owner 12/25: English platforms first, Patreon only (vocus waits for a Chinese-gloss deck)

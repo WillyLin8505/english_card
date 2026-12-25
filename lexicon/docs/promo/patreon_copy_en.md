@@ -2,7 +2,7 @@
 
 主人 12/25 決定：只推法語倉鼠牌組、先主打英文、免費 200 字、Patreon 月訂閱、每月持續出新字。
 頁面：https://www.patreon.com/c/willylin360 。下面每段可以直接貼；`{…}` 是上架前要換成實際數字或連結的地方。
-數字來源：12/25 word_check（2000 字、合格動畫 424 個；另有 111 個未過審動畫不算進宣傳數字）。
+數字來源：12/25 word_check（2000 字、合格動畫 444 個；另有 111 個未過審動畫不算進宣傳數字）。
 
 ---
 
@@ -78,7 +78,7 @@ The text is CC BY-SA 4.0 — share it freely. Credits are inside the deck.
 
 | 佔位 | 內容 | 狀態 |
 |---|---|---|
-| `{anim_count}` | 合格動畫數，目前 424 | 上架當天再看一次 word_check |
+| `{anim_count}` | 合格動畫數，目前 444 | 上架當天再看一次 word_check |
 | `{free_deck_link}` | 免費 200 字版下載連結（AnkiWeb 或推廣頁） | 免費版還在做 |
 | `{latest_post_link}` | 最新一期的訂閱者貼文 | 第一期發布後才有 |
 
