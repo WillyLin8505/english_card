@@ -19,15 +19,15 @@
  },
  "e40d3f857dde": {
   "pos": "noun",
-  "scene": "a hamster reading (a colourful glossy magazine:1.4)",
+  "scene": "a golden orange hamster reading (a big glossy magazine with a colourful photo cover:1.4), plain background",
   "action": "The hamster stays still.",
-  "check": "a hamster reading (a colourful glossy magazine:1.4)"
+  "check": "a golden orange hamster reading (a big glossy magazine with a colourful photo cover:1.4), plain background"
  },
  "c6f3f6fbd832": {
   "pos": "noun",
-  "scene": "a hamster seen from behind looking at (a huge spiral galaxy in the night sky:1.4)",
+  "scene": "a golden orange hamster under (a huge spiral galaxy and stars in the night sky:1.4)",
   "action": "The hamster stays still.",
-  "check": "a hamster seen from behind looking at (a huge spiral galaxy in the night sky:1.4)"
+  "check": "a golden orange hamster under (a huge spiral galaxy and stars in the night sky:1.4)"
  },
  "625f139d6ccd": {
   "pos": "noun",
@@ -37,9 +37,9 @@
  },
  "32ad662ee53a": {
   "pos": "noun",
-  "scene": "a hamster in front of (a big computer monitor with a glowing screen:1.4)",
+  "scene": "a golden orange hamster next to (a big computer monitor with a bright glowing screen:1.4), plain background",
   "action": "The hamster stays still.",
-  "check": "a hamster in front of (a big computer monitor with a glowing screen:1.4)"
+  "check": "a golden orange hamster next to (a big computer monitor with a bright glowing screen:1.4), plain background"
  },
  "c8c1951820cb": {
   "pos": "noun",
@@ -55,9 +55,9 @@
  },
  "042ebebbb4bb": {
   "pos": "noun",
-  "scene": "a hamster next to (a wooden rocking horse toy:1.4)",
+  "scene": "a golden orange hamster standing next to (a small wooden rocking horse toy:1.3), plain background",
   "action": "The hamster stays still.",
-  "check": "a hamster next to (a wooden rocking horse toy:1.4)"
+  "check": "a golden orange hamster standing next to (a small wooden rocking horse toy:1.3), plain background"
  },
  "4f8278c89ad1": {
   "pos": "noun",
@@ -91,9 +91,9 @@
  },
  "ae0de9e32bf6": {
   "pos": "noun",
-  "scene": "a hamster at a school desk with (a test paper and a pencil:1.4), a wall clock behind",
+  "scene": "a nervous golden orange hamster at a small school desk holding a pencil over (a test paper with check boxes:1.4), a wall clock behind",
   "action": "The hamster stays still.",
-  "check": "a hamster at a school desk with (a test paper and a pencil:1.4), a wall clock behind"
+  "check": "a nervous golden orange hamster at a small school desk holding a pencil over (a test paper with check boxes:1.4), a wall clock behind"
  },
  "9a72a2ae58be": {
   "pos": "noun",
@@ -115,9 +115,9 @@
  },
  "7cf16a96277a": {
   "pos": "noun",
-  "scene": "a hamster next to (a pink model of a brain on a stand:1.4)",
+  "scene": "a golden orange hamster standing beside (a small pink brain model on a stand:1.3), plain background",
   "action": "The hamster stays still.",
-  "check": "a hamster next to (a pink model of a brain on a stand:1.4)"
+  "check": "a golden orange hamster standing beside (a small pink brain model on a stand:1.3), plain background"
  },
  "b1a82c201492": {
   "pos": "noun",
@@ -187,9 +187,9 @@
  },
  "22fc160f06e8": {
   "pos": "noun",
-  "scene": "a hamster next to (a teddy bear and colourful wooden toy blocks:1.4)",
+  "scene": "a golden orange hamster holding a baby bottle next to (colourful wooden toy blocks and a rattle:1.4), plain background",
   "action": "The hamster stays still.",
-  "check": "a hamster next to (a teddy bear and colourful wooden toy blocks:1.4)"
+  "check": "a golden orange hamster holding a baby bottle next to (colourful wooden toy blocks and a rattle:1.4), plain background"
  },
  "c24e7ba8de52": {
   "pos": "noun",
@@ -253,15 +253,15 @@
  },
  "0ca2722ecafc": {
   "pos": "noun",
-  "scene": "a hamster explorer on an adventure",
+  "scene": "a golden orange hamster wearing (an explorer hat and a tiny backpack:1.4) holding a treasure map in a jungle",
   "action": "The hamster stays still.",
-  "check": "a hamster explorer on an adventure"
+  "check": "a golden orange hamster wearing (an explorer hat and a tiny backpack:1.4) holding a treasure map in a jungle"
  },
  "2a9635a377a7": {
   "pos": "noun",
-  "scene": "a hamster with (a white bandage wrapped around one paw:1.4)",
+  "scene": "a sad golden orange hamster with (a white bandage wrapped around its head and a plaster on its cheek:1.4), plain background",
   "action": "The hamster stays still.",
-  "check": "a hamster with (a white bandage wrapped around one paw:1.4)"
+  "check": "a sad golden orange hamster with (a white bandage wrapped around its head and a plaster on its cheek:1.4), plain background"
  },
  "3f0d52903e47": {
   "pos": "noun",
@@ -319,15 +319,15 @@
  },
  "24ec7af777d6": {
   "pos": "noun",
-  "scene": "a hamster wearing a cap with (a whistle around its neck and a clipboard:1.4) on a sports field",
+  "scene": "a golden orange hamster wearing a red cap with (a silver whistle hanging around its neck:1.4) holding a clipboard, on a sports field",
   "action": "The hamster stays still.",
-  "check": "a hamster wearing a cap with (a whistle around its neck and a clipboard:1.4) on a sports field"
+  "check": "a golden orange hamster wearing a red cap with (a silver whistle hanging around its neck:1.4) holding a clipboard, on a sports field"
  },
  "f3e6eea66cb0": {
   "pos": "noun",
-  "scene": "a hamster playing (a small drum with two drumsticks:1.4)",
+  "scene": "a golden orange hamster (playing a small red drum with two wooden drumsticks:1.5), plain background",
   "action": "The hamster stays still.",
-  "check": "a hamster playing (a small drum with two drumsticks:1.4)"
+  "check": "a golden orange hamster (playing a small red drum with two wooden drumsticks:1.5), plain background"
  },
  "f158806ce66c": {
   "pos": "noun",
@@ -355,9 +355,9 @@
  },
  "8ee259e1afb2": {
   "pos": "noun",
-  "scene": "a hamster holding (a black and white movie clapperboard:1.4)",
+  "scene": "a golden orange hamster holding (a black and white movie clapperboard:1.4), plain background",
   "action": "The hamster stays still.",
-  "check": "a hamster holding (a black and white movie clapperboard:1.4)"
+  "check": "a golden orange hamster holding (a black and white movie clapperboard:1.4), plain background"
  },
  "124ede6e7ef6": {
   "pos": "noun",
@@ -391,9 +391,9 @@
  },
  "bf7c3245fdb2": {
   "pos": "noun",
-  "scene": "a hamster balancing on (a stack of smooth round stones:1.4)",
+  "scene": "a golden orange hamster balancing on top of (a tall tower of five stacked round stones:1.4), plain background",
   "action": "The hamster stays still.",
-  "check": "a hamster balancing on (a stack of smooth round stones:1.4)"
+  "check": "a golden orange hamster balancing on top of (a tall tower of five stacked round stones:1.4), plain background"
  },
  "4d02cb102151": {
   "pos": "noun",
@@ -409,15 +409,15 @@
  },
  "8b64d9917be8": {
   "pos": "noun",
-  "scene": "a hamster next to (an archery target with an arrow in the bullseye:1.4)",
+  "scene": "a golden orange hamster standing beside (a round archery target on a stand with one arrow in the bullseye:1.4), plain background",
   "action": "The hamster stays still.",
-  "check": "a hamster next to (an archery target with an arrow in the bullseye:1.4)"
+  "check": "a golden orange hamster standing beside (a round archery target on a stand with one arrow in the bullseye:1.4), plain background"
  },
  "bc109fb07604": {
   "pos": "noun",
-  "scene": "a hamster with a mobile phone",
+  "scene": "a golden orange hamster holding (a small mobile phone to its ear:1.4), plain background",
   "action": "The hamster stays still.",
-  "check": "a hamster with a mobile phone"
+  "check": "a golden orange hamster holding (a small mobile phone to its ear:1.4), plain background"
  },
  "87222c0a3702": {
   "pos": "noun",
@@ -433,15 +433,15 @@
  },
  "9e71a9610b95": {
   "pos": "noun",
-  "scene": "a hamster next to (a metal waste bin with crumpled paper balls:1.4)",
+  "scene": "a golden orange hamster dropping (a crumpled paper ball into a metal waste bin:1.4), plain background",
   "action": "The hamster stays still.",
-  "check": "a hamster next to (a metal waste bin with crumpled paper balls:1.4)"
+  "check": "a golden orange hamster dropping (a crumpled paper ball into a metal waste bin:1.4), plain background"
  },
  "d8e7889130eb": {
   "pos": "noun",
-  "scene": "a hamster with a big block",
+  "scene": "a golden orange hamster next to (a big wooden block cube:1.4), plain background",
   "action": "The hamster stays still.",
-  "check": "a hamster with a big block"
+  "check": "a golden orange hamster next to (a big wooden block cube:1.4), plain background"
  },
  "4d18900af5fb": {
   "pos": "noun",
@@ -469,9 +469,9 @@
  },
  "ffd3b9458b23": {
   "pos": "noun",
-  "scene": "a hamster with a very heavy weight",
+  "scene": "a tired sweating golden orange hamster pushing (a huge black iron kettlebell weight much bigger than itself:1.4), plain background",
   "action": "The hamster stays still.",
-  "check": "a hamster with a very heavy weight"
+  "check": "a tired sweating golden orange hamster pushing (a huge black iron kettlebell weight much bigger than itself:1.4), plain background"
  },
  "38464bf083d9": {
   "pos": "noun",
@@ -493,15 +493,15 @@
  },
  "e37e19ee167e": {
   "pos": "noun",
-  "scene": "a hamster next to (a shiny red toy car:1.4)",
+  "scene": "a golden orange hamster next to (a shiny red car:1.5), plain background",
   "action": "The hamster stays still.",
-  "check": "a hamster next to (a shiny red toy car:1.4)"
+  "check": "a golden orange hamster next to (a shiny red car:1.5), plain background"
  },
  "ae53d2c5ff4a": {
   "pos": "noun",
-  "scene": "a hamster looking at a fire",
+  "scene": "a scared golden orange hamster in front of (a small house on fire with big flames and smoke:1.4)",
   "action": "The hamster stays still.",
-  "check": "a hamster looking at a fire"
+  "check": "a scared golden orange hamster in front of (a small house on fire with big flames and smoke:1.4)"
  },
  "07754aa82bc9": {
   "pos": "noun",

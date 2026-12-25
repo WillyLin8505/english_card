@@ -7,9 +7,9 @@
  },
  "ff4ffe2e1e27": {
   "pos": "noun",
-  "scene": "a hamster moving the beads of (a wooden abacus:1.4)",
+  "scene": "a golden orange hamster next to (a wooden abacus with coloured beads:1.4), plain background",
   "action": "The hamster stays still.",
-  "check": "a hamster moving the beads of (a wooden abacus:1.4)"
+  "check": "a golden orange hamster next to (a wooden abacus with coloured beads:1.4), plain background"
  },
  "b4d023053408": {
   "pos": "noun",
@@ -19,21 +19,21 @@
  },
  "df9880c5b61e": {
   "pos": "noun",
-  "scene": "a worried hamster looking at (a broken flower pot in pieces on the floor, soil spilled:1.4)",
+  "scene": "a worried golden orange hamster looking at (a broken clay flower pot in pieces:1.4), plain background",
   "action": "The hamster stays still.",
-  "check": "a worried hamster looking at (a broken flower pot in pieces on the floor, soil spilled:1.4)"
+  "check": "a worried golden orange hamster looking at (a broken clay flower pot in pieces:1.4), plain background"
  },
  "dca1f42bf922": {
   "pos": "noun",
-  "scene": "a hamster with (a glowing light bulb above its head:1.4), dark background",
+  "scene": "a golden orange hamster, (one big glowing light bulb floating right above its head:1.5), plain dark background",
   "action": "The hamster stays still.",
-  "check": "a hamster with (a glowing light bulb above its head:1.4), dark background"
+  "check": "a golden orange hamster, (one big glowing light bulb floating right above its head:1.5), plain dark background"
  },
  "793512c380c2": {
   "pos": "noun",
-  "scene": "a hamster sitting (on top of a big red mushroom:1.4)",
+  "scene": "a golden orange hamster sitting (on top of a tall stack of books:1.4), plain background",
   "action": "The hamster stays still.",
-  "check": "a hamster sitting (on top of a big red mushroom:1.4)"
+  "check": "a golden orange hamster sitting (on top of a tall stack of books:1.4), plain background"
  },
  "627841ce611e": {
   "pos": "noun",
@@ -49,9 +49,9 @@
  },
  "786e97b3ee9f": {
   "pos": "noun",
-  "scene": "a hamster next to (a football inside a white goal net:1.4) on green grass",
+  "scene": "a golden orange hamster next to (a football in front of a white goal net:1.4) on green grass",
   "action": "The hamster stays still.",
-  "check": "a hamster next to (a football inside a white goal net:1.4) on green grass"
+  "check": "a golden orange hamster next to (a football in front of a white goal net:1.4) on green grass"
  },
  "01e3f654ba82": {
   "pos": "noun",
@@ -73,9 +73,9 @@
  },
  "fafec1e5ff94": {
   "pos": "noun",
-  "scene": "a strong hamster lifting (a small black dumbbell above its head:1.4)",
+  "scene": "a strong golden orange hamster (lifting a barbell with two black weights above its head:1.4), plain background",
   "action": "The hamster stays still.",
-  "check": "a strong hamster lifting (a small black dumbbell above its head:1.4)"
+  "check": "a strong golden orange hamster (lifting a barbell with two black weights above its head:1.4), plain background"
  },
  "4ff404fe62c3": {
   "pos": "noun",
@@ -85,9 +85,9 @@
  },
  "c7c3a89c77d3": {
   "pos": "noun",
-  "scene": "a hamster looking through (a big magnifying glass:1.4)",
+  "scene": "a golden orange hamster holding (a magnifying glass with a handle:1.4) looking at an open book, plain background",
   "action": "The hamster stays still.",
-  "check": "a hamster looking through (a big magnifying glass:1.4)"
+  "check": "a golden orange hamster holding (a magnifying glass with a handle:1.4) looking at an open book, plain background"
  },
  "19d1a47fd373": {
   "pos": "noun",
@@ -127,9 +127,9 @@
  },
  "1f71e0f4ac9b": {
   "pos": "noun",
-  "scene": "a happy hamster (waving one paw:1.3) at a window with morning sunrise",
+  "scene": "a happy golden orange hamster (raising one paw high and waving:1.4), morning sun rising behind, plain background",
   "action": "The hamster stays still.",
-  "check": "a happy hamster (waving one paw:1.3) at a window with morning sunrise"
+  "check": "a happy golden orange hamster (raising one paw high and waving:1.4), morning sun rising behind, plain background"
  },
  "050d859cf653": {
   "pos": "noun",
@@ -175,9 +175,9 @@
  },
  "5edec24424bc": {
   "pos": "noun",
-  "scene": "a happy hamster on (the top step of a winners podium:1.3) holding a gold trophy",
+  "scene": "a happy golden orange hamster holding (a gold star trophy:1.4), confetti falling, plain background",
   "action": "The hamster stays still.",
-  "check": "a happy hamster on (the top step of a winners podium:1.3) holding a gold trophy"
+  "check": "a happy golden orange hamster holding (a gold star trophy:1.4), confetti falling, plain background"
  },
  "fa7b875b0c26": {
   "pos": "noun",
@@ -187,9 +187,9 @@
  },
  "a5197f10266a": {
   "pos": "noun",
-  "scene": "a hamster in (a green forest with ferns, moss and a small stream:1.4)",
+  "scene": "a golden orange hamster in (a green forest with ferns, moss and a small stream:1.4)",
   "action": "The hamster stays still.",
-  "check": "a hamster in (a green forest with ferns, moss and a small stream:1.4)"
+  "check": "a golden orange hamster in (a green forest with ferns, moss and a small stream:1.4)"
  },
  "f879cd3beec8": {
   "pos": "noun",
@@ -199,9 +199,9 @@
  },
  "a4bef72d6cc2": {
   "pos": "noun",
-  "scene": "a hamster looking at (a row of green apples with one red apple among them:1.4)",
+  "scene": "a golden orange hamster next to (a row of green apples and one single red apple:1.4), plain background",
   "action": "The hamster stays still.",
-  "check": "a hamster looking at (a row of green apples with one red apple among them:1.4)"
+  "check": "a golden orange hamster next to (a row of green apples and one single red apple:1.4), plain background"
  },
  "a3f3a0e7cff1": {
   "pos": "noun",
@@ -235,9 +235,9 @@
  },
  "29fcf797ffdc": {
   "pos": "noun",
-  "scene": "a happy hamster crossing (a finish line ribbon:1.3) with confetti falling",
+  "scene": "a happy golden orange hamster wearing (a green laurel wreath on its head:1.4) with both paws raised, confetti falling, plain background",
   "action": "The hamster stays still.",
-  "check": "a happy hamster crossing (a finish line ribbon:1.3) with confetti falling"
+  "check": "a happy golden orange hamster wearing (a green laurel wreath on its head:1.4) with both paws raised, confetti falling, plain background"
  },
  "63ef7a06389e": {
   "pos": "noun",
@@ -253,9 +253,9 @@
  },
  "bc5a1e45debc": {
   "pos": "noun",
-  "scene": "a hamster running under (a finish line banner with black and white checkered flags:1.4)",
+  "scene": "a golden orange hamster under (a finish line arch with a black and white checkered banner:1.4) on a running track",
   "action": "The hamster stays still.",
-  "check": "a hamster running under (a finish line banner with black and white checkered flags:1.4)"
+  "check": "a golden orange hamster under (a finish line arch with a black and white checkered banner:1.4) on a running track"
  },
  "767013ce0ee0": {
   "pos": "noun",
@@ -265,9 +265,9 @@
  },
  "f67a1883f392": {
   "pos": "noun",
-  "scene": "a hamster with (a tiny brown suitcase and a globe:1.4)",
+  "scene": "a golden orange hamster next to (a brown suitcase and a world globe:1.4), plain background",
   "action": "The hamster stays still.",
-  "check": "a hamster with (a tiny brown suitcase and a globe:1.4)"
+  "check": "a golden orange hamster next to (a brown suitcase and a world globe:1.4), plain background"
  },
  "5efc363c4161": {
   "pos": "noun",
@@ -277,9 +277,9 @@
  },
  "ac1198b3575e": {
   "pos": "noun",
-  "scene": "a hamster next to (a rolled paper scroll with a red wax seal and a pen:1.4)",
+  "scene": "a golden orange hamster next to (a paper contract sheet with a signature and a fountain pen:1.4), plain background",
   "action": "The hamster stays still.",
-  "check": "a hamster next to (a rolled paper scroll with a red wax seal and a pen:1.4)"
+  "check": "a golden orange hamster next to (a paper contract sheet with a signature and a fountain pen:1.4), plain background"
  },
  "16a0fb48706c": {
   "pos": "noun",
@@ -337,9 +337,9 @@
  },
  "0323809aff09": {
   "pos": "noun",
-  "scene": "a hamster looking at (an open photo album:1.4)",
+  "scene": "a golden orange hamster next to (an open photo album with many small photos on its pages:1.4), plain background",
   "action": "The hamster stays still.",
-  "check": "a hamster looking at (an open photo album:1.4)"
+  "check": "a golden orange hamster next to (an open photo album with many small photos on its pages:1.4), plain background"
  },
  "c8a0463808e9": {
   "pos": "noun",
@@ -361,9 +361,9 @@
  },
  "d2005cc206cc": {
   "pos": "noun",
-  "scene": "a hamster next to (a big smartphone with colourful app icons on its screen:1.4)",
+  "scene": "a golden orange hamster next to (a big smartphone showing a grid of colourful square app icons on a bright screen:1.5), plain background",
   "action": "The hamster stays still.",
-  "check": "a hamster next to (a big smartphone with colourful app icons on its screen:1.4)"
+  "check": "a golden orange hamster next to (a big smartphone showing a grid of colourful square app icons on a bright screen:1.5), plain background"
  },
  "736a22d1cc1b": {
   "pos": "noun",
@@ -415,9 +415,9 @@
  },
  "6f570279f567": {
   "pos": "noun",
-  "scene": "a hamster seen from behind looking at (a big fairy tale castle on a hill:1.4)",
+  "scene": "a golden orange hamster in front of (a big fairy tale castle on a green hill:1.4)",
   "action": "The hamster stays still.",
-  "check": "a hamster seen from behind looking at (a big fairy tale castle on a hill:1.4)"
+  "check": "a golden orange hamster in front of (a big fairy tale castle on a green hill:1.4)"
  },
  "ed04372d5791": {
   "pos": "noun",
@@ -445,9 +445,9 @@
  },
  "2ae0261c9f25": {
   "pos": "noun",
-  "scene": "a surprised hamster opening (a wooden treasure chest glowing with golden light:1.4)",
+  "scene": "a surprised golden orange hamster next to (an open treasure chest full of shining gold, lid wide open:1.5), plain background",
   "action": "The hamster stays still.",
-  "check": "a surprised hamster opening (a wooden treasure chest glowing with golden light:1.4)"
+  "check": "a surprised golden orange hamster next to (an open treasure chest full of shining gold, lid wide open:1.5), plain background"
  },
  "bb2434d2fd7d": {
   "pos": "noun",
@@ -469,15 +469,15 @@
  },
  "6fbf8331a583": {
   "pos": "noun",
-  "scene": "a hamster sitting (underneath a wooden table:1.4), table above its head",
+  "scene": "a golden orange hamster (hiding underneath a small wooden table, the table top right above its head:1.5), plain background",
   "action": "The hamster stays still.",
-  "check": "a hamster sitting (underneath a wooden table:1.4), table above its head"
+  "check": "a golden orange hamster (hiding underneath a small wooden table, the table top right above its head:1.5), plain background"
  },
  "7f37c5a22979": {
   "pos": "noun",
-  "scene": "a hamster looking at (a tiny baby cradle with a blue blanket:1.4)",
+  "scene": "a golden orange hamster next to (a big cracked egg with a tiny yellow chick hatching out of it:1.4), plain background",
   "action": "The hamster stays still.",
-  "check": "a hamster looking at (a tiny baby cradle with a blue blanket:1.4)"
+  "check": "a golden orange hamster next to (a big cracked egg with a tiny yellow chick hatching out of it:1.4), plain background"
  },
  "94ee62bbca71": {
   "pos": "noun",
@@ -487,9 +487,9 @@
  },
  "cd6c3926e166": {
   "pos": "noun",
-  "scene": "a hamster next to (a stack of blank white paper sheets:1.4)",
+  "scene": "a golden orange hamster next to (a tall stack of white paper sheets:1.5), plain background",
   "action": "The hamster stays still.",
-  "check": "a hamster next to (a stack of blank white paper sheets:1.4)"
+  "check": "a golden orange hamster next to (a tall stack of white paper sheets:1.5), plain background"
  },
  "e333d1ce5f25": {
   "pos": "noun",
@@ -535,9 +535,9 @@
  },
  "2037de437c80": {
   "pos": "noun",
-  "scene": "a hamster next to (a glass display box of colourful butterflies pinned in rows:1.4)",
+  "scene": "a golden orange hamster next to (a stamp collection album with rows of colourful postage stamps:1.4), plain background",
   "action": "The hamster stays still.",
-  "check": "a hamster next to (a glass display box of colourful butterflies pinned in rows:1.4)"
+  "check": "a golden orange hamster next to (a stamp collection album with rows of colourful postage stamps:1.4), plain background"
  },
  "760fde0c7d8d": {
   "pos": "noun",
