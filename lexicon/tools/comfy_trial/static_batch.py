@@ -1,7 +1,7 @@
 """Static pictures for abstract words in batches (card #1717, owner 12/25: A 疊字 + B 情境圖, no contrast pictures).
 
 Words, class and storyboard come from abstract_plan.json (abstract_plan_src.py). One SDXL still per word (same chibi
-hamster, --noshrink), numbers / symbols / signs pasted with PIL, never drawn by the model.
+hamster and recipe as the animations made before 12/23), numbers / symbols / signs pasted with PIL, never drawn by the model.
 
     python static_batch.py a1 draw        # stills of the current try that are missing (one ComfyUI session, GPU paced)
     python static_batch.py a1 sheet       # judge_NN.jpg (12 finished pictures each, badge already pasted)
@@ -65,19 +65,15 @@ class Set:
         return sc
 
     def scenes(self):
-        C = _rd(HERE / 'mascots' / 'hamster.json', {})['composition']
+        """Owner 12/25: back to the recipe from before 12/23 (the small chibi hamster of the first 1000 words): plain
+        storyboards without shot / place / pose, no --noshrink, so ltx100 draws the old full-body still."""
         out = {}
         for w in self.rows:
             sc = self.scene(w)
             if sc.startswith('RAW:'):
                 st, ww = self.rows[w]['storyboard'][1:].split('/')
-                v = dict(_rd(HERE / f'scenes{st}.json', {})[ww])
-                v['action'] = 'The hamster stays still.'
-            else:
-                s, pl, po = self.comp(w)
-                v = {'pos': 'noun', 'scene': f"{C['shot'][s]}, {C['place'][pl]}, {sc}", 'action': 'The hamster stays still.',
-                     'check': sc, 'shot': s, 'place': pl, 'pose': po}
-            out[self.key(w)] = v
+                sc = _rd(HERE / f'scenes{st}.json', {})[ww]['check']
+            out[self.key(w)] = {'pos': 'noun', 'scene': sc, 'action': 'The hamster stays still.', 'check': sc}
         _wr(HERE / f'scenes{self.set}.json', out)
         return out
 
@@ -85,15 +81,14 @@ class Set:
         return self.work / f'{self.key(w)}_s{self.tries.get(w, 0) if t is None else t}.png'
 
     def side(self, w):
-        v = self.scenes_cache[self.key(w)]
-        return 'left' if v.get('place') in ('right', 'far_right') else 'right'
+        return ('left', 'right')[list(self.rows).index(w) % 2]
 
 
 # ---------------------------------------------------------------- drawing
 
 def draw(S):
     S.scenes()
-    sys.argv = [sys.argv[0], 'x', '--set', S.set, '--paw', '--style', 'chibi', '--noshrink']
+    sys.argv = [sys.argv[0], 'x', '--set', S.set, '--paw', '--style', 'chibi']
     import ltx100 as L
     times = _rd(S.out / 'times.json', {})
     need = [w for w in S.rows if not S.still(w).exists()]
@@ -113,9 +108,17 @@ def draw(S):
 
 # ---------------------------------------------------------------- badges
 
+SYM = set('♪⚡☠☢✓✗↻⇄↩↗↘↕↑↓←→↔')  # only in Segoe UI Symbol (regular weight: drawn with a stroke to look bold)
+
+
 def _font(size, text=''):
-    sym = any(ord(c) > 0x2000 for c in text)
-    for f in (('seguisym.ttf',) if sym else ()) + ('arialbd.ttf', 'segoeuib.ttf'):
+    if SYM & set(text):
+        names = ('seguisym.ttf',)
+    elif any(ord(c) > 0x2000 for c in text):
+        names = ('segoeuib.ttf',)  # arrows, fractions, ≈ ≠ € − –
+    else:
+        names = ('arialbd.ttf', 'segoeuib.ttf')
+    for f in names:
         try:
             return ImageFont.truetype(FONTS + f, size)
         except Exception:
@@ -144,11 +147,12 @@ def text_badge(im, text, side, fill='white', ink=INK, outline=INK):
     n = len(text)
     size = 150 if n <= 2 else 120 if n <= 4 else 100 if n <= 7 else 76 if n <= 10 else 54
     f = _font(size, text)
+    sw = 3 if SYM & set(text) else 2 if any(ord(c) > 0x2000 for c in text) else 0
     d0 = ImageDraw.Draw(im)
-    x0, y0, x1, y1 = d0.textbbox((0, 0), text, font=f)
+    x0, y0, x1, y1 = d0.textbbox((0, 0), text, font=f, stroke_width=sw)
     pad = 26
     dr, bx, by = _plate(im, x1 - x0 + 2 * pad, y1 - y0 + 2 * pad, side, fill, outline)
-    dr.text((bx + pad - x0, by + pad - y0), text, font=f, fill=ink)
+    dr.text((bx + pad - x0, by + pad - y0), text, font=f, fill=ink, stroke_width=sw, stroke_fill=ink)
 
 
 def strip_badge(im, labels, hi, side, cell=62):
@@ -318,6 +322,7 @@ def shape_badge(im, kind, side, arg=None):
         dr.ellipse((bx + 85, by + 70, bx + 145, by + 130), fill=INK)
 
 
+REFS = ['avocat', 'sac', 'tableau', 'prince']  # start stills from before 12/23 (batch 1001): the style to match
 WEEK = ['L', 'M', 'M', 'J', 'V', 'S', 'D']
 MONTHS = ['J', 'F', 'M', 'A', 'M', 'J', 'J', 'A', 'S', 'O', 'N', 'D']
 
@@ -414,12 +419,20 @@ def compose(S):
     ga = AD.deliver(dd, items, dropped, f'static_{S.name}', stats)
     cols, cw, ch, tx = 6, 320, 240, 74
     rows = math.ceil(len(cells) / cols)
-    sh = Image.new('RGB', (cols * (cw + 8) + 8, rows * (ch + tx + 8) + 46), 'white')
+    refs = [HERE / 'out2' / 'ltx1001_paw_chibi' / 'start' / f'{w}_0.png' for w in REFS]
+    refs = [p for p in refs if p.exists()]
+    top = 46 + (ch + 40 if refs else 0)  # owner 12/25: first row = start stills of animations already in the deck
+    sh = Image.new('RGB', (cols * (cw + 8) + 8, rows * (ch + tx + 8) + top), 'white')
     dr = ImageDraw.Draw(sh)
     dr.text((8, 6), f'抽象字靜態圖 {S.name}（#1717）  {"A 疊字／符號" if S.name[0] == "a" else "B 情境圖"}   可用 {len(ga)} / {len(cells)}',
             fill='black', font=_zh(24))
+    for i, p in enumerate(refs):
+        sh.paste(Image.open(p).convert('RGB').resize((cw, ch), Image.LANCZOS), (8 + i * (cw + 8), 46))
+    if refs:
+        dr.text((8 + len(refs) * (cw + 8), 60), '← 對照：牌組裡現有動畫的起始圖', fill=(0, 90, 170), font=_zh(22))
+        dr.text((8 + len(refs) * (cw + 8), 92), '（同一個模型、同一組倉鼠提示詞）', fill=(90, 90, 90), font=_zh(18))
     for i, (w, im) in enumerate(cells):
-        x, y = 8 + (i % cols) * (cw + 8), 46 + (i // cols) * (ch + tx + 8)
+        x, y = 8 + (i % cols) * (cw + 8), top + (i // cols) * (ch + tx + 8)
         sh.paste(im.resize((cw, ch), Image.LANCZOS), (x, y))
         ok = V[w]['ok']
         dr.text((x, y + ch + 1), w, fill='black', font=_zh(22))
