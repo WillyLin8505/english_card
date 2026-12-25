@@ -31,7 +31,10 @@ def _wr(p, o):
 
 
 def load(name):
-    plan = [r for r in _rd(HERE / 'abstract_plan.json', {})['words'] if r['class'] == name[0].upper()]
+    words = _rd(HERE / 'abstract_plan.json', {})['words']
+    if name == 'x1':  # the 11 words of the #1713 trial, redrawn in the old recipe (added after a1..b2 were split)
+        return {r['word']: r for r in words if r.get('extra')}
+    plan = [r for r in words if r['class'] == name[0].upper() and not r.get('extra')]
     half = (len(plan) + 1) // 2
     rows = plan[:half] if name[1] == '1' else plan[half:]
     return {r['word']: r for r in rows}
@@ -411,7 +414,7 @@ def compose(S):
         cells.append((w, im))
     times = _rd(S.out / 'times.json', {})
     secs = list(times.values())
-    stats = {'card': 1717, 'class': S.name[0].upper(), 'words': len(S.rows), 'stills_drawn': len(secs),
+    stats = {'card': 1717, 'class': 'A+B' if S.name == 'x1' else S.name[0].upper(), 'words': len(S.rows), 'stills_drawn': len(secs),
              'redraws': sum(S.tries.values()), 'first_try_ok': sum(1 for w in S.rows if V[w]['ok'] and not S.tries.get(w)),
              'seconds_per_still': round(sum(secs) / max(len(secs), 1), 1),
              'seconds_per_word': round(sum(secs) / max(len(S.rows), 1), 1), 'final_size': list(FINAL)}

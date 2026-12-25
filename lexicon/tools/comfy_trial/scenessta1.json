@@ -115,9 +115,9 @@
  },
  "9473d93666ab": {
   "pos": "noun",
-  "scene": "a hamster at a window at night, (dark blue night sky with a crescent moon:1.3), a lit candle",
+  "scene": "a golden orange hamster next to (a lit candle:1.3) in a dark room at night",
   "action": "The hamster stays still.",
-  "check": "a hamster at a window at night, (dark blue night sky with a crescent moon:1.3), a lit candle"
+  "check": "a golden orange hamster next to (a lit candle:1.3) in a dark room at night"
  },
  "04987fcab72a": {
   "pos": "noun",

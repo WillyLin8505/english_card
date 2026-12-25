@@ -365,6 +365,23 @@ lourd | =1801/lourd
 incendie | =1801/incendie
 """
 
+# the 11 usable words of the #1713 trial (drawn then in the 12/23 close-up recipe): redrawn in the old recipe as set x1
+EXTRA_A = """
+vingt | 20 | a golden orange hamster next to (a big pile of hazelnuts:1.3)
+cent | 100 | a golden orange hamster next to (a glass jar full of gold coins:1.4)
+mille | 1000 | a golden orange hamster in (a huge field of sunflowers:1.4)
+dix | 10 | a golden orange hamster next to (an open egg carton with white eggs:1.4)
+kilomètre | 1 km | a golden orange hamster sitting on a long straight country road
+pourquoi | ? | a golden orange hamster looking at (a closed wooden box:1.4)
+gratuit | 0 € | a golden orange hamster next to (a basket of red apples on a market stall:1.4)
+"""
+EXTRA_B = """
+danger | a golden orange hamster standing at (the edge of a high rocky cliff, deep canyon below:1.4)
+paix | a golden orange hamster sitting calmly in a sunny meadow next to (a small grey kitten:1.3), both calm
+solution | a golden orange hamster next to (a big glowing light bulb:1.4), dark background
+chance | a golden orange hamster holding (a green four leaf clover:1.4), green meadow
+"""
+
 # concrete words that never had an animation attempt (they sat on the no-animation list): listed only
 ANIM = {
     'souris': '具體名詞：倉鼠旁邊一隻電腦滑鼠（畫真老鼠會把倉鼠畫成老鼠），倉鼠推滑鼠',
@@ -390,6 +407,9 @@ def main():
     notes = json.load(open(HERE / 'out2' / 'abstract_plan' / 'notes_dump.json', encoding='utf-8'))['notes']
     todo = [n for n in notes if n['state'] != 'have']
     plan = {**parse(A, 'A'), **parse(B, 'B')}
+    extra = {**parse(EXTRA_A, 'A'), **parse(EXTRA_B, 'B')}
+    assert not set(extra) & set(plan)
+    plan.update(extra)
     for w, why in ANIM.items():
         plan[w] = {'class': 'anim', 'badge': None, 'scene': why}
     known = {n['word'] for n in todo}
@@ -399,7 +419,7 @@ def main():
     for n in sorted(todo, key=lambda n: int(n['rank'] or 0)):
         p = plan.get(n['word'], {'class': 'none', 'badge': None, 'scene': None})
         rows.append({'word': n['word'], 'guid': n['guid'], 'rank': int(n['rank'] or 0), 'pos': n['pos'], 'state': n['state'],
-                     'class': p['class'], 'overlay': p['badge'], 'storyboard': p['scene'],
+                     'class': p['class'], 'extra': n['word'] in extra, 'overlay': p['badge'], 'storyboard': p['scene'],
                      'replaces': n['media'] if n['state'] == 'marked' and p['class'] in 'AB' else None})
     cnt = Counter(r['class'] for r in rows)
     out = {'card': 1717, 'made': '2026-12-25', 'by': 'Claude · 影片 GIF',

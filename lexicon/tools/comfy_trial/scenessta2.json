@@ -31,9 +31,9 @@
  },
  "9bc4168b48f3": {
   "pos": "noun",
-  "scene": "a happy hamster hugging (a giant sunflower seed:1.4)",
+  "scene": "a happy hamster hugging (a big red heart shaped cushion:1.4)",
   "action": "The hamster stays still.",
-  "check": "a happy hamster hugging (a giant sunflower seed:1.4)"
+  "check": "a happy hamster hugging (a big red heart shaped cushion:1.4)"
  },
  "b9e3e514994d": {
   "pos": "noun",
@@ -49,9 +49,9 @@
  },
  "c794dfcb3494": {
   "pos": "noun",
-  "scene": "a hamster between (two identical red apples:1.4)",
+  "scene": "a hamster between (two identical red apples:1.4), nothing else, plain background",
   "action": "The hamster stays still.",
-  "check": "a hamster between (two identical red apples:1.4)"
+  "check": "a hamster between (two identical red apples:1.4), nothing else, plain background"
  },
  "17b81955e0bb": {
   "pos": "noun",
@@ -85,9 +85,9 @@
  },
  "0c669b2a4bc5": {
   "pos": "noun",
-  "scene": "a hamster next to (a wooden abacus:1.4)",
+  "scene": "a golden orange hamster sitting on a plain wooden table, soft plain background",
   "action": "The hamster stays still.",
-  "check": "a hamster next to (a wooden abacus:1.4)"
+  "check": "a golden orange hamster sitting on a plain wooden table, soft plain background"
  },
  "a6bbc9bcd5c5": {
   "pos": "noun",
@@ -109,9 +109,9 @@
  },
  "104082c0efcf": {
   "pos": "noun",
-  "scene": "a hamster on a long straight path, (a tiny house far away on the horizon:1.3)",
+  "scene": "a golden orange hamster sitting on a long straight country road",
   "action": "The hamster stays still.",
-  "check": "a hamster on a long straight path, (a tiny house far away on the horizon:1.3)"
+  "check": "a golden orange hamster sitting on a long straight country road"
  },
  "912a883ea50f": {
   "pos": "noun",
@@ -127,9 +127,9 @@
  },
  "79168829a42c": {
   "pos": "noun",
-  "scene": "a hamster next to (a round pie with one big slice missing:1.4) on a table",
+  "scene": "a golden orange hamster sitting on a plain wooden table, soft plain background",
   "action": "The hamster stays still.",
-  "check": "a hamster next to (a round pie with one big slice missing:1.4) on a table"
+  "check": "a golden orange hamster sitting on a plain wooden table, soft plain background"
  },
  "037b71794587": {
   "pos": "noun",
@@ -241,15 +241,15 @@
  },
  "e77a31599e99": {
   "pos": "noun",
-  "scene": "a hamster next to (a glass filled to the brim with water:1.4)",
+  "scene": "a golden orange hamster next to (a wooden bucket full of water:1.3)",
   "action": "The hamster stays still.",
-  "check": "a hamster next to (a glass filled to the brim with water:1.4)"
+  "check": "a golden orange hamster next to (a wooden bucket full of water:1.3)"
  },
  "7968a7071e51": {
   "pos": "noun",
-  "scene": "a hamster next to (a balance scale with two level pans:1.4)",
+  "scene": "a golden orange hamster sitting on a plain wooden table, soft plain background",
   "action": "The hamster stays still.",
-  "check": "a hamster next to (a balance scale with two level pans:1.4)"
+  "check": "a golden orange hamster sitting on a plain wooden table, soft plain background"
  },
  "4fd95a301ae3": {
   "pos": "noun",
@@ -307,9 +307,9 @@
  },
  "2ff59e0ce7fa": {
   "pos": "noun",
-  "scene": "a hamster at the side of a country road, (a toy car on the road:1.2)",
+  "scene": "a golden orange hamster sitting at the side of a country road",
   "action": "The hamster stays still.",
-  "check": "a hamster at the side of a country road, (a toy car on the road:1.2)"
+  "check": "a golden orange hamster sitting at the side of a country road"
  },
  "c11d422be883": {
   "pos": "noun",
@@ -361,9 +361,9 @@
  },
  "94d48000484a": {
   "pos": "noun",
-  "scene": "a hamster next to (a wooden abacus:1.4) on a school desk",
+  "scene": "a golden orange hamster sitting on a school desk next to a pencil",
   "action": "The hamster stays still.",
-  "check": "a hamster next to (a wooden abacus:1.4) on a school desk"
+  "check": "a golden orange hamster sitting on a school desk next to a pencil"
  },
  "e80df96d2c11": {
   "pos": "noun",

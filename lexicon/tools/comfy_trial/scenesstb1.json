@@ -1,0 +1,572 @@
+{
+ "3d54fd66df56": {
+  "pos": "noun",
+  "scene": "a hamster sitting (on top of a wooden box:1.4)",
+  "action": "The hamster stays still.",
+  "check": "a hamster sitting (on top of a wooden box:1.4)"
+ },
+ "ff4ffe2e1e27": {
+  "pos": "noun",
+  "scene": "a hamster moving the beads of (a wooden abacus:1.4)",
+  "action": "The hamster stays still.",
+  "check": "a hamster moving the beads of (a wooden abacus:1.4)"
+ },
+ "b4d023053408": {
+  "pos": "noun",
+  "scene": "a hamster next to (a wooden judge gavel and a thick book:1.4)",
+  "action": "The hamster stays still.",
+  "check": "a hamster next to (a wooden judge gavel and a thick book:1.4)"
+ },
+ "df9880c5b61e": {
+  "pos": "noun",
+  "scene": "a worried hamster looking at (a broken flower pot in pieces on the floor, soil spilled:1.4)",
+  "action": "The hamster stays still.",
+  "check": "a worried hamster looking at (a broken flower pot in pieces on the floor, soil spilled:1.4)"
+ },
+ "dca1f42bf922": {
+  "pos": "noun",
+  "scene": "a hamster with (a glowing light bulb above its head:1.4), dark background",
+  "action": "The hamster stays still.",
+  "check": "a hamster with (a glowing light bulb above its head:1.4), dark background"
+ },
+ "793512c380c2": {
+  "pos": "noun",
+  "scene": "a hamster sitting (on top of a big red mushroom:1.4)",
+  "action": "The hamster stays still.",
+  "check": "a hamster sitting (on top of a big red mushroom:1.4)"
+ },
+ "627841ce611e": {
+  "pos": "noun",
+  "scene": "a hamster holding (a big gold trophy cup:1.4)",
+  "action": "The hamster stays still.",
+  "check": "a hamster holding (a big gold trophy cup:1.4)"
+ },
+ "bed97175b06e": {
+  "pos": "noun",
+  "scene": "a hamster looking at (a big blue architect blueprint spread on a table:1.4)",
+  "action": "The hamster stays still.",
+  "check": "a hamster looking at (a big blue architect blueprint spread on a table:1.4)"
+ },
+ "786e97b3ee9f": {
+  "pos": "noun",
+  "scene": "a hamster next to (a football inside a white goal net:1.4) on green grass",
+  "action": "The hamster stays still.",
+  "check": "a hamster next to (a football inside a white goal net:1.4) on green grass"
+ },
+ "01e3f654ba82": {
+  "pos": "noun",
+  "scene": "a hamster reading (a big newspaper:1.4)",
+  "action": "The hamster stays still.",
+  "check": "a hamster reading (a big newspaper:1.4)"
+ },
+ "4f468a6824d6": {
+  "pos": "noun",
+  "scene": "a hamster wearing a beret painting on (a canvas on a wooden easel:1.4)",
+  "action": "The hamster stays still.",
+  "check": "a hamster wearing a beret painting on (a canvas on a wooden easel:1.4)"
+ },
+ "6d13004aeaa2": {
+  "pos": "noun",
+  "scene": "a hamster next to (a big closed golden padlock on a door:1.4)",
+  "action": "The hamster stays still.",
+  "check": "a hamster next to (a big closed golden padlock on a door:1.4)"
+ },
+ "fafec1e5ff94": {
+  "pos": "noun",
+  "scene": "a strong hamster lifting (a small black dumbbell above its head:1.4)",
+  "action": "The hamster stays still.",
+  "check": "a strong hamster lifting (a small black dumbbell above its head:1.4)"
+ },
+ "4ff404fe62c3": {
+  "pos": "noun",
+  "scene": "a hamster holding (a big magnifying glass over a paper map:1.4)",
+  "action": "The hamster stays still.",
+  "check": "a hamster holding (a big magnifying glass over a paper map:1.4)"
+ },
+ "c7c3a89c77d3": {
+  "pos": "noun",
+  "scene": "a hamster looking through (a big magnifying glass:1.4)",
+  "action": "The hamster stays still.",
+  "check": "a hamster looking through (a big magnifying glass:1.4)"
+ },
+ "19d1a47fd373": {
+  "pos": "noun",
+  "scene": "a hamster next to (a yellow measuring tape:1.4) on a workbench",
+  "action": "The hamster stays still.",
+  "check": "a hamster next to (a yellow measuring tape:1.4) on a workbench"
+ },
+ "b72510760ddf": {
+  "pos": "noun",
+  "scene": "a hamster holding (a yellow measuring tape along a wooden plank:1.4)",
+  "action": "The hamster stays still.",
+  "check": "a hamster holding (a yellow measuring tape along a wooden plank:1.4)"
+ },
+ "2d63ff29910f": {
+  "pos": "noun",
+  "scene": "a hamster holding (a white stick of chalk:1.4) in front of a green blackboard",
+  "action": "The hamster stays still.",
+  "check": "a hamster holding (a white stick of chalk:1.4) in front of a green blackboard"
+ },
+ "57077e98504c": {
+  "pos": "noun",
+  "scene": "a hamster looking up at (a wooden signpost with arrows pointing different ways:1.4)",
+  "action": "The hamster stays still.",
+  "check": "a hamster looking up at (a wooden signpost with arrows pointing different ways:1.4)"
+ },
+ "763f5fcde95f": {
+  "pos": "noun",
+  "scene": "a hamster next to (a birthday cake with lit candles:1.4)",
+  "action": "The hamster stays still.",
+  "check": "a hamster next to (a birthday cake with lit candles:1.4)"
+ },
+ "f0f337af0786": {
+  "pos": "noun",
+  "scene": "a hamster calmly walking across (a narrow wooden plank bridge over a stream:1.4)",
+  "action": "The hamster stays still.",
+  "check": "a hamster calmly walking across (a narrow wooden plank bridge over a stream:1.4)"
+ },
+ "1f71e0f4ac9b": {
+  "pos": "noun",
+  "scene": "a happy hamster (waving one paw:1.3) at a window with morning sunrise",
+  "action": "The hamster stays still.",
+  "check": "a happy hamster (waving one paw:1.3) at a window with morning sunrise"
+ },
+ "050d859cf653": {
+  "pos": "noun",
+  "scene": "a hamster next to (a golden balance scale of justice:1.4)",
+  "action": "The hamster stays still.",
+  "check": "a hamster next to (a golden balance scale of justice:1.4)"
+ },
+ "0e7629279488": {
+  "pos": "noun",
+  "scene": "a hamster looking at (a framed painting on a wall:1.4)",
+  "action": "The hamster stays still.",
+  "check": "a hamster looking at (a framed painting on a wall:1.4)"
+ },
+ "80bf0c8d3c58": {
+  "pos": "noun",
+  "scene": "a hamster next to (two big metal chain links joined together:1.4)",
+  "action": "The hamster stays still.",
+  "check": "a hamster next to (two big metal chain links joined together:1.4)"
+ },
+ "828d338a9b04": {
+  "pos": "noun",
+  "scene": "a hamster next to (a small spring of clear water flowing out of mossy rocks:1.4)",
+  "action": "The hamster stays still.",
+  "check": "a hamster next to (a small spring of clear water flowing out of mossy rocks:1.4)"
+ },
+ "a28abde6e5a8": {
+  "pos": "noun",
+  "scene": "a hamster putting a letter into (a yellow mailbox:1.4)",
+  "action": "The hamster stays still.",
+  "check": "a hamster putting a letter into (a yellow mailbox:1.4)"
+ },
+ "9964fcf15cf0": {
+  "pos": "noun",
+  "scene": "a hamster next to (a ringing red telephone:1.4)",
+  "action": "The hamster stays still.",
+  "check": "a hamster next to (a ringing red telephone:1.4)"
+ },
+ "6f9b9af3cd6e": {
+  "pos": "noun",
+  "scene": "a hamster holding (a white envelope with a red wax seal:1.4)",
+  "action": "The hamster stays still.",
+  "check": "a hamster holding (a white envelope with a red wax seal:1.4)"
+ },
+ "5edec24424bc": {
+  "pos": "noun",
+  "scene": "a happy hamster on (the top step of a winners podium:1.3) holding a gold trophy",
+  "action": "The hamster stays still.",
+  "check": "a happy hamster on (the top step of a winners podium:1.3) holding a gold trophy"
+ },
+ "fa7b875b0c26": {
+  "pos": "noun",
+  "scene": "a hamster looking at (a big unfolded paper map:1.4)",
+  "action": "The hamster stays still.",
+  "check": "a hamster looking at (a big unfolded paper map:1.4)"
+ },
+ "a5197f10266a": {
+  "pos": "noun",
+  "scene": "a hamster in (a green forest with ferns, moss and a small stream:1.4)",
+  "action": "The hamster stays still.",
+  "check": "a hamster in (a green forest with ferns, moss and a small stream:1.4)"
+ },
+ "f879cd3beec8": {
+  "pos": "noun",
+  "scene": "a hamster holding (a red megaphone:1.4)",
+  "action": "The hamster stays still.",
+  "check": "a hamster holding (a red megaphone:1.4)"
+ },
+ "a4bef72d6cc2": {
+  "pos": "noun",
+  "scene": "a hamster looking at (a row of green apples with one red apple among them:1.4)",
+  "action": "The hamster stays still.",
+  "check": "a hamster looking at (a row of green apples with one red apple among them:1.4)"
+ },
+ "a3f3a0e7cff1": {
+  "pos": "noun",
+  "scene": "a hamster wearing (an astronaut helmet:1.3) floating in (outer space with planets and stars:1.4)",
+  "action": "The hamster stays still.",
+  "check": "a hamster wearing (an astronaut helmet:1.3) floating in (outer space with planets and stars:1.4)"
+ },
+ "46e4bc234632": {
+  "pos": "noun",
+  "scene": "a happy hamster walking out of (an open golden cage with its door wide open:1.4) into a sunny meadow",
+  "action": "The hamster stays still.",
+  "check": "a happy hamster walking out of (an open golden cage with its door wide open:1.4) into a sunny meadow"
+ },
+ "4ae7668c5ca9": {
+  "pos": "noun",
+  "scene": "a hamster next to (a tall stack of folded newspapers:1.4)",
+  "action": "The hamster stays still.",
+  "check": "a hamster next to (a tall stack of folded newspapers:1.4)"
+ },
+ "22394dde2c08": {
+  "pos": "noun",
+  "scene": "a hamster wearing (a black graduation cap:1.4) holding a rolled diploma",
+  "action": "The hamster stays still.",
+  "check": "a hamster wearing (a black graduation cap:1.4) holding a rolled diploma"
+ },
+ "f8107896aeba": {
+  "pos": "noun",
+  "scene": "a hamster seen from behind sitting next to (railway tracks leading to the horizon:1.4)",
+  "action": "The hamster stays still.",
+  "check": "a hamster seen from behind sitting next to (railway tracks leading to the horizon:1.4)"
+ },
+ "29fcf797ffdc": {
+  "pos": "noun",
+  "scene": "a happy hamster crossing (a finish line ribbon:1.3) with confetti falling",
+  "action": "The hamster stays still.",
+  "check": "a happy hamster crossing (a finish line ribbon:1.3) with confetti falling"
+ },
+ "63ef7a06389e": {
+  "pos": "noun",
+  "scene": "a hamster putting (a gold coin on a shop counter:1.4)",
+  "action": "The hamster stays still.",
+  "check": "a hamster putting (a gold coin on a shop counter:1.4)"
+ },
+ "3940872de6ca": {
+  "pos": "noun",
+  "scene": "a proud hamster with (a gold medal with a red ribbon on its chest:1.4)",
+  "action": "The hamster stays still.",
+  "check": "a proud hamster with (a gold medal with a red ribbon on its chest:1.4)"
+ },
+ "bc5a1e45debc": {
+  "pos": "noun",
+  "scene": "a hamster running under (a finish line banner with black and white checkered flags:1.4)",
+  "action": "The hamster stays still.",
+  "check": "a hamster running under (a finish line banner with black and white checkered flags:1.4)"
+ },
+ "767013ce0ee0": {
+  "pos": "noun",
+  "scene": "a hamster turning (a page of a big open book:1.4)",
+  "action": "The hamster stays still.",
+  "check": "a hamster turning (a page of a big open book:1.4)"
+ },
+ "f67a1883f392": {
+  "pos": "noun",
+  "scene": "a hamster with (a tiny brown suitcase and a globe:1.4)",
+  "action": "The hamster stays still.",
+  "check": "a hamster with (a tiny brown suitcase and a globe:1.4)"
+ },
+ "5efc363c4161": {
+  "pos": "noun",
+  "scene": "a hamster hiding behind (a big round metal shield:1.4)",
+  "action": "The hamster stays still.",
+  "check": "a hamster hiding behind (a big round metal shield:1.4)"
+ },
+ "ac1198b3575e": {
+  "pos": "noun",
+  "scene": "a hamster next to (a rolled paper scroll with a red wax seal and a pen:1.4)",
+  "action": "The hamster stays still.",
+  "check": "a hamster next to (a rolled paper scroll with a red wax seal and a pen:1.4)"
+ },
+ "16a0fb48706c": {
+  "pos": "noun",
+  "scene": "a hamster watching (a white paper airplane flying in the blue sky:1.4)",
+  "action": "The hamster stays still.",
+  "check": "a hamster watching (a white paper airplane flying in the blue sky:1.4)"
+ },
+ "3803bf2d1d5c": {
+  "pos": "noun",
+  "scene": "a hamster sitting in the dark under (a glowing desk lamp, a bright cone of light:1.4)",
+  "action": "The hamster stays still.",
+  "check": "a hamster sitting in the dark under (a glowing desk lamp, a bright cone of light:1.4)"
+ },
+ "a934bef4abda": {
+  "pos": "noun",
+  "scene": "a hamster next to (a long yellow wooden ruler:1.4) on a desk",
+  "action": "The hamster stays still.",
+  "check": "a hamster next to (a long yellow wooden ruler:1.4) on a desk"
+ },
+ "a85ffeb29d09": {
+  "pos": "noun",
+  "scene": "a hamster putting (a folded paper into a ballot box with a slot:1.4)",
+  "action": "The hamster stays still.",
+  "check": "a hamster putting (a folded paper into a ballot box with a slot:1.4)"
+ },
+ "658a9dae3a50": {
+  "pos": "noun",
+  "scene": "a hamster watching (a big sand hourglass:1.4)",
+  "action": "The hamster stays still.",
+  "check": "a hamster watching (a big sand hourglass:1.4)"
+ },
+ "167cd03c1bef": {
+  "pos": "noun",
+  "scene": "a hamster wearing sunglasses on (a beach chair under a parasol by the sea:1.4)",
+  "action": "The hamster stays still.",
+  "check": "a hamster wearing sunglasses on (a beach chair under a parasol by the sea:1.4)"
+ },
+ "e1e8a2e1ac53": {
+  "pos": "noun",
+  "scene": "a hamster wearing (a judge wig:1.2) holding (a wooden gavel:1.4) behind a desk",
+  "action": "The hamster stays still.",
+  "check": "a hamster wearing (a judge wig:1.2) holding (a wooden gavel:1.4) behind a desk"
+ },
+ "26752f2002d6": {
+  "pos": "noun",
+  "scene": "a hamster staying dry under (a big red umbrella in the rain:1.4)",
+  "action": "The hamster stays still.",
+  "check": "a hamster staying dry under (a big red umbrella in the rain:1.4)"
+ },
+ "b9dc7faeea7b": {
+  "pos": "noun",
+  "scene": "a hamster holding (a feather quill pen over a sheet of paper:1.4)",
+  "action": "The hamster stays still.",
+  "check": "a hamster holding (a feather quill pen over a sheet of paper:1.4)"
+ },
+ "0323809aff09": {
+  "pos": "noun",
+  "scene": "a hamster looking at (an open photo album:1.4)",
+  "action": "The hamster stays still.",
+  "check": "a hamster looking at (an open photo album:1.4)"
+ },
+ "c8a0463808e9": {
+  "pos": "noun",
+  "scene": "a hamster seen from behind looking at (a factory with tall smoking chimneys:1.4)",
+  "action": "The hamster stays still.",
+  "check": "a hamster seen from behind looking at (a factory with tall smoking chimneys:1.4)"
+ },
+ "3bf44e17b659": {
+  "pos": "noun",
+  "scene": "a hamster in bed under a blanket with (an ice bag on its head and a thermometer:1.4), medicine bottle on the bedside table",
+  "action": "The hamster stays still.",
+  "check": "a hamster in bed under a blanket with (an ice bag on its head and a thermometer:1.4), medicine bottle on the bedside table"
+ },
+ "b62eae237667": {
+  "pos": "noun",
+  "scene": "a hamster hugging (a big world globe:1.4)",
+  "action": "The hamster stays still.",
+  "check": "a hamster hugging (a big world globe:1.4)"
+ },
+ "d2005cc206cc": {
+  "pos": "noun",
+  "scene": "a hamster next to (a big smartphone with colourful app icons on its screen:1.4)",
+  "action": "The hamster stays still.",
+  "check": "a hamster next to (a big smartphone with colourful app icons on its screen:1.4)"
+ },
+ "736a22d1cc1b": {
+  "pos": "noun",
+  "scene": "a hamster in front of (a closed wooden door with a big padlock:1.4)",
+  "action": "The hamster stays still.",
+  "check": "a hamster in front of (a closed wooden door with a big padlock:1.4)"
+ },
+ "0292e6492fb5": {
+  "pos": "noun",
+  "scene": "a hamster next to (a white toy airplane:1.4) on a table, blue sky background",
+  "action": "The hamster stays still.",
+  "check": "a hamster next to (a white toy airplane:1.4) on a table, blue sky background"
+ },
+ "85d8d76ba15b": {
+  "pos": "noun",
+  "scene": "a relaxed hamster wearing (black sunglasses:1.4), leaning back",
+  "action": "The hamster stays still.",
+  "check": "a relaxed hamster wearing (black sunglasses:1.4), leaning back"
+ },
+ "6ee063ee4fae": {
+  "pos": "noun",
+  "scene": "a hamster wearing (a detective hat:1.3) holding (a magnifying glass over footprints:1.3)",
+  "action": "The hamster stays still.",
+  "check": "a hamster wearing (a detective hat:1.3) holding (a magnifying glass over footprints:1.3)"
+ },
+ "a8e6012e4ab8": {
+  "pos": "noun",
+  "scene": "a hamster next to (a red toy bus and a toy train:1.4)",
+  "action": "The hamster stays still.",
+  "check": "a hamster next to (a red toy bus and a toy train:1.4)"
+ },
+ "70eea2f94e04": {
+  "pos": "noun",
+  "scene": "a hamster next to (a thick yellow cardboard folder full of papers:1.4)",
+  "action": "The hamster stays still.",
+  "check": "a hamster next to (a thick yellow cardboard folder full of papers:1.4)"
+ },
+ "52d9a2cc899a": {
+  "pos": "noun",
+  "scene": "a hamster wearing (a white sailor hat and a striped shirt:1.4) next to an anchor",
+  "action": "The hamster stays still.",
+  "check": "a hamster wearing (a white sailor hat and a striped shirt:1.4) next to an anchor"
+ },
+ "b92336a2fb8a": {
+  "pos": "noun",
+  "scene": "a hamster looking into (a microscope:1.4) in a laboratory",
+  "action": "The hamster stays still.",
+  "check": "a hamster looking into (a microscope:1.4) in a laboratory"
+ },
+ "6f570279f567": {
+  "pos": "noun",
+  "scene": "a hamster seen from behind looking at (a big fairy tale castle on a hill:1.4)",
+  "action": "The hamster stays still.",
+  "check": "a hamster seen from behind looking at (a big fairy tale castle on a hill:1.4)"
+ },
+ "ed04372d5791": {
+  "pos": "noun",
+  "scene": "a hamster next to (a grey stone gravestone with flowers:1.4) in a quiet garden",
+  "action": "The hamster stays still.",
+  "check": "a hamster next to (a grey stone gravestone with flowers:1.4) in a quiet garden"
+ },
+ "889d38e3a06d": {
+  "pos": "noun",
+  "scene": "a hamster wearing (a woolly hat and a scarf:1.3) in deep snow, snowflakes falling",
+  "action": "The hamster stays still.",
+  "check": "a hamster wearing (a woolly hat and a scarf:1.3) in deep snow, snowflakes falling"
+ },
+ "f57c6ecd2938": {
+  "pos": "noun",
+  "scene": "a hamster wrapped in a blanket in an armchair with (a thermometer and a cup of hot tea:1.4), a box of tissues",
+  "action": "The hamster stays still.",
+  "check": "a hamster wrapped in a blanket in an armchair with (a thermometer and a cup of hot tea:1.4), a box of tissues"
+ },
+ "d902cc901b34": {
+  "pos": "noun",
+  "scene": "a hamster sitting (inside an open cardboard box:1.4), only its head and paws showing over the edge",
+  "action": "The hamster stays still.",
+  "check": "a hamster sitting (inside an open cardboard box:1.4), only its head and paws showing over the edge"
+ },
+ "2ae0261c9f25": {
+  "pos": "noun",
+  "scene": "a surprised hamster opening (a wooden treasure chest glowing with golden light:1.4)",
+  "action": "The hamster stays still.",
+  "check": "a surprised hamster opening (a wooden treasure chest glowing with golden light:1.4)"
+ },
+ "bb2434d2fd7d": {
+  "pos": "noun",
+  "scene": "a hamster sitting on (a small red armchair:1.4)",
+  "action": "The hamster stays still.",
+  "check": "a hamster sitting on (a small red armchair:1.4)"
+ },
+ "63e76d7b9e50": {
+  "pos": "noun",
+  "scene": "a surprised hamster next to (an open gift box with confetti bursting out:1.4)",
+  "action": "The hamster stays still.",
+  "check": "a surprised hamster next to (an open gift box with confetti bursting out:1.4)"
+ },
+ "c916d4f70745": {
+  "pos": "noun",
+  "scene": "a hamster holding its hat in (a strong wind, autumn leaves flying, grass bent sideways:1.4)",
+  "action": "The hamster stays still.",
+  "check": "a hamster holding its hat in (a strong wind, autumn leaves flying, grass bent sideways:1.4)"
+ },
+ "6fbf8331a583": {
+  "pos": "noun",
+  "scene": "a hamster sitting (underneath a wooden table:1.4), table above its head",
+  "action": "The hamster stays still.",
+  "check": "a hamster sitting (underneath a wooden table:1.4), table above its head"
+ },
+ "7f37c5a22979": {
+  "pos": "noun",
+  "scene": "a hamster looking at (a tiny baby cradle with a blue blanket:1.4)",
+  "action": "The hamster stays still.",
+  "check": "a hamster looking at (a tiny baby cradle with a blue blanket:1.4)"
+ },
+ "94ee62bbca71": {
+  "pos": "noun",
+  "scene": "a hamster wearing a red Santa hat next to (a decorated Christmas tree with presents:1.4)",
+  "action": "The hamster stays still.",
+  "check": "a hamster wearing a red Santa hat next to (a decorated Christmas tree with presents:1.4)"
+ },
+ "cd6c3926e166": {
+  "pos": "noun",
+  "scene": "a hamster next to (a stack of blank white paper sheets:1.4)",
+  "action": "The hamster stays still.",
+  "check": "a hamster next to (a stack of blank white paper sheets:1.4)"
+ },
+ "e333d1ce5f25": {
+  "pos": "noun",
+  "scene": "a hamster wearing a gold crown sitting on (a pile of gold coins and jewels:1.4)",
+  "action": "The hamster stays still.",
+  "check": "a hamster wearing a gold crown sitting on (a pile of gold coins and jewels:1.4)"
+ },
+ "3478fe69c7dc": {
+  "pos": "noun",
+  "scene": "a hamster sitting (in the corner of an empty room where two walls meet:1.4)",
+  "action": "The hamster stays still.",
+  "check": "a hamster sitting (in the corner of an empty room where two walls meet:1.4)"
+ },
+ "6bdcf3b52202": {
+  "pos": "noun",
+  "scene": "a hamster holding (a small identity card with a tiny photo:1.4)",
+  "action": "The hamster stays still.",
+  "check": "a hamster holding (a small identity card with a tiny photo:1.4)"
+ },
+ "38792ec43200": {
+  "pos": "noun",
+  "scene": "a hamster wearing (a tiny yellow safety helmet:1.4)",
+  "action": "The hamster stays still.",
+  "check": "a hamster wearing (a tiny yellow safety helmet:1.4)"
+ },
+ "f8eba1172ca8": {
+  "pos": "noun",
+  "scene": "a hamster wearing a white lab coat next to (glass flasks with coloured liquids:1.4)",
+  "action": "The hamster stays still.",
+  "check": "a hamster wearing a white lab coat next to (glass flasks with coloured liquids:1.4)"
+ },
+ "a0f8b427db6f": {
+  "pos": "noun",
+  "scene": "a hamster seen from behind at the edge of (a wide golden wheat field:1.4)",
+  "action": "The hamster stays still.",
+  "check": "a hamster seen from behind at the edge of (a wide golden wheat field:1.4)"
+ },
+ "d118151fa73b": {
+  "pos": "noun",
+  "scene": "a hamster standing behind (a wooden lectern with a microphone:1.4) on a stage",
+  "action": "The hamster stays still.",
+  "check": "a hamster standing behind (a wooden lectern with a microphone:1.4) on a stage"
+ },
+ "2037de437c80": {
+  "pos": "noun",
+  "scene": "a hamster next to (a glass display box of colourful butterflies pinned in rows:1.4)",
+  "action": "The hamster stays still.",
+  "check": "a hamster next to (a glass display box of colourful butterflies pinned in rows:1.4)"
+ },
+ "760fde0c7d8d": {
+  "pos": "noun",
+  "scene": "a hamster in (a museum gallery with framed paintings on white walls:1.4)",
+  "action": "The hamster stays still.",
+  "check": "a hamster in (a museum gallery with framed paintings on white walls:1.4)"
+ },
+ "af09e2fcaf45": {
+  "pos": "noun",
+  "scene": "a hamster reading (a big open book:1.4) in an armchair",
+  "action": "The hamster stays still.",
+  "check": "a hamster reading (a big open book:1.4) in an armchair"
+ },
+ "9feadbd9db01": {
+  "pos": "noun",
+  "scene": "a hamster holding a big key in front of (a small house with a white fence:1.4)",
+  "action": "The hamster stays still.",
+  "check": "a hamster holding a big key in front of (a small house with a white fence:1.4)"
+ },
+ "8088292a1333": {
+  "pos": "noun",
+  "scene": "a hamster on (a theatre stage with red curtains and a spotlight:1.4)",
+  "action": "The hamster stays still.",
+  "check": "a hamster on (a theatre stage with red curtains and a spotlight:1.4)"
+ },
+ "aa06165114f2": {
+  "pos": "noun",
+  "scene": "a hamster next to (a black photo camera:1.4)",
+  "action": "The hamster stays still.",
+  "check": "a hamster next to (a black photo camera:1.4)"
+ }
+}
