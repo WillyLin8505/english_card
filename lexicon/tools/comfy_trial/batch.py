@@ -435,6 +435,8 @@ def main(L, words):
     while True:
         s = st['stage']
         if s == 'stills':
+            if not st.get('composition_ok') and not L.NOSHRINK:
+                st['composition_ok'] = True  # owner 12/25: back to the recipe from before 12/23 (plain storyboards, no shot/place/pose)
             if not st.get('composition_ok'):
                 bad = composition_check(L, still_words)
                 if bad:

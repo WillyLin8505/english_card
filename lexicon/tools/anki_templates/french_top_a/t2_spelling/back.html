@@ -1,1 +1,26 @@
-{{FrontSide}}<hr id=answer><div class="w"><span class="art">{{Article}}</span> {{Word}}</div><div class="ipa">{{IPA}}</div><div class="mid">{{Audio}} {{Audio2}}</div>{{#Animation}}<div class="anim">{{Animation}}</div>{{/Animation}}<div class="sec en"><div class="meaning">{{Meaning}}</div>{{English}}</div>{{#Forms}}<div class="sec"><h4>Formes</h4>{{Forms}}</div>{{/Forms}}
+{{FrontSide}}<hr id=answer><div class="w"><span class="art">{{Article}}</span> {{Word}}</div><div class="ipa">{{IPA}}</div><div class="mid">{{Audio}} {{Audio2}}</div>{{#Animation}}<div class="anim">{{Animation}}</div>{{/Animation}}<div style="display:none">{{Audio}}{{Audio2}}</div><div class="sec en"><div class="meaning">{{Meaning}}</div>{{English}}</div>{{#French}}<div class="sec frs"><h4>Définitions (français)</h4>{{French}}</div>{{/French}}{{#Examples}}<div class="sec exs"><h4>Exemples</h4>{{Examples}}</div>{{/Examples}}{{#Conjugation}}<div class="sec"><h4>Conjugaison</h4>{{Conjugation}}</div>{{/Conjugation}}{{#Forms}}<div class="sec"><h4>Formes</h4>{{Forms}}</div>{{/Forms}}{{#Synonyms}}<div class="sec rel"><h4>Synonymes</h4>{{Synonyms}}</div>{{/Synonyms}}{{#Antonyms}}<div class="sec rel"><h4>Antonymes</h4>{{Antonyms}}</div>{{/Antonyms}}{{#Homophones}}<div class="sec rel"><h4>Homophones</h4>{{Homophones}}</div>{{/Homophones}}{{#Derived}}<div class="sec rel"><h4>Mots dérivés</h4>{{Derived}}</div>{{/Derived}}{{#Etymology}}<div class="sec"><h4>Étymologie</h4>{{Etymology}}</div>{{/Etymology}}<div class="src">#{{Rank}} · Wiktionary (CC BY-SA) · Tatoeba (CC BY) · Wikimedia Commons / Azure TTS</div>
+<script>
+(function(){
+  /* owner 12/25: every section shown in full, nothing folds; #7: native players become small play buttons. Without script everything still shows. */
+  var box=document.querySelector('.exs');
+  if(!box||box.getAttribute('data-done'))return;
+  box.setAttribute('data-done','1');
+  var cur=null;
+  box.querySelectorAll('audio').forEach(function(a){
+    var b=document.createElement('button');b.type='button';b.className='play';b.textContent='▶';
+    b.setAttribute('aria-label','play');
+    a.removeAttribute('controls');a.style.display='none';
+    a.parentNode.insertBefore(b,a);
+    function off(){b.classList.remove('on');b.textContent='▶';}
+    a.addEventListener('ended',off);a.addEventListener('pause',off);
+    b.addEventListener('click',function(e){
+      e.preventDefault();e.stopPropagation();
+      if(cur&&cur!==a){cur.pause();}
+      if(!a.paused){a.pause();return;}
+      cur=a;a.currentTime=0;
+      var p=a.play();b.classList.add('on');b.textContent='❚❚';
+      if(p&&p.catch)p.catch(off);
+    });
+  });
+})();
+</script>

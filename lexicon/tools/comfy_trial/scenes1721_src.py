@@ -14,7 +14,7 @@ salon | noun | a hamster sitting on a sofa in a cosy living room with a lamp and
 docteur | noun | a hamster wearing a white doctor coat with a stethoscope around its neck, sitting on a desk | The hamster nods gently. | a hamster doctor
 acteur | noun | a hamster wearing a small bow tie sitting on a theatre stage with red curtains and a spotlight | The hamster bows its head a little. | a hamster actor on a stage
 baisser | verb | a hamster sitting on a table with its head held up | The hamster slowly lowers its head. | a hamster lowering its head
-auto | noun | a hamster sitting next to a small red toy car on a wooden floor | The hamster pats the toy car with one paw. | a hamster next to a car
+auto | noun | a golden orange hamster sitting next to (a small red toy car:1.4) on a wooden floor | The hamster pats the toy car with one paw. | a hamster next to a car
 cadeau | noun | a hamster sitting next to a wrapped present with a red bow | The hamster sniffs the ribbon of the present. | a hamster next to a present
 jaune | adj | a hamster sitting next to a big yellow lemon and a yellow banana on a yellow cloth | The hamster looks at the yellow lemon. | a hamster next to yellow things
 sommet | noun | a hamster sitting on the rocky top of a mountain with clouds below and blue sky | The hamster looks around from the mountain top. | a hamster on a mountain top
@@ -31,7 +31,7 @@ bibliothèque | noun | a hamster sitting in front of tall wooden bookshelves ful
 forêt | noun | a hamster sitting on moss in a green forest with tall trees | The hamster looks up at the tall trees. | a hamster in a forest
 orange | noun | a hamster sitting next to one big orange fruit on a table | The hamster sniffs the orange. | a hamster next to an orange
 dessin | noun | a hamster sitting next to a sheet of paper with a colourful drawing and some crayons | The hamster looks down at the drawing. | a hamster next to a drawing
-étoile | noun | a hamster sitting on a hill at night under a big bright star in the dark sky | The hamster looks up at the star. | a hamster looking at a star
+étoile | noun | a golden orange hamster sitting on a hill at night under (one big bright yellow star:1.4) in the dark sky | The hamster looks up at the star. | a hamster looking at a star
 chaleur | noun | a hamster sitting on hot sand under a blazing sun, cheeks red | The hamster pants a little in the heat. | a hamster feeling the heat
 arbre | noun | a hamster sitting at the foot of a big tree with a thick trunk | The hamster looks up at the tree. | a hamster next to a tree
 pluie | noun | a hamster sitting under a big green leaf while rain falls around it | The hamster watches the rain fall. | a hamster in the rain
@@ -39,10 +39,10 @@ caisse | noun | a hamster sitting next to a wooden crate | The hamster sniffs th
 casser | verb | a hamster sitting next to a broken plate in pieces on the floor | The hamster looks down at the broken pieces. | a hamster next to a broken plate
 portrait | noun | a hamster sitting next to a framed portrait painting of a hamster on a wall | The hamster looks up at the portrait. | a hamster next to a portrait
 chocolat | noun | a hamster sitting next to a big bar of chocolate on a table | The hamster sniffs the chocolate bar. | a hamster next to chocolate
-os | noun | a hamster sitting next to a big white bone on the ground | The hamster sniffs the bone. | a hamster next to a bone
+os | noun | a golden orange hamster sitting next to (a big white dog bone:1.4) on the ground | The hamster sniffs the bone. | a hamster next to a bone
 pause | noun | a hamster sitting back in a tiny armchair next to a cup of tea | The hamster relaxes and blinks slowly. | a hamster taking a break
 foot | noun | a hamster sitting next to a football on green grass | The hamster nudges the football with its nose. | a hamster next to a football
-oiseau | noun | a hamster sitting on the ground looking at a small bird perched on a branch above | The hamster looks up at the bird. | a hamster looking at a bird
+oiseau | noun | a golden orange hamster sitting next to (a small blue bird perched on a low branch:1.4) | The hamster looks up at the bird. | a hamster looking at a bird
 oreille | noun | a hamster sitting on a table, its round ears big and clear | The hamster wiggles its round ears. | a hamster wiggling its ears
 """
 N = {n['word']: n for n in json.load(open(HERE / 'out2' / 'abstract_plan' / 'notes_dump.json', encoding='utf-8'))['notes']}

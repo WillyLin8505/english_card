@@ -73,7 +73,7 @@
  },
  "auto": {
   "pos": "noun",
-  "scene": "a hamster sitting next to a small red toy car on a wooden floor",
+  "scene": "a golden orange hamster sitting next to (a small red toy car:1.4) on a wooden floor",
   "action": "The hamster pats the toy car with one paw.",
   "check": "a hamster next to a car",
   "guid": "frt0d612c12d2ac",
@@ -226,7 +226,7 @@
  },
  "étoile": {
   "pos": "noun",
-  "scene": "a hamster sitting on a hill at night under a big bright star in the dark sky",
+  "scene": "a golden orange hamster sitting on a hill at night under (one big bright yellow star:1.4) in the dark sky",
   "action": "The hamster looks up at the star.",
   "check": "a hamster looking at a star",
   "guid": "frt36a0f3a5f185",
@@ -298,7 +298,7 @@
  },
  "os": {
   "pos": "noun",
-  "scene": "a hamster sitting next to a big white bone on the ground",
+  "scene": "a golden orange hamster sitting next to (a big white dog bone:1.4) on the ground",
   "action": "The hamster sniffs the bone.",
   "check": "a hamster next to a bone",
   "guid": "frt999a3419d995",
@@ -325,7 +325,7 @@
  },
  "oiseau": {
   "pos": "noun",
-  "scene": "a hamster sitting on the ground looking at a small bird perched on a branch above",
+  "scene": "a golden orange hamster sitting next to (a small blue bird perched on a low branch:1.4)",
   "action": "The hamster looks up at the bird.",
   "check": "a hamster looking at a bird",
   "guid": "frt5ace7a530d46",
