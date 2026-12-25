@@ -1,0 +1,68 @@
+{
+ "9a3e86e7ab11": {
+  "pos": "noun",
+  "scene": "a golden orange hamster looking at (a closed wooden box:1.4)",
+  "action": "The hamster stays still.",
+  "check": "a golden orange hamster looking at (a closed wooden box:1.4)"
+ },
+ "f49f577d627d": {
+  "pos": "noun",
+  "scene": "a golden orange hamster holding (a green four leaf clover:1.4), green meadow",
+  "action": "The hamster stays still.",
+  "check": "a golden orange hamster holding (a green four leaf clover:1.4), green meadow"
+ },
+ "26ecab457b84": {
+  "pos": "noun",
+  "scene": "a golden orange hamster next to (an open egg carton with white eggs:1.4)",
+  "action": "The hamster stays still.",
+  "check": "a golden orange hamster next to (an open egg carton with white eggs:1.4)"
+ },
+ "2956c290fd9d": {
+  "pos": "noun",
+  "scene": "a golden orange hamster sitting calmly in a sunny meadow next to (a small grey kitten:1.3), both calm",
+  "action": "The hamster stays still.",
+  "check": "a golden orange hamster sitting calmly in a sunny meadow next to (a small grey kitten:1.3), both calm"
+ },
+ "00f97cb506e7": {
+  "pos": "noun",
+  "scene": "a golden orange hamster next to (a big glowing light bulb:1.4), dark background",
+  "action": "The hamster stays still.",
+  "check": "a golden orange hamster next to (a big glowing light bulb:1.4), dark background"
+ },
+ "ae2b1a2bbb4f": {
+  "pos": "noun",
+  "scene": "a golden orange hamster next to (a big pile of hazelnuts:1.3)",
+  "action": "The hamster stays still.",
+  "check": "a golden orange hamster next to (a big pile of hazelnuts:1.3)"
+ },
+ "222b3e11200d": {
+  "pos": "noun",
+  "scene": "a golden orange hamster standing at (the edge of a high rocky cliff, deep canyon below:1.4)",
+  "action": "The hamster stays still.",
+  "check": "a golden orange hamster standing at (the edge of a high rocky cliff, deep canyon below:1.4)"
+ },
+ "805b1ec1fbe1": {
+  "pos": "noun",
+  "scene": "a golden orange hamster sitting on a long straight country road",
+  "action": "The hamster stays still.",
+  "check": "a golden orange hamster sitting on a long straight country road"
+ },
+ "db9149cb38bc": {
+  "pos": "noun",
+  "scene": "a golden orange hamster next to (a glass jar full of gold coins:1.4)",
+  "action": "The hamster stays still.",
+  "check": "a golden orange hamster next to (a glass jar full of gold coins:1.4)"
+ },
+ "ef8d6da63b84": {
+  "pos": "noun",
+  "scene": "a golden orange hamster in (a huge field of sunflowers:1.4)",
+  "action": "The hamster stays still.",
+  "check": "a golden orange hamster in (a huge field of sunflowers:1.4)"
+ },
+ "c3aa12853a3b": {
+  "pos": "noun",
+  "scene": "a golden orange hamster next to (a basket of red apples on a market stall:1.4)",
+  "action": "The hamster stays still.",
+  "check": "a golden orange hamster next to (a basket of red apples on a market stall:1.4)"
+ }
+}

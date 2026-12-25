@@ -7,9 +7,9 @@
  },
  "ff4ffe2e1e27": {
   "pos": "noun",
-  "scene": "a golden orange hamster next to (a wooden abacus with coloured beads:1.4), plain background",
+  "scene": "a small round golden orange hamster seen from the front sitting next to (a small wooden abacus with coloured beads:1.3), plain background",
   "action": "The hamster stays still.",
-  "check": "a golden orange hamster next to (a wooden abacus with coloured beads:1.4), plain background"
+  "check": "a small round golden orange hamster seen from the front sitting next to (a small wooden abacus with coloured beads:1.3), plain background"
  },
  "b4d023053408": {
   "pos": "noun",
@@ -85,9 +85,9 @@
  },
  "c7c3a89c77d3": {
   "pos": "noun",
-  "scene": "a golden orange hamster holding (a magnifying glass with a handle:1.4) looking at an open book, plain background",
+  "scene": "a small round golden orange hamster seen from the front holding (a magnifying glass:1.3) over an open book, plain background",
   "action": "The hamster stays still.",
-  "check": "a golden orange hamster holding (a magnifying glass with a handle:1.4) looking at an open book, plain background"
+  "check": "a small round golden orange hamster seen from the front holding (a magnifying glass:1.3) over an open book, plain background"
  },
  "19d1a47fd373": {
   "pos": "noun",
@@ -199,9 +199,9 @@
  },
  "a4bef72d6cc2": {
   "pos": "noun",
-  "scene": "a golden orange hamster next to (a row of green apples and one single red apple:1.4), plain background",
+  "scene": "a small round golden orange hamster seen from the front holding (one single bright red apple:1.4), a few green apples on the floor around it, plain background",
   "action": "The hamster stays still.",
-  "check": "a golden orange hamster next to (a row of green apples and one single red apple:1.4), plain background"
+  "check": "a small round golden orange hamster seen from the front holding (one single bright red apple:1.4), a few green apples on the floor around it, plain background"
  },
  "a3f3a0e7cff1": {
   "pos": "noun",
@@ -253,9 +253,9 @@
  },
  "bc5a1e45debc": {
   "pos": "noun",
-  "scene": "a golden orange hamster under (a finish line arch with a black and white checkered banner:1.4) on a running track",
+  "scene": "a small round golden orange hamster seen from the front holding (a black and white checkered racing flag:1.4) on a running track",
   "action": "The hamster stays still.",
-  "check": "a golden orange hamster under (a finish line arch with a black and white checkered banner:1.4) on a running track"
+  "check": "a small round golden orange hamster seen from the front holding (a black and white checkered racing flag:1.4) on a running track"
  },
  "767013ce0ee0": {
   "pos": "noun",
@@ -265,9 +265,9 @@
  },
  "f67a1883f392": {
   "pos": "noun",
-  "scene": "a golden orange hamster next to (a brown suitcase and a world globe:1.4), plain background",
+  "scene": "a small round golden orange hamster seen from the front sitting next to (a brown suitcase:1.4) with a small world globe on top, plain background",
   "action": "The hamster stays still.",
-  "check": "a golden orange hamster next to (a brown suitcase and a world globe:1.4), plain background"
+  "check": "a small round golden orange hamster seen from the front sitting next to (a brown suitcase:1.4) with a small world globe on top, plain background"
  },
  "5efc363c4161": {
   "pos": "noun",
@@ -337,9 +337,9 @@
  },
  "0323809aff09": {
   "pos": "noun",
-  "scene": "a golden orange hamster next to (an open photo album with many small photos on its pages:1.4), plain background",
+  "scene": "a small round golden orange hamster seen from the front sitting next to (an open photo album with small photos:1.4), plain background",
   "action": "The hamster stays still.",
-  "check": "a golden orange hamster next to (an open photo album with many small photos on its pages:1.4), plain background"
+  "check": "a small round golden orange hamster seen from the front sitting next to (an open photo album with small photos:1.4), plain background"
  },
  "c8a0463808e9": {
   "pos": "noun",
@@ -469,15 +469,15 @@
  },
  "6fbf8331a583": {
   "pos": "noun",
-  "scene": "a golden orange hamster (hiding underneath a small wooden table, the table top right above its head:1.5), plain background",
+  "scene": "a small round golden orange hamster seen from the front sitting (under a wooden chair between the four chair legs, the seat above its head:1.5), plain background",
   "action": "The hamster stays still.",
-  "check": "a golden orange hamster (hiding underneath a small wooden table, the table top right above its head:1.5), plain background"
+  "check": "a small round golden orange hamster seen from the front sitting (under a wooden chair between the four chair legs, the seat above its head:1.5), plain background"
  },
  "7f37c5a22979": {
   "pos": "noun",
-  "scene": "a golden orange hamster next to (a big cracked egg with a tiny yellow chick hatching out of it:1.4), plain background",
+  "scene": "a small round golden orange hamster seen from the front sitting on the left looking at (a cracked egg with a tiny yellow chick hatching:1.3) on the right, plain background",
   "action": "The hamster stays still.",
-  "check": "a golden orange hamster next to (a big cracked egg with a tiny yellow chick hatching out of it:1.4), plain background"
+  "check": "a small round golden orange hamster seen from the front sitting on the left looking at (a cracked egg with a tiny yellow chick hatching:1.3) on the right, plain background"
  },
  "94ee62bbca71": {
   "pos": "noun",
@@ -535,9 +535,9 @@
  },
  "2037de437c80": {
   "pos": "noun",
-  "scene": "a golden orange hamster next to (a stamp collection album with rows of colourful postage stamps:1.4), plain background",
+  "scene": "a small round golden orange hamster seen from the front sitting next to (rows of colourful postage stamps laid out on a table:1.4), plain background",
   "action": "The hamster stays still.",
-  "check": "a golden orange hamster next to (a stamp collection album with rows of colourful postage stamps:1.4), plain background"
+  "check": "a small round golden orange hamster seen from the front sitting next to (rows of colourful postage stamps laid out on a table:1.4), plain background"
  },
  "760fde0c7d8d": {
   "pos": "noun",
