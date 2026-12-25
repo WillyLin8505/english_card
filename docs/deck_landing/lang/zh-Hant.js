@@ -9,7 +9,7 @@
     eyebrow: "Anki 單字卡 · 法文 Top {words}",
     title: "看{mascot}演一次，<br>這個字就記住了",
     sub: "最常用的 {words} 個法文字，每張卡有兩段真人發音、{examples} 句有發音的例句、詞源和同義詞。常用字還有{mascot}的短動畫，把字義演給你看。",
-    ctaSample: "免費試用前 {sample} 字",
+    ctaSample: "免費試用 {sample} 字",
     ctaMore: "看看卡片長怎樣",
     chipAudio: "2 段真人發音",
     chipEx: "{examples} 句例句",
@@ -58,7 +58,7 @@
     soonName: "{learn}（{native}解說）",
     soonBody: "這個組合還在準備中。可以先試用已推出的牌組，看看卡片是不是你要的樣子。",
     deckName: "{learn}常用 {words} 字（{native}解說）",
-    facts: ["{words} 個字，依使用頻率排序", "每字 2 段真人發音、{examples} 句例句", "{animations} 支{mascot}動畫，每月增加", "前 {sample} 字免費試用"],
+    facts: ["{words} 個字，依使用頻率排序", "每字 2 段真人發音、{examples} 句例句", "{animations} 支{mascot}動畫，每月增加", "{sample} 字免費試用，每個字都有動畫"],
     allTitle: "全部組合",
     get: "取得這副牌組"
   },
@@ -73,7 +73,7 @@
     title: "取得牌組",
     sub: "先下載免費試用版，在 Anki 裡用幾天，喜歡再訂閱完整版。訂閱期間每個月都會收到新版下載連結。",
     stores: {
-      sample: { name: "免費試用版", body: "前 {sample} 個字，內容和完整版一樣。", cta: "下載試用版" },
+      sample: { name: "免費試用版", body: "{sample} 個常用字，每個都有動畫，內容和完整版一樣。", cta: "下載試用版" },
       vocus: { name: "方格子訂閱", body: "台灣讀者，用台幣付款。每月新版連結會發在沙龍。", cta: "到方格子訂閱" },
       patreon: { name: "Patreon 訂閱", body: "海外讀者，可用 PayPal 或信用卡。", cta: "到 Patreon 訂閱" }
     },

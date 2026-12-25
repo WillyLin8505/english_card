@@ -4,6 +4,17 @@ Rule (lexicon/docs/research/deck_licensing.md §3): a model may draw pictures fo
 lets us sell what it generates. Checked from the Hugging Face model API / model card and the Civitai model API on
 2026-12-09. Re-check when a model file changes (compare the sha256 below).
 
+## 2026-12-25 update: what the deck really uses now
+
+Since 12/15 every hamster animation in the owner's deck (462 approved + 73 marked 未過審) is made by `ltx100.py`:
+**DreamShaper XL Lightning SFW** draws the still (OpenRAIL++-M, row below) and **LTX-Video 2B 0.9.8 distilled** animates it.
+So LTX-Video **is** in the deck now (the table further down still says "not used in the deck"; that was true on 12/09).
+- LTXV Open Weights License as read on 2026-12-09: commercial use allowed while yearly revenue is under US$10 M; AI generation
+  must be disclosed. We are far below the cap; every animation carries the "AI" badge on the card, and the Patreon copy
+  (`lexicon/docs/promo/patreon_copy_en.md`) and credits say the animations are AI-generated.
+- Not re-read on 12/25 (the licence page was not opened again). Re-check the licence text before the first paid release.
+- DreamShaper 8 + AnimateDiff-Lightning (the 12/09 "decision" below) are no longer used for new animations.
+
 ## Models in the deck flow (`pipeline.py keys` → `pipeline.py anim` → `deck_gif.py`)
 
 | Model (local file, `D:\ComfyUI\ComfyUI_windows_portable\ComfyUI\models\`) | Step | Licence | Sell outputs? |

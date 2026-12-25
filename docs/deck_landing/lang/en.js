@@ -9,7 +9,7 @@
     eyebrow: "Anki deck · French Top {words}",
     title: "Watch the {mascot} act it out.<br>Remember the word.",
     sub: "The {words} most common French words. Every card has two native recordings, {examples} example sentences with audio, etymology and synonyms — and the common ones come with a short {mascot} animation that shows what the word means.",
-    ctaSample: "Get the first {sample} words free",
+    ctaSample: "Get {sample} words free",
     ctaMore: "See a real card",
     chipAudio: "2 native voices",
     chipEx: "{examples} examples",
@@ -58,7 +58,7 @@
     soonName: "{learn} (explained in {native})",
     soonBody: "This combination is still being made. You can try the deck that's ready to see if the cards suit you.",
     deckName: "{learn} Top {words} (explained in {native})",
-    facts: ["{words} words, most frequent first", "2 native recordings and {examples} examples per word", "{animations} {mascot} animations, more every month", "First {sample} words free"],
+    facts: ["{words} words, most frequent first", "2 native recordings and {examples} examples per word", "{animations} {mascot} animations, more every month", "{sample} words free, each with an animation"],
     allTitle: "All combinations",
     get: "Get this deck"
   },
@@ -73,7 +73,7 @@
     title: "Get the deck",
     sub: "Start with the free sample, use it in Anki for a few days, and subscribe if you like it. Subscribers get a new download link every month.",
     stores: {
-      sample: { name: "Free sample", body: "The first {sample} words, same content as the full deck.", cta: "Download the sample" },
+      sample: { name: "Free sample", body: "{sample} common words, each with an animation. Same content as the full deck.", cta: "Download the sample" },
       vocus: { name: "Vocus (Taiwan)", body: "For readers in Taiwan, paid in NT$. Monthly links are posted in the salon.", cta: "Subscribe on Vocus" },
       patreon: { name: "Patreon", body: "Pay with PayPal or a credit card, from anywhere.", cta: "Subscribe on Patreon" }
     },

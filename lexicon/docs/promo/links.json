@@ -3,7 +3,7 @@
   "base": "https://api.willylinai.com",
   "targets": {
     "vocus": "",
-    "patreon": "",
+    "patreon": "https://www.patreon.com/c/willylin360",
     "sample": ""
   },
   "platforms": {

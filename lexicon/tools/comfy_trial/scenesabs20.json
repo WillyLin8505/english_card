@@ -1,0 +1,200 @@
+{
+ "vingt": {
+  "pos": "noun",
+  "scene": "close-up, the hamster in the right third of the frame, a hamster sitting next to (a big heap of many hazelnuts:1.3) on a wooden table",
+  "action": "The hamster stays still.",
+  "check": "a hamster sitting next to (a big heap of many hazelnuts:1.3) on a wooden table",
+  "shot": "close",
+  "place": "right",
+  "pose": "sit"
+ },
+ "cent": {
+  "pos": "noun",
+  "scene": "side view, the hamster in the right third of the frame, a hamster next to (a big glass jar full of gold coins:1.4) on a table",
+  "action": "The hamster stays still.",
+  "check": "a hamster next to (a big glass jar full of gold coins:1.4) on a table",
+  "shot": "side",
+  "place": "right",
+  "pose": "sit"
+ },
+ "mille": {
+  "pos": "noun",
+  "scene": "view from behind, the hamster in the lower left foreground, a hamster looking at (a huge field of countless sunflowers stretching to the horizon:1.3)",
+  "action": "The hamster stays still.",
+  "check": "a hamster looking at (a huge field of countless sunflowers stretching to the horizon:1.3)",
+  "shot": "behind",
+  "place": "low_left",
+  "pose": "sit"
+ },
+ "quatre": {
+  "pos": "noun",
+  "scene": "close-up, the hamster in the right third of the frame, a hamster next to (exactly four red apples in a row:1.4) on a table",
+  "action": "The hamster stays still.",
+  "check": "a hamster next to (exactly four red apples in a row:1.4) on a table",
+  "shot": "close",
+  "place": "right",
+  "pose": "sit"
+ },
+ "dix": {
+  "pos": "noun",
+  "scene": "close-up, the hamster in the left third of the frame, a hamster next to (an open egg carton with ten white eggs:1.4) on a table",
+  "action": "The hamster stays still.",
+  "check": "a hamster next to (an open egg carton with ten white eggs:1.4) on a table",
+  "shot": "close",
+  "place": "left",
+  "pose": "sit"
+ },
+ "kilometre": {
+  "pos": "noun",
+  "scene": "view from behind, the hamster in the lower left foreground, a hamster sitting at the side of (a long straight country road stretching far to the horizon:1.4)",
+  "action": "The hamster stays still.",
+  "check": "a hamster sitting at the side of (a long straight country road stretching far to the horizon:1.4)",
+  "shot": "behind",
+  "place": "low_left",
+  "pose": "sit"
+ },
+ "pourquoi": {
+  "pos": "noun",
+  "scene": "close-up, the hamster in the right third of the frame, a puzzled hamster (tilting its head, one eyebrow raised, confused look:1.3) looking at (a strange closed wooden box:1.2)",
+  "action": "The hamster stays still.",
+  "check": "a puzzled hamster (tilting its head, one eyebrow raised, confused look:1.3) looking at (a strange closed wooden box:1.2)",
+  "shot": "close",
+  "place": "right",
+  "pose": "sit"
+ },
+ "confiance": {
+  "pos": "noun",
+  "scene": "side view, the hamster in the left third of the frame, a small hamster leaning peacefully against (a big gentle golden retriever dog lying down:1.4), both calm and relaxed",
+  "action": "The hamster stays still.",
+  "check": "a small hamster leaning peacefully against (a big gentle golden retriever dog lying down:1.4), both calm and relaxed",
+  "shot": "side",
+  "place": "left",
+  "pose": "sit"
+ },
+ "danger": {
+  "pos": "noun",
+  "scene": "view from behind, the hamster in the lower left foreground, a hamster stopping at the edge of (a broken wooden bridge over a deep canyon:1.4), (yellow and black warning tape across the path:1.3)",
+  "action": "The hamster stays still.",
+  "check": "a hamster stopping at the edge of (a broken wooden bridge over a deep canyon:1.4), (yellow and black warning tape across the path:1.3)",
+  "shot": "behind",
+  "place": "low_left",
+  "pose": "stand"
+ },
+ "honte": {
+  "pos": "noun",
+  "scene": "close-up, the hamster in the right third of the frame, an embarrassed hamster (looking down at the floor, bright red blushing cheeks, drooping ears:1.4) next to (a spilled glass of milk:1.3)",
+  "action": "The hamster stays still.",
+  "check": "an embarrassed hamster (looking down at the floor, bright red blushing cheeks, drooping ears:1.4) next to (a spilled glass of milk:1.3)",
+  "shot": "close",
+  "place": "right",
+  "pose": "sit"
+ },
+ "gratuit": {
+  "pos": "noun",
+  "scene": "side view, the hamster in the right third of the frame, a hamster next to (a market stall basket full of red apples:1.3)",
+  "action": "The hamster stays still.",
+  "check": "a hamster next to (a market stall basket full of red apples:1.3)",
+  "shot": "side",
+  "place": "right",
+  "pose": "sit"
+ },
+ "aider": {
+  "pos": "noun",
+  "scene": "side view, the hamster in the center of the frame, (two hamsters carrying a long wooden log together, one at each end:1.4)",
+  "action": "The hamster stays still.",
+  "check": "(two hamsters carrying a long wooden log together, one at each end:1.4)",
+  "shot": "side",
+  "place": "center",
+  "pose": "stand"
+ },
+ "paix": {
+  "pos": "noun",
+  "scene": "side view, the hamster in the left third of the frame, a furry golden hamster without wings sitting calmly in a sunny meadow next to (a white dove holding a green olive branch in its beak:1.4)",
+  "action": "The hamster stays still.",
+  "check": "a furry golden hamster without wings sitting calmly in a sunny meadow next to (a white dove holding a green olive branch in its beak:1.4)",
+  "shot": "side",
+  "place": "left",
+  "pose": "sit"
+ },
+ "probleme": {
+  "pos": "noun",
+  "scene": "side view, the hamster in the right third of the frame, a worried hamster looking at (a small red toy car with a flat tire and grey smoke coming from its engine:1.4)",
+  "action": "The hamster stays still.",
+  "check": "a worried hamster looking at (a small red toy car with a flat tire and grey smoke coming from its engine:1.4)",
+  "shot": "side",
+  "place": "right",
+  "pose": "sit"
+ },
+ "solution": {
+  "pos": "noun",
+  "scene": "close-up, the hamster in the left third of the frame, a happy hamster with (a glowing yellow light bulb above its head:1.4), (a finished jigsaw puzzle:1.2) in front of it",
+  "action": "The hamster stays still.",
+  "check": "a happy hamster with (a glowing yellow light bulb above its head:1.4), (a finished jigsaw puzzle:1.2) in front of it",
+  "shot": "close",
+  "place": "left",
+  "pose": "sit"
+ },
+ "chance": {
+  "pos": "noun",
+  "scene": "close-up, the hamster in the right third of the frame, a happy hamster holding (a big green four-leaf clover:1.4) in its small rounded paws, a golden horseshoe beside it",
+  "action": "The hamster stays still.",
+  "check": "a happy hamster holding (a big green four-leaf clover:1.4) in its small rounded paws, a golden horseshoe beside it",
+  "shot": "close",
+  "place": "right",
+  "pose": "sit"
+ },
+ "c_true": {
+  "pos": "noun",
+  "scene": "close-up, the hamster in the center of the frame, a happy smiling hamster, (a big empty green chalkboard behind it:1.2)",
+  "action": "The hamster stays still.",
+  "check": "a happy smiling hamster, (a big empty green chalkboard behind it:1.2)",
+  "shot": "close",
+  "place": "center",
+  "pose": "sit"
+ },
+ "c_false": {
+  "pos": "noun",
+  "scene": "close-up, the hamster in the center of the frame, a frowning hamster with a doubtful unhappy look, (a big empty green chalkboard behind it:1.2)",
+  "action": "The hamster stays still.",
+  "check": "a frowning hamster with a doubtful unhappy look, (a big empty green chalkboard behind it:1.2)",
+  "shot": "close",
+  "place": "center",
+  "pose": "sit"
+ },
+ "c_early": {
+  "pos": "noun",
+  "scene": "close-up, the hamster in the center of the frame, a sleepy hamster next to (a big red alarm clock:1.3), (sunrise at dawn through the window, orange morning sky:1.3)",
+  "action": "The hamster stays still.",
+  "check": "a sleepy hamster next to (a big red alarm clock:1.3), (sunrise at dawn through the window, orange morning sky:1.3)",
+  "shot": "close",
+  "place": "center",
+  "pose": "sit"
+ },
+ "c_late": {
+  "pos": "noun",
+  "scene": "close-up, the hamster in the center of the frame, a hamster next to a desk lamp at night, (dark night sky with a moon and stars through the window:1.4)",
+  "action": "The hamster stays still.",
+  "check": "a hamster next to a desk lamp at night, (dark night sky with a moon and stars through the window:1.4)",
+  "shot": "close",
+  "place": "center",
+  "pose": "sit"
+ },
+ "c_need": {
+  "pos": "noun",
+  "scene": "close-up, the hamster in the center of the frame, a hamster next to (a big bowl of clear water and a piece of bread:1.4)",
+  "action": "The hamster stays still.",
+  "check": "a hamster next to (a big bowl of clear water and a piece of bread:1.4)",
+  "shot": "close",
+  "place": "center",
+  "pose": "sit"
+ },
+ "c_extra": {
+  "pos": "noun",
+  "scene": "close-up, the hamster in the center of the frame, a hamster next to (a golden crown and a pile of shiny jewels:1.4)",
+  "action": "The hamster stays still.",
+  "check": "a hamster next to (a golden crown and a pile of shiny jewels:1.4)",
+  "shot": "close",
+  "place": "center",
+  "pose": "sit"
+ }
+}

@@ -9,8 +9,8 @@ window.SITE_CONFIG = {
   ui: {
     default: "en",                       // used when the browser's language has no file
     languages: [
-      { code: "zh-Hant", label: "繁體中文", file: "lang/zh-Hant.js?v=527bbeadf4", match: ["zh-TW", "zh-HK", "zh-Hant", "zh-MO"] },
-      { code: "en", label: "English", file: "lang/en.js?v=8e15452837", match: ["en"] }
+      { code: "zh-Hant", label: "繁體中文", file: "lang/zh-Hant.js?v=ec92834a7c", match: ["zh-TW", "zh-HK", "zh-Hant", "zh-MO"] },
+      { code: "en", label: "English", file: "lang/en.js?v=d3e607c3a1", match: ["en"] }
     ]
   },
 
@@ -46,12 +46,12 @@ window.SITE_CONFIG = {
         id: "fr-en-top1000",
         learn: "fr",
         native: "en",
-        words: 1000,
+        words: 2000,
         examplesPerWord: 10,
-        animations: 321,          // words that already have a mascot animation (more every month)
-        sampleWords: 50,
+        animations: 462,          // words that already have a mascot animation (more every month)
+        sampleWords: 200,
         demoWords: ["manger", "boire", "lire"],   // real cards in samples/cards.js
-        stores: ["sample", "vocus", "patreon"]
+        stores: ["sample", "patreon"]   // owner 12/25: English platforms first, Patreon only (vocus waits for a Chinese-gloss deck)
       }
     ],
     // first combo the pickers show
