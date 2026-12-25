@@ -23,3 +23,5 @@
 .card .big{margin:40px 0}.card .big .replay-button svg{width:72px;height:72px}
 .card input#typeans{font:20px Georgia,serif;text-align:center;width:90%;max-width:420px;padding:6px;border:1px solid #b9a780;border-radius:6px;background:#fbf6ea;color:#2b2218}
 .card code#typeans{font:22px Georgia,serif}
+/* owner 12/25: every section reads from the left (AnkiMobile centres .card by default); only the headword block stays centred */
+.card{text-align:left}.card .sec,.card .sec>h4,.card .sec li,.card .src{text-align:left}
