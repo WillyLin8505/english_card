@@ -3,7 +3,7 @@
 主人 12/25：「1、2、3、4 都去做」＝AnkiWeb 共享牌組、r/Anki、r/learnfrench＋r/languagelearning、Anki 論壇。
 這份取代 `promotion_plan.md` 第 3.1–3.3 節的舊稿（舊稿寫的是中文釋義版、50 字、5 句例句，都過時了）。
 **每一篇都要主人用自己的帳號發。發文前再看一次該版的置頂和側欄規則**（下面寫的規則是 12/8 查的）。
-數字：2000 字、6000 張卡、每字 10 句例句、合格動畫 462 個、免費版 200 字 600 張卡（12/25）。
+數字：2000 字、6000 張卡、每字 10 句例句、合格動畫 424 個、免費版 200 字 600 張卡（12/25）。
 
 連結一律用追蹤連結 `https://api.willylinai.com/go/<代碼>`，會先到推廣頁 `/deck`，並記下是哪個平台來的。
 
@@ -64,7 +64,7 @@ Price and licence, per rule 3:
 - The 200-word deck is free. Its text is CC BY-SA 4.0 (Wiktionary / Wiktionnaire / Tatoeba).
 - The full deck (2,000 words, new words and animations every month) is a US$2/month subscription.
   Updating keeps your review history because the note IDs stay the same.
-- The animations are AI-generated and marked "AI" on the card. About 460 of the 2,000 words have one;
+- The animations are AI-generated and marked "AI" on the card. About 420 of the 2,000 words have one;
   abstract words like "de" or "que" do not.
 
 I would like to know: do the animations actually help you remember, or are they just cute?

@@ -1,0 +1,680 @@
+{
+ "1371484d6f72": {
+  "pos": "noun",
+  "scene": "close-up, the hamster in the right third of the frame, a hamster sitting on a plain wooden table, soft plain background",
+  "action": "The hamster stays still.",
+  "check": "a hamster sitting on a plain wooden table, soft plain background",
+  "shot": "close",
+  "place": "right",
+  "pose": "sit"
+ },
+ "447f1511fb17": {
+  "pos": "noun",
+  "scene": "close-up, the hamster in the left third of the frame, a hamster between (one red apple and one green pear:1.4)",
+  "action": "The hamster stays still.",
+  "check": "a hamster between (one red apple and one green pear:1.4)",
+  "shot": "close",
+  "place": "left",
+  "pose": "sit"
+ },
+ "ce485ec0086f": {
+  "pos": "noun",
+  "scene": "side view, the hamster in the left third of the frame, a hamster sitting on a plain wooden table, soft plain background",
+  "action": "The hamster stays still.",
+  "check": "a hamster sitting on a plain wooden table, soft plain background",
+  "shot": "side",
+  "place": "left",
+  "pose": "sit"
+ },
+ "5e742b3efdb5": {
+  "pos": "noun",
+  "scene": "side view, the hamster in the right third of the frame, a hamster next to (a perfect round layered cake with one cherry on top:1.4)",
+  "action": "The hamster stays still.",
+  "check": "a hamster next to (a perfect round layered cake with one cherry on top:1.4)",
+  "shot": "side",
+  "place": "right",
+  "pose": "sit"
+ },
+ "544ee82fe7f1": {
+  "pos": "noun",
+  "scene": "three-quarter view, the hamster in the right third of the frame, a hamster in front of (a white hospital building:1.3)",
+  "action": "The hamster stays still.",
+  "check": "a hamster in front of (a white hospital building:1.3)",
+  "shot": "three_quarter",
+  "place": "right",
+  "pose": "sit"
+ },
+ "9bc4168b48f3": {
+  "pos": "noun",
+  "scene": "three-quarter view, the hamster in the left third of the frame, a happy hamster hugging (a giant sunflower seed:1.4)",
+  "action": "The hamster stays still.",
+  "check": "a happy hamster hugging (a giant sunflower seed:1.4)",
+  "shot": "three_quarter",
+  "place": "left",
+  "pose": "sit"
+ },
+ "b9e3e514994d": {
+  "pos": "noun",
+  "scene": "close-up, the hamster in the right third of the frame, a hamster next to (an open thick book:1.4) on a desk",
+  "action": "The hamster stays still.",
+  "check": "a hamster next to (an open thick book:1.4) on a desk",
+  "shot": "close",
+  "place": "right",
+  "pose": "sit"
+ },
+ "e2ab10f15f59": {
+  "pos": "noun",
+  "scene": "close-up, the hamster in the left third of the frame, a hamster sitting on a plain wooden table, soft plain background",
+  "action": "The hamster stays still.",
+  "check": "a hamster sitting on a plain wooden table, soft plain background",
+  "shot": "close",
+  "place": "left",
+  "pose": "sit"
+ },
+ "c794dfcb3494": {
+  "pos": "noun",
+  "scene": "side view, the hamster in the left third of the frame, a hamster between (two identical red apples:1.4)",
+  "action": "The hamster stays still.",
+  "check": "a hamster between (two identical red apples:1.4)",
+  "shot": "side",
+  "place": "left",
+  "pose": "sit"
+ },
+ "17b81955e0bb": {
+  "pos": "noun",
+  "scene": "side view, the hamster in the right third of the frame, a hamster standing behind (a small market stall with baskets of apples:1.4)",
+  "action": "The hamster stays still.",
+  "check": "a hamster standing behind (a small market stall with baskets of apples:1.4)",
+  "shot": "side",
+  "place": "right",
+  "pose": "sit"
+ },
+ "c123eca2ed17": {
+  "pos": "noun",
+  "scene": "three-quarter view, the hamster in the right third of the frame, a hamster sitting on a plain wooden table, soft plain background",
+  "action": "The hamster stays still.",
+  "check": "a hamster sitting on a plain wooden table, soft plain background",
+  "shot": "three_quarter",
+  "place": "right",
+  "pose": "sit"
+ },
+ "9cb72eb7778a": {
+  "pos": "noun",
+  "scene": "three-quarter view, the hamster in the left third of the frame, a hamster standing still at the side of a road, (a crossroads:1.2)",
+  "action": "The hamster stays still.",
+  "check": "a hamster standing still at the side of a road, (a crossroads:1.2)",
+  "shot": "three_quarter",
+  "place": "left",
+  "pose": "sit"
+ },
+ "e0e3bde21964": {
+  "pos": "noun",
+  "scene": "close-up, the hamster in the right third of the frame, a hamster next to (a very tall sunflower:1.4)",
+  "action": "The hamster stays still.",
+  "check": "a hamster next to (a very tall sunflower:1.4)",
+  "shot": "close",
+  "place": "right",
+  "pose": "sit"
+ },
+ "86bdcfaadb87": {
+  "pos": "noun",
+  "scene": "close-up, the hamster in the left third of the frame, a hamster at a small desk with a pencil",
+  "action": "The hamster stays still.",
+  "check": "a hamster at a small desk with a pencil",
+  "shot": "close",
+  "place": "left",
+  "pose": "sit"
+ },
+ "0c669b2a4bc5": {
+  "pos": "noun",
+  "scene": "side view, the hamster in the left third of the frame, a hamster next to (a wooden abacus:1.4)",
+  "action": "The hamster stays still.",
+  "check": "a hamster next to (a wooden abacus:1.4)",
+  "shot": "side",
+  "place": "left",
+  "pose": "sit"
+ },
+ "a6bbc9bcd5c5": {
+  "pos": "noun",
+  "scene": "side view, the hamster in the right third of the frame, a hamster playing with (a red ball:1.3) in a garden",
+  "action": "The hamster stays still.",
+  "check": "a hamster playing with (a red ball:1.3) in a garden",
+  "shot": "side",
+  "place": "right",
+  "pose": "sit"
+ },
+ "77caea202b69": {
+  "pos": "noun",
+  "scene": "three-quarter view, the hamster in the right third of the frame, a hamster looking up at (a night sky full of countless stars:1.4)",
+  "action": "The hamster stays still.",
+  "check": "a hamster looking up at (a night sky full of countless stars:1.4)",
+  "shot": "three_quarter",
+  "place": "right",
+  "pose": "sit"
+ },
+ "b78a41fe55ab": {
+  "pos": "noun",
+  "scene": "three-quarter view, the hamster in the left third of the frame, a hamster next to (a young green plant sprout growing in a pot:1.4)",
+  "action": "The hamster stays still.",
+  "check": "a hamster next to (a young green plant sprout growing in a pot:1.4)",
+  "shot": "three_quarter",
+  "place": "left",
+  "pose": "sit"
+ },
+ "104082c0efcf": {
+  "pos": "noun",
+  "scene": "close-up, the hamster in the right third of the frame, a hamster on a long straight path, (a tiny house far away on the horizon:1.3)",
+  "action": "The hamster stays still.",
+  "check": "a hamster on a long straight path, (a tiny house far away on the horizon:1.3)",
+  "shot": "close",
+  "place": "right",
+  "pose": "sit"
+ },
+ "912a883ea50f": {
+  "pos": "noun",
+  "scene": "close-up, the hamster in the left third of the frame, a hamster at a small desk with a book",
+  "action": "The hamster stays still.",
+  "check": "a hamster at a small desk with a book",
+  "shot": "close",
+  "place": "left",
+  "pose": "sit"
+ },
+ "14672c927cf4": {
+  "pos": "noun",
+  "scene": "side view, the hamster in the left third of the frame, a hamster next to (three stacks of coins, each taller than the last:1.4)",
+  "action": "The hamster stays still.",
+  "check": "a hamster next to (three stacks of coins, each taller than the last:1.4)",
+  "shot": "side",
+  "place": "left",
+  "pose": "sit"
+ },
+ "79168829a42c": {
+  "pos": "noun",
+  "scene": "side view, the hamster in the right third of the frame, a hamster next to (a round pie with one big slice missing:1.4) on a table",
+  "action": "The hamster stays still.",
+  "check": "a hamster next to (a round pie with one big slice missing:1.4) on a table",
+  "shot": "side",
+  "place": "right",
+  "pose": "sit"
+ },
+ "037b71794587": {
+  "pos": "noun",
+  "scene": "three-quarter view, the hamster in the right third of the frame, a hamster putting (one more wooden block on top of a tower of blocks:1.4)",
+  "action": "The hamster stays still.",
+  "check": "a hamster putting (one more wooden block on top of a tower of blocks:1.4)",
+  "shot": "three_quarter",
+  "place": "right",
+  "pose": "sit"
+ },
+ "5e2eb7fefa78": {
+  "pos": "noun",
+  "scene": "three-quarter view, the hamster in the left third of the frame, a hamster looking at (a dark glass bottle with bubbling green liquid:1.4)",
+  "action": "The hamster stays still.",
+  "check": "a hamster looking at (a dark glass bottle with bubbling green liquid:1.4)",
+  "shot": "three_quarter",
+  "place": "left",
+  "pose": "sit"
+ },
+ "eeeff87bbbd4": {
+  "pos": "noun",
+  "scene": "close-up, the hamster in the right third of the frame, a hamster in (a huge field of red tulips:1.4)",
+  "action": "The hamster stays still.",
+  "check": "a hamster in (a huge field of red tulips:1.4)",
+  "shot": "close",
+  "place": "right",
+  "pose": "sit"
+ },
+ "6825e2d55b9a": {
+  "pos": "noun",
+  "scene": "close-up, the hamster in the left third of the frame, a hamster next to (a pocket calculator and a notebook:1.3) on a desk",
+  "action": "The hamster stays still.",
+  "check": "a hamster next to (a pocket calculator and a notebook:1.3) on a desk",
+  "shot": "close",
+  "place": "left",
+  "pose": "sit"
+ },
+ "63c24b2916fe": {
+  "pos": "noun",
+  "scene": "side view, the hamster in the left third of the frame, a hamster next to (a tiny shopping bag:1.3)",
+  "action": "The hamster stays still.",
+  "check": "a hamster next to (a tiny shopping bag:1.3)",
+  "shot": "side",
+  "place": "left",
+  "pose": "sit"
+ },
+ "ad9415202b43": {
+  "pos": "noun",
+  "scene": "side view, the hamster in the right third of the frame, a hamster sitting on a plain wooden table, soft plain background",
+  "action": "The hamster stays still.",
+  "check": "a hamster sitting on a plain wooden table, soft plain background",
+  "shot": "side",
+  "place": "right",
+  "pose": "sit"
+ },
+ "ba986755f96f": {
+  "pos": "noun",
+  "scene": "three-quarter view, the hamster in the right third of the frame, a hamster next to (three stacks of coins, each smaller than the last:1.4)",
+  "action": "The hamster stays still.",
+  "check": "a hamster next to (three stacks of coins, each smaller than the last:1.4)",
+  "shot": "three_quarter",
+  "place": "right",
+  "pose": "sit"
+ },
+ "06528511e3e4": {
+  "pos": "noun",
+  "scene": "three-quarter view, the hamster in the left third of the frame, a hamster next to (a red apple on a market stall:1.3)",
+  "action": "The hamster stays still.",
+  "check": "a hamster next to (a red apple on a market stall:1.3)",
+  "shot": "three_quarter",
+  "place": "left",
+  "pose": "sit"
+ },
+ "190602cf7d3b": {
+  "pos": "noun",
+  "scene": "close-up, the hamster in the right third of the frame, a hamster next to (a red telephone:1.4)",
+  "action": "The hamster stays still.",
+  "check": "a hamster next to (a red telephone:1.4)",
+  "shot": "close",
+  "place": "right",
+  "pose": "sit"
+ },
+ "fc5ed9f5c6ff": {
+  "pos": "noun",
+  "scene": "close-up, the hamster in the left third of the frame, a hamster curled up in (a tiny bed under a blue blanket:1.4), night, seen from the side",
+  "action": "The hamster stays still.",
+  "check": "a hamster curled up in (a tiny bed under a blue blanket:1.4), night, seen from the side",
+  "shot": "close",
+  "place": "left",
+  "pose": "sit"
+ },
+ "8065c9467260": {
+  "pos": "noun",
+  "scene": "side view, the hamster in the left third of the frame, a proud hamster holding (a sheet of paper:1.3) at a school desk",
+  "action": "The hamster stays still.",
+  "check": "a proud hamster holding (a sheet of paper:1.3) at a school desk",
+  "shot": "side",
+  "place": "left",
+  "pose": "sit"
+ },
+ "87dbad026c70": {
+  "pos": "noun",
+  "scene": "side view, the hamster in the right third of the frame, a hamster next to (a very long baguette lying on a table:1.4)",
+  "action": "The hamster stays still.",
+  "check": "a hamster next to (a very long baguette lying on a table:1.4)",
+  "shot": "side",
+  "place": "right",
+  "pose": "sit"
+ },
+ "bd164fdac82c": {
+  "pos": "noun",
+  "scene": "three-quarter view, the hamster in the right third of the frame, a hamster next to (a big glass with only one drop of water at the bottom:1.4)",
+  "action": "The hamster stays still.",
+  "check": "a hamster next to (a big glass with only one drop of water at the bottom:1.4)",
+  "shot": "three_quarter",
+  "place": "right",
+  "pose": "sit"
+ },
+ "24b3718021d8": {
+  "pos": "noun",
+  "scene": "three-quarter view, the hamster in the left third of the frame, a hamster next to (an open laptop computer with a glowing blue screen:1.4)",
+  "action": "The hamster stays still.",
+  "check": "a hamster next to (an open laptop computer with a glowing blue screen:1.4)",
+  "shot": "three_quarter",
+  "place": "left",
+  "pose": "sit"
+ },
+ "05d84303e62d": {
+  "pos": "noun",
+  "scene": "close-up, the hamster in the right third of the frame, a hamster next to (a red and white lifebuoy ring:1.4) on a beach",
+  "action": "The hamster stays still.",
+  "check": "a hamster next to (a red and white lifebuoy ring:1.4) on a beach",
+  "shot": "close",
+  "place": "right",
+  "pose": "sit"
+ },
+ "9f422c9a4ca9": {
+  "pos": "noun",
+  "scene": "close-up, the hamster in the left third of the frame, a hamster next to (a tower of wooden blocks getting taller:1.3)",
+  "action": "The hamster stays still.",
+  "check": "a hamster next to (a tower of wooden blocks getting taller:1.3)",
+  "shot": "close",
+  "place": "left",
+  "pose": "sit"
+ },
+ "7da5c72cc696": {
+  "pos": "noun",
+  "scene": "side view, the hamster in the left third of the frame, a hamster standing in front of (a closed wooden gate:1.3)",
+  "action": "The hamster stays still.",
+  "check": "a hamster standing in front of (a closed wooden gate:1.3)",
+  "shot": "side",
+  "place": "left",
+  "pose": "sit"
+ },
+ "db8952e6f6c5": {
+  "pos": "verb",
+  "guid": "frtdb8952e6f6c5",
+  "rank": 1425,
+  "by": "Claude 12/24 近中景、原地小動作（1351t 寫法）",
+  "scene": "side view, the hamster in the right third of the frame, a hamster sitting on the ground next to (a small red car parked between two white lines in an empty parking lot:1.4)",
+  "action": "The hamster stays still.",
+  "check": "a hamster next to a car parked in a parking space",
+  "shot": "side",
+  "place": "right",
+  "pose": "sit"
+ },
+ "e77a31599e99": {
+  "pos": "noun",
+  "scene": "three-quarter view, the hamster in the right third of the frame, a hamster next to (a glass filled to the brim with water:1.4)",
+  "action": "The hamster stays still.",
+  "check": "a hamster next to (a glass filled to the brim with water:1.4)",
+  "shot": "three_quarter",
+  "place": "right",
+  "pose": "sit"
+ },
+ "7968a7071e51": {
+  "pos": "noun",
+  "scene": "three-quarter view, the hamster in the left third of the frame, a hamster next to (a balance scale with two level pans:1.4)",
+  "action": "The hamster stays still.",
+  "check": "a hamster next to (a balance scale with two level pans:1.4)",
+  "shot": "three_quarter",
+  "place": "left",
+  "pose": "sit"
+ },
+ "4fd95a301ae3": {
+  "pos": "noun",
+  "scene": "close-up, the hamster in the right third of the frame, a hamster next to (a round cake cut into equal slices:1.4)",
+  "action": "The hamster stays still.",
+  "check": "a hamster next to (a round cake cut into equal slices:1.4)",
+  "shot": "close",
+  "place": "right",
+  "pose": "sit"
+ },
+ "bd764d8ade4d": {
+  "pos": "noun",
+  "scene": "close-up, the hamster in the left third of the frame, a blushing hamster holding (a bouquet of pink flowers:1.4)",
+  "action": "The hamster stays still.",
+  "check": "a blushing hamster holding (a bouquet of pink flowers:1.4)",
+  "shot": "close",
+  "place": "left",
+  "pose": "sit"
+ },
+ "d53f4018e257": {
+  "pos": "noun",
+  "scene": "side view, the hamster in the left third of the frame, a hamster in front of (an empty clean green school blackboard:1.3)",
+  "action": "The hamster stays still.",
+  "check": "a hamster in front of (an empty clean green school blackboard:1.3)",
+  "shot": "side",
+  "place": "left",
+  "pose": "sit"
+ },
+ "b0c40e4fb268": {
+  "pos": "noun",
+  "scene": "side view, the hamster in the right third of the frame, a hamster next to (a big red glass thermometer:1.4)",
+  "action": "The hamster stays still.",
+  "check": "a hamster next to (a big red glass thermometer:1.4)",
+  "shot": "side",
+  "place": "right",
+  "pose": "sit"
+ },
+ "7b75ebe361b4": {
+  "pos": "noun",
+  "scene": "three-quarter view, the hamster in the right third of the frame, a hamster next to (two thick dictionaries:1.4) on a desk",
+  "action": "The hamster stays still.",
+  "check": "a hamster next to (two thick dictionaries:1.4) on a desk",
+  "shot": "three_quarter",
+  "place": "right",
+  "pose": "sit"
+ },
+ "8dc726b2de92": {
+  "pos": "noun",
+  "scene": "three-quarter view, the hamster in the left third of the frame, a hamster next to (a big pile of hazelnuts:1.3)",
+  "action": "The hamster stays still.",
+  "check": "a hamster next to (a big pile of hazelnuts:1.3)",
+  "shot": "three_quarter",
+  "place": "left",
+  "pose": "sit"
+ },
+ "5dded2dff40c": {
+  "pos": "noun",
+  "scene": "close-up, the hamster in the right third of the frame, a hamster sitting on a plain wooden table, soft plain background",
+  "action": "The hamster stays still.",
+  "check": "a hamster sitting on a plain wooden table, soft plain background",
+  "shot": "close",
+  "place": "right",
+  "pose": "sit"
+ },
+ "8ba6b392c247": {
+  "pos": "noun",
+  "scene": "close-up, the hamster in the left third of the frame, a hamster next to (a big glass jar full of colourful buttons:1.4)",
+  "action": "The hamster stays still.",
+  "check": "a hamster next to (a big glass jar full of colourful buttons:1.4)",
+  "shot": "close",
+  "place": "left",
+  "pose": "sit"
+ },
+ "1c9650322556": {
+  "pos": "noun",
+  "scene": "side view, the hamster in the left third of the frame, a hamster sitting on a plain wooden table, soft plain background",
+  "action": "The hamster stays still.",
+  "check": "a hamster sitting on a plain wooden table, soft plain background",
+  "shot": "side",
+  "place": "left",
+  "pose": "sit"
+ },
+ "2ff59e0ce7fa": {
+  "pos": "noun",
+  "scene": "side view, the hamster in the right third of the frame, a hamster at the side of a country road, (a toy car on the road:1.2)",
+  "action": "The hamster stays still.",
+  "check": "a hamster at the side of a country road, (a toy car on the road:1.2)",
+  "shot": "side",
+  "place": "right",
+  "pose": "sit"
+ },
+ "c11d422be883": {
+  "pos": "noun",
+  "scene": "view from behind, the hamster in the left third of the frame, a hamster seen from behind looking at (two big cooling towers with steam on the horizon:1.4)",
+  "action": "The hamster stays still.",
+  "check": "a hamster seen from behind looking at (two big cooling towers with steam on the horizon:1.4)",
+  "shot": "behind",
+  "place": "left",
+  "pose": "sit"
+ },
+ "5b18f996a21a": {
+  "pos": "noun",
+  "scene": "three-quarter view, the hamster in the left third of the frame, a hamster sitting on a plain wooden table, soft plain background",
+  "action": "The hamster stays still.",
+  "check": "a hamster sitting on a plain wooden table, soft plain background",
+  "shot": "three_quarter",
+  "place": "left",
+  "pose": "sit"
+ },
+ "410c25c9a9cf": {
+  "pos": "noun",
+  "scene": "close-up, the hamster in the right third of the frame, a hamster next to (a shopping bag with a red ribbon:1.3) in a shop",
+  "action": "The hamster stays still.",
+  "check": "a hamster next to (a shopping bag with a red ribbon:1.3) in a shop",
+  "shot": "close",
+  "place": "right",
+  "pose": "sit"
+ },
+ "6c7cedfb927a": {
+  "pos": "noun",
+  "scene": "close-up, the hamster in the left third of the frame, a hamster climbing (a steep green hill:1.3)",
+  "action": "The hamster stays still.",
+  "check": "a hamster climbing (a steep green hill:1.3)",
+  "shot": "close",
+  "place": "left",
+  "pose": "sit"
+ },
+ "35d2dc35aafc": {
+  "pos": "noun",
+  "scene": "side view, the hamster in the left third of the frame, a hamster next to (a closed egg carton:1.3) on a kitchen table",
+  "action": "The hamster stays still.",
+  "check": "a hamster next to (a closed egg carton:1.3) on a kitchen table",
+  "shot": "side",
+  "place": "left",
+  "pose": "sit"
+ },
+ "75ebcb361c65": {
+  "pos": "noun",
+  "scene": "side view, the hamster in the right third of the frame, a hamster on a green football field next to (a football:1.4)",
+  "action": "The hamster stays still.",
+  "check": "a hamster on a green football field next to (a football:1.4)",
+  "shot": "side",
+  "place": "right",
+  "pose": "sit"
+ },
+ "2871591e64f0": {
+  "pos": "noun",
+  "scene": "three-quarter view, the hamster in the right third of the frame, a happy hamster, plain soft background",
+  "action": "The hamster stays still.",
+  "check": "a happy hamster, plain soft background",
+  "shot": "three_quarter",
+  "place": "right",
+  "pose": "sit"
+ },
+ "efc58ff149d0": {
+  "pos": "noun",
+  "scene": "three-quarter view, the hamster in the left third of the frame, a hamster looking into (an empty wooden bowl:1.4), nothing inside the bowl",
+  "action": "The hamster stays still.",
+  "check": "a hamster looking into (an empty wooden bowl:1.4), nothing inside the bowl",
+  "shot": "three_quarter",
+  "place": "left",
+  "pose": "sit"
+ },
+ "94d48000484a": {
+  "pos": "noun",
+  "scene": "close-up, the hamster in the right third of the frame, a hamster next to (a wooden abacus:1.4) on a school desk",
+  "action": "The hamster stays still.",
+  "check": "a hamster next to (a wooden abacus:1.4) on a school desk",
+  "shot": "close",
+  "place": "right",
+  "pose": "sit"
+ },
+ "e80df96d2c11": {
+  "pos": "noun",
+  "scene": "close-up, the hamster in the left third of the frame, a hamster next to (a single triangular slice of round cheese:1.4) on a table",
+  "action": "The hamster stays still.",
+  "check": "a hamster next to (a single triangular slice of round cheese:1.4) on a table",
+  "shot": "close",
+  "place": "left",
+  "pose": "sit"
+ },
+ "cc5b961adf13": {
+  "pos": "noun",
+  "scene": "side view, the hamster in the left third of the frame, a hamster between (a red apple on one side and a yellow banana on the other side:1.3)",
+  "action": "The hamster stays still.",
+  "check": "a hamster between (a red apple on one side and a yellow banana on the other side:1.3)",
+  "shot": "side",
+  "place": "left",
+  "pose": "sit"
+ },
+ "11a9215ec620": {
+  "pos": "noun",
+  "scene": "side view, the hamster in the right third of the frame, a hamster next to (a wooden set square triangle ruler:1.4) on a desk",
+  "action": "The hamster stays still.",
+  "check": "a hamster next to (a wooden set square triangle ruler:1.4) on a desk",
+  "shot": "side",
+  "place": "right",
+  "pose": "sit"
+ },
+ "c6240b30da1a": {
+  "pos": "noun",
+  "scene": "three-quarter view, the hamster in the right third of the frame, a hamster wearing (a tiny night cap:1.3) lying on (a big soft pillow:1.3), night",
+  "action": "The hamster stays still.",
+  "check": "a hamster wearing (a tiny night cap:1.3) lying on (a big soft pillow:1.3), night",
+  "shot": "three_quarter",
+  "place": "right",
+  "pose": "sit"
+ },
+ "c2b839c9d3bf": {
+  "pos": "noun",
+  "scene": "three-quarter view, the hamster in the left third of the frame, a hamster sitting on a plain wooden table, soft plain background",
+  "action": "The hamster stays still.",
+  "check": "a hamster sitting on a plain wooden table, soft plain background",
+  "shot": "three_quarter",
+  "place": "left",
+  "pose": "sit"
+ },
+ "dadc01abcb6e": {
+  "pos": "noun",
+  "scene": "close-up, the hamster in the right third of the frame, a hamster taking (a cookie from a full plate of cookies:1.3) on a table",
+  "action": "The hamster stays still.",
+  "check": "a hamster taking (a cookie from a full plate of cookies:1.3) on a table",
+  "shot": "close",
+  "place": "right",
+  "pose": "sit"
+ },
+ "557f42dd79e9": {
+  "pos": "noun",
+  "scene": "close-up, the hamster in the left third of the frame, a happy hamster in a sunny garden with flowers",
+  "action": "The hamster stays still.",
+  "check": "a happy hamster in a sunny garden with flowers",
+  "shot": "close",
+  "place": "left",
+  "pose": "sit"
+ },
+ "d6f82abeba80": {
+  "pos": "noun",
+  "scene": "side view, the hamster in the left third of the frame, a hamster next to (a big wall thermometer:1.4)",
+  "action": "The hamster stays still.",
+  "check": "a hamster next to (a big wall thermometer:1.4)",
+  "shot": "side",
+  "place": "left",
+  "pose": "sit"
+ },
+ "b01a4b828d5e": {
+  "pos": "noun",
+  "scene": "side view, the hamster in the right third of the frame, a hamster holding (a clipboard:1.4)",
+  "action": "The hamster stays still.",
+  "check": "a hamster holding (a clipboard:1.4)",
+  "shot": "side",
+  "place": "right",
+  "pose": "sit"
+ },
+ "5d2432d4636d": {
+  "pos": "noun",
+  "scene": "three-quarter view, the hamster in the right third of the frame, a hamster next to (a bicycle wheel:1.3)",
+  "action": "The hamster stays still.",
+  "check": "a hamster next to (a bicycle wheel:1.3)",
+  "shot": "three_quarter",
+  "place": "right",
+  "pose": "sit"
+ },
+ "0cf1bc84bb8b": {
+  "pos": "noun",
+  "scene": "three-quarter view, the hamster in the left third of the frame, a hamster with a tiny suitcase looking at (a big paper map:1.4)",
+  "action": "The hamster stays still.",
+  "check": "a hamster with a tiny suitcase looking at (a big paper map:1.4)",
+  "shot": "three_quarter",
+  "place": "left",
+  "pose": "sit"
+ },
+ "1d6e1cf70ec6": {
+  "pos": "noun",
+  "scene": "close-up, the hamster in the right third of the frame, a hamster next to (an open laptop computer:1.4)",
+  "action": "The hamster stays still.",
+  "check": "a hamster next to (an open laptop computer:1.4)",
+  "shot": "close",
+  "place": "right",
+  "pose": "sit"
+ },
+ "6c00d38dec51": {
+  "pos": "noun",
+  "scene": "close-up, the hamster in the left third of the frame, a hamster sitting on a plain wooden table, soft plain background",
+  "action": "The hamster stays still.",
+  "check": "a hamster sitting on a plain wooden table, soft plain background",
+  "shot": "close",
+  "place": "left",
+  "pose": "sit"
+ },
+ "e1e6e7c70edb": {
+  "pos": "noun",
+  "scene": "side view, the hamster in the left third of the frame, a hamster next to (a huge black iron weight:1.4)",
+  "action": "The hamster stays still.",
+  "check": "a hamster next to (a huge black iron weight:1.4)",
+  "shot": "side",
+  "place": "left",
+  "pose": "sit"
+ }
+}
