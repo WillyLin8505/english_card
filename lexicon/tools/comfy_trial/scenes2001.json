@@ -1,0 +1,78 @@
+{
+ "apparition": {
+  "pos": "",
+  "scene": "",
+  "action": "",
+  "check": "apparition",
+  "no_anim": "「出現／幽靈」抽象，適合靜態情境圖",
+  "guid": "frt9db4ba0d6df0",
+  "rank": 2001,
+  "by": "Manager 12/27 舊風格（小 Q 倉鼠）"
+ },
+ "arrondissement": {
+  "pos": "",
+  "scene": "",
+  "action": "",
+  "check": "arrondissement",
+  "no_anim": "行政區，抽象",
+  "guid": "frt2d1e0bc1dc63",
+  "rank": 2002,
+  "by": "Manager 12/27 舊風格（小 Q 倉鼠）"
+ },
+ "artistique": {
+  "pos": "",
+  "scene": "",
+  "action": "",
+  "check": "artistique",
+  "no_anim": "形容詞，抽象",
+  "guid": "frt7e3bb7bdc62b",
+  "rank": 2003,
+  "by": "Manager 12/27 舊風格（小 Q 倉鼠）"
+ },
+ "ballon": {
+  "pos": "noun",
+  "shot": "wide",
+  "place": "center",
+  "pose": "stand",
+  "scene": "a small chibi hamster standing on green grass next to a (big red ball:1.4), blue sky",
+  "action": "The hamster pushes the red ball with its paws and the ball rolls a little.",
+  "check": "a hamster with a ball",
+  "guid": "frt0ee143058935",
+  "rank": 2004,
+  "by": "Manager 12/27 舊風格（小 Q 倉鼠）"
+ },
+ "bio": {
+  "pos": "",
+  "scene": "",
+  "action": "",
+  "check": "bio",
+  "no_anim": "「有機的」抽象，適合靜態圖",
+  "guid": "frtf5ab0a953dd0",
+  "rank": 2005,
+  "by": "Manager 12/27 舊風格（小 Q 倉鼠）"
+ },
+ "brancher": {
+  "pos": "verb",
+  "shot": "side",
+  "place": "center",
+  "pose": "stand",
+  "scene": "a small chibi hamster holding an (electric plug with a cable:1.4) in front of a wall socket, a lamp beside it",
+  "action": "The hamster pushes the plug into the wall socket and the lamp turns on.",
+  "check": "a hamster plugging a plug into a socket",
+  "guid": "frte06b1dc64ef5",
+  "rank": 2006,
+  "by": "Manager 12/27 舊風格（小 Q 倉鼠）"
+ },
+ "caméra": {
+  "pos": "noun",
+  "shot": "wide",
+  "place": "center",
+  "pose": "stand",
+  "scene": "a small chibi hamster standing behind a (video camera on a tripod:1.4), plain studio background",
+  "action": "The hamster looks through the video camera and slowly turns it.",
+  "check": "a hamster with a video camera on a tripod",
+  "guid": "frtf14c3b4603c2",
+  "rank": 2007,
+  "by": "Manager 12/27 舊風格（小 Q 倉鼠）"
+ }
+}
