@@ -31,6 +31,9 @@ def _wr(p, o):
 
 
 def load(name):
+    extra = HERE / f'static_rows_{name}.json'  # later small sets (n1 = ranks 2001-2007, card #1730): rows in their own file
+    if extra.exists():
+        return {r['word']: r for r in _rd(extra, [])}
     words = _rd(HERE / 'abstract_plan.json', {})['words']
     if name == 'x1':  # the 11 words of the #1713 trial, redrawn in the old recipe (added after a1..b2 were split)
         return {r['word']: r for r in words if r.get('extra')}

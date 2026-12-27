@@ -1,0 +1,38 @@
+[
+ {
+  "word": "apparition",
+  "guid": "frt9db4ba0d6df0",
+  "rank": 2001,
+  "class": "B",
+  "overlay": null,
+  "storyboard": "a golden orange hamster looking surprised at (a small white cartoon ghost floating in the air:1.4), dark blue room",
+  "replaces": null
+ },
+ {
+  "word": "arrondissement",
+  "guid": "frt2d1e0bc1dc63",
+  "rank": 2002,
+  "class": "A",
+  "overlay": "1er",
+  "storyboard": "a golden orange hamster standing next to (a big colourful city map with districts in different colours:1.4), plain background",
+  "replaces": null
+ },
+ {
+  "word": "artistique",
+  "guid": "frt7e3bb7bdc62b",
+  "rank": 2003,
+  "class": "B",
+  "overlay": null,
+  "storyboard": "a golden orange hamster wearing a beret, holding a paintbrush, next to (a colourful painting on a wooden easel:1.4)",
+  "replaces": null
+ },
+ {
+  "word": "bio",
+  "guid": "frtf5ab0a953dd0",
+  "rank": 2005,
+  "class": "B",
+  "overlay": null,
+  "storyboard": "a golden orange hamster next to (a wicker basket full of fresh carrots, tomatoes and green leafy vegetables:1.3), green vegetable garden",
+  "replaces": null
+ }
+]
