@@ -1,0 +1,20 @@
+{
+ "ballon": {
+  "ok": true,
+  "why": "球一直在，倉鼠扶著球",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "caméra": {
+  "ok": true,
+  "why": "相機和三腳架全程在",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "brancher": {
+  "ok": false,
+  "why": "插頭第二格就消失，倉鼠變形",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ }
+}

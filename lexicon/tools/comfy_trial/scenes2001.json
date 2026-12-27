@@ -2,7 +2,7 @@
  "ballon": {
   "pos": "noun",
   "scene": "a golden orange hamster sitting next to (a big red ball:1.4) on green grass",
-  "action": "The hamster pats the red ball gently with one paw.",
+  "action": "The hamster blinks and tilts its head a little.",
   "check": "a hamster next to a ball",
   "guid": "frt0ee143058935",
   "rank": 2004,
@@ -11,7 +11,7 @@
  "caméra": {
   "pos": "noun",
   "scene": "a golden orange hamster standing next to (a black video camera on a tripod:1.4), plain background",
-  "action": "The hamster blinks and tilts its head a little.",
+  "action": "The hamster blinks and twitches its nose.",
   "check": "a hamster next to a video camera on a tripod",
   "guid": "frtf14c3b4603c2",
   "rank": 2007,
@@ -20,7 +20,7 @@
  "brancher": {
   "pos": "verb",
   "scene": "a golden orange hamster holding (a white electric plug with a cable:1.4) next to (a wall socket:1.3) on a white wall",
-  "action": "The hamster moves the plug toward the wall socket.",
+  "action": "The hamster blinks and tilts its head a little.",
   "check": "a hamster holding a plug next to a wall socket",
   "guid": "frte06b1dc64ef5",
   "rank": 2006,
