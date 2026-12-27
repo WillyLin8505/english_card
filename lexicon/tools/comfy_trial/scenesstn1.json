@@ -1,15 +1,15 @@
 {
  "9db4ba0d6df0": {
   "pos": "noun",
-  "scene": "a golden orange hamster looking surprised at (a small white cartoon ghost floating in the air:1.4), dark blue room",
+  "scene": "a small round golden orange hamster seen from the front with a surprised face, (one small white cartoon bedsheet ghost floating behind it:1.3), dark blue night room",
   "action": "The hamster stays still.",
-  "check": "a golden orange hamster looking surprised at (a small white cartoon ghost floating in the air:1.4), dark blue room"
+  "check": "a small round golden orange hamster seen from the front with a surprised face, (one small white cartoon bedsheet ghost floating behind it:1.3), dark blue night room"
  },
  "2d1e0bc1dc63": {
   "pos": "noun",
-  "scene": "a golden orange hamster standing next to (a big colourful city map with districts in different colours:1.4), plain background",
+  "scene": "a small round golden orange hamster seen from the front standing beside (a big colourful city map with districts in different colours on a board:1.4), plain background",
   "action": "The hamster stays still.",
-  "check": "a golden orange hamster standing next to (a big colourful city map with districts in different colours:1.4), plain background"
+  "check": "a small round golden orange hamster seen from the front standing beside (a big colourful city map with districts in different colours on a board:1.4), plain background"
  },
  "7e3bb7bdc62b": {
   "pos": "noun",
