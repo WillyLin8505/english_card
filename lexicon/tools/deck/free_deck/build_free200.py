@@ -11,7 +11,9 @@ a brand-new collection and checks notes / cards / new state / media / deck / not
 import sys, os, json, re, shutil, html, hashlib, time, zipfile, collections, urllib.parse
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-DECK = 'Hamster French::Free 200'
+FULL = os.environ.get('DECK_FULL') == '1'  # the subscribers' deck: every word (select_words.py with the same DECK_FULL=1)
+DECK = 'Hamster French' if FULL else 'Hamster French::Free 200'
+NAME = 'hamster_french_full' if FULL else 'hamster_french_free200'
 MID = 1796342400001
 LIC_URL = [(r'^CC0', 'https://creativecommons.org/publicdomain/zero/1.0/'), (r'^Public domain', 'https://creativecommons.org/publicdomain/mark/1.0/'),
            (r'^CC BY-SA 2\.0 fr', 'https://creativecommons.org/licenses/by-sa/2.0/fr/'), (r'^CC BY 2\.0 fr', 'https://creativecommons.org/licenses/by/2.0/fr/'),
@@ -61,11 +63,11 @@ def credits_html(picked, tat, built):
                 parts.append('AI-written example: “%s”' % e(x['fr']))
         trow.append('<tr><td>%d</td><td lang="fr">%s</td><td>%s</td></tr>' % (o['rank'], e(o['word']), '<br>'.join(parts)))
     return f"""<!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><title>Hamster French — Free 200: credits and licences</title>
+<html lang="en"><head><meta charset="utf-8"><title>{'Hamster French' if FULL else 'Hamster French — Free 200'}: credits and licences</title>
 <style>body{{font:15px/1.5 system-ui,sans-serif;max-width:1000px;margin:2em auto;padding:0 1em;color:#222}}
 table{{border-collapse:collapse;width:100%;font-size:13px}}td,th{{border:1px solid #ccc;padding:4px 6px;vertical-align:top;text-align:left}}
 th{{background:#f3f3f3}}h2{{margin-top:2em}}small{{color:#666}}</style></head><body>
-<h1>Hamster French — Free 200: credits and licences</h1>
+<h1>{'Hamster French' if FULL else 'Hamster French — Free 200'}: credits and licences</h1>
 <p><small>Built {e(built)} · {len(picked)} words · 3 cards per word</small></p>
 
 <h2>Licence of this deck</h2>
@@ -129,6 +131,11 @@ DESC = ('<b>Hamster French — Free 200</b>: 200 frequent French words, each wit
         'Full credits: credits.html, published with the deck.')
 
 
+if FULL:
+    DESC = DESC.replace('<b>Hamster French — Free 200</b>: 200 frequent French words, each with a hamster animation, two recordings,', '<b>Hamster French</b>: 2000 frequent French words with two recordings, hamster animations and pictures,')
+    assert 'Free 200' not in DESC
+
+
 def main():
     work, owner_media, out = [os.path.abspath(p) for p in sys.argv[1:4]]
     os.makedirs(out, exist_ok=True)
@@ -137,7 +144,8 @@ def main():
     ov_p = os.path.join(HERE, 'author_overrides.json')
     ov = json.load(open(ov_p, encoding='utf-8')) if os.path.exists(ov_p) else {}
     picked = sel['picked']
-    assert len(picked) == 200, len(picked)
+    N = len(picked)
+    assert FULL or N == 200, N
     for o in picked:
         for r in o['files']:
             v = ov.get(r.get('source_page') or '')
@@ -154,7 +162,7 @@ def main():
         if not os.path.exists(os.path.join(media_dir, n)):
             shutil.copy2(os.path.join(owner_media, n), os.path.join(media_dir, n))
     from anki.collection import Collection, ExportAnkiPackageOptions, NoteIdsLimit, ImportAnkiPackageRequest, ImportAnkiPackageOptions
-    apkg = os.path.join(out, 'hamster_french_free200.apkg')
+    apkg = os.path.join(out, NAME + '.apkg')
     if os.path.exists(apkg):
         os.remove(apkg)
     col = Collection(col_path)
@@ -162,10 +170,12 @@ def main():
     src = {}
     for o in picked:
         n = col.get_note(o['nid'])
+        if FULL and 'anim-fail' in n['Animation']:  # unapproved animations are not sold
+            n['Animation'] = ''; col.update_note(n)
         assert n.guid == o['guid'] and n.mid == MID
         src[n.guid] = hashlib.sha1('\x1f'.join(n.fields).encode()).hexdigest()
     cids = [c for nid in nids for c in col.card_ids_of_note(nid)]
-    assert len(cids) == 600, len(cids)
+    assert len(cids) == 3 * N, len(cids)
     did = col.decks.id(DECK)
     d = col.decks.get(did); d['desc'] = DESC; col.decks.save(d)
     col.set_deck(cids, did)
@@ -206,7 +216,7 @@ def main():
         'deck_description_present': any('CC BY-SA' in (v.decks.get(i) or {}).get('desc', '') for i in decks),
     }
     v.close()
-    ver['ok'] = (ver['notes'] == 200 and ver['cards'] == 600 and ver['cards_new'] == 600 and not missing and ver['card_decks'] == [DECK]
+    ver['ok'] = (ver['notes'] == N and ver['cards'] == 3 * N and ver['cards_new'] == 3 * N and not missing and ver['card_decks'] == [DECK]
                  and ver['guids_match'] and ver['fields_identical_to_source'] and ver['notetype_id_kept'] and ver['notetype_unchanged']
                  and ver['revlog_rows'] == 0)
     with zipfile.ZipFile(apkg) as z:
@@ -230,7 +240,7 @@ def main():
     ex = [x for o in picked for x in o['examples']]
     rep = {
         'built': built, 'deck': DECK, 'notetype': {'id': MID, 'name': 'French Top (layout A)'},
-        'candidates': sel['candidates'], 'notes': 200, 'cards': 600, 'rank_range': [picked[0]['rank'], picked[-1]['rank']],
+        'candidates': sel['candidates'], 'notes': N, 'cards': 3 * N, 'rank_range': [picked[0]['rank'], picked[-1]['rank']],
         'exported_notes_reported_by_anki': n_exp, 'apkg_format': 'legacy (collection.anki2/.anki21 in zip)', 'apkg_entries': len(zn),
         'media_files': len(need), 'media_in_apkg': len(zmedia), 'media_by_kind': dict(kinds),
         'apkg_size_mb': round(size / 1048576, 2), 'audio_by_licence': dict(sorted(by.items())),

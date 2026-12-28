@@ -943,5 +943,14 @@
   ],
   "dur": 0.91,
   "file": "frtop2_wm_fb803bf0841b810e.mp3"
+ },
+ "frtop2_wm_4d932002267e3234.mp3": {
+  "word": "afin de",
+  "Audio2": "[sound:frtop2_wm_4d932002267e3234.mp3]",
+  "from": "wikimedia commons",
+  "license": "CC BY 4.0",
+  "artist": "Speaker: LoquaxFR\nRecorder: LoquaxFR",
+  "source_file": "LL-Q150 (fra)-LoquaxFR-afin de.wav",
+  "file": "frtop2_wm_4d932002267e3234.mp3"
  }
 }

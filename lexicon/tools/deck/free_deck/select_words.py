@@ -17,6 +17,7 @@ A2_FILES = [NOTES + 'audio2_proposal/audio2.json', NOTES + 'audio2_proposal/fina
             'C:/Users/USER/AppData/Local/Temp/claude/s/626469260452/scratchpad/w1500/audio2_piper.json',
             os.path.join(os.path.dirname(os.path.abspath(__file__)), 'audio2_records.json')]  # kept copy (the temp ones may vanish)
 MID = 1796342400001
+FULL = os.environ.get('DECK_FULL') == '1'  # the subscribers' deck: every word, unapproved animations left out
 F = ['Rank', 'Word', 'Article', 'POS', 'IPA', 'Audio', 'Audio2', 'Meaning', 'English', 'French', 'Conjugation', 'Forms', 'Examples',
      'Synonyms', 'Antonyms', 'Homophones', 'Derived', 'Etymology', 'Animation']
 OK_LIC = re.compile(r'^(CC0( 1\.0)?|Public domain|CC BY(-SA)? \d\.\d( fr)?)$', re.I)
@@ -72,6 +73,10 @@ def main():
     cand = []
     for nid, guid, fl in db.execute('select id, guid, flds from notes where mid=?', (MID,)):
         f = dict(zip(F, fl.split('\x1f')))
+        if FULL:
+            if 'anim-fail' in f['Animation']:
+                f['Animation'] = ''
+            cand.append((int(f['Rank']), nid, guid, f)); continue
         if 'src=' in f['Animation'] and 'anim-fail' not in f['Animation'] and '_s.webp' not in f['Animation']:  # animated only: static pictures (12/25) stay out of the free deck
             cand.append((int(f['Rank']), nid, guid, f))
     cand.sort()
@@ -120,7 +125,7 @@ def main():
 
     picked, skipped = [], []
     for rank, nid, guid, f in cand:
-        if len(picked) == 200:
+        if len(picked) == 200 and not FULL:
             break
         files, why = [], []
         refs = [(n, 'Audio') for n in re.findall(r'\[sound:([^\]]+)\]', f['Audio'])] + [(n, 'Audio2') for n in re.findall(r'\[sound:([^\]]+)\]', f['Audio2'])]

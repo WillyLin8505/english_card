@@ -11,7 +11,7 @@
 
 ## 1. AnkiWeb 共享牌組（代碼 `ankiweb`）
 
-**Title:** French: 200 common words with hamster animations, audio and 10 examples each
+**Title:** French: 200 words with hamster animations and audio
 
 **Tags:** french vocabulary audio images frequency
 
@@ -44,7 +44,8 @@ Found a mistake? Please leave a comment here and it will be fixed in the next ve
 注意：
 - AnkiWeb 說明不寫價格、不寫「buy／subscribe」，只放一行連結。
 - AnkiWeb 的共享牌組很久沒人下載會被自動移除，上架後一個月內要有人下載。
-- `<credits link>` 要換成 credits.html 的公開網址（還沒放上網）。
+- `<credits link>` = https://api.willylinai.com/deck/files/credits.html （12/28 已上線）。
+- 標題上限 60 字元（12/28 看分享表單），說明欄沒有禁止 AI 撰寫的規定。
 
 ## 2. Reddit r/Anki（代碼 `rdanki`）
 
@@ -116,9 +117,9 @@ Feedback on the note type and card layout is very welcome.
 
 | 缺什麼 | 誰做 | 狀態 |
 |---|---|---|
-| credits.html 的公開網址 | Claude（放到推廣頁底下） | 還沒做 |
+| credits.html 的公開網址 | Claude | ✅ https://api.willylinai.com/deck/files/credits.html |
 | AnkiWeb 共享牌組連結 | 主人在 AnkiWeb 按「Share」（做法見下） | 還沒做 |
-| 推廣頁的免費版下載按鈕（`links.json` 的 `sample`） | 有 AnkiWeb 連結後 Claude 填 | 等上一項 |
+| 推廣頁的免費版下載按鈕（`links.json` 的 `sample`） | Claude | ✅ 12/28 直接從推廣頁下載 |
 | Patreon 頁面內容和 US$2 方案 | 主人（Claude 開不了 patreon.com） | 主人已登入，內容還沒貼 |
 | Azure 合成語音的商用條款 | 未查（主人 12/25 說先不管） | 未確認 |
 | `ami` 第二段發音是錯的（錄音是 amict） | Claude | 還沒修；免費版裡有這個字 |
