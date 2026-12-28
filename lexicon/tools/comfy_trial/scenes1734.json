@@ -1,5 +1,6 @@
 {
  "boire_a": {
+  "lemma": "boire",
   "pos": "verb",
   "scene": "a golden orange hamster drinking from (a small white bowl of water:1.3) on a wooden floor, its mouth at the edge of the bowl",
   "action": "The hamster keeps its mouth on the rim of the bowl and drinks, its body stays outside the bowl.",
@@ -9,6 +10,7 @@
   "by": "Claude 12/28 (#1734)"
  },
  "boire_b": {
+  "lemma": "boire",
   "pos": "verb",
   "scene": "a golden orange hamster holding (a small blue cup:1.3) at its mouth with both paws, drinking, kitchen table",
   "action": "The hamster drinks from the cup, tilting it a little, its paws stay on the cup.",
@@ -18,6 +20,7 @@
   "by": "Claude 12/28 (#1734)"
  },
  "boire_c": {
+  "lemma": "boire",
   "pos": "verb",
   "scene": "a golden orange hamster drinking through (a red straw from a tall glass of orange juice:1.3), the straw in its mouth",
   "action": "The hamster sips through the straw, its cheeks moving.",
@@ -27,6 +30,7 @@
   "by": "Claude 12/28 (#1734)"
  },
  "ouvrir_a": {
+  "lemma": "ouvrir",
   "pos": "verb",
   "scene": "a golden orange hamster standing behind (a closed red gift box with a lid:1.4), both paws on the lid",
   "action": "The hamster lifts the lid up, the box is open and the lid stays up.",
@@ -36,6 +40,7 @@
   "by": "Claude 12/28 (#1734)"
  },
  "ouvrir_b": {
+  "lemma": "ouvrir",
   "pos": "verb",
   "scene": "a golden orange hamster sitting behind (a big closed book lying on a table:1.4), its paws on the cover",
   "action": "The hamster opens the cover of the book and the book stays open.",
@@ -45,6 +50,7 @@
   "by": "Claude 12/28 (#1734)"
  },
  "ouvrir_c": {
+  "lemma": "ouvrir",
   "pos": "verb",
   "scene": "a golden orange hamster standing next to (a small closed wooden door in a wall:1.4), one paw on the door",
   "action": "The wooden door swings open slowly and stays open. The hamster stays in place and watches the door.",

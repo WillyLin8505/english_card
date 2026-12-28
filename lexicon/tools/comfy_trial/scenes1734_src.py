@@ -18,7 +18,7 @@ out = {}
 for ln in S.strip().splitlines():
     w, pos, scene, action, check = [x.strip() for x in ln.split(' | ')]
     g, r = G[w.split('_')[0]]
-    out[w] = {'pos': pos, 'scene': scene, 'action': action, 'check': check, 'guid': g, 'rank': r, 'by': 'Claude 12/28 (#1734)'}
+    out[w] = {'lemma': w.split('_')[0], 'pos': pos, 'scene': scene, 'action': action, 'check': check, 'guid': g, 'rank': r, 'by': 'Claude 12/28 (#1734)'}
 if 'seed2' in sys.argv:  # seed 1: the door stayed shut and the hamster walked out of the frame; the bowl clip read as bathing
     out['ouvrir_c']['action'] = 'The wooden door swings open slowly and stays open. The hamster stays in place and watches the door.'
     out['boire_a']['action'] = 'The hamster keeps its mouth on the rim of the bowl and drinks, its body stays outside the bowl.'

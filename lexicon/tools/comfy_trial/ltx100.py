@@ -445,11 +445,21 @@ def video(words, seed):
 ENC = D / 'encoded.json'
 
 
+def lemma(w):
+    """The word shown on the clip. 12/28 #1734: storyboard variants (keys boire_a, boire_b, same guid) were burned in as
+    "boire_b"; a scenes entry with several storyboards per word carries 'lemma'."""
+    return SCN.get(w, {}).get('lemma') or w
+
+
 def _encode(w, seed):
     """final/<w>.gif + .webp from clip seed (CPU only)."""
-    vt.small(CLIP / f'{w}_{seed}.gif', FINAL / f'{w}.gif', word=w)
+    vt.small(CLIP / f'{w}_{seed}.gif', FINAL / f'{w}.gif', word=lemma(w))
     (FINAL / f'{w}.raw.gif').unlink(missing_ok=True)
     with _LOCK:
+        lf = D / 'labels.json'  # the text burned into final/<w>.webp; delivery scripts refuse a label != lemma
+        lb = json.loads(lf.read_text(encoding='utf-8')) if lf.exists() else {}
+        lb[w] = lemma(w)
+        lf.write_text(json.dumps(lb, ensure_ascii=False, indent=1), encoding='utf-8')
         e = json.loads(ENC.read_text(encoding='utf-8')) if ENC.exists() else {}
         e[w] = seed
         ENC.write_text(json.dumps(e, ensure_ascii=False, indent=1), encoding='utf-8')

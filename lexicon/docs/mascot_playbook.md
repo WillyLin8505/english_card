@@ -538,3 +538,4 @@ A 疊字 151 張可用 150；B 情境圖 189 張第一輪約 77 % 過關。新�
 - **喝**：杯子捧在胸前的起始圖＋「drinks from the cup, tilting it a little, its paws stay on the cup」會把杯子舉到嘴邊，全程沒有水在空中（過）。碗＋「laps」倉鼠整隻泡進碗裡；吸管版紅吸管看起來像嘴到杯子的一道紅水，第二個種子直接放開吸管。要演「喝」只用不透明的杯子。
 - **打開**：關著的禮物盒、雙手放在蓋上＋「lifts the lid up, the box is open and the lid stays up」兩個種子都真的掀開並保持開著（蓋上的蝴蝶結會不見）。書一律畫成翻開的（三次），不能當「關→開」的起始圖；小門兩個種子門都沒動、倉鼠走掉或舉手。
 - 一個字要試多個分鏡：分鏡檔的鍵寫 `boire_a / boire_b …`（各帶同一個 guid），交付時再把 lemma 改回原字、檔名換新後綴（`redo1734_deliver.py`）。近看單支用 `zoom8.py <set> <clip>`（8 格 384×288）。
+- **燒進畫面的字是分鏡鍵，不是單字**（12/28，Manager 驗收 #1734 發現：成片寫著「boire_b」「ouvrir_a」）：`ltx100._encode` 原本把分鏡檔的鍵直接當字燒進去，而我的總覽圖是從沒有字的 `clip/*.gif` 抽格，所以沒看到。現在：分鏡檔一字多分鏡時每筆寫 `lemma`，`ltx100.lemma(w)` 取它來燒字並記在 `<set>/labels.json`；`batch.delivery` 和 `redo1734_deliver.py` 遇到 label ≠ lemma 直接報錯不交付；**總覽圖一律從交付的 `media/*.webp` 抽格**，用眼睛確認畫面上的字。改字只要重新編碼（CPU），不用重算影片。

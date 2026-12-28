@@ -287,7 +287,9 @@ def delivery(L, words, verdicts, st, no_anim):
         if v.get('ok'):
             name = media_name(guids[w], w)
             shutil.copy(L.FINAL / f'{w}.webp', dd / 'media' / name)
-            ga.append({'guid': guids[w], 'lemma': w, 'Animation': f'<img src="{name}">{AIB}', 'media': name,
+            lb = _rd(L.D / 'labels.json', {}).get(w)
+            assert lb == L.lemma(w), f'{w}: label burned into the clip is {lb!r}, lemma is {L.lemma(w)!r} - encode again'
+            ga.append({'guid': guids[w], 'lemma': L.lemma(w), 'label': lb, 'Animation': f'<img src="{name}">{AIB}', 'media': name,
                        'replaces': old[w] if old[w] != name else None, 'seed': v['seed'], 'set': L.D.name,
                        'by': 'claude judge (#1692)'})
         else:
