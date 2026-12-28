@@ -51,7 +51,7 @@ Little Animal Flashcards makes Anki decks where animals play out the meaning of 
 ## 4. 會員方案（Tier）
 
 **Name:** Hamster French
-**Price:** US$2 / month
+**Price:** US$3 / month
 
 **Description:**
 The full French deck for Anki: 2,000 words, 6,000 cards, 445 animations. A new version every month with more words and animations. Re-importing keeps your learning progress. Cancel any time; the cards you already imported stay yours.

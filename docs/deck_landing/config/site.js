@@ -61,7 +61,7 @@ window.SITE_CONFIG = {
   stores: {
     sample: { price: { "zh-Hant": "免費", en: "Free" }, primary: true },
     vocus: { price: { "zh-Hant": "NT$60／月", en: "NT$60 / month" } },
-    patreon: { price: { "zh-Hant": "US$2／月", en: "US$2 / month" } }
+    patreon: { price: { "zh-Hant": "US$3／月", en: "US$3 / month" } }
   },
 
   // Under /deck (serve_app) the buttons go through /go/<src>/<store>; elsewhere (local preview) these direct

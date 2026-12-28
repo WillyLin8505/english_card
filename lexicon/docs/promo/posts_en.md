@@ -63,7 +63,7 @@ Free deck (200 words, 600 cards): https://api.willylinai.com/go/rdanki
 
 Price and licence, per rule 3:
 - The 200-word deck is free. Its text is CC BY-SA 4.0 (Wiktionary / Wiktionnaire / Tatoeba).
-- The full deck (2,000 words, new words and animations every month) is a US$2/month subscription.
+- The full deck (2,000 words, new words and animations every month) is a US$3/month subscription.
   Updating keeps your review history because the note IDs stay the same.
 - The animations are AI-generated and marked "AI" on the card. About 420 of the 2,000 words have one;
   abstract words like "de" or "que" do not.
@@ -120,7 +120,7 @@ Feedback on the note type and card layout is very welcome.
 | credits.html 的公開網址 | Claude | ✅ https://api.willylinai.com/deck/files/credits.html |
 | AnkiWeb 共享牌組連結 | 主人在 AnkiWeb 按「Share」（做法見下） | 還沒做 |
 | 推廣頁的免費版下載按鈕（`links.json` 的 `sample`） | Claude | ✅ 12/28 直接從推廣頁下載 |
-| Patreon 頁面內容和 US$2 方案 | 主人（Claude 開不了 patreon.com） | 主人已登入，內容還沒貼 |
+| Patreon 頁面內容和 US$3 方案 | 主人（Claude 開不了 patreon.com） | 主人已登入，內容還沒貼 |
 | Azure 合成語音的商用條款 | 未查（主人 12/25 說先不管） | 未確認 |
 | `ami` 第二段發音是錯的（錄音是 amict） | Claude | 還沒修；免費版裡有這個字 |
 

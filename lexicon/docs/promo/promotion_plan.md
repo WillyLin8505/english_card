@@ -86,7 +86,7 @@
 > I've been learning French with Anki and kept forgetting verbs, so I started making a deck where common actions and nouns get a short hamster GIF (courir = a hamster sprinting, boire = drinking…).
 > Each card has IPA, native/TTS audio (played twice), gender + article, 5 example sentences, conjugation tables and etymology.
 > **Free sample (first 50 words):** https://api.willylinai.com/go/rdanki
-> **Pricing / license, per Rule 3:** the full deck (DELF A1–A2, updated monthly, re-importing keeps your progress) is a paid subscription, US$2/month. Text content is CC BY-SA 4.0 (definitions from Wiktionary/Wiktionnaire); some explanations, translations and the GIFs are AI-assisted and marked "AI" on the cards.
+> **Pricing / license, per Rule 3:** the full deck (DELF A1–A2, updated monthly, re-importing keeps your progress) is a paid subscription, US$3/month. Text content is CC BY-SA 4.0 (definitions from Wiktionary/Wiktionnaire); some explanations, translations and the GIFs are AI-assisted and marked "AI" on the cards.
 > The explanations are in Traditional Chinese for now. Would an English-explanation version be useful? Feedback welcome!
 
 素材：一張 2×2 的 GIF 拼圖（Reddit 支援 GIF）、一張卡片背面截圖。
