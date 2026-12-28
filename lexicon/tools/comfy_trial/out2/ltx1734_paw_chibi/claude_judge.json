@@ -1,0 +1,32 @@
+{
+ "boire_a": {
+  "ok": false,
+  "why": "倉鼠舉手站在碗裡，沒有喝",
+  "seed": 2,
+  "by": "Claude · 影片 GIF"
+ },
+ "boire_b": {
+  "ok": true,
+  "why": "杯子舉到嘴邊喝，沒有水在空中，杯子顏色不變",
+  "seed": 1,
+  "by": "Claude · 影片 GIF"
+ },
+ "boire_c": {
+  "ok": false,
+  "why": "放開吸管舉手，沒有喝",
+  "seed": 2,
+  "by": "Claude · 影片 GIF"
+ },
+ "ouvrir_a": {
+  "ok": true,
+  "why": "盒蓋從關到掀開並保持開著，倉鼠一致",
+  "seed": 2,
+  "by": "Claude · 影片 GIF"
+ },
+ "ouvrir_c": {
+  "ok": false,
+  "why": "門沒開，倉鼠舉手變形",
+  "seed": 2,
+  "by": "Claude · 影片 GIF"
+ }
+}

@@ -13,7 +13,7 @@ rows = [('Page name', '頁面名稱', plain(sec['1'])), ('What are you creating'
         ('About', '關於頁，貼上後自己把標題加粗', plain(sec['3'])), ('Tier name', '會員等級名稱', tier('Name')),
         ('Tier price', '會員等級價格（美元／月）', re.search(r'\d+', tier('Price')).group()),
         ('Tier description', '會員等級說明', plain(re.search(r'\*\*Description:\*\*\n(.*)', sec['4'], re.S).group(1))),
-        ('Welcome note', '訂閱後自動寄出的歡迎訊息', plain(sec['5'])),
+        ('Welcome note', '貼到「編輯頁面」設定裡的 Welcome Notes（歡迎訊息）', plain(sec['5'])),
         ('Free post title', '公開貼文的標題，觀看對象選 Public', title), ('Free post', '公開貼文的內容，發布後釘選', post)]
 assert not any('{' in c or not c for *_, c in rows)
 h = ''.join(f'<section><header><div><h2>{a}</h2><p>{b}</p></div><button type="button">複製</button></header>'

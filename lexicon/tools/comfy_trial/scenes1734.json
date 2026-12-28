@@ -2,7 +2,7 @@
  "boire_a": {
   "pos": "verb",
   "scene": "a golden orange hamster drinking from (a small white bowl of water:1.3) on a wooden floor, its mouth at the edge of the bowl",
-  "action": "The hamster laps water from the bowl, its head moving a little.",
+  "action": "The hamster keeps its mouth on the rim of the bowl and drinks, its body stays outside the bowl.",
   "check": "a hamster drinking from a bowl",
   "guid": "frt6a3aec982109",
   "rank": 336,
@@ -47,7 +47,7 @@
  "ouvrir_c": {
   "pos": "verb",
   "scene": "a golden orange hamster standing next to (a small closed wooden door in a wall:1.4), one paw on the door",
-  "action": "The hamster pushes the door, the door swings open slowly and stays open.",
+  "action": "The wooden door swings open slowly and stays open. The hamster stays in place and watches the door.",
   "check": "a hamster with a paw on a small door",
   "guid": "frta52ede37569b",
   "rank": 876,
