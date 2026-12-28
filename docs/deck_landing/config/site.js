@@ -17,8 +17,8 @@ window.SITE_CONFIG = {
   mascot: {
     id: "hamster",
     name: { "zh-Hant": "倉鼠", en: "Hamster" },
-    // brand shown in the header and the browser tab; {mascot} = name above
-    brand: { "zh-Hant": "{mascot}單字卡", en: "{mascot} Cards" },
+    // umbrella brand (owner 12/28), shown in the header and the browser tab; same as the Patreon page name
+    brand: { "zh-Hant": "Little Animal Flashcards", en: "Little Animal Flashcards" },
     hero: { word: "manger", file: "mascots/hamster/manger.webp" },
     // gloss = the meaning shown under each animation in the gallery
     animations: [

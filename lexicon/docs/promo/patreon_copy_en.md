@@ -1,6 +1,6 @@
 # Patreon 英文文案（2026-12-25，卡 #1716；12/28 改成多語言、多動物的品牌）
 
-主人 12/28：之後會有不同語言、不同動物，頁面名稱和介紹不能綁死法文和倉鼠。頁面＝品牌，牌組名（Hamster French）和會員等級才寫語言。還沒做的語言和動物不寫名字、不寫日期。
+主人 12/28 定名 Little Animal Flashcards：之後會有不同語言、不同動物，頁面名稱和介紹不能綁死法文和倉鼠。頁面＝品牌，牌組名（Hamster French）和會員等級才寫語言。還沒做的語言和動物不寫名字、不寫日期。
 
 主人 12/25 決定：只推法語倉鼠牌組、先主打英文、免費 200 字、Patreon 月訂閱、每月持續出新字。
 頁面：https://www.patreon.com/c/willylin360 。下面每段可以直接貼；`{…}` 是上架前要換成實際數字或連結的地方。
@@ -10,17 +10,17 @@
 
 ## 1. 頁面名稱（Page name）
 
-Word Critters
+Little Animal Flashcards
 
 ## 2. 一句話介紹（What are you creating）
 
-Anki vocabulary decks acted out by little animals. First up: French, with a hamster.
+Anki vocabulary decks where an animal acts out the words. First up: French, with a hamster.
 
 ## 3. 關於（About）
 
 **Learn vocabulary with Anki, and let a little animal act the words out.**
 
-Word Critters makes Anki decks where animals play out the meaning of a word, so you remember a scene and not just a translation. The first deck is French, with a hamster. More languages and more animals are planned; each new deck will be announced here when it is ready.
+Little Animal Flashcards makes Anki decks where animals play out the meaning of a word, so you remember a scene and not just a translation. The first deck is French, with a hamster. More languages and more animals are planned; each new deck will be announced here when it is ready.
 
 **Available now: Hamster French**
 
@@ -70,7 +70,7 @@ A new version comes out every month. Import it the same way: your progress stays
 
 **Free: 200 French words with hamster animations (Anki deck)**
 
-This is the free part of Hamster French, the first Word Critters deck: 200 common French words, 600 cards, every one with an animation, audio and 10 example sentences.
+This is the free part of Hamster French, our first deck: 200 common French words, 600 cards, every one with an animation, audio and 10 example sentences.
 
 Download: https://api.willylinai.com/deck
 
