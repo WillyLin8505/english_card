@@ -36,6 +36,8 @@ def refs(flds):
 def audio_cell(r):
     if r['origin'] == 'piper':
         return 'Piper TTS (synthetic voice)'
+    if r['origin'] == 'azure':
+        return 'Microsoft Azure Speech (synthetic voice)'
     who = e(r.get('author')) or 'see file page'
     if r.get('author_inferred'):
         who += ' (uploader; the file page names no author)'
