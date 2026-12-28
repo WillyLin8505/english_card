@@ -181,6 +181,14 @@ def main():
     did = col.decks.id(DECK)
     d = col.decks.get(did); d['desc'] = DESC; col.decks.save(d)
     col.set_deck(cids, did)
+    # new-card order for the reader, never the owner's own study order: animated words, then stills, then the rest, each by rank
+    pics = {o['nid']: [f['file'] for f in o['files'] if f['kind'] == 'Animation'] for o in picked}
+    key = lambda o: (2 if not pics[o['nid']] else 1 if all('_s.' in f for f in pics[o['nid']]) else 0, o['rank'])
+    order = [o['guid'] for o in sorted(picked, key=key)]
+    by_guid = {o['guid']: o['nid'] for o in picked}
+    col.sched.schedule_cards_as_new(cids)
+    col.sched.reposition_new_cards([c for g in order for c in col.card_ids_of_note(by_guid[g])], starting_from=1, step_size=1,
+                                   randomize=False, shift_existing=False)
     nt_before = col.models.get(MID)
     nt_sig = hashlib.sha1(json.dumps([[f['name'] for f in nt_before['flds']], [(t['name'], t['qfmt'], t['afmt']) for t in nt_before['tmpls']],
                                       nt_before['css']], ensure_ascii=False).encode()).hexdigest()
@@ -217,8 +225,9 @@ def main():
         'fields': len(nt['flds']) if nt else 0, 'templates': [t['name'] for t in nt['tmpls']] if nt else [],
         'deck_description_present': any('CC BY-SA' in (v.decks.get(i) or {}).get('desc', '') for i in decks),
     }
+    ver['order_ok'] = v.db.list('select n.guid from cards c join notes n on n.id=c.nid where c.ord=0 order by c.due') == order
     v.close()
-    ver['ok'] = (ver['notes'] == N and ver['cards'] == 3 * N and ver['cards_new'] == 3 * N and not missing and ver['card_decks'] == [DECK]
+    ver['ok'] = (ver['order_ok'] and ver['notes'] == N and ver['cards'] == 3 * N and ver['cards_new'] == 3 * N and not missing and ver['card_decks'] == [DECK]
                  and ver['guids_match'] and ver['fields_identical_to_source'] and ver['notetype_id_kept'] and ver['notetype_unchanged']
                  and ver['revlog_rows'] == 0)
     with zipfile.ZipFile(apkg) as z:

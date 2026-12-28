@@ -1,0 +1,56 @@
+{
+ "boire_a": {
+  "pos": "verb",
+  "scene": "a golden orange hamster drinking from (a small white bowl of water:1.3) on a wooden floor, its mouth at the edge of the bowl",
+  "action": "The hamster laps water from the bowl, its head moving a little.",
+  "check": "a hamster drinking from a bowl",
+  "guid": "frt6a3aec982109",
+  "rank": 336,
+  "by": "Claude 12/28 (#1734)"
+ },
+ "boire_b": {
+  "pos": "verb",
+  "scene": "a golden orange hamster holding (a small blue cup:1.3) at its mouth with both paws, drinking, kitchen table",
+  "action": "The hamster drinks from the cup, tilting it a little, its paws stay on the cup.",
+  "check": "a hamster drinking from a cup held at its mouth",
+  "guid": "frt6a3aec982109",
+  "rank": 336,
+  "by": "Claude 12/28 (#1734)"
+ },
+ "boire_c": {
+  "pos": "verb",
+  "scene": "a golden orange hamster drinking through (a red straw from a tall glass of orange juice:1.3), the straw in its mouth",
+  "action": "The hamster sips through the straw, its cheeks moving.",
+  "check": "a hamster drinking through a straw",
+  "guid": "frt6a3aec982109",
+  "rank": 336,
+  "by": "Claude 12/28 (#1734)"
+ },
+ "ouvrir_a": {
+  "pos": "verb",
+  "scene": "a golden orange hamster standing behind (a closed red gift box with a lid:1.4), both paws on the lid",
+  "action": "The hamster lifts the lid up, the box is open and the lid stays up.",
+  "check": "a hamster with its paws on the lid of a box",
+  "guid": "frta52ede37569b",
+  "rank": 876,
+  "by": "Claude 12/28 (#1734)"
+ },
+ "ouvrir_b": {
+  "pos": "verb",
+  "scene": "a golden orange hamster sitting behind (a big closed book lying on a table:1.4), its paws on the cover",
+  "action": "The hamster opens the cover of the book and the book stays open.",
+  "check": "a hamster with its paws on a closed book",
+  "guid": "frta52ede37569b",
+  "rank": 876,
+  "by": "Claude 12/28 (#1734)"
+ },
+ "ouvrir_c": {
+  "pos": "verb",
+  "scene": "a golden orange hamster standing next to (a small closed wooden door in a wall:1.4), one paw on the door",
+  "action": "The hamster pushes the door, the door swings open slowly and stays open.",
+  "check": "a hamster with a paw on a small door",
+  "guid": "frta52ede37569b",
+  "rank": 876,
+  "by": "Claude 12/28 (#1734)"
+ }
+}
