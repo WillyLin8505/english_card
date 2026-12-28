@@ -74,77 +74,77 @@ window.DECK_SAMPLES = [
   "etymology": "référence nécessaire (résoudre le problème) Du moyen français manger, de l’ancien français mangier, issu du latin manducare (« mâcher » et « manger » en latin populaire »), lui-même issu de mandere (« manger »). L’italien mangiare est sans conteste d’origine gallo-romane. Une évolution de manducare conforme aux lois de l’évolution phonétique de l’italien aurait donné *mandocare. De même, en occitan, manjar est dû à la langue d’oïl.<div class=\"tr\" style=\"margin-top:4px\">necessary reference (resolve the problem) From Middle French manger, from Old French mangier, derived from Latin manducare (“to chew” and “to eat” in Vulgar Latin), itself derived from mandere (“to eat”). Italian mangiare is undoubtedly of Gallo-Roman origin. An evolution of manducare in accordance with the laws of Italian phonetic evolution would have yielded *mandocare. Similarly, in Occitan, manjar is due to the langue d’oïl.<span class=\"aib\">AI</span></div>"
  },
  {
-  "word": "boire",
+  "word": "porter",
   "article": "",
   "pos": "verbe",
-  "ipa": "/bwaʁ/",
-  "rank": "336",
+  "ipa": "/pɔʁ.te/",
+  "rank": "241",
   "audio": [
-   "samples/audio/frtop_3ca0d1dacab9e93b.mp3",
-   "samples/audio/frtop2_b1075fd90d4dd96e.mp3"
+   "samples/audio/frtop_fc487d518c9c3740.mp3",
+   "samples/audio/frtop2_piper_d5f42b181174c20c.mp3"
   ],
-  "meaning": "to drink",
-  "english": "<ol><li>to drink</li></ol>",
-  "french": "<ol><li>Mettre un liquide dans sa bouche et l’avaler.</li><li>(Sens figuré) Absorber avec avidité quelque chose d'immatériel.</li><li>Franchir un obstacle avec facilité.</li><li>Boire de l’alcool avec excès, s’enivrer.</li></ol>",
+  "meaning": "to carry",
+  "english": "<ol><li>to carry</li><li>to support, to bear</li><li>to wear</li><li><span class=\"lab\">(intransitive)</span> to be about, to concern</li><li>to feel, to be in good/bad health</li></ol><ul class=\"also\"><li><span class=\"lab\">noun</span> <span class=\"lab\">(etymology-2)</span> porter (beer)</li></ul>",
+  "french": "<ol><li>Soutenir quelque chose ou quelqu’un.</li><li>Avoir sur soi ou tenir à la main.</li><li>Mettre sur soi, en parlant de l’habillement, de la parure, etc.</li><li>Tenir son corps, sa tête, ses bras, etc., et de tout ce qui regarde la contenance et le geste.</li></ol>",
   "examples": [
    {
-    "fr": "Désirez-vous quelque chose à <b>boire</b> ?",
-    "tr": "Do you want a drink?",
-    "audio": "samples/audio/frtop_a3fb63c4a578a0fc.mp3"
+    "fr": "Elle <b>portait</b> des chaussures brun foncé.",
+    "tr": "She was wearing dark brown shoes.",
+    "audio": "samples/audio/frtop_piper_30c5ac1195a69663.mp3"
    },
    {
-    "fr": "J'aimerais <b>avoir</b> quelque chose à <b>boire</b>.",
-    "tr": "I would like something to drink.",
-    "audio": "samples/audio/frtop_660b418b3f8e7c2f.mp3"
+    "fr": "Elle <b>portait</b> des énormes bottes jaunes.",
+    "tr": "She was wearing huge yellow boots.",
+    "audio": "samples/audio/frtop_071f72415a402ffc.mp3"
    },
    {
-    "fr": "J'aime <b>boire</b> de l'eau minérale naturelle.",
-    "tr": "I like to drink natural mineral water.",
-    "audio": "samples/audio/frtop_29155aeb6e535d13.mp3"
+    "fr": "Cette lettre <b>porte</b> une mauvaise adresse.",
+    "tr": "This letter is wrongly addressed.",
+    "audio": "samples/audio/frtop_625feee17d5998c3.mp3"
    },
    {
-    "fr": "Ils marchèrent longuement sans <b>boire</b> d'eau.",
-    "tr": "They walked a great distance without drinking water.",
-    "audio": "samples/audio/frtop_322a22066cbf3a36.mp3"
+    "fr": "Notre équipe <b>portait</b> des maillots rouges.",
+    "tr": "Our team were wearing red shirts.",
+    "audio": "samples/audio/frtop_9d65d89966ed827e.mp3"
    },
    {
-    "fr": "Les édifices en <b>bois</b> prennent facilement feu.",
-    "tr": "Wooden buildings catch fire easily.",
-    "audio": "samples/audio/frtop_piper_2e3a654a07a271cc.mp3"
+    "fr": "Laver avant de <b>porter</b> pour la première fois.",
+    "tr": "Wash before first wearing.",
+    "audio": "samples/audio/frtop_piper_7f1c2670d6eb74b5.mp3"
    },
    {
-    "fr": "Il s'est mis à <b>boire</b> à la mort de sa femme.",
-    "tr": "He has taken to drinking since the death of his wife.",
-    "audio": "samples/audio/frtop_piper_d1ec76f5eac6ee6b.mp3"
+    "fr": "Elle <b>porte</b> toujours des vêtements à la mode.",
+    "tr": "She always wears fashionable clothes.",
+    "audio": "samples/audio/frtop_piper_838429cdd81328fd.mp3"
    },
    {
-    "fr": "Mon père a déjà arrêté de fumer et de <b>boire</b>.",
-    "tr": "My father has already given up smoking and drinking.",
-    "audio": "samples/audio/frtop_piper_130461820498da7c.mp3"
+    "fr": "Les conducteurs doivent <b>porter</b> leur ceinture.",
+    "tr": "Drivers should wear seat belts.",
+    "audio": "samples/audio/frtop_1529c42e9e9db32d.mp3"
    },
    {
-    "fr": "Il a <b>bu</b> sa bière et en a commandé une autre.",
-    "tr": "He finished the beer and ordered another.",
-    "audio": "samples/audio/frtop_piper_34c2fd7a06f775a3.mp3"
+    "fr": "Je ne suis plus obligé de <b>porter</b> de lunettes.",
+    "tr": "I don't have to wear glasses any more.",
+    "audio": "samples/audio/frtop_piper_bfdb34280551caef.mp3"
    },
    {
-    "fr": "Le thé est si chaud que je ne peux le <b>boire</b>.",
-    "tr": "The tea is so hot that I cannot drink it.",
-    "audio": "samples/audio/frtop_piper_059d902cce226947.mp3"
+    "fr": "Je vais lui faire <b>porter</b> ma valise à l'étage.",
+    "tr": "I'll get him to carry my suitcase upstairs.",
+    "audio": "samples/audio/frtop_42ceb4572b5ac7ad.mp3"
    },
    {
-    "fr": "Le matin, je <b>bois</b> toujours une tasse de café.",
-    "tr": "I always drink a cup of coffee in the morning.",
-    "audio": "samples/audio/frtop_piper_1c5aa1af1033976f.mp3"
+    "fr": "La glace est trop fine pour <b>porter</b> ton poids.",
+    "tr": "The ice is too thin to bear your weight.",
+    "audio": "samples/audio/frtop_piper_a9e5d738ca81e117.mp3"
    }
   ],
-  "conjugation": "<div class=\"scroll\"><table><tr><th></th><th>Présent</th><th>Imparfait</th><th>Futur</th><th>Conditionnel</th><th>Subjonctif</th></tr><tr><th>je</th><td>bois</td><td>buvais</td><td>boirai</td><td>boirais</td><td>boive</td></tr><tr><th>tu</th><td>bois</td><td>buvais</td><td>boiras</td><td>boirais</td><td>boives</td></tr><tr><th>il / elle</th><td>boit</td><td>buvait</td><td>boira</td><td>boirait</td><td>boive</td></tr><tr><th>nous</th><td>buvons</td><td>buvions</td><td>boirons</td><td>boirions</td><td>buvions</td></tr><tr><th>vous</th><td>buvez</td><td>buviez</td><td>boirez</td><td>boiriez</td><td>buviez</td></tr><tr><th>ils / elles</th><td>boivent</td><td>buvaient</td><td>boiront</td><td>boiraient</td><td>boivent</td></tr></table></div><div class=\"kv\">Participe passé : <b>bu</b> · Participe présent : <b>buvant</b> · Auxiliaire : <b>avoir</b> · Impératif : <b>bois, buvons, buvez</b></div>",
+  "conjugation": "<div class=\"scroll\"><table><tr><th></th><th>Présent</th><th>Imparfait</th><th>Futur</th><th>Conditionnel</th><th>Subjonctif</th></tr><tr><th>je</th><td>porte</td><td>portais</td><td>porterai</td><td>porterais</td><td>porte</td></tr><tr><th>tu</th><td>portes</td><td>portais</td><td>porteras</td><td>porterais</td><td>portes</td></tr><tr><th>il / elle</th><td>porte</td><td>portait</td><td>portera</td><td>porterait</td><td>porte</td></tr><tr><th>nous</th><td>portons</td><td>portions</td><td>porterons</td><td>porterions</td><td>portions</td></tr><tr><th>vous</th><td>portez</td><td>portiez</td><td>porterez</td><td>porteriez</td><td>portiez</td></tr><tr><th>ils / elles</th><td>portent</td><td>portaient</td><td>porteront</td><td>porteraient</td><td>portent</td></tr></table></div><div class=\"kv\">Participe passé : <b>porté</b> · Participe présent : <b>portant</b> · Auxiliaire : <b>avoir</b> · Impératif : <b>porte, portons, portez</b></div>",
   "forms": "",
-  "synonyms": "<div>bessonner</div><div>écluser <span class=\"gloss\">— to pass through a lock; to drink; to booze</span></div><div>picoler <span class=\"gloss\">— to drink, tipple</span></div><div>s’enivrer</div><div>siffler <span class=\"gloss\">— to whistle; to whistle for, to blow on a whistle for</span></div><div>siphonner <span class=\"gloss\">— to siphon</span></div><div>imbiber <span class=\"gloss\">— to soak, saturate</span></div><div>imprégner <span class=\"gloss\">— to imbue; to soak up</span></div><div>se désaltérer</div>",
-  "antonyms": "",
-  "homophones": "",
-  "derived": "<div>boit-sans-soif <span class=\"gloss\">— soak (drunkard)</span></div><div>buvard <span class=\"gloss\">— blotting paper; blotter</span></div><div>déboire <span class=\"gloss\">— unpleasant aftertaste, bad taste; bad experience</span></div><div>pourboire <span class=\"gloss\">— tip</span></div><div>reboire <span class=\"gloss\">— to re-drink; to drink again</span></div><div>avoir trop bu <span class=\"gloss ai\">— to have drunk too much</span></div><div>boire à la santé de quelqu’un <span class=\"gloss ai\">— to drink to someone's health</span></div><div>boire à petits coups <span class=\"gloss ai\">— to sip slowly</span></div><div>boire à tire-larigot <span class=\"gloss ai\">— to drink heavily</span></div><span class=\"aib\">AI</span>",
-  "etymology": "(Verbe) (Xe siècle) Du latin bĭbĕre (« boire ») qui donne l’ancien français bevvre, beivre, boivre. Le radical bev- (bevons, bevez, bevant) est devenu beuv- puis buv- par labialisation ; beuv- a été conservé dans beuverie (→ voir breuvage). (Nom commun 1) (Xe siècle) Déverbal du précédent. (Nom commun 2) (1343) Étymologie obscure.<div class=\"tr\" style=\"margin-top:4px\">(Verb) (10th century) From Latin bĭbĕre (“to drink”), which gives Old French bevvre, beivre, boivre. The root bev- (bevons, bevez, bevant) became beuv- then buv- through labialization; beuv- was preserved in beuverie (→ see breuvage). (Noun 1) (10th century) Verbal derivative of the preceding. (Noun 2) (1343) Obscure etymology.<span class=\"aib\">AI</span></div>"
+  "synonyms": "<div>transporter <span class=\"gloss\">— transport</span></div><span class=\"aib\">AI</span>",
+  "antonyms": "<div>déposer <span class=\"gloss\">— put down</span></div><div>poser <span class=\"gloss\">— place</span></div><span class=\"aib\">AI</span>",
+  "homophones": "portèrent",
+  "derived": "<div>apporteur <span class=\"gloss\">— supporting (financially)</span></div><div>apporter <span class=\"gloss\">— to bring (something); to take</span></div><div>déportation <span class=\"gloss\">— deportation; internment (in a concentration camp)</span></div><div>déporter <span class=\"gloss\">— to deport (expel from a country)</span></div><div>emportement <span class=\"gloss\">— anger, rage</span></div><div>emporter <span class=\"gloss\">— to take; to win</span></div><div>export <span class=\"gloss\">— export</span></div><div>exportateur <span class=\"gloss\">— export</span></div><div>exportation <span class=\"gloss\">— exportation, export</span></div>",
+  "etymology": "Du latin portare.<div class=\"tr\" style=\"margin-top:4px\">From Latin portare.<span class=\"aib\">AI</span></div>"
  },
  {
   "word": "lire",

@@ -24,7 +24,7 @@ window.SITE_CONFIG = {
     animations: [
       { word: "manger", file: "mascots/hamster/manger.webp", gloss: { en: "to eat", "zh-Hant": "吃" } },
       { word: "aimer", file: "mascots/hamster/aimer.webp", gloss: { en: "to love", "zh-Hant": "愛" } },
-      { word: "boire", file: "mascots/hamster/boire.webp", gloss: { en: "to drink", "zh-Hant": "喝" } },
+      { word: "porter", file: "mascots/hamster/porter.webp", gloss: { en: "to carry", "zh-Hant": "搬、拿" } },
       { word: "lire", file: "mascots/hamster/lire.webp", gloss: { en: "to read", "zh-Hant": "閱讀" } },
       { word: "ouvrir", file: "mascots/hamster/ouvrir.webp", gloss: { en: "to open", "zh-Hant": "打開" } },
       { word: "écouter", file: "mascots/hamster/ecouter.webp", gloss: { en: "to listen", "zh-Hant": "聽" } },
@@ -50,7 +50,7 @@ window.SITE_CONFIG = {
         examplesPerWord: 10,
         animations: 445,          // words that already have a mascot animation (more every month)
         sampleWords: 200,
-        demoWords: ["manger", "boire", "lire"],   // real cards in samples/cards.js
+        demoWords: ["manger", "porter", "lire"],   // real cards in samples/cards.js
         stores: ["sample", "patreon"]   // owner 12/25: English platforms first, Patreon only (vocus waits for a Chinese-gloss deck)
       }
     ],

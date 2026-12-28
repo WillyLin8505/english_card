@@ -24,7 +24,7 @@
 python lexicon/tools/promo/build_landing_samples.py \
   --anki-collection "%APPDATA%/Anki2/User 1/collection.anki2" --anki-media "%APPDATA%/Anki2/User 1/collection.media" \
   --apkg <牌組.apkg（只拿卡片 CSS）> --anim-dir <動畫 webp 資料夾> --anim-map <guid_animation.json> \
-  --words manger,boire,lire --mascot hamster
+  --words manger,porter,lire --mascot hamster
 ```
 Anki 的資料庫只會複製一份來讀，不會寫入。改完再跑下面的 landing_cache_bust.py。
 

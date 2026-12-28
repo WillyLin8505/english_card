@@ -7,7 +7,7 @@ animations. Run again after a new deck build or when the mascot changes:
     python lexicon/tools/promo/build_landing_samples.py --anki-collection "<Anki2>/User 1/collection.anki2"
         --anki-media "<Anki2>/User 1/collection.media" [--apkg <deck.apkg> for the card CSS] --anim-dir <dir with .webp>
         --anim-map <guid_animation.json> [--audio2 <audio2_by_guid.json> --audio2-media <dir>]
-        [--words manger,boire,lire] [--gallery manger,aimer,...] [--mascot hamster]
+        [--words manger,porter,lire] [--gallery manger,aimer,...] [--mascot hamster]
 
 Writes samples/cards.js (window.DECK_SAMPLES), samples/card.css (the note type's CSS without its page
 background rules), samples/audio/*.mp3 and mascots/<mascot>/*.webp. The page itself reads which mascot and
@@ -54,8 +54,8 @@ def main() -> None:
     ap.add_argument("--anim-map", required=True)
     ap.add_argument("--audio2")
     ap.add_argument("--audio2-media")
-    ap.add_argument("--words", default="manger,boire,lire")
-    ap.add_argument("--gallery", default="manger,aimer,boire,lire,ouvrir,écouter,soleil,chercher,courir,fraise,heureux,acheter")
+    ap.add_argument("--words", default="manger,porter,lire")
+    ap.add_argument("--gallery", default="manger,aimer,porter,lire,ouvrir,écouter,soleil,chercher,courir,fraise,heureux,acheter")
     ap.add_argument("--mascot", default="hamster")
     a = ap.parse_args()
 
