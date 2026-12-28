@@ -4,7 +4,7 @@
   "targets": {
     "vocus": "",
     "patreon": "https://www.patreon.com/c/willylin360",
-    "sample": ""
+    "sample": "https://api.willylinai.com/deck/files/hamster_french_free200.apkg"
   },
   "platforms": {
     "rdanki":   {"name": "Reddit r/Anki",            "utm_source": "reddit",     "utm_medium": "community", "utm_campaign": "deck_launch", "lang": "en"},

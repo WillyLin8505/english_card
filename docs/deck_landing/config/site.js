@@ -9,8 +9,8 @@ window.SITE_CONFIG = {
   ui: {
     default: "en",                       // used when the browser's language has no file
     languages: [
-      { code: "zh-Hant", label: "繁體中文", file: "lang/zh-Hant.js?v=ec92834a7c", match: ["zh-TW", "zh-HK", "zh-Hant", "zh-MO"] },
-      { code: "en", label: "English", file: "lang/en.js?v=d3e607c3a1", match: ["en"] }
+      { code: "zh-Hant", label: "繁體中文", file: "lang/zh-Hant.js?v=9eb9737fb5", match: ["zh-TW", "zh-HK", "zh-Hant", "zh-MO"] },
+      { code: "en", label: "English", file: "lang/en.js?v=60926ba02a", match: ["en"] }
     ]
   },
 
@@ -48,7 +48,7 @@ window.SITE_CONFIG = {
         native: "en",
         words: 2000,
         examplesPerWord: 10,
-        animations: 444,          // words that already have a mascot animation (more every month)
+        animations: 445,          // words that already have a mascot animation (more every month)
         sampleWords: 200,
         demoWords: ["manger", "boire", "lire"],   // real cards in samples/cards.js
         stores: ["sample", "patreon"]   // owner 12/25: English platforms first, Patreon only (vocus waits for a Chinese-gloss deck)
@@ -66,7 +66,7 @@ window.SITE_CONFIG = {
 
   // Under /deck (serve_app) the buttons go through /go/<src>/<store>; elsewhere (local preview) these direct
   // links are used, and an empty one shows "coming soon".
-  directLinks: { sample: "", vocus: "", patreon: "" },
+  directLinks: { sample: "https://api.willylinai.com/deck/files/hamster_french_free200.apkg", vocus: "", patreon: "https://www.patreon.com/c/willylin360" },
 
   social: { ogImage: "mascots/hamster/manger.webp" }
 };

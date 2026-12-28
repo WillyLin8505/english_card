@@ -2,6 +2,7 @@
 
     /go/<code>            a post on platform <code> → counted → landing page /deck?src=<code>&utm_…
     /go/<code>/<target>   a button on the landing page → counted → 方格子 / Patreon / free sample
+    /deck/files/<name>    the free 200-word deck (.apkg) and its credits page
     /deck                 landing page (docs/deck_landing/index.html + its GIFs)
     /promo/reach          the numbers (local only: serve_app's key check)
 
@@ -23,6 +24,9 @@ LINKS = ROOT / "lexicon" / "docs" / "promo" / "links.json"
 CLICKS = ROOT / "lexicon" / "state" / "promo_clicks.jsonl"
 SALT = ROOT / "lexicon" / "state" / "promo_salt.json"
 LANDING = ROOT / "docs" / "deck_landing"
+# Files of the free deck, built into lexicon/exports/free_deck (too big for git): /deck/files/<name>, only these names.
+FREE_DECK = ROOT / "lexicon" / "exports" / "free_deck"
+FREE_FILES = {"hamster_french_free200.apkg": "application/octet-stream", "credits.html": "text/html; charset=utf-8"}
 BOT_WORDS = ("bot", "crawl", "spider", "preview", "facebookexternalhit", "slurp", "embedly", "whatsapp",
              "telegram", "discord", "redditbot", "headless", "python-", "curl/", "wget", "monitor")
 LANDING_TYPES = {".html": "text/html; charset=utf-8", ".gif": "image/gif", ".webp": "image/webp",
@@ -97,6 +101,15 @@ def route(path: str, headers, client_ip: str) -> tuple[int, dict, bytes] | None:
         path = "/deck/index.html"
     if path.startswith("/deck/"):
         name = path[len("/deck/"):]
+        if name.startswith("files/") and name[6:] in FREE_FILES:
+            name = name[6:]
+            file = FREE_DECK / name
+            if not file.is_file():
+                return 404, {"Content-Type": "text/plain; charset=utf-8"}, b"not found"
+            head = {"Content-Type": FREE_FILES[name], "Cache-Control": "no-cache"}
+            if name.endswith(".apkg"):
+                head["Content-Disposition"] = f'attachment; filename="{name}"'
+            return 200, head, file.read_bytes()
         file = (LANDING / name).resolve()
         if not file.is_relative_to(LANDING.resolve()) or not file.is_file() or file.suffix not in LANDING_TYPES:
             return 404, {"Content-Type": "text/plain; charset=utf-8"}, b"not found"

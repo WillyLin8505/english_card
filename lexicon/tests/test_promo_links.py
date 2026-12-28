@@ -69,11 +69,13 @@ def test_link_preview_robots_are_not_counted(tmp_promo):
 
 def test_landing_page_and_no_path_escape(tmp_promo):
     status, h, body = golinks.route("/deck", {}, "1.1.1.1")
-    assert status == 200 and h["Content-Type"].startswith("text/html") and b'src="config/site.js"' in body
+    assert status == 200 and h["Content-Type"].startswith("text/html") and b'src="config/site.js' in body
     # card #1681: settings, texts and demo audio are separate files
     assert golinks.route("/deck/config/site.js", {}, "1.1.1.1")[1]["Content-Type"].startswith("text/javascript")
     assert golinks.route("/deck/lang/zh-Hant.js", {}, "1.1.1.1")[0] == 200
     assert golinks.route("/deck/courir.gif", {}, "1.1.1.1")[0] == 200
+    assert golinks.route("/deck/files/words.json", {}, "1.1.1.1")[0] == 404  # only the named free-deck files
+    assert golinks.route("/deck/files/../report.json", {}, "1.1.1.1")[0] == 404
     assert golinks.route("/deck/../../serve_app.py", {}, "1.1.1.1")[0] == 404
     assert golinks.route("/api/lexicon", {}, "1.1.1.1") is None
 

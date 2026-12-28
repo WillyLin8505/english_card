@@ -158,11 +158,13 @@
       return '<button class="rec" type="button" data-play="' + esc(src) + '">▶ ' + esc(t("demo.rec")) + " " + (i + 1) + "</button>";
     }).join("");
     if (c.audio.length > 1) recs += '<button class="rec" type="button" data-play="' + esc(c.audio.join("|")) + '">▶▶ ' + esc(t("demo.playBoth")) + "</button>";
-    var front = '<div class="w"><span class="art">' + esc(c.article) + "</span> " + esc(c.word) + '</div><div class="ipa">' + esc(c.ipa) +
+    // English → French card: the front asks with the meaning, the answer (word, sound, animation) only appears on the back.
+    var question = '<div class="q">' + safeHtml(c.meaning) + '</div><div class="hint">' + esc(c.pos) + '</div><div class="sec en qen">' + safeHtml(c.english) + "</div>";
+    var head = '<div class="w"><span class="art">' + esc(c.article) + "</span> " + esc(c.word) + '</div><div class="ipa">' + esc(c.ipa) +
       '</div><div class="recs">' + recs + "</div>";
     if (demoSide === "front") {
       box.className = "card";
-      box.innerHTML = front + '<div class="x2">' + esc(t("demo.autoNote")) + '</div><div class="hint">' + esc(t("demo.tapHint")) + "</div>";
+      box.innerHTML = question + '<div class="hint">' + esc(t("demo.tapHint")) + '</div><div class="x2">' + esc(t("demo.autoNote")) + "</div>";
       return;
     }
     box.className = "card back-side";
@@ -171,24 +173,20 @@
       return '<div class="ex"><div class="fr">' + safeHtml(e.fr) + (e.audio ? ' <button class="play" type="button" data-play="' + esc(e.audio) + '" aria-label="play">▶</button>' : "") +
         '</div><div class="tr">' + safeHtml(e.tr) + "</div></div>";
     });
-    var exHtml = ex.slice(0, 3).join("") + (ex.length > 3 ? '<details class="more"><summary>' + esc(t("demo.moreExamples", { n: ex.length - 3 })) + "</summary>" + ex.slice(3).join("") + "</details>" : "");
-    function sec(title, body, cls, fold) {
-      if (!body) return "";
-      return fold ? '<details class="sec ' + (cls || "") + '"><summary>' + title + "</summary>" + safeHtml(body) + "</details>"
-                  : '<div class="sec ' + (cls || "") + '"><h4>' + title + "</h4>" + body + "</div>";
+    function sec(title, body, cls) {
+      return body ? '<div class="sec ' + (cls || "") + '"><h4>' + title + "</h4>" + body + "</div>" : "";
     }
-    box.innerHTML = front + "<hr>" +
+    box.innerHTML = question + "<hr>" + head +
       (a ? '<div class="anim"><img src="' + esc(a.file) + '" alt="' + esc(c.word) + '"><span class="aib">AI</span></div>' : "") +
-      '<div class="pos">' + esc(c.pos) + "</div>" +
       sec("Définitions (français)", c.french && safeHtml(c.french), "frs") +
-      sec("English", (c.meaning ? '<div class="meaning">' + safeHtml(c.meaning) + "</div>" : "") + safeHtml(c.english), "en") +
-      sec("Exemples", exHtml, "exs") +
+      sec("Exemples", ex.join(""), "exs") +
       sec("Conjugaison", c.conjugation && safeHtml(c.conjugation)) +
+      sec("Formes", c.forms && safeHtml(c.forms)) +
       sec("Synonymes", c.synonyms && safeHtml(c.synonyms), "rel") +
       sec("Antonymes", c.antonyms && safeHtml(c.antonyms), "rel") +
       sec("Homophones", c.homophones && safeHtml(c.homophones), "rel") +
-      sec("Mots dérivés", c.derived, "rel", true) +
-      sec("Étymologie", c.etymology, "", true) +
+      sec("Mots dérivés", c.derived && safeHtml(c.derived), "rel") +
+      sec("Étymologie", c.etymology && safeHtml(c.etymology)) +
       '<div class="src">#' + esc(c.rank) + " · Wiktionary (CC BY-SA) · Tatoeba (CC BY) · Wikimedia Commons</div>";
   }
 

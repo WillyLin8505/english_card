@@ -128,7 +128,7 @@ def main() -> None:
             "word": f["Word"], "article": f.get("Article", ""), "pos": f.get("POS", ""), "ipa": f.get("IPA", ""),
             "rank": f.get("Rank", ""), "audio": audios, "meaning": f.get("Meaning", ""),
             "english": f.get("English", ""), "french": f.get("French", ""), "examples": examples,
-            "conjugation": f.get("Conjugation", ""), "synonyms": f.get("Synonyms", ""),
+            "conjugation": f.get("Conjugation", ""), "forms": f.get("Forms", ""), "synonyms": f.get("Synonyms", ""),
             "antonyms": f.get("Antonyms", ""), "homophones": f.get("Homophones", ""),
             "derived": f.get("Derived", ""), "etymology": f.get("Etymology", ""),
         })
