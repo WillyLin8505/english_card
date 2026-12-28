@@ -307,6 +307,21 @@ def merge_catalog(exported: dict, word_metadata: list[dict]) -> list[dict]:
     return out
 
 
+def release_memory() -> None:
+    """Card #1736: a pack build leaves ~10+ GB of freed-but-held heap (serve_app reached 19 GB,
+    memory 99 %). Collect, then ask the C heap and Windows to give the pages back."""
+    import gc
+    gc.collect()
+    try:
+        import ctypes
+        ctypes.cdll.msvcrt._heapmin()
+        kernel = ctypes.windll.kernel32
+        kernel.GetCurrentProcess.restype = ctypes.c_void_p
+        kernel.K32EmptyWorkingSet(ctypes.c_void_p(kernel.GetCurrentProcess()))
+    except Exception:  # noqa: BLE001 - not Windows / no permission: collecting is enough
+        pass
+
+
 def live_pack(target: str, native: str, as_object: bool = False):
     """Build the live pack. `as_object=True` returns the pack dict itself (no JSON
     body, no cache): qc checks use it so a 1.2 GB pack is not serialized and parsed
@@ -393,6 +408,8 @@ def live_pack(target: str, native: str, as_object: bool = False):
         body = json.dumps(pack, ensure_ascii=False, separators=(',', ':')).encode()
         etag = '"' + version + '"'
         _cache[(target, native)] = (time.monotonic(), body, etag, fingerprint)
+        del pack, content, exported
+        release_memory()
         return body, etag
 
 
