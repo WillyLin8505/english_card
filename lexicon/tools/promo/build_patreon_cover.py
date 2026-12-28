@@ -31,3 +31,7 @@ s = st('ltx1001', 'secrétaire'); s.crop((215, 60, 675, 520)).resize((1024, 1024
 v = Image.new('RGB', (1250, 1050), 'white')
 for i, n in enumerate(('cover_A_scenes', 'cover_B_title')): v.paste(Image.open(D / f'{n}.jpg').resize((1250, 312)), (0, i * 325))
 v.paste(Image.open(D / 'avatar.jpg').resize((390, 390)), (0, 655)); v.save(D / '_preview.jpg')
+
+# owner 12/28: one hamster per picture (a wide version with blurred sides looked bad, dropped)
+for s, w, n in [('ltx1801', 'feuille', 'leaf'), ('ltx1001', 'prince', 'prince'), ('ltx1501', 'vélo', 'bike'), ('ltx2001', 'ballon', 'ball'), ('ltx1001', 'secrétaire', 'glasses')]:
+    st(s, w).resize((1664, 1248), Image.LANCZOS).save(D / f'single_{n}.jpg', quality=93)
