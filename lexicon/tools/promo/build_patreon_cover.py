@@ -32,6 +32,16 @@ v = Image.new('RGB', (1250, 1050), 'white')
 for i, n in enumerate(('cover_A_scenes', 'cover_B_title')): v.paste(Image.open(D / f'{n}.jpg').resize((1250, 312)), (0, i * 325))
 v.paste(Image.open(D / 'avatar.jpg').resize((390, 390)), (0, 655)); v.save(D / '_preview.jpg')
 
-# owner 12/28: one hamster per picture (a wide version with blurred sides looked bad, dropped)
-for s, w, n in [('ltx1801', 'feuille', 'leaf'), ('ltx1001', 'prince', 'prince'), ('ltx1501', 'vélo', 'bike'), ('ltx2001', 'ballon', 'ball'), ('ltx1001', 'secrétaire', 'glasses')]:
-    st(s, w).resize((1664, 1248), Image.LANCZOS).save(D / f'single_{n}.jpg', quality=93)
+# owner 12/28: one hamster per picture, with the French word printed like on the cards (overlay.py: Arial Black, white, dark outline)
+def labelled(im, word, size=(1664, 1248)):
+    k = size[0] / 240; im = im.resize(size, Image.LANCZOS)
+    ImageDraw.Draw(im).text((size[0] // 2, size[1] - 24 * k), word, font=ImageFont.truetype('C:/Windows/Fonts/ariblk.ttf', round(30 * k)),
+                            fill='white', anchor='mm', stroke_width=round(30 * k / 9), stroke_fill=(40, 25, 50))
+    return im
+
+WORDS = [('ltx1001', 'prince'), ('ltx2001', 'ballon'), ('ltx1801', 'feuille'), ('ltx1501', 'vélo'), ('ltxbench', 'livre'), ('ltxbench', 'manger'),
+         ('ltx1721', 'plage'), ('ltx1501', 'neige')]
+v = Image.new('RGB', (4 * 410, 2 * 310), 'white')
+for i, (s, w) in enumerate(WORDS):
+    im = labelled(st(s, w), w); im.save(D / f'word_{w.replace("é", "e")}.jpg', quality=93); v.paste(im.resize((400, 300), Image.LANCZOS), (i % 4 * 410, i // 4 * 310))
+v.save(D / '_words.jpg')
