@@ -61,7 +61,7 @@ The full French deck for Anki: 2,000 words, 6,000 cards, 445 animations. A new v
 Thank you for subscribing!
 
 1. Download the newest version of your deck from the latest members' post: https://www.patreon.com/c/willylin360/posts
-2. In Anki on a computer: File → Import → choose the file. Set "Update notes" to "If newer". Leave "Import any learning progress" unchecked.
+2. In Anki on a computer: File → Import → choose the file → press Import. Leave the options as they are.
 3. The full deck is large, so the import can take a few minutes. When it is done, sync and study on your phone as usual.
 
 A new version comes out every month. Import it the same way: your progress stays.
@@ -77,6 +77,20 @@ Download: https://api.willylinai.com/deck
 Import it into Anki (File → Import). If you later subscribe, the full deck updates these same cards and keeps your progress.
 
 The text is CC BY-SA 4.0 — share it freely. Credits: https://api.willylinai.com/deck/files/credits.html
+
+## 7. 會員貼文（只給會員看，附完整版牌組檔）
+
+**Hamster French: full deck, first version (2,000 words)**
+
+Here is the full deck: 2,000 words, 6,000 cards, 445 animations.
+
+1. Download the file attached to this post (about 440 MB).
+2. In Anki on a computer: File → Import → choose the file → press Import. Leave the options as they are.
+3. When the import is done, sync and study on your phone as usual.
+
+If you already use the free 200 words, your progress on them stays.
+
+Found a mistake? Leave a comment here and it will be fixed in the next version.
 
 ---
 
